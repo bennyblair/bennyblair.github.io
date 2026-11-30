@@ -68,7 +68,7 @@ const BusinessAcquisition = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -97,10 +97,10 @@ const BusinessAcquisition = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Who This Service Is For</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Business acquisition finance serves business buyers, entrepreneurs, existing business owners seeking expansion, and investors pursuing commercial acquisitions. First-time business buyers entering ownership through established operations, experienced operators expanding through acquisition, and franchise buyers purchasing proven systems all utilize acquisition finance. Management buyout participants, family succession buyers, and industry consolidators benefit from structured acquisition funding tailored to business purchase requirements.
+                Business acquisition finance serves business buyers, entrepreneurs, existing business owners seeking expansion, and investors pursuing commercial acquisitions. First-time business buyers entering ownership through established operations, experienced operators expanding through acquisition, and franchise buyers purchasing proven systems all use acquisition finance. Management buyout participants, family succession buyers, and industry consolidators can use structured acquisition funding that fits the purchase.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), relevant industry experience or management capabilities, equity contributions, and capacity to service debt from acquired business operations. Both experienced operators and appropriately skilled first-time business buyers benefit from acquisition finance solutions tailored to commercial purchase requirements.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), relevant industry experience or management capabilities, equity contributions, and capacity to service debt from acquired business operations. Both experienced operators and appropriately skilled first-time business buyers can use acquisition finance that fits a commercial purchase.
               </p>
             </ServiceChapter>
 
@@ -165,7 +165,7 @@ const BusinessAcquisition = () => {
                   <CardHeader>
                     <CardTitle className="flex items-center text-lg">
                       <FileText className="mr-2 h-5 w-5 text-accent" />
-                      Comprehensive Process
+                      Coordinated process
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -181,7 +181,7 @@ const BusinessAcquisition = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Eligibility & Next Steps</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), relevant industry experience or management capabilities, equity contribution typically 20-40%, and capacity to service debt from business operations. Documentation includes business financials, purchase agreements, buyer experience evidence, and business plans. Security requirements vary by business type and lender, from business assets alone to comprehensive security arrangements.
+                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), relevant industry experience or management capabilities, equity contribution typically 20-40%, and capacity to service debt from business operations. Documentation includes business financials, purchase agreements, buyer experience evidence, and business plans. Security requirements vary by business type and lender, from business assets alone to broader security arrangements.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 To proceed, contact our team for an acquisition finance assessment. We'll evaluate your business purchase opportunity, experience, and financial capacity to identify optimal financing solutions. Our process includes deal review, lender recommendation, due diligence coordination, and guidance through to settlement and business transfer.
@@ -278,7 +278,7 @@ const BusinessAcquisition = () => {
 
           {/* Related Reading */}
           <RelatedReading articles={[
-            { title: "Business Acquisition Finance Australia", slug: "business-acquisition-finance-australia", description: "Comprehensive guide to financing business purchases" },
+            { title: "Business Acquisition Finance Australia", slug: "business-acquisition-finance-australia", description: "A guide to financing business purchases" },
             { title: "Mezzanine Finance Australia: Complete Guide", slug: "mezzanine-finance-australia-complete-guide", description: "Understanding mezzanine funding for acquisitions" }
           ] as RelatedArticle[]} />
 
@@ -303,7 +303,7 @@ const BusinessAcquisition = () => {
                   <CardTitle className="text-lg">Asset Finance</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-muted-foreground mb-4">Comprehensive business asset and equipment funding</p>
+                  <p className="text-sm text-muted-foreground mb-4">Business asset and equipment funding</p>
                   <Link to="/services/asset-finance" className="text-accent hover:underline inline-flex items-center text-sm">
                     Learn More <ArrowRight className="ml-1 h-4 w-4" />
                   </Link>

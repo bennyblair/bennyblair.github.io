@@ -58,7 +58,7 @@ const TradeFinance = () => {
         <title>Trade Finance Solutions Australia | Import Export Funding | Emet Capital</title>
         <meta 
           name="description" 
-          content="Comprehensive trade finance for Australian importers & exporters. Letters of credit, invoice factoring & working capital from $100K-$25M+." 
+          content="Trade finance for Australian importers and exporters. Letters of credit, invoice factoring and working capital from $100K-$25M+." 
         />
         <meta name="keywords" content="trade finance, import finance, export finance, letters of credit, invoice factoring, international trade" />
       <link rel="canonical" href="https://emetcapital.com.au/services/trade-finance" />
@@ -87,7 +87,7 @@ const TradeFinance = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -119,7 +119,7 @@ const TradeFinance = () => {
                 Trade finance serves importers, exporters, distributors, manufacturers, and wholesalers engaged in international commerce. Importers utilize letters of credit and inventory funding to manage supplier payments and goods acquisition. Exporters access invoice factoring and pre-shipment finance to fund production and bridge payment timing gaps. Both trading businesses and manufacturers with international supply chains benefit from specialized trade finance solutions.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated trading history with international suppliers or customers, and capacity to service facilities from trading operations. Both established trading businesses and those expanding international operations benefit from trade finance solutions tailored to cross-border commerce requirements.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated trading history with international suppliers or customers, and capacity to service facilities from trading operations. Both established trading businesses and those expanding international operations can use trade finance that fits cross-border commerce.
               </p>
               <p className="text-muted-foreground leading-relaxed mt-4">
                 For broader non-trade funding needs, compare the <Link to="/services/business-finance" className="text-accent hover:underline">business finance hub</Link> before choosing between trade finance, working capital, equipment finance, and asset-backed lending.
@@ -239,7 +239,7 @@ const TradeFinance = () => {
                     <BookOpen className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">Working Capital Loans Guide</h3>
-                      <p className="text-muted-foreground mb-3">Comprehensive working capital guide covering trade finance as part of overall business funding strategy.</p>
+                      <p className="text-muted-foreground mb-3">A working capital guide covering trade finance as part of a wider business funding strategy.</p>
                       <span className="text-accent font-medium inline-flex items-center">
                         Read Complete Guide <ArrowRight className="ml-2 h-4 w-4" />
                       </span>

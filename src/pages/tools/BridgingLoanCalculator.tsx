@@ -228,7 +228,7 @@ const BridgingLoanCalculator = () => {
               </p>
 
               <p className="text-muted-foreground leading-relaxed">
-                Consider whether you're borrowing the minimum necessary or optimal amount. Sometimes borrowing slightly more provides working capital buffer during the bridging period, whilst other times minimising the loan reduces interest costs. Calculate both scenarios using the calculator to see the monthly payment difference.
+                Consider if you are borrowing the minimum necessary or a slightly larger amount. Sometimes borrowing a little more provides a working-capital buffer during the bridging period; other times minimising the loan reduces interest costs. Calculate both scenarios using the calculator to see the monthly payment difference.
               </p>
 
               <h3 className="text-foreground text-xl font-semibold mt-6 mb-3">Understanding Interest Rate Inputs</h3>
@@ -399,9 +399,9 @@ const BridgingLoanCalculator = () => {
             </div>
 
             <div className="article-content space-y-6 prose prose-lg max-w-none mt-8">
-              <h2 className="text-foreground text-2xl font-bold mt-8 mb-4">Conclusion</h2>
+              <h2 className="text-foreground text-2xl font-bold mt-8 mb-4">What the calculator does not include</h2>
               <p className="text-muted-foreground leading-relaxed">
-                The bridging loan calculator above provides immediate visibility into monthly payments and interest costs, enabling quick assessment of whether short-term commercial finance fits your budget and project economics. Comprehensive cost evaluation still has to include establishment fees, legal expenses, valuations, potential exit charges, and opportunity costs that the three outputs do not show.
+                The bridging loan calculator above shows monthly payments and interest costs, so you can check whether short-term commercial finance fits your budget and project economics. A full cost review still has to include establishment fees, legal expenses, valuations, potential exit charges, and opportunity costs that the three outputs do not show.
               </p>
 
               <p className="text-muted-foreground leading-relaxed">

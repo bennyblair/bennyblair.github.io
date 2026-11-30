@@ -69,7 +69,7 @@ const EquipmentFinance = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -101,7 +101,7 @@ const EquipmentFinance = () => {
                 Equipment finance may suit businesses acquiring productive machinery, vehicles, technology, medical, hospitality or construction assets with a defined operational use. The proposed term and repayment structure should reflect expected useful life, utilisation, maintenance, replacement plans and the business's capacity under a conservative scenario.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Requirements vary: established businesses may evidence performance through financial statements and bank activity, while newer businesses may need stronger forecasts, deposits, guarantees or supporting experience. The asset itself does not replace the need to demonstrate a viable business purpose and repayment capacity.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Requirements vary: established businesses may evidence performance through financial statements and bank activity, while newer businesses may need stronger forecasts, deposits, guarantees or supporting experience. The asset itself does not replace the need to demonstrate a viable business purpose and repayment capacity.
               </p>
               <p className="text-muted-foreground leading-relaxed mt-4">
                 If the asset purchase also creates a cash-flow, supplier, tax, or acquisition requirement, review the <Link to="/services/business-finance" className="text-accent hover:underline">business finance hub</Link> to compare equipment finance with working capital, trade finance, consolidation, and asset-backed lending.

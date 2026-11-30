@@ -68,7 +68,7 @@ const Guides = () => {
       <script type="application/ld+json">
         {JSON.stringify(generateCollectionPageSchema(
           "Commercial Lending Guides",
-          "Expert-written guides to help you navigate every aspect of commercial lending in Australia",
+          "Guides that explain the practical parts of commercial lending in Australia",
           "https://emetcapital.com.au/resources/guides",
           publishedArticles.length
         ))}
@@ -78,7 +78,7 @@ const Guides = () => {
       <Breadcrumbs items={breadcrumbItems} />
       <header className="page-header directory-header">
         <h1>Commercial Lending Guides</h1>
-        <p>Expert-written guides to help you navigate every aspect of commercial lending in Australia. From beginner basics to advanced strategies.</p>
+        <p>Guides that explain the practical parts of commercial lending in Australia, from first principles through to more complex structures.</p>
       </header>
       <section className="guide-finder" aria-label="Find a guide">
         <div className="guide-search" role="search" aria-label="Search finance guides">
@@ -154,7 +154,7 @@ const Guides = () => {
               Can't Find What You're Looking For?
             </h2>
             <p className="text-muted-foreground mb-6">
-              Our lending specialists are here to help with information tailored to your specific situation.
+              Our lending specialists can talk through information that fits your situation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
