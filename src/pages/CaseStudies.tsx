@@ -263,10 +263,10 @@ const CaseStudies = () => {
         <section className="interior-enquiry case-studies-closing-cta text-center mt-16 py-12 bg-gradient-to-r from-primary to-primary-light rounded-2xl">
           <div className="max-w-2xl mx-auto px-8">
             <h2 className="text-2xl font-bold text-primary-foreground mb-4">
-              Ready to Write Your Success Story?
+              Talk through your scenario
             </h2>
             <p className="text-primary-foreground/90 mb-6">
-              Join the hundreds of Australian businesses that have achieved their goals with our commercial lending expertise.
+              If a situation like these examples is in front of you, a commercial finance broker can walk through the security, documents, lender and timing with you.
             </p>
             <Button 
               asChild 
