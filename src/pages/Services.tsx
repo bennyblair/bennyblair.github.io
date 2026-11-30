@@ -458,42 +458,42 @@ const Services = () => {
           </div>
         </section></details>
 
-        {/* Success Stories */}
+        {/* Illustrative example scenarios */}
         <details className="service-depth"><summary className="service-depth-heading"><h2 className="text-3xl font-bold mb-4">
               <Users className="inline-block w-8 h-8 mr-3 text-accent" />
-              Commercial Lending <span className="gradient-text">Success Stories</span>
+              Illustrative <span className="gradient-text">example scenarios</span>
             </h2><span aria-hidden="true">+</span></summary><section className="services-stories services-editorial-section">
           <div className="text-center mb-12">
 
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Illustrative commercial finance scenarios that show how different structures can be used
+              These examples are illustrative only. They are not case studies or records of completed client deals.
             </p>
           </div>
           
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                amount: "$15M",
+                heading: "Staged development funding",
                 type: "Development Finance",
-                industry: "Property Development",
-                outcome: "Multi-stage residential development funding secured within 3 weeks",
-                challenge: "Complex staged funding requirements",
+                industry: "Illustrative example · Property Development",
+                structure: "Development finance compared across lenders that can fund in stages against a defined exit.",
+                scenario: "A multi-stage residential project needs construction funding released as works complete.",
                 link: "/services/commercial-property-development"
               },
               {
-                amount: "$2.8M", 
+                heading: "Plant replacement funding",
                 type: "Equipment Finance",
-                industry: "Manufacturing",
-                outcome: "Production line upgrade with flexible repayment terms",
-                challenge: "Seasonal cash flow variations",
+                industry: "Illustrative example · Manufacturing",
+                structure: "Equipment finance using the plant as security, with repayments considered against the trading cycle.",
+                scenario: "A manufacturer needs to replace a production line while cash flow still varies by season.",
                 link: "/services/equipment-finance"
               },
               {
-                amount: "$850K",
+                heading: "Expansion cash-flow gap",
                 type: "Working Capital",
-                industry: "Professional Services",
-                outcome: "Business expansion across 3 new locations",
-                challenge: "Rapid growth funding needs",
+                industry: "Illustrative example · Professional Services",
+                structure: "A working-capital facility sized to the expansion cash-flow gap, with repayment from trading receipts.",
+                scenario: "A professional services firm is opening additional offices and needs cash for fit-out and payroll timing.",
                 link: "/services/working-capital"
               }
             ].map((story, index) => (
@@ -501,18 +501,18 @@ const Services = () => {
                 <Card className="premium-card h-full hover:border-accent/40 transition-colors">
                   <CardContent className="p-6">
                     <div className="text-center mb-4">
-                      <div className="text-3xl font-bold gradient-text mb-2">{story.amount}</div>
+                      <div className="text-3xl font-bold gradient-text mb-2">{story.heading}</div>
                       <Badge className="bg-accent/20 text-accent mb-2">{story.type}</Badge>
                       <div className="text-sm text-muted-foreground">{story.industry}</div>
                     </div>
                     <div className="space-y-3">
                       <div>
-                        <span className="font-semibold text-sm">Challenge:</span>
-                        <p className="text-sm text-muted-foreground">{story.challenge}</p>
+                        <span className="font-semibold text-sm">Scenario:</span>
+                        <p className="text-sm text-muted-foreground">{story.scenario}</p>
                       </div>
                       <div>
-                        <span className="font-semibold text-sm">Outcome:</span>
-                        <p className="text-sm text-muted-foreground">{story.outcome}</p>
+                        <span className="font-semibold text-sm">Structure:</span>
+                        <p className="text-sm text-muted-foreground">{story.structure}</p>
                       </div>
                     </div>
                     <div className="mt-4 pt-4 border-t border-accent/20 text-center">

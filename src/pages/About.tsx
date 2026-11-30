@@ -2,13 +2,10 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { AnimatedCounter } from "@/components/ui/animated-counter";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import SEO from "@/components/SEO";
 import { 
-  Award,
-  Users,
   Target,
   Shield,
   Clock,
@@ -36,13 +33,9 @@ const About = () => {
     icon: LucideIcon;
     label: string;
     description: string;
-    value?: number;
-    prefix?: string;
-    suffix?: string;
-    decimals?: number;
   }[] = [
-    { icon: Award, label: "Years Experience", value: 15, prefix: "", suffix: "+", description: "Combined team experience" },
-    { icon: Users, label: "Deals Completed", value: 500, prefix: "", suffix: "+", description: "Successful transactions" },
+    { icon: Handshake, label: "Commercial and private lending specialists", description: "Business-purpose finance from bank, non-bank and private lenders" },
+    { icon: Scale, label: "Broker, not a lender", description: "We compare lenders and set out your case. The lender decides." },
     { icon: Star, label: "Google reviews", description: "reviews from clients on Google" }
   ];
 
@@ -113,18 +106,7 @@ const About = () => {
             <Card className="premium-card text-center">
               <CardContent className="p-6">
                 <stat.icon className="h-10 w-10 text-accent mx-auto mb-4" />
-                {typeof stat.value === "number" ? (
-                  <AnimatedCounter
-                    end={stat.value}
-                    prefix={stat.prefix ?? ""}
-                    suffix={stat.suffix ?? ""}
-                    decimals={stat.decimals ?? 0}
-                    className="text-3xl font-bold gradient-text mb-2"
-                  />
-                ) : (
-                  <div className="text-3xl font-bold gradient-text mb-2">Client reviews</div>
-                )}
-                <div className="font-semibold text-foreground mb-1">{stat.label}</div>
+                <div className="text-3xl font-bold gradient-text mb-2">{stat.label}</div>
                 <div className="text-sm text-muted-foreground">{stat.description}</div>
               </CardContent>
             </Card>
