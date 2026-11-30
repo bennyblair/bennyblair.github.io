@@ -31,7 +31,7 @@ const Services = () => {
       id: 'property-finance',
       title: 'Property Finance',
       icon: Building2,
-      description: 'Comprehensive property financing solutions',
+      description: 'Property financing options for commercial purchases and projects',
       services: [
         {
           title: 'Commercial Property Finance',
@@ -128,7 +128,7 @@ const Services = () => {
         },
         {
           title: 'Asset Finance',
-          description: 'Comprehensive asset and equipment financing',
+          description: 'Asset and equipment financing for business-purpose purchases',
           link: '/services/asset-finance',
           loanRange: '$50K - $10M+',
           terms: '2-7 years'
@@ -177,7 +177,7 @@ const Services = () => {
     },
     {
       question: "Can startups access commercial finance?",
-      answer: "Yes, though requirements are stricter. New businesses typically need stronger personal guarantees, higher deposits, or additional security. We specialize in helping startups navigate commercial lending requirements."
+      answer: "Yes, though requirements are stricter. New businesses typically need stronger personal guarantees, higher deposits, or additional security. We help startups understand commercial lending requirements."
     },
     {
       question: "What industries do you serve?",
@@ -253,7 +253,7 @@ const Services = () => {
     {
       step: "02", 
       title: "Proposal & Structure",
-      description: "Present tailored lending options and terms",
+      description: "Present lending options and terms that fit the file",
       icon: FileText
     },
     {
@@ -265,7 +265,7 @@ const Services = () => {
     {
       step: "04",
       title: "Settlement & Funding",
-      description: "Complete documentation and release funds",
+      description: "Complete documentation so the lender can settle",
       icon: DollarSign
     }
   ];
@@ -305,7 +305,7 @@ const Services = () => {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link to="/contact">Get Custom Quote</Link>
+              <Link to="/contact">Make an enquiry</Link>
             </Button>
           </div>
         </div>
@@ -466,7 +466,7 @@ const Services = () => {
           <div className="text-center mb-12">
 
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Real Australian businesses we've helped secure the right commercial finance solutions
+              Illustrative commercial finance scenarios that show how different structures can be used
             </p>
           </div>
           
@@ -588,7 +588,7 @@ const Services = () => {
                       </div>
                       <div className="flex justify-between">
                         <span className="text-sm font-medium">Documentation:</span>
-                        <span className="text-sm">Streamlined</span>
+                        <span className="text-sm">Broker-prepared</span>
                       </div>
                       <div className="flex justify-between">
                         <span className="text-sm font-medium">Flexibility:</span>
@@ -732,7 +732,7 @@ const Services = () => {
               How Does Our Commercial Lending <span className="gradient-text">Process Work?</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Simple, streamlined steps to get your commercial finance approved and settled across Australia
+              Simple steps from enquiry through lender assessment and settlement across Australia
             </p>
           </div>
           
@@ -786,7 +786,7 @@ const Services = () => {
               Looking for Flexible Commercial Lending in Australia?
             </h2>
             <p className="text-xl text-accent-foreground/90 mb-6">
-              Our expert commercial finance brokers will secure the right solution for your business needs.
+              Our commercial finance brokers will compare suitable lenders and explain the trade-offs for your file.
             </p>
             <div className="bg-accent-foreground/10 rounded-xl p-6 mb-8">
               <div className="grid md:grid-cols-3 gap-4 text-accent-foreground">

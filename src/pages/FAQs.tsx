@@ -23,7 +23,7 @@ const FAQs = () => {
       {
         id: "gen-1",
         question: "What types of commercial lending do you facilitate?",
-        answer: "We facilitate a comprehensive range of commercial lending solutions including asset finance, development and construction finance, bridging finance, first and second mortgages, working capital facilities, trade and import/export finance, and specialized non-bank lending. We work exclusively with commercial lending, not residential or consumer finance."
+        answer: "We arrange a wide range of commercial lending solutions including asset finance, development and construction finance, bridging finance, first and second mortgages, working capital facilities, trade and import/export finance, and specialised non-bank lending. We work exclusively with commercial lending, not residential or consumer finance."
       },
       {
         id: "gen-2", 
@@ -111,7 +111,7 @@ const FAQs = () => {
       {
         id: "wc-1",
         question: "What working capital solutions are available?",
-        answer: "We arrange various working capital solutions including business lines of credit, overdraft facilities, invoice finance, trade finance, equipment rental finance, and seasonal funding facilities. Each solution is tailored to specific cash flow patterns and business needs."
+        answer: "We arrange various working capital solutions including business lines of credit, overdraft facilities, invoice finance, trade finance, equipment rental finance, and seasonal funding facilities. Each option is matched to cash-flow patterns and business needs."
       },
       {
         id: "wc-2",

@@ -16,7 +16,7 @@ const AssetBackedLending = () => {
   const faqs: FAQItem[] = [
     {
       question: "What types of assets can secure lending?",
-      answer: "Commercial property, equipment, machinery, inventory, receivables, vehicles, and other business assets can secure lending. Multiple asset types can be combined for comprehensive facilities."
+      answer: "Commercial property, equipment, machinery, inventory, receivables, vehicles, and other business assets can secure lending. Multiple asset types can be combined into one facility."
     },
     {
       question: "How fast can asset-backed lending be approved?",
@@ -75,7 +75,7 @@ const AssetBackedLending = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -93,7 +93,7 @@ const AssetBackedLending = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">What is Asset-Backed Lending?</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Asset-backed lending provides business finance secured by business assets including property, equipment, machinery, inventory, receivables, or vehicles. This security-focused approach enables businesses to leverage existing assets for working capital, growth funding, or debt restructuring without diluting ownership through equity arrangements. Asset-backed structures accommodate businesses with strong asset bases but limited traditional lending criteria, focusing on security value rather than extensive financial history or cash flow patterns.
+                Asset-backed lending provides business finance secured by business assets including property, equipment, machinery, inventory, receivables, or vehicles. This security-focused approach lets businesses use existing assets for working capital, growth funding, or debt restructuring without diluting ownership through equity. Asset-backed structures suit businesses with strong asset bases but limited traditional lending criteria, focusing on security value rather than a long financial history or cash-flow pattern.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Lending structures vary by asset type, from property-secured facilities resembling mortgages to equipment finance, inventory funding, and debtor finance converting receivables to immediate capital. Security valuations determine lending capacity, typically ranging from 50-80% of asset value depending on asset type, liquidity, and lender risk appetite. Repayment terms align with asset life and business cash flow, from short-term inventory cycles to long-term property-backed arrangements. Interest rates reflect security strength and asset liquidity.
@@ -128,10 +128,10 @@ const AssetBackedLending = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Who This Service Is For</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Asset-backed lending serves business owners, manufacturers, retailers, wholesalers, contractors, and companies with substantial asset bases requiring funding. Businesses owning commercial property, equipment, or inventory utilize asset-backed lending for working capital, expansion, or refinancing. Manufacturing businesses funding production cycles, property-owning businesses accessing equity, and asset-rich companies managing cash flow benefit from leveraging assets for capital access without traditional lending constraints.
+                Asset-backed lending serves business owners, manufacturers, retailers, wholesalers, contractors, and companies with substantial asset bases requiring funding. Businesses owning commercial property, equipment, or inventory use asset-backed lending for working capital, expansion, or refinancing. Manufacturing businesses funding production cycles, property-owning businesses accessing equity, and asset-rich companies managing cash flow can use those assets for capital without traditional lending constraints.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), business assets suitable for security, and capacity to service debt from business operations or asset realizations. Both established asset-rich businesses and growth-stage companies building asset bases benefit from asset-backed solutions tailored to commercial lending requirements.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), business assets suitable for security, and capacity to service debt from business operations or asset realisations. Both established asset-rich businesses and growth-stage companies building asset bases can use asset-backed solutions that fit commercial lending requirements.
               </p>
             </ServiceChapter>
 
@@ -248,7 +248,7 @@ const AssetBackedLending = () => {
                     <BookOpen className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">Complete Asset Finance Guide</h3>
-                      <p className="text-muted-foreground mb-3">Comprehensive guide to asset-backed lending—using equipment, vehicles, and property as security for business funding.</p>
+                      <p className="text-muted-foreground mb-3">A guide to asset-backed lending: using equipment, vehicles, and property as security for business funding.</p>
                       <span className="text-accent font-medium inline-flex items-center">
                         Read Complete Guide <ArrowRight className="ml-2 h-4 w-4" />
                       </span>
@@ -297,7 +297,7 @@ const AssetBackedLending = () => {
 
           {/* Related Reading */}
           <RelatedReading articles={[
-            { title: "Asset-Backed Lending and Asset Finance Guide", slug: "asset-backed-lending-and-asset-finance", description: "Comprehensive overview of asset-backed lending options for businesses" },
+            { title: "Asset-Backed Lending and Asset Finance Guide", slug: "asset-backed-lending-and-asset-finance", description: "An overview of asset-backed lending options for businesses" },
             { title: "Short-Term Property Loans: When You Need Fast Finance", slug: "short-term-property-loans-when-you-need-fast-finance", description: "How short-term property-backed structures are assessed" },
             { title: "First Mortgage Loans: Primary Property Finance", slug: "first-mortgage-loans-primary-property-finance", description: "Understanding first mortgage positions and their advantages" }
           ] as RelatedArticle[]} />

@@ -67,7 +67,7 @@ const SMSFLending = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -99,7 +99,7 @@ const SMSFLending = () => {
                 SMSF property lending serves self-managed superannuation fund trustees seeking property investment within their retirement savings strategy. Fund members utilize SMSF lending to build property portfolios within tax-effective superannuation structures, benefiting from concessional tax treatment during accumulation phase and potential tax-free income during pension phase. Property investors diversify retirement savings beyond traditional super investments through direct property holdings.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is specialized investment lending through self-managed superannuation structures only—not consumer or business operational lending. Funds require appropriate SMSF establishment with compliant trust deeds, sufficient fund balance for deposits and costs, and ongoing capacity to service debt from fund income or contributions. Both established SMSFs and those establishing funds for property investment benefit from specialized SMSF lending solutions.
+                This is specialised investment lending through self-managed superannuation structures only, not consumer or business operational lending. Funds require appropriate SMSF establishment with compliant trust deeds, sufficient fund balance for deposits and costs, and ongoing capacity to service debt from fund income or contributions. Both established SMSFs and those establishing funds for property investment can use specialised SMSF lending solutions.
               </p>
             </ServiceChapter>
 
@@ -216,7 +216,7 @@ const SMSFLending = () => {
                     <BookOpen className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">Complete Construction Finance Guide</h3>
-                      <p className="text-muted-foreground mb-3">Comprehensive property finance guide including SMSF lending for commercial property.</p>
+                      <p className="text-muted-foreground mb-3">A property finance guide including SMSF lending for commercial property.</p>
                       <span className="text-accent font-medium inline-flex items-center">
                         Read Complete Guide <ArrowRight className="ml-2 h-4 w-4" />
                       </span>

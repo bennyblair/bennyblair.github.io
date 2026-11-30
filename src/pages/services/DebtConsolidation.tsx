@@ -67,7 +67,7 @@ const DebtConsolidation = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -85,10 +85,10 @@ const DebtConsolidation = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">What is Business Debt Consolidation?</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Business debt consolidation combines multiple commercial debts into a single facility, simplifying debt management and potentially improving cash flow through better terms, lower interest rates, and streamlined repayments. This solution addresses businesses managing multiple lenders, facilities, or repayment schedules by refinancing existing debts into one comprehensive arrangement. Consolidation reduces administrative burden, improves financial clarity, and may lower overall servicing costs.
+                Business debt consolidation combines multiple commercial debts into a single facility, simplifying debt management and possibly improving cash flow through different terms, interest rates, and a single repayment schedule. This option is for businesses managing multiple lenders, facilities, or repayment dates by refinancing existing debts into one arrangement. Consolidation can reduce admin, make the books clearer, and may lower overall servicing costs.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Consolidation structures include property-secured facilities refinancing multiple debts against commercial or residential property, asset-backed solutions utilizing business equipment or inventory, and general security arrangements over business assets. Repayment terms are tailored to cash flow capacity, with options for interest-only periods during business transitions or principal-and-interest structures for debt reduction. Security requirements vary by debt size and business profile.
+                Consolidation structures include property-secured facilities refinancing multiple debts against commercial or residential property, asset-backed solutions using business equipment or inventory, and general security arrangements over business assets. Repayment terms can be set to match cash-flow capacity, with options for interest-only periods during business transitions or principal-and-interest structures for debt reduction. Security requirements vary by debt size and business profile.
               </p>
             </ServiceChapter>
 
@@ -99,7 +99,7 @@ const DebtConsolidation = () => {
                 Debt consolidation serves business owners, companies, property investors, and commercial operators managing multiple debt facilities. Businesses experiencing cash flow pressure from multiple repayments, seeking better interest rates, or simplifying financial structures benefit from consolidation solutions. SMEs transitioning between growth phases, property investors managing portfolio debt, and companies restructuring operations utilize debt consolidation to improve financial efficiency.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated servicing capacity, and typically property or business assets as security. Both established businesses and growth-stage companies benefit from consolidation solutions tailored to commercial lending requirements and operational cash flow management.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated servicing capacity, and typically property or business assets as security. Both established businesses and growth-stage companies can use consolidation solutions that fit commercial lending requirements and operational cash-flow management.
               </p>
             </ServiceChapter>
 
@@ -141,7 +141,7 @@ const DebtConsolidation = () => {
                   </CardHeader>
                   <CardContent>
                     <p className="text-sm text-muted-foreground">
-                      Simplifying multiple debts, improving cash flow, reducing interest costs, releasing equity for growth, and streamlining business financial management.
+                      Simplifying multiple debts, improving cash flow, reducing interest costs, releasing equity for growth, and simplifying business financial management.
                     </p>
                   </CardContent>
                 </Card>
@@ -164,12 +164,12 @@ const DebtConsolidation = () => {
                   <CardHeader>
                     <CardTitle className="flex items-center text-lg">
                       <FileText className="mr-2 h-5 w-5 text-accent" />
-                      Streamlined Process
+                      Coordinated process
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
                     <p className="text-sm text-muted-foreground">
-                      Comprehensive debt assessment and coordinated settlement process. Broker expertise manages multiple lender payouts and ensures efficient refinancing.
+                      A full debt review and coordinated settlement process. A broker manages multiple lender payouts and keeps the refinance moving.
                     </p>
                   </CardContent>
                 </Card>
@@ -180,7 +180,7 @@ const DebtConsolidation = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Eligibility & Next Steps</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), demonstrated capacity to service consolidated debt, and typically property or business assets as security. Documentation includes business financial statements, existing debt schedules, and asset valuations. Security requirements vary by lender and total debt quantum, from straightforward property security to comprehensive business asset arrangements.
+                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), demonstrated capacity to service consolidated debt, and typically property or business assets as security. Documentation includes business financial statements, existing debt schedules, and asset valuations. Security requirements vary by lender and total debt size, from straightforward property security to broader business asset arrangements.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 To proceed, contact our team for a debt assessment. We'll evaluate your existing debts, business cash flow, and circumstances to identify optimal consolidation solutions. Our process includes debt analysis, facility recommendation, lender selection, and guidance through to settlement and debt payout.
