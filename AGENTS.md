@@ -17,3 +17,19 @@ If every commit that touches a file is skipped, lastmod is that file's oldest co
 Add `Sitemap-Lastmod: skip` to the squash-merge commit message (and to the end of the PR body) for link-only, mechanical, redirect and noindex PRs, including site clean-up PR-2 to PR-7. Real content rewrites carry no trailer, or `Sitemap-Lastmod: material` when the PR is large enough to hit the 25-file bulk threshold but the edits are substantive.
 
 The auto-merge workflow (`.github/workflows/auto-merge-bot-prs.yml`) squash-merges with `commit_title` set to the PR title and does not pass `commit_message`. GitHub may therefore omit the PR body from the squash commit, which would drop trailers. Do not rely on the trailer surviving auto-merge. After those merges, add the squash SHA to `ignoreCommits` in a follow-up if lastmod would otherwise bump.
+
+## Humanise line remediation
+
+Exact whole-line editorial remediations for package `humanise-20261201` live in `data/editorial-remediations/humanise-*.json` and are applied by `remediatePublicEditorialLanguage` after the existing heading and `exactReplacements` steps. Replacements are exact whole-line equality on body lines only (never YAML frontmatter, fenced code, or `<script>` blocks). Invalid data files are ignored, so those edits are treated as material.
+
+Workflow for each sweep PR (PR-H4..H7): generate a draft data file, fill every remaining `edited` pair from the TODO report, `apply` the file, then `check` it.
+
+```
+npm run content:humanise -- generate --files <list> --batch <id> --out data/editorial-remediations/humanise-<id>.json
+npm run content:humanise -- apply data/editorial-remediations/humanise-<id>.json
+npm run content:humanise -- check data/editorial-remediations/humanise-<id>.json
+```
+
+Each sweep PR adds exactly one data file and touches only the markdown files it lists. The independent reviewer must read every `edited` pair. `check` fails if a listed file still has a replaceable `from` line, is not idempotent, or is not an exact public editorial remediation versus `CONTENT_QA_BASE` or `origin/main`. Out-of-scope files that still contain a `from` line are printed without failing; report them in the PR body and leave them unchanged until a later sweep lists them. Any later exact-remediation diff on those files must include that pending pair.
+
+Commit and PR body end with `Sitemap-Lastmod: skip`. Do not hard-code sweep lines in `exactReplacements`. Data files are trusted only after independent review of the PR that adds them.

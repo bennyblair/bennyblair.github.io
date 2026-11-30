@@ -42,6 +42,7 @@
     "qa:motion": "node scripts/motion-qa.mjs",
     "qa:cylinder": "node scripts/cylinder-qa.mjs",
     "content:programme": "node scripts/content-programme.mjs",
+    "content:humanise": "node scripts/humanise-remediation.mjs",
     "qa:content-repair-scope": "node scripts/verify-content-repair-scope.mjs"
   },
   "dependencies": {
