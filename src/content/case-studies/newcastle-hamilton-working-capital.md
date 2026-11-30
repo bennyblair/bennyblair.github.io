@@ -51,7 +51,7 @@ Hamilton sits inside the City of Newcastle. The City lists the Hamilton Business
 
 The operator in this example already runs more than one hospitality site. Extra leasehold premises on or near Beaumont Street become available as going concerns: dining rooms, a late-trade bar, perhaps a small live-music room. The question is whether the cash gap to take the leases, restock, roster staff and keep the existing sites trading can be funded in a way a lender will actually assess, and repaid from trading rather than from hope.
 
-[business.gov.au](https://business.gov.au/finance/cash-flow) treats cash flow as the movement of money through the business so expenses, debts and drawings can be paid when they fall due. Working capital is the name operators use for that gap. It is not a prize for expansion.
+[business.gov.au](https://business.gov.au/finance/cash-flow) treats cash flow as managing the flow of money through the business so you always have enough to pay your expenses, debts and yourself. Working capital is the name operators use for that gap. It is not a prize for expansion.
 
 ## The situation a multi-venue operator might be in
 
@@ -127,7 +127,7 @@ If a lease assignment, a licence transfer and a finance condition all have to la
 
 Finance timing is not the only clock.
 
-NSW Government says a liquor licence can be transferred when a licensed business is sold and wants to keep using the licence. Businesses can continue to operate while Liquor & Gaming NSW assesses a transfer. A complete transfer with consent is usually given provisional effect within ten business days of lodging. Confirmation usually follows within 60 days if there are no objections. The transfer is not effective until that provisional step. Those NSW timings are not a finance service standard, and they are not a settlement date.
+NSW Government says a liquor licence can be transferred when a licensed business is sold and wants to keep using the licence. Businesses can continue to operate while Liquor & Gaming NSW assesses a transfer. A complete transfer with consent is usually given provisional approval within ten business days of lodging. Confirmation usually follows within 60 days if there are no objections. The transfer is not effective until that provisional step. Those NSW timings are not a finance service standard, and they are not a settlement date.
 
 Landlord consent, lease assignment, staff transfers and supplier accounts run on their own clocks. A vendor who wants a short handover does not bind a lender, a landlord or Liquor & Gaming NSW.
 

@@ -102,7 +102,7 @@ business.gov.au lists trade finance beside loans, lines of credit, overdrafts an
 
 A letter of credit is a bank instrument. Emet Capital does not issue one. A broker can still compare lenders that arrange trade facilities which use letters of credit, collections, or straight import funding. The issuing bank, the advising bank and the lender on a cash facility may not be the same party.
 
-Invoice finance does not pay a factory in Vietnam. It may help after the Brisbane customer is invoiced. Inventory finance does not pay a deposit before production. [Import GST and customs duty finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses) is the narrower page if the only hole is the border invoice.
+Invoice finance does not pay an overseas factory. It may help after the Brisbane customer is invoiced. Inventory finance does not pay a deposit before production. [Import GST and customs duty finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses) is the narrower page if the only hole is the border invoice.
 
 If the operator also exports, that is a different evidence set. This scenario is inbound homewares through Brisbane.
 
@@ -127,7 +127,7 @@ If the customs broker holds the entries, say who can produce them. A lender cann
 
 There are several clocks, and they do not move together.
 
-Factory production is the supplier's clock. Sea transit is the carrier's clock. Port of Brisbane operations sit in the port precinct at the river mouth; this page does not invent a turnaround time. ABF clearance depends on a complete entry, duty, GST or deferred GST status, and any other agency holds (for timber furniture, biosecurity is a common extra). Then the truck, the warehouse, the customer, and the customer's payment run.
+Factory production is the supplier's clock. Sea transit is the carrier's clock. Port of Brisbane operations sit in the port precinct at the river mouth; this page does not invent a turnaround time. ABF clearance depends on a complete entry, duty, GST or deferred GST status, and any other agency holds. Then the truck, the warehouse, the customer, and the customer's payment run.
 
 Deferred GST, where the importer is eligible, moves the GST amount onto the monthly BAS. It does not move customs duty. ABF states duty is still payable before release from customs control. It also does not move the supplier's deposit. Operators who treat deferral as "the border is free" run out of cash on duty and freight.
 
