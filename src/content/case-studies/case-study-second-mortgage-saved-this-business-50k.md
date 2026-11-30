@@ -26,6 +26,8 @@ challenge: "Short-term debt pressure, fragmented repayments, and urgent creditor
 location: "Sydney, NSW"
 propertyType: "Warehouse and office asset"
 lvr: "64.9%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 *Example scenario — illustrative of the commercial finance situations Emet Capital is positioned to support. Not based on a specific client matter.*

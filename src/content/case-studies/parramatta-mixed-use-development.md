@@ -23,6 +23,8 @@ challenge: "Construction delays requiring extended timeline"
 location: "Parramatta CBD, Western Sydney"
 propertyType: "Mixed-Use Development"
 lvr: "70%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # Parramatta Mixed-Use Development: $5.8M Bridging Finance Success

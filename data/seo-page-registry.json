@@ -1461,7 +1461,7 @@
       "path": "/resources/case-studies/case-study-bridging-loan-won-the-property-auction",
       "sourcePath": "src/content/case-studies/case-study-bridging-loan-won-the-property-auction.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1485,9 +1485,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1504,7 +1504,7 @@
       "path": "/resources/case-studies/case-study-second-mortgage-saved-this-business-50k",
       "sourcePath": "src/content/case-studies/case-study-second-mortgage-saved-this-business-50k.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1528,9 +1528,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1547,7 +1547,7 @@
       "path": "/resources/case-studies/fortitude-valley-hotel-project",
       "sourcePath": "src/content/case-studies/fortitude-valley-hotel-project.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1571,9 +1571,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1590,7 +1590,7 @@
       "path": "/resources/case-studies/gold-coast-surfers-second-mortgage",
       "sourcePath": "src/content/case-studies/gold-coast-surfers-second-mortgage.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1614,9 +1614,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1633,7 +1633,7 @@
       "path": "/resources/case-studies/melbourne-collingwood-refinancing",
       "sourcePath": "src/content/case-studies/melbourne-collingwood-refinancing.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1657,9 +1657,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1764,7 +1764,7 @@
       "path": "/resources/case-studies/newcastle-junction-smsf-lending",
       "sourcePath": "src/content/case-studies/newcastle-junction-smsf-lending.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1788,9 +1788,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -1897,7 +1897,7 @@
       "path": "/resources/case-studies/parramatta-mixed-use-development",
       "sourcePath": "src/content/case-studies/parramatta-mixed-use-development.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -1921,9 +1921,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -2075,7 +2075,7 @@
       "path": "/resources/case-studies/second-mortgage-working-capital-case-study",
       "sourcePath": "src/content/case-studies/second-mortgage-working-capital-case-study.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -2099,9 +2099,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -2163,7 +2163,7 @@
       "path": "/resources/case-studies/surry-hills-commercial-acquisition",
       "sourcePath": "src/content/case-studies/surry-hills-commercial-acquisition.md",
       "pageType": "case-study",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -2187,9 +2187,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -11003,7 +11003,7 @@
         "sourceRequired": false,
         "sourceCount": 5,
         "reviewEveryDays": 365,
-        "reviewedBy": "Grok 4.6 writer editorial review",
+        "reviewedBy": "OpenClaw independent reviewer",
         "reviewedAt": "2026-11-24T08:10:58.000Z",
         "expiresAt": "2027-02-22T08:10:58.000Z"
       },
@@ -22443,5 +22443,5 @@
       "programIds": []
     }
   ],
-  "checksum": "0fd8edd243f1b93f7d0848bcb625277a78aab05505ed4ddf99fd3319491c9b3e"
+  "checksum": "f4665adf4e52ccf81e4d5d28b26dda78ac4ba4a155bb2a16fb45d0b5f527829b"
 }
