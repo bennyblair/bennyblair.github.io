@@ -2,7 +2,7 @@
 
 Reviewed whole-line replacements for package `humanise-20261201`. Each sweep PR (PR-H4 onwards) adds exactly one `humanise-*.json` data file and the markdown files it lists. This directory ships with no data files until those sweeps.
 
-`scripts/lib/public-editorial-remediation.mjs` loads only files that pass `validateHumaniseRemediation`. Invalid files are ignored so the content gates treat the matching edits as material rather than as an exact public editorial remediation.
+`scripts/lib/public-editorial-remediation.mjs` loads only files that pass `validateHumaniseRemediation`. Invalid files are ignored so the content gates treat the matching edits as material rather than as an exact public editorial remediation. Loaded pairs apply only to the `sourcePaths` declared on each line. An unlisted file that happens to contain the same `from` line is not an exact editorial remediation.
 
 Schema v1:
 
@@ -13,10 +13,15 @@ Schema v1:
   "batchId": "s1",
   "baseSha": "<40-hex main SHA the batch was cut from>",
   "files": [{ "sourcePath": "src/content/guides/x.md", "beforeSha256": "...", "afterSha256": "..." }],
-  "lines": [{ "kind": "bold-lead-colon" | "edited", "from": "<exact full line>", "to": "<exact full line>" }]
+  "lines": [{
+    "kind": "bold-lead-colon" | "edited",
+    "from": "<exact full line>",
+    "to": "<exact full line>",
+    "sourcePaths": ["src/content/guides/x.md"]
+  }]
 }
 ```
 
-Pairs apply as exact whole-line equality on body lines only: never inside YAML frontmatter, fenced code blocks, or `<script>` blocks. `kind: "bold-lead-colon"` must equal `boldLeadColon(from)`. `kind: "edited"` is punctuation and wording only; link targets and numeric tokens stay frozen, and new claim terms are rejected.
+Pairs apply as exact whole-line equality on body lines only: never inside YAML frontmatter, fenced code, indented code blocks, or `<script>` blocks. `kind: "bold-lead-colon"` must equal `boldLeadColon(from)`. `kind: "edited"` is punctuation and wording only; every URL token and numeric token stays frozen; new `$` / `＄`, currency words, non-ASCII digits, em-dash encodings, claim terms, and negation flips are rejected. Each `from` must occur as an unprotected body line in every declared `sourcePath`.
 
 Data files are trusted only after independent review of the PR that adds them. The independent reviewer must read every `edited` pair.

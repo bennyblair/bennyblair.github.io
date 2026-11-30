@@ -1,9 +1,12 @@
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import {
   boldLeadColon,
+  corePublicEditorialRemediation,
   isExactPublicEditorialRemediation,
   remediatePublicEditorialLanguage,
   validateHumaniseRemediation,
@@ -12,10 +15,12 @@ import {
   HUMANISE_FILENAME_RE,
   HUMANISE_PACKAGE_ID,
   listHumaniseDataFiles,
+  loadHumaniseRemediations,
 } from "../lib/humanise-line-remediation.mjs";
 
 const BASE_SHA = "a".repeat(40);
 const GUIDE = "src/content/guides/example.md";
+const OTHER = "src/content/guides/other.md";
 
 function batch(lines: unknown[], extra: Record<string, unknown> = {}) {
   return {
@@ -29,12 +34,20 @@ function batch(lines: unknown[], extra: Record<string, unknown> = {}) {
   };
 }
 
+function pair(kind: string, from: string, to: string, extra: Record<string, unknown> = {}) {
+  return { kind, from, to, sourcePaths: [GUIDE], ...extra };
+}
+
 function sourceWith(from: string) {
   return ["---", 'title: "Example"', "---", "", from, ""].join("\n");
 }
 
 function readFileWith(from: string) {
   return () => sourceWith(from);
+}
+
+function errorsFor(line: Record<string, string>, from = line.from) {
+  return validateHumaniseRemediation(batch([line]), { readFile: readFileWith(from) }).join("\n");
 }
 
 test("boldLeadColon rewrites the first bold list lead em dash to a colon", () => {
@@ -65,64 +78,140 @@ test("validateHumaniseRemediation accepts a wording-only edited pair", () => {
   const to = "Borrowers can use equity in commercial property when the exit is documented.";
   assert.deepEqual(
     validateHumaniseRemediation(
-      batch([{ kind: "edited", from, to }]),
+      batch([pair("edited", from, to)]),
       { readFile: readFileWith(from) },
     ),
     [],
   );
 });
 
-test("validateHumaniseRemediation rejects edited pairs that add a number, change a link, introduce guaranteed, keep an em dash, change heading level, or use an empty to", () => {
+test("validateHumaniseRemediation rejects edited pairs that add a number, change a URL, introduce guaranteed, keep an em dash, change heading level, or use an empty to", () => {
   const from = "See the [guide](/resources/guides/foo) if you need to leverage equity.";
   const cases: Array<{ name: string; line: Record<string, string>; pattern: RegExp }> = [
     {
       name: "adds a number",
-      line: { kind: "edited", from, to: "See the [guide](/resources/guides/foo) if you need to use equity in 2 ways." },
+      line: pair("edited", from, "See the [guide](/resources/guides/foo) if you need to use equity in 2 ways."),
       pattern: /numeric tokens/,
     },
     {
       name: "changes a link target",
-      line: { kind: "edited", from, to: "See the [guide](/resources/guides/bar) if you need to use equity." },
-      pattern: /link targets/,
+      line: pair("edited", from, "See the [guide](/resources/guides/bar) if you need to use equity."),
+      pattern: /URL tokens/,
     },
     {
       name: "introduces guaranteed",
-      line: {
-        kind: "edited",
-        from,
-        to: "See the [guide](/resources/guides/foo) if you need guaranteed use of equity.",
-      },
+      line: pair("edited", from, "See the [guide](/resources/guides/foo) if you need guaranteed use of equity."),
       pattern: /guarantee/,
     },
     {
       name: "keeps an em dash",
-      line: { kind: "edited", from: "Borrowers can leverage equity — when the exit is documented.", to: "Borrowers can use equity — when the exit is documented." },
+      line: pair("edited", "Borrowers can leverage equity — when the exit is documented.", "Borrowers can use equity — when the exit is documented."),
       pattern: /em dash/,
     },
     {
       name: "changes heading level",
-      line: { kind: "edited", from: "## Summary", to: "### What this means for a borrower" },
+      line: pair("edited", "## Summary", "### What this means for a borrower"),
       pattern: /heading level/,
     },
     {
       name: "empty to",
-      line: { kind: "edited", from, to: "" },
+      line: pair("edited", from, ""),
       pattern: /to must be a non-empty single line/,
     },
   ];
 
   for (const item of cases) {
-    const errors = validateHumaniseRemediation(
-      batch([item.line]),
-      { readFile: readFileWith(item.line.from) },
-    );
-    assert.match(errors.join("\n"), item.pattern, item.name);
+    assert.match(errorsFor(item.line), item.pattern, item.name);
   }
 });
 
-test("humanise replacements skip frontmatter, fenced code and script lines even when they equal from", () => {
-  const from = "- **Speed** — useful when the deadline is tight.";
-  const to = boldLeadColon(from);
+test("validateHumaniseRemediation rejects new lender, approved, we lend, consumer loan, ACL, licence and experience wording", () => {
+  const from = "Borrowers can leverage equity in commercial property when the exit is documented.";
+  const numbered = "About 15 files can leverage equity in commercial property.";
+  assert.match(errorsFor(pair("edited", "## Conclusion", "## Lender")), /lender/);
+  assert.match(errorsFor(pair("edited", "## Conclusion", "## Approved")), /approved/);
+  assert.match(errorsFor(pair("edited", "## Conclusion", "## Lending")), /lending/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when we lend the exit.")), /we lend/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use a consumer loan in commercial property when the exit is documented.")), /consumer loan/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when the ACL is documented.")), /ACL/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property with a licence.")), /licen/);
+  assert.match(errorsFor(pair("edited", numbered, "About 15 files can use equity after fifteen years.")), /years/);
+  assert.match(errorsFor(pair("edited", numbered, "About 15 years' industry experience can use equity.")), /experience/);
+});
+
+test("validateHumaniseRemediation rejects negation flips on lender and guarantee claims", () => {
+  const lenderFrom = "Emet is not a lender — it can leverage a panel for business borrowers.";
+  const lenderTo = "Emet is a lender: it can use a panel for business borrowers.";
+  const guaranteeFrom = "Funding is not guaranteed — borrowers can leverage a documented exit.";
+  const guaranteeTo = "Funding is guaranteed: borrowers can use a documented exit today.";
+  const isntFrom = "Emet isn't a lender — it can leverage a panel for business borrowers.";
+  const doesntFrom = "Funding doesn't guarantee timing — borrowers can leverage a documented exit.";
+  assert.match(errorsFor(pair("edited", lenderFrom, lenderTo)), /negation/);
+  assert.match(errorsFor(pair("edited", guaranteeFrom, guaranteeTo)), /negation/);
+  assert.match(errorsFor(pair("edited", isntFrom, lenderTo)), /negation/);
+  assert.match(errorsFor(pair("edited", doesntFrom, "Funding does guarantee timing: borrowers can use a documented exit today.")), /negation/);
+});
+
+test("validateHumaniseRemediation freezes bare URLs, autolinks, reference definitions, single-quoted href and src", () => {
+  const cases = [
+    pair("edited", "Read https://emetcapital.com.au/a — leverage this file.", "Read https://emetcapital.com.au/b: use this file."),
+    pair("edited", "Read <https://emetcapital.com.au/a> — leverage this file.", "Read <https://emetcapital.com.au/b>: use this file."),
+    pair("edited", "[more]: /services/bridging-finance — leverage the panel carefully here.", "[more]: /services/bridging-finance/cities/sydney: use the panel carefully here."),
+    pair("edited", "<a href='/resources/guides/foo'>Guide</a> if you need to leverage equity.", "<a href='/services/bridging-finance/cities/sydney'>Guide</a> if you need to use equity."),
+    pair("edited", '<a href="">Guide</a> if you need to leverage equity.', '<a href="/services/bridging-finance/cities/sydney">Guide</a> if you need to use equity.'),
+    pair("edited", '<img src="/resources/guides/foo"> if you need to leverage equity.', '<img src="/services/bridging-finance/cities/sydney"> if you need to use equity.'),
+    pair("edited", '<img src=/resources/guides/foo> if you need to leverage equity.', '<img src=/services/bridging-finance/cities/sydney> if you need to use equity.'),
+  ];
+  for (const line of cases) {
+    assert.match(errorsFor(line), /URL tokens/, line.from);
+  }
+});
+
+test("validateHumaniseRemediation rejects new dollar signs, plus-suffixed numbers, currency words and non-ASCII digits", () => {
+  const from = "About 500 files can leverage equity in commercial property.";
+  assert.match(errorsFor(pair("edited", "Borrowers can leverage equity in commercial property.", "Borrowers can use $ equity in commercial property.")), /\$|dollar/);
+  assert.match(errorsFor(pair("edited", from, "About 500+ files can use equity in commercial property.")), /numeric tokens/);
+  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About 2 million dollars can use equity in commercial property.")), /dollar, million or billion/);
+  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ２ files can use equity in commercial property.")), /non-ASCII digits/);
+  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ＄2 files can use equity in commercial property.")), /\$|dollar/);
+});
+
+test("validateHumaniseRemediation rejects em dash encodings in to even when the digits already exist", () => {
+  const from = "Section 8212 can leverage equity in commercial property.";
+  assert.match(errorsFor(pair("edited", from, "Section 8212 can use equity&mdash;in commercial property.")), /em dash/);
+  assert.match(errorsFor(pair("edited", from, "Section 8212 can use equity&#8212;in commercial property.")), /em dash/);
+  assert.match(errorsFor(pair("edited", from, "Section 2014 can use equity&#x2014;in commercial property.")), /em dash/);
+});
+
+test("validateHumaniseRemediation requires sourcePaths and an unprotected body occurrence", () => {
+  const from = "Borrowers can leverage equity in commercial property when the exit is documented.";
+  const to = "Borrowers can use equity in commercial property when the exit is documented.";
+  assert.match(
+    validateHumaniseRemediation(
+      batch([{ kind: "edited", from, to }]),
+      { readFile: readFileWith(from) },
+    ).join("\n"),
+    /sourcePaths/,
+  );
+  assert.match(
+    validateHumaniseRemediation(
+      batch([pair("edited", from, to)]),
+      { readFile: () => sourceWith("A different leverage line that is not the from text.") },
+    ).join("\n"),
+    /unprotected body line/,
+  );
+  assert.match(
+    validateHumaniseRemediation(
+      batch([pair("edited", from, to, { sourcePaths: [OTHER] })]),
+      { readFile: readFileWith(from) },
+    ).join("\n"),
+    /out of scope/,
+  );
+});
+
+test("humanise replacements skip frontmatter, fenced code, script and indented code even when they equal from", () => {
+  const from = "Borrowers can leverage equity when the exit is documented.";
+  const to = "Borrowers can use equity when the exit is documented.";
   const previous = [
     "---",
     `title: "${from}"`,
@@ -139,22 +228,35 @@ test("humanise replacements skip frontmatter, fenced code and script lines even 
     from,
     "</script>",
     "",
+    `    ${from}`,
+    `\t${from}`,
+    "",
   ].join("\n");
   const pairs = new Map([[from, to]]);
   const updated = remediatePublicEditorialLanguage(previous, { pairs });
   const lines = updated.split("\n");
 
   assert.equal(lines.filter((line) => line === from).length, 3);
+  assert.equal(lines.filter((line) => line === `    ${from}`).length, 1);
+  assert.equal(lines.filter((line) => line === `\t${from}`).length, 1);
   assert.equal(lines.filter((line) => line === to).length, 1);
-  assert.equal(lines.includes(`title: "${from}"`), true);
-  assert.equal(lines.includes("```"), true);
-  assert.equal(
+  assert.match(
     validateHumaniseRemediation(
-      batch([{ kind: "bold-lead-colon", from, to }]),
+      batch([pair("edited", from, to)]),
       { readFile: () => previous },
     ).join("\n"),
-    `from occurs in frontmatter of ${GUIDE}: ${from}`,
+    /frontmatter/,
   );
+});
+
+test("a substring or suffixed copy of from is not replaced", () => {
+  const from = "Borrowers can leverage equity when the exit is documented.";
+  const to = "Borrowers can use equity when the exit is documented.";
+  const pairs = new Map([[from, to]]);
+  const prefixed = sourceWith(`Note: ${from}`);
+  const suffixed = sourceWith(`${from} extra`);
+  assert.equal(remediatePublicEditorialLanguage(prefixed, { pairs }), prefixed);
+  assert.equal(remediatePublicEditorialLanguage(suffixed, { pairs }), suffixed);
 });
 
 test("isExactPublicEditorialRemediation is true for an exact humanise application and false when one extra word changes", () => {
@@ -174,6 +276,57 @@ test("isExactPublicEditorialRemediation is true for an exact humanise applicatio
   assert.equal(isExactPublicEditorialRemediation(previous, previous, { pairs }), false);
 });
 
+test("humanise pairs apply only to listed source paths", () => {
+  const from = "Borrowers can leverage equity in commercial property when the exit is documented.";
+  const to = "Borrowers can use equity in commercial property when the exit is documented.";
+  const previous = sourceWith(from);
+  const approved = sourceWith(to);
+  const pairsByPath = new Map([[GUIDE, new Map([[from, to]])]]);
+
+  assert.equal(isExactPublicEditorialRemediation(previous, approved, { sourcePath: GUIDE, pairsByPath }), true);
+  assert.equal(isExactPublicEditorialRemediation(previous, approved, { sourcePath: OTHER, pairsByPath }), false);
+  assert.equal(isExactPublicEditorialRemediation(previous, approved, { sourcePath: OTHER }), false);
+  assert.equal(remediatePublicEditorialLanguage(previous, { sourcePath: OTHER, pairsByPath }), previous);
+});
+
+test("empty humanise data leaves remediatePublicEditorialLanguage identical to heading plus exactReplacements", () => {
+  const sample = fs.readFileSync("src/content/guides/working-capital-loans-for-smes.md", "utf8");
+  const closer = [
+    "---",
+    'title: "Example guide"',
+    "---",
+    "",
+    "Emet Capital provides commercial lending solutions to eligible business borrowers.",
+    "## Citation-Ready Answer: What Is Working Capital Finance?",
+    "",
+  ].join("\n");
+  const emptyDir = fs.mkdtempSync(path.join(os.tmpdir(), "humanise-empty-"));
+  const loaded = loadHumaniseRemediations(emptyDir);
+
+  assert.equal(loaded.byPath.size, 0);
+  assert.equal(remediatePublicEditorialLanguage(sample), corePublicEditorialRemediation(sample));
+  assert.equal(
+    remediatePublicEditorialLanguage(sample, { sourcePath: "src/content/guides/working-capital-loans-for-smes.md" }),
+    corePublicEditorialRemediation(sample),
+  );
+  assert.equal(
+    remediatePublicEditorialLanguage(sample, {
+      sourcePath: "src/content/guides/working-capital-loans-for-smes.md",
+      pairsByPath: loaded.byPath,
+    }),
+    corePublicEditorialRemediation(sample),
+  );
+  assert.equal(remediatePublicEditorialLanguage(closer), corePublicEditorialRemediation(closer));
+  assert.match(corePublicEditorialRemediation(closer), /commercial finance broker, not a lender/);
+  assert.match(corePublicEditorialRemediation(closer), /## What Is Working Capital Finance\?/);
+});
+
+test("content:humanise check with no data files exits 0", () => {
+  const result = spawnSync(process.execPath, ["scripts/humanise-remediation.mjs", "check"], { encoding: "utf8" });
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /0 data files/);
+});
+
 test("committed humanise remediation files validate and listed files are idempotent at HEAD", () => {
   const files = listHumaniseDataFiles();
   for (const filePath of files) {
@@ -182,12 +335,13 @@ test("committed humanise remediation files validate and listed files are idempot
     assert.deepEqual(
       validateHumaniseRemediation(data, {
         readFile: (sourcePath: string) => fs.readFileSync(sourcePath, "utf8"),
+        requireFromPresent: false,
       }),
       [],
     );
     for (const file of data.files) {
       const source = fs.readFileSync(file.sourcePath, "utf8");
-      assert.equal(remediatePublicEditorialLanguage(source), source);
+      assert.equal(remediatePublicEditorialLanguage(source, { sourcePath: file.sourcePath }), source);
     }
   }
 });

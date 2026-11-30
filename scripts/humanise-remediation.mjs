@@ -8,8 +8,10 @@ import {
   collectHumaniseCandidates,
   findUnprotectedFromLines,
   humaniseRepoRoot,
-  loadHumaniseLinePairs,
+  lineSourcePaths,
+  loadHumaniseRemediations,
   normalizeRepoPath,
+  pairsByPathFromHumaniseData,
   pairsFromHumaniseData,
   sha256Utf8,
   validateHumaniseRemediation,
@@ -34,7 +36,7 @@ function usage(exitCode = 1) {
   console.error(`Usage:
   node scripts/humanise-remediation.mjs generate --files <list> --batch <id> --out <json>
   node scripts/humanise-remediation.mjs apply <json>
-  node scripts/humanise-remediation.mjs check <json>`);
+  node scripts/humanise-remediation.mjs check [json]`);
   process.exit(exitCode);
 }
 
@@ -100,10 +102,16 @@ function readContent(sourcePath) {
   return { relative, contents: fs.readFileSync(path.join(repoRoot, relative), "utf8") };
 }
 
-function validateOrThrow(data, label) {
-  const errors = validateHumaniseRemediation(data, {
-    readFile: (sourcePath) => fs.readFileSync(path.join(repoRoot, sourcePath), "utf8"),
-  });
+function diskRead(sourcePath) {
+  return fs.readFileSync(path.join(repoRoot, sourcePath), "utf8");
+}
+
+function gitShow(base, sourcePath) {
+  return git(["show", `${base}:${sourcePath}`], { stdio: ["ignore", "pipe", "ignore"] });
+}
+
+function validateOrThrow(data, label, readFile, requireFromPresent = true) {
+  const errors = validateHumaniseRemediation(data, { readFile, requireFromPresent });
   if (errors.length) {
     console.error(`${label} failed validation:`);
     for (const error of errors) console.error(`  ${error}`);
@@ -111,10 +119,15 @@ function validateOrThrow(data, label) {
   }
 }
 
-function mergePairs(data) {
-  const pairs = loadHumaniseLinePairs();
-  for (const [from, to] of pairsFromHumaniseData(data)) pairs.set(from, to);
-  return pairs;
+function pairsByPathFor(data) {
+  const loaded = loadHumaniseRemediations();
+  const byPath = new Map(loaded.byPath);
+  for (const [sourcePath, pairs] of pairsByPathFromHumaniseData(data)) {
+    if (!byPath.has(sourcePath)) byPath.set(sourcePath, new Map());
+    const target = byPath.get(sourcePath);
+    for (const [from, to] of pairs) target.set(from, to);
+  }
+  return byPath;
 }
 
 function allContentMarkdown() {
@@ -130,6 +143,20 @@ function allContentMarkdown() {
   return files;
 }
 
+function addPair(lines, seenFrom, pair, sourcePath) {
+  const existing = seenFrom.get(pair.from);
+  if (existing) {
+    if (existing.to !== pair.to) {
+      throw new Error(`conflicting to for the same from line in ${sourcePath}`);
+    }
+    if (!existing.sourcePaths.includes(sourcePath)) existing.sourcePaths.push(sourcePath);
+    return;
+  }
+  const entry = { kind: pair.kind, from: pair.from, to: pair.to, sourcePaths: [sourcePath] };
+  seenFrom.set(pair.from, entry);
+  lines.push(entry);
+}
+
 function generate({ files, batch, out }) {
   if (!files.length || !batch || !out) usage();
   const sourcePaths = [...new Set(files.map(normalizeRepoPath))];
@@ -143,17 +170,13 @@ function generate({ files, batch, out }) {
   }
 
   const lines = [];
-  const seenFrom = new Set();
+  const seenFrom = new Map();
   const todos = [];
   const listedFiles = [];
   for (const sourcePath of sourcePaths) {
     const contents = fs.readFileSync(path.join(repoRoot, sourcePath), "utf8");
     const { boldLeadColonPairs, todos: fileTodos } = collectHumaniseCandidates(contents);
-    for (const pair of boldLeadColonPairs) {
-      if (seenFrom.has(pair.from)) continue;
-      seenFrom.add(pair.from);
-      lines.push({ kind: pair.kind, from: pair.from, to: pair.to });
-    }
+    for (const pair of boldLeadColonPairs) addPair(lines, seenFrom, pair, sourcePath);
     for (const todo of fileTodos) {
       todos.push({ sourcePath, lineNumber: todo.lineNumber, line: todo.line });
     }
@@ -196,8 +219,8 @@ function generate({ files, batch, out }) {
 
 function apply(jsonPath) {
   const { absolute, relative, data } = readJson(jsonPath);
-  validateOrThrow(data, relative);
-  const pairs = mergePairs(data);
+  validateOrThrow(data, relative, diskRead, true);
+  const byPath = pairsByPathFor(data);
   const nextFiles = [];
   for (const file of data.files) {
     const { relative: sourcePath, contents } = readContent(file.sourcePath);
@@ -206,7 +229,10 @@ function apply(jsonPath) {
       console.error(`${sourcePath}: on-disk hash ${beforeSha256} differs from beforeSha256 ${file.beforeSha256}`);
       process.exit(1);
     }
-    const updated = remediatePublicEditorialLanguage(contents, { pairs });
+    const updated = remediatePublicEditorialLanguage(contents, {
+      sourcePath,
+      pairsByPath: byPath,
+    });
     if (updated === contents) {
       console.error(`${sourcePath}: listed file did not change under remediation`);
       process.exit(1);
@@ -224,26 +250,23 @@ function apply(jsonPath) {
   console.log(`Applied ${relative} to ${nextFiles.length} file(s).`);
 }
 
-function gitShow(base, sourcePath) {
-  return git(["show", `${base}:${sourcePath}`], { stdio: ["ignore", "pipe", "ignore"] });
-}
-
 function check(jsonPath) {
   const { relative, data } = readJson(jsonPath);
-  validateOrThrow(data, relative);
-  const pairs = mergePairs(data);
+  const base = comparisonBase();
+  validateOrThrow(data, relative, (sourcePath) => gitShow(base, sourcePath), true);
+  const byPath = pairsByPathFor(data);
   const fromValues = new Set(pairsFromHumaniseData(data).keys());
   const listed = new Set(data.files.map((file) => normalizeRepoPath(file.sourcePath)));
-  const base = comparisonBase();
   const failures = [];
 
   for (const sourcePath of listed) {
-    const contents = fs.readFileSync(path.join(repoRoot, sourcePath), "utf8");
-    const remaining = findUnprotectedFromLines(contents, fromValues);
+    const contents = diskRead(sourcePath);
+    const pathFroms = new Set((byPath.get(sourcePath) || new Map()).keys());
+    const remaining = findUnprotectedFromLines(contents, pathFroms);
     if (remaining.length) {
       failures.push(`${sourcePath}: ${remaining.length} from line(s) still present`);
     }
-    if (remediatePublicEditorialLanguage(contents, { pairs }) !== contents) {
+    if (remediatePublicEditorialLanguage(contents, { sourcePath, pairsByPath: byPath }) !== contents) {
       failures.push(`${sourcePath}: not idempotent under remediatePublicEditorialLanguage`);
     }
     let previous;
@@ -253,21 +276,44 @@ function check(jsonPath) {
       failures.push(`${sourcePath}: could not read ${base}:${sourcePath}`);
       continue;
     }
-    if (!isExactPublicEditorialRemediation(previous, contents, { pairs })) {
+    if (!isExactPublicEditorialRemediation(previous, contents, { sourcePath, pairsByPath: byPath })) {
       failures.push(`${sourcePath}: isExactPublicEditorialRemediation(${base}, HEAD) is false`);
     }
+  }
+
+  for (const [index, line] of data.lines.entries()) {
+    const declared = lineSourcePaths(line);
+    if (!declared.length) {
+      failures.push(`lines[${index}]: unused pair has no sourcePaths`);
+      continue;
+    }
+    let used = false;
+    for (const sourcePath of declared) {
+      if (!listed.has(sourcePath)) {
+        failures.push(`lines[${index}]: sourcePath is out of scope: ${sourcePath}`);
+        continue;
+      }
+      let previous;
+      try {
+        previous = gitShow(base, sourcePath);
+      } catch {
+        continue;
+      }
+      if (findUnprotectedFromLines(previous, [line.from]).length) used = true;
+    }
+    if (!used) failures.push(`lines[${index}]: unused pair (from not in a listed unprotected body)`);
   }
 
   const pending = [];
   for (const sourcePath of allContentMarkdown()) {
     if (listed.has(sourcePath)) continue;
-    const contents = fs.readFileSync(path.join(repoRoot, sourcePath), "utf8");
+    const contents = diskRead(sourcePath);
     const remaining = findUnprotectedFromLines(contents, fromValues);
     if (!remaining.length) continue;
     pending.push({ sourcePath, count: remaining.length });
   }
   if (pending.length) {
-    console.log("Out-of-scope files that still contain a from line (not a failure; report in the PR body):");
+    console.log("Out-of-scope files that still contain a from line (not a failure; they stay unchanged until a later sweep lists them):");
     for (const item of pending) console.log(`  ${item.sourcePath} (${item.count})`);
   } else {
     console.log("No out-of-scope files still contain a from line from this batch.");
@@ -281,6 +327,20 @@ function check(jsonPath) {
   console.log(`Checked ${relative}: ${listed.size} listed file(s) are idempotent exact remediations versus ${base}.`);
 }
 
+function checkAll() {
+  const files = fs.existsSync(path.join(repoRoot, "data", "editorial-remediations"))
+    ? fs.readdirSync(path.join(repoRoot, "data", "editorial-remediations"))
+      .filter((name) => /^humanise-.+\.json$/.test(name))
+      .sort()
+      .map((name) => path.join("data", "editorial-remediations", name))
+    : [];
+  if (!files.length) {
+    console.log("Humanise check passed (0 data files).");
+    return;
+  }
+  for (const file of files) check(file);
+}
+
 try {
   const { command, flags, positional } = parseArgs(process.argv.slice(2));
   if (!command || command === "--help" || command === "-h" || flags.help) {
@@ -291,8 +351,8 @@ try {
     if (!positional[0]) usage();
     apply(positional[0]);
   } else if (command === "check") {
-    if (!positional[0]) usage();
-    check(positional[0]);
+    if (positional[0]) check(positional[0]);
+    else checkAll();
   } else {
     throw new Error(`unknown command ${command}`);
   }

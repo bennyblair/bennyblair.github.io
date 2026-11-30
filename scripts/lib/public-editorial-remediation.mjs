@@ -1,13 +1,14 @@
 import {
   applyHumaniseWholeLineReplacements,
   boldLeadColon,
-  loadHumaniseLinePairs,
+  loadHumaniseRemediations,
+  resolveHumanisePairs,
   validateHumaniseRemediation,
 } from "./humanise-line-remediation.mjs";
 
 export { boldLeadColon, validateHumaniseRemediation };
 
-const humaniseLinePairs = loadHumaniseLinePairs();
+const loadedHumanise = loadHumaniseRemediations();
 
 const exactReplacements = new Map([
   ["https://emetcapital.com.au/static/logo.png", "https://emetcapital.com.au/images/emet-capital-logo.png"],
@@ -71,11 +72,16 @@ function publicHeading(heading) {
   return heading;
 }
 
-export function remediatePublicEditorialLanguage(source, options = {}) {
+export function corePublicEditorialRemediation(source) {
   let updated = source.split(/\r?\n/).map(publicHeading).join("\n");
   for (const [from, to] of exactReplacements) updated = updated.replaceAll(from, to);
-  const pairs = options.pairs ?? humaniseLinePairs;
-  if (!pairs || pairs.size === 0) return updated;
+  return updated;
+}
+
+export function remediatePublicEditorialLanguage(source, options = {}) {
+  const updated = corePublicEditorialRemediation(source);
+  const pairs = resolveHumanisePairs(options, loadedHumanise);
+  if (!pairs.size) return updated;
   return applyHumaniseWholeLineReplacements(updated, pairs);
 }
 

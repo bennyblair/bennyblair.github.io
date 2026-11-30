@@ -11,6 +11,7 @@ export const BOLD_LEAD_COLON_RE = /^(\s*(?:[-*]|\d+\.)\s+\*\*[^*\n]+\*\*)\s+\u20
 export const GENERIC_H2_RE = /^##\s+(?:Conclusion|Final Thoughts|Key Takeaways|Summary)\s*$/i;
 export const EM_DASH = "\u2014";
 export const SPACED_EN_DASH_RE = / \u2013 /;
+export const EM_DASH_ENCODING_RE = /(?:\u2014|&mdash;|&#0*8212;|&#x0*2014;)/i;
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const HUMANISE_DATA_DIR = path.join(repoRoot, "data", "editorial-remediations");
@@ -41,8 +42,18 @@ const HUMANISE_TELL_RES = [
 const INTRODUCED_TERM_CHECKS = [
   { label: "guarantee*", present: (text) => /\bguarantee/i.test(text) },
   { label: "licen[cs]e*", present: (text) => /\blicen[cs]e/i.test(text) },
+  { label: "lender", present: (text) => /\blender\b/i.test(text) },
+  { label: "lenders", present: (text) => /\blenders\b/i.test(text) },
+  { label: "lending", present: (text) => /\blending\b/i.test(text) },
+  { label: "approved", present: (text) => /\bapproved\b/i.test(text) },
+  { label: "approval", present: (text) => /\bapproval\b/i.test(text) },
+  { label: "we lend", present: (text) => /\bwe lend\b/i.test(text) },
+  { label: "consumer loan", present: (text) => /\bconsumer loans?\b/i.test(text) },
+  { label: "ACL", present: (text) => /\bACL\b/i.test(text) },
   { label: "years' experience", present: (text) => /years['’]\s*experience/i.test(text) },
   { label: "years of experience", present: (text) => /years of experience/i.test(text) },
+  { label: "years experience claim", present: (text) => /\b\d+\+?\s*years['’]?(?:\s+\w+){0,4}\s+experience\b/i.test(text) || /\byears['’]\s+(?:\w+\s+){0,4}experience\b/i.test(text) },
+  { label: "spelled-out years", present: (text) => /\b(?:fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\s+years\b/i.test(text) },
   { label: "client", present: (text) => /\bclient\b/i.test(text) },
   { label: "clients", present: (text) => /\bclients\b/i.test(text) },
   { label: "testimonial", present: (text) => /\btestimonial/i.test(text) },
@@ -53,6 +64,16 @@ const INTRODUCED_TERM_CHECKS = [
   { label: "caveat loan", present: (text) => /\bcaveat loans?\b/i.test(text) },
   { label: "Emet ... lend", present: (text) => /\bEmet\b[\s\S]{0,120}?\blend/i.test(text) },
 ];
+
+const POLARITY_CLAIMS = [
+  { label: "guarantee*", re: /\bguarantee\w*/gi },
+  { label: "lender*", re: /\b(?:lend|lends|lent|lending|lender|lenders)\b/gi },
+  { label: "licen[cs]e*", re: /\blicen[cs]e\w*/gi },
+  { label: "approv*", re: /\bapprov\w*/gi },
+];
+
+const NEGATION_RE = /\b(?:not|never|no|isn['’]t|doesn['’]t|cannot|can['’]t|won['’]t|wasn['’]t|aren['’]t|without)\b/i;
+const CURRENCY_WORD_RE = /\b(?:million|billion|dollars?)\b/gi;
 
 export function sha256Utf8(value) {
   return createHash("sha256").update(String(value), "utf8").digest("hex");
@@ -80,6 +101,10 @@ export function isHumaniseTriggerLine(line) {
   return HUMANISE_TELL_RES.some((pattern) => pattern.test(value));
 }
 
+export function containsEmDashEncoding(line) {
+  return EM_DASH_ENCODING_RE.test(String(line));
+}
+
 function isFenceLine(line) {
   return /^\s*(```|~~~)/.test(line);
 }
@@ -92,30 +117,43 @@ function isScriptCloseLine(line) {
   return /<\/script>/i.test(line);
 }
 
+export function isIndentedCodeLine(line) {
+  if (/^\t/.test(line)) return true;
+  const spaces = line.match(/^( {4,})/);
+  if (!spaces) return false;
+  const rest = line.slice(spaces[1].length);
+  if (/^(?:[-*+]|\d+\.)\s/.test(rest)) return false;
+  if (/^>/.test(rest)) return false;
+  if (/^#{1,6}\s/.test(rest)) return false;
+  return true;
+}
+
+function isProtectedLine(line, state) {
+  if (state.inFence) {
+    if (isFenceLine(line)) state.inFence = false;
+    return true;
+  }
+  if (state.inScript) {
+    if (isScriptCloseLine(line)) state.inScript = false;
+    return true;
+  }
+  if (isFenceLine(line)) {
+    state.inFence = true;
+    return true;
+  }
+  if (isScriptOpenLine(line)) {
+    if (!isScriptCloseLine(line)) state.inScript = true;
+    return true;
+  }
+  if (isIndentedCodeLine(line)) return true;
+  return false;
+}
+
 export function mapRemediatableBodyLines(source, mapLine) {
   const { frontmatter, body } = splitMarkdownFrontmatter(source);
   const lines = body.split("\n");
-  let inFence = false;
-  let inScript = false;
-  const next = lines.map((line) => {
-    if (inFence) {
-      if (isFenceLine(line)) inFence = false;
-      return mapLine(line, { protectedRegion: true });
-    }
-    if (inScript) {
-      if (isScriptCloseLine(line)) inScript = false;
-      return mapLine(line, { protectedRegion: true });
-    }
-    if (isFenceLine(line)) {
-      inFence = true;
-      return mapLine(line, { protectedRegion: true });
-    }
-    if (isScriptOpenLine(line)) {
-      if (!isScriptCloseLine(line)) inScript = true;
-      return mapLine(line, { protectedRegion: true });
-    }
-    return mapLine(line, { protectedRegion: false });
-  });
+  const state = { inFence: false, inScript: false };
+  const next = lines.map((line) => mapLine(line, { protectedRegion: isProtectedLine(line, state) }));
   return frontmatter + next.join("\n");
 }
 
@@ -125,6 +163,24 @@ export function applyHumaniseWholeLineReplacements(source, pairs) {
     if (protectedRegion) return line;
     return pairs.has(line) ? pairs.get(line) : line;
   });
+}
+
+export function lineSourcePaths(line) {
+  if (Array.isArray(line?.sourcePaths)) return line.sourcePaths.map(normalizeRepoPath);
+  if (typeof line?.sourcePath === "string" && line.sourcePath) return [normalizeRepoPath(line.sourcePath)];
+  return [];
+}
+
+export function pairsByPathFromHumaniseData(data) {
+  const byPath = new Map();
+  for (const line of Array.isArray(data?.lines) ? data.lines : []) {
+    if (typeof line?.from !== "string" || typeof line?.to !== "string") continue;
+    for (const sourcePath of lineSourcePaths(line)) {
+      if (!byPath.has(sourcePath)) byPath.set(sourcePath, new Map());
+      byPath.get(sourcePath).set(line.from, line.to);
+    }
+  }
+  return byPath;
 }
 
 export function pairsFromHumaniseData(data) {
@@ -149,18 +205,48 @@ function wordCount(line) {
   return String(line).trim().split(/\s+/).filter(Boolean).length;
 }
 
-function markdownLinkTargets(line) {
-  const targets = [];
-  const markdown = /\]\(([^)]+)\)/g;
-  const href = /href="([^"]+)"/g;
-  let match;
-  while ((match = markdown.exec(line))) targets.push(match[1]);
-  while ((match = href.exec(line))) targets.push(`href:${match[1]}`);
-  return targets;
+function stripTrailingUrlPunctuation(value) {
+  return String(value).replace(/[.,;:!?)]+$/g, "");
 }
 
-function numericTokens(line) {
-  return String(line).match(/\$?\d[\d,]*(?:\.\d+)?%?x?/g) || [];
+export function urlTokens(line) {
+  const tokens = [];
+  const add = (raw, { keepEmpty = false } = {}) => {
+    if (raw == null) return;
+    const cleaned = stripTrailingUrlPunctuation(String(raw).trim().replace(/^<(.+)>$/, "$1").split(/\s+/)[0]);
+    if (cleaned || keepEmpty) tokens.push(cleaned);
+  };
+  const value = String(line);
+  const markdown = /\]\(\s*(<[^>]+>|[^)\s]+)(?:\s+(?:["'][^"']*["']))?\s*\)/g;
+  let match;
+  while ((match = markdown.exec(value))) add(match[1]);
+  const attr = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
+  while ((match = attr.exec(value))) add(match[1] ?? match[2] ?? match[3] ?? "", { keepEmpty: true });
+  const auto = /<(https?:\/\/[^>\s]+)>/gi;
+  while ((match = auto.exec(value))) add(match[1]);
+  const bare = /https?:\/\/[^\s<>"'`)]+/gi;
+  while ((match = bare.exec(value))) add(match[0]);
+  const reference = value.match(/^\s*\[[^\]]+\]:\s*(\S+)/);
+  if (reference) add(reference[1]);
+  const relative = /(?:^|[\s("'=])(\/[a-z0-9][a-z0-9\-/]*)/gi;
+  while ((match = relative.exec(value))) add(match[1]);
+  return tokens;
+}
+
+export function numericTokens(line) {
+  return String(line).match(/\$?\d[\d,]*(?:\.\d+)?(?:%|x|\+)?/g) || [];
+}
+
+export function dollarSigns(line) {
+  return String(line).match(/[\$＄]/g) || [];
+}
+
+export function nonAsciiDigits(line) {
+  return [...String(line).matchAll(/\p{Nd}/gu)].map((match) => match[0]).filter((digit) => digit < "0" || digit > "9");
+}
+
+export function currencyWords(line) {
+  return (String(line).match(CURRENCY_WORD_RE) || []).map((word) => word.toLowerCase());
 }
 
 function sortedCopy(values) {
@@ -203,15 +289,49 @@ function quote(value) {
   return text.length > 120 ? `${text.slice(0, 117)}...` : text;
 }
 
-function validateEditedPair(from, to, index) {
+function claimMatches(text, claimRe) {
+  const matches = [];
+  const pattern = new RegExp(claimRe.source, claimRe.flags.includes("g") ? claimRe.flags : `${claimRe.flags}g`);
+  let match;
+  while ((match = pattern.exec(text))) {
+    const before = text.slice(Math.max(0, match.index - 48), match.index);
+    matches.push({ value: match[0], negated: NEGATION_RE.test(before) });
+  }
+  return matches;
+}
+
+function negationFlipErrors(from, to, prefix) {
+  const errors = [];
+  for (const claim of POLARITY_CLAIMS) {
+    const previous = claimMatches(from, claim.re);
+    const next = claimMatches(to, claim.re);
+    if (previous.some((item) => item.negated) && next.some((item) => !item.negated)) {
+      errors.push(`${prefix} strips negation from ${claim.label}`);
+    }
+  }
+  return errors;
+}
+
+function validatePairInvariants(from, to, index) {
   const errors = [];
   const prefix = `lines[${index}]`;
-  if (to.includes(EM_DASH)) errors.push(`${prefix} to contains an em dash (U+2014)`);
-  if (!sameMultiset(markdownLinkTargets(from), markdownLinkTargets(to))) {
-    errors.push(`${prefix} edited pair must keep the same markdown link targets and href values`);
+  if (containsEmDashEncoding(to)) {
+    errors.push(`${prefix} to contains an em dash (U+2014) or em-dash encoding`);
+  }
+  if (!sameMultiset(urlTokens(from), urlTokens(to))) {
+    errors.push(`${prefix} edited pair must keep the same URL tokens`);
   }
   if (!sameMultiset(numericTokens(from), numericTokens(to))) {
     errors.push(`${prefix} edited pair must keep the same numeric tokens`);
+  }
+  if (!sameMultiset(dollarSigns(from), dollarSigns(to))) {
+    errors.push(`${prefix} edited pair must not add or remove $ or ＄`);
+  }
+  if (!sameMultiset(nonAsciiDigits(from), nonAsciiDigits(to))) {
+    errors.push(`${prefix} edited pair must not introduce non-ASCII digits`);
+  }
+  if (!sameMultiset(currencyWords(from), currencyWords(to))) {
+    errors.push(`${prefix} edited pair must not add dollar, million or billion wording`);
   }
   if (!sameLineStructure(from, to)) {
     errors.push(`${prefix} edited pair must keep heading level, list marker, ordered-list number, blockquote prefix and table pipe count`);
@@ -226,6 +346,7 @@ function validateEditedPair(from, to, index) {
       errors.push(`${prefix} introduces ${check.label}`);
     }
   }
+  errors.push(...negationFlipErrors(from, to, prefix));
   return errors;
 }
 
@@ -277,6 +398,7 @@ export function validateHumaniseRemediation(data, options = {}) {
   }
 
   const fromTo = new Map();
+  const pairPaths = [];
   for (const [index, line] of data.lines.entries()) {
     const prefix = `lines[${index}]`;
     if (!line || typeof line !== "object" || Array.isArray(line)) {
@@ -294,11 +416,22 @@ export function validateHumaniseRemediation(data, options = {}) {
       errors.push(`${prefix} to must be a non-empty single line`);
       continue;
     }
+    if (!Array.isArray(line.sourcePaths) || line.sourcePaths.length === 0) {
+      errors.push(`${prefix} must declare sourcePaths`);
+    }
+    const declaredPaths = lineSourcePaths(line);
+    for (const sourcePath of declaredPaths) {
+      if (!HUMANISE_SOURCE_PATH_RE.test(sourcePath)) {
+        errors.push(`${prefix} sourcePath must be a src/content markdown file: ${sourcePath}`);
+      } else if (!sourcePaths.has(sourcePath)) {
+        errors.push(`${prefix} sourcePath is out of scope of this batch: ${sourcePath}`);
+      }
+    }
     if (line.from === line.to) {
       errors.push(`${prefix} from and to must differ`);
     }
-    if (line.to.includes(EM_DASH)) {
-      errors.push(`${prefix} to contains an em dash (U+2014)`);
+    if (containsEmDashEncoding(line.to)) {
+      errors.push(`${prefix} to contains an em dash (U+2014) or em-dash encoding`);
     }
     if (!isHumaniseTriggerLine(line.from)) {
       errors.push(`${prefix} from must contain an em dash, listed AI tell, spaced en dash, or generic H2`);
@@ -307,10 +440,11 @@ export function validateHumaniseRemediation(data, options = {}) {
       errors.push(`${prefix} duplicate from with a different to: ${quote(line.from)}`);
     }
     fromTo.set(line.from, line.to);
+    pairPaths.push({ index, from: line.from, to: line.to, sourcePaths: declaredPaths });
     if (line.kind === "bold-lead-colon" && line.to !== boldLeadColon(line.from)) {
       errors.push(`${prefix} to must equal boldLeadColon(from)`);
     }
-    if (line.kind === "edited") errors.push(...validateEditedPair(line.from, line.to, index));
+    errors.push(...validatePairInvariants(line.from, line.to, index));
   }
 
   for (const [from, to] of fromTo) {
@@ -329,25 +463,33 @@ export function validateHumaniseRemediation(data, options = {}) {
   }
 
   if (typeof readFile === "function") {
+    const fileContents = new Map();
     for (const sourcePath of sourcePaths) {
-      let contents;
       try {
-        contents = readFile(sourcePath);
+        fileContents.set(sourcePath, readFile(sourcePath));
       } catch (error) {
         errors.push(`cannot read listed file ${sourcePath}: ${error instanceof Error ? error.message : String(error)}`);
-        continue;
       }
-      const { frontmatter } = splitMarkdownFrontmatter(contents);
-      const frontLines = new Set(frontmatter.split("\n"));
-      for (const from of fromTo.keys()) {
-        if (frontLines.has(from)) {
-          errors.push(`from occurs in frontmatter of ${sourcePath}: ${quote(from)}`);
+    }
+    for (const pair of pairPaths) {
+      for (const sourcePath of pair.sourcePaths) {
+        const contents = fileContents.get(sourcePath);
+        if (contents == null) continue;
+        const { frontmatter } = splitMarkdownFrontmatter(contents);
+        if (frontmatter.split("\n").includes(pair.from)) {
+          errors.push(`from occurs in frontmatter of ${sourcePath}: ${quote(pair.from)}`);
+        }
+        if (options.requireFromPresent !== false) {
+          const unprotected = findUnprotectedFromLines(contents, [pair.from]);
+          if (!unprotected.length) {
+            errors.push(`from does not occur as an unprotected body line in ${sourcePath}: ${quote(pair.from)}`);
+          }
         }
       }
     }
   }
 
-  return errors;
+  return [...new Set(errors)];
 }
 
 function readListedFile(repo, relativePath) {
@@ -358,10 +500,11 @@ function readListedFile(repo, relativePath) {
   return fs.readFileSync(path.join(repo, sourcePath), "utf8");
 }
 
-export function loadHumaniseLinePairs(directory = HUMANISE_DATA_DIR, options = {}) {
+export function loadHumaniseRemediations(directory = HUMANISE_DATA_DIR, options = {}) {
   const repo = options.repoRoot || repoRoot;
-  const pairs = new Map();
-  if (!fs.existsSync(directory)) return pairs;
+  const byPath = new Map();
+  const listedPaths = new Set();
+  if (!fs.existsSync(directory)) return { byPath, listedPaths };
   const names = fs.readdirSync(directory).filter((name) => HUMANISE_FILENAME_RE.test(name)).sort();
   const readFile = options.readFile || ((relativePath) => readListedFile(repo, relativePath));
   const knownFrom = new Map();
@@ -373,13 +516,27 @@ export function loadHumaniseLinePairs(directory = HUMANISE_DATA_DIR, options = {
     } catch {
       continue;
     }
-    const errors = validateHumaniseRemediation(parsed, { readFile, knownFrom });
+    const errors = validateHumaniseRemediation(parsed, { readFile, knownFrom, requireFromPresent: false });
     if (errors.length) continue;
-    const next = pairsFromHumaniseData(parsed);
-    for (const [from, to] of next) {
-      knownFrom.set(from, to);
-      pairs.set(from, to);
+    const next = pairsByPathFromHumaniseData(parsed);
+    for (const [sourcePath, pairs] of next) {
+      listedPaths.add(sourcePath);
+      if (!byPath.has(sourcePath)) byPath.set(sourcePath, new Map());
+      const target = byPath.get(sourcePath);
+      for (const [from, to] of pairs) {
+        knownFrom.set(from, to);
+        target.set(from, to);
+      }
     }
+  }
+  return { byPath, listedPaths };
+}
+
+export function loadHumaniseLinePairs(directory = HUMANISE_DATA_DIR, options = {}) {
+  const { byPath } = loadHumaniseRemediations(directory, options);
+  const pairs = new Map();
+  for (const pathPairs of byPath.values()) {
+    for (const [from, to] of pathPairs) pairs.set(from, to);
   }
   return pairs;
 }
@@ -397,23 +554,9 @@ export function collectHumaniseCandidates(source) {
     : 0;
   const boldLeadColonPairs = [];
   const todos = [];
-  let inFence = false;
-  let inScript = false;
+  const state = { inFence: false, inScript: false };
   body.split("\n").forEach((line, index) => {
-    let protectedRegion = false;
-    if (inFence) {
-      protectedRegion = true;
-      if (isFenceLine(line)) inFence = false;
-    } else if (inScript) {
-      protectedRegion = true;
-      if (isScriptCloseLine(line)) inScript = false;
-    } else if (isFenceLine(line)) {
-      protectedRegion = true;
-      inFence = true;
-    } else if (isScriptOpenLine(line)) {
-      protectedRegion = true;
-      if (!isScriptCloseLine(line)) inScript = true;
-    }
+    const protectedRegion = isProtectedLine(line, state);
     if (protectedRegion || !line) return;
     const lineNumber = bodyOffset + index + 1;
     const converted = boldLeadColon(line);
@@ -434,6 +577,14 @@ export function findUnprotectedFromLines(source, fromValues) {
     return line;
   });
   return found;
+}
+
+export function resolveHumanisePairs(options = {}, loaded = { byPath: new Map() }) {
+  if (options.pairs instanceof Map) return options.pairs;
+  const byPath = options.pairsByPath instanceof Map ? options.pairsByPath : loaded.byPath;
+  const sourcePath = normalizeRepoPath(options.sourcePath || "");
+  if (!sourcePath) return new Map();
+  return byPath.get(sourcePath) || new Map();
 }
 
 export { repoRoot as humaniseRepoRoot };

@@ -99,7 +99,7 @@ function changedContentFiles() {
         }
         else {
           materialChanges.add(absolute);
-          if (isExactEditorialMigration(previous, current)) {
+          if (isExactEditorialMigration(previous, current, relative)) {
             editorialMigrations.add(absolute);
           }
         }
