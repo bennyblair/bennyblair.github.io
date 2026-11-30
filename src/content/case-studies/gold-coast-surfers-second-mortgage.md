@@ -23,6 +23,8 @@ challenge: "Deposit funds tied up in existing project, couldn't refinance first 
 location: "Surfers Paradise, QLD"
 propertyType: "Beachfront Residential Site"
 lvr: "72% (combined)"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # Gold Coast Surfers Paradise: $650K Second Mortgage for Beachfront Development Deposit

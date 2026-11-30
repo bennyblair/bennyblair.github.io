@@ -23,6 +23,8 @@ challenge: "Complex SMSF compliance, limited recourse requirements, three-party 
 location: "The Junction, Newcastle NSW"
 propertyType: "Commercial Medical"
 lvr: "65%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # The Junction Medical Centre: $2.4M SMSF Property Purchase
