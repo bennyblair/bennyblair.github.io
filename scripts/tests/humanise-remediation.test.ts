@@ -133,7 +133,7 @@ test("validateHumaniseRemediation rejects new lender, approved, we lend, consume
   assert.match(errorsFor(pair("edited", "## Conclusion", "## Lending")), /lending/);
   assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when we lend the exit.")), /we lend/);
   assert.match(errorsFor(pair("edited", from, "Borrowers can use a consumer loan in commercial property when the exit is documented.")), /consumer loan/);
-  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when the ACL is documented.")), /ACL/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when the ACL is documented.")), /acl/i);
   assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property with a licence.")), /licen/);
   assert.match(errorsFor(pair("edited", numbered, "About 15 files can use equity after fifteen years.")), /years/);
   assert.match(errorsFor(pair("edited", numbered, "About 15 years' industry experience can use equity.")), /experience/);
@@ -171,7 +171,7 @@ test("validateHumaniseRemediation rejects new dollar signs, plus-suffixed number
   const from = "About 500 files can leverage equity in commercial property.";
   assert.match(errorsFor(pair("edited", "Borrowers can leverage equity in commercial property.", "Borrowers can use $ equity in commercial property.")), /\$|dollar/);
   assert.match(errorsFor(pair("edited", from, "About 500+ files can use equity in commercial property.")), /numeric tokens/);
-  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About 2 million dollars can use equity in commercial property.")), /dollar, million or billion/);
+  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About 2 million dollars can use equity in commercial property.")), /number words|million|dollar/);
   assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ２ files can use equity in commercial property.")), /non-ASCII digits/);
   assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ＄2 files can use equity in commercial property.")), /\$|dollar/);
 });
@@ -181,6 +181,240 @@ test("validateHumaniseRemediation rejects em dash encodings in to even when the 
   assert.match(errorsFor(pair("edited", from, "Section 8212 can use equity&mdash;in commercial property.")), /em dash/);
   assert.match(errorsFor(pair("edited", from, "Section 8212 can use equity&#8212;in commercial property.")), /em dash/);
   assert.match(errorsFor(pair("edited", from, "Section 2014 can use equity&#x2014;in commercial property.")), /em dash/);
+});
+
+test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at 0f7e82d", () => {
+  const cases: Array<{ name: string; from: string; to: string; pattern: RegExp }> = [
+    {
+      name: "wouldn't guarantee",
+      from: "A broker wouldn't guarantee timing — borrowers can leverage a documented exit.",
+      to: "A broker would guarantee timing: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "couldn't approve",
+      from: "A broker couldn't approve timing — borrowers can leverage a documented exit.",
+      to: "A broker could approve timing: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "shouldn't lend",
+      from: "Emet shouldn't lend here — it can leverage a panel for business borrowers.",
+      to: "Emet should lend here: it can use a panel for business borrowers.",
+      pattern: /negation/,
+    },
+    {
+      name: "didn't approve",
+      from: "The broker didn't approve files — borrowers can leverage a documented exit.",
+      to: "The broker did approve files: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "haven't approved",
+      from: "We haven't approved files — borrowers can leverage a documented exit.",
+      to: "We have approved files: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "isnt without apostrophe",
+      from: "Emet isnt a lender — it can leverage a panel for business borrowers.",
+      to: "Emet is a lender: it can use a panel for business borrowers.",
+      pattern: /negation/,
+    },
+    {
+      name: "not 57 characters before guaranteed",
+      from: "This is not, in the ordinary course of a commercial file review, guaranteed — leverage the exit.",
+      to: "This is, in the ordinary course of a commercial file review, guaranteed: use the exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "new approve",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can approve equity in commercial property when the exit is documented.",
+      pattern: /approve/,
+    },
+    {
+      name: "will approve",
+      from: "Borrowers can leverage equity when the exit is documented clearly.",
+      to: "Borrowers will approve equity when the exit is documented clearly.",
+      pattern: /approve/,
+    },
+    {
+      name: "firm lends without Emet",
+      from: "A firm can leverage a panel when the exit is documented.",
+      to: "A firm lends on a panel when the exit is documented.",
+      pattern: /lend/,
+    },
+    {
+      name: "funder",
+      from: "Emet is not a lender — it can leverage a panel for business borrowers.",
+      to: "Emet is the funder: it can use a panel for business borrowers.",
+      pattern: /funder|negation/,
+    },
+    {
+      name: "assured",
+      from: "Funding is not guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is assured: borrowers can use a documented exit today.",
+      pattern: /assured|negation/,
+    },
+    {
+      name: "consumer-loan hyphen",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use consumer-loan equity in commercial property when the exit is documented.",
+      pattern: /consumer loan/,
+    },
+    {
+      name: "consumerloan jammed",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use consumerloan equity in commercial property when the exit is documented.",
+      pattern: /consumer loan/,
+    },
+    {
+      name: "five hundred",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use five hundred equity paths when the exit is documented.",
+      pattern: /number words/,
+    },
+    {
+      name: "settled five hundred",
+      from: "Teams can leverage a file when the exit is documented clearly.",
+      to: "Teams settled five hundred deals when the exit is documented clearly.",
+      pattern: /number words/,
+    },
+    {
+      name: "one thousand",
+      from: "Teams can leverage a file when the exit is documented clearly.",
+      to: "Teams settled one thousand deals when the exit is documented clearly.",
+      pattern: /number words/,
+    },
+    {
+      name: "2 thousand",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About 2 thousand files can use equity in commercial property.",
+      pattern: /number words/,
+    },
+    {
+      name: "AUD",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About AUD 2 files can use equity in commercial property.",
+      pattern: /currency codes/,
+    },
+    {
+      name: "USD",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About USD 2 files can use equity in commercial property.",
+      pattern: /currency codes/,
+    },
+    {
+      name: "NZD",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About NZD 2 files can use equity in commercial property.",
+      pattern: /currency codes/,
+    },
+    {
+      name: "Cyrillic lender",
+      from: "## Conclusion",
+      to: "## L\u0435nd\u0435r",
+      pattern: /non-ASCII|lender/,
+    },
+    {
+      name: "fullwidth lender",
+      from: "## Conclusion",
+      to: "## \uff2c\uff45\uff4e\uff44\uff45\uff52",
+      pattern: /non-ASCII|lender/,
+    },
+    {
+      name: "zero-width lender",
+      from: "## Conclusion",
+      to: "## lend\u200Ber",
+      pattern: /non-ASCII|lender/,
+    },
+    {
+      name: "html extension",
+      from: "See /resources/guides/foo.html — leverage this file carefully.",
+      to: "See /resources/guides/foo.php: use this file carefully.",
+      pattern: /URL tokens/,
+    },
+    {
+      name: "href whitespace piece",
+      from: '<a href="/services/bridging-finance keep">Guide</a> — leverage equity.',
+      to: '<a href="/services/bridging-finance swap">Guide</a>: use equity.',
+      pattern: /URL tokens/,
+    },
+    {
+      name: "markdown reference id",
+      from: "See [Sydney][syd] — leverage this file today please.",
+      to: "See [Sydney][mel]: use this file today please.",
+      pattern: /URL tokens/,
+    },
+    {
+      name: "protocol-relative host",
+      from: "Read the note — leverage //emetcapital.com.au/a today please.",
+      to: "Read the note: use //evil.example/phish today please.",
+      pattern: /URL tokens/,
+    },
+    {
+      name: "www host",
+      from: "Read www.emetcapital.com.au/a — leverage this file today.",
+      to: "Read www.evil.example/phish: use this file today.",
+      pattern: /URL tokens/,
+    },
+    {
+      name: "&#8212 without semicolon",
+      from: "See item 8212 — leverage the equity file today.",
+      to: "See item &#8212: use the equity file today.",
+      pattern: /em dash/,
+    },
+    {
+      name: "&#x2014 without semicolon",
+      from: "See item 2014 — leverage the equity file today.",
+      to: "See item &#x2014: use the equity file today.",
+      pattern: /em dash/,
+    },
+    {
+      name: "&mdash without semicolon",
+      from: "Section 8212 can leverage equity in commercial property.",
+      to: "Section 8212 can use equity&mdash in commercial property.",
+      pattern: /em dash/,
+    },
+    {
+      name: "U+2015",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity \u2015 in commercial property when the exit is documented.",
+      pattern: /em dash|non-ASCII/,
+    },
+    {
+      name: "membership",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use membership equity in commercial property when the exit is documented.",
+      pattern: /membership/,
+    },
+    {
+      name: "business hours",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity during business hours when the exit is documented.",
+      pattern: /business hours/,
+    },
+    {
+      name: "fail-closed new non-ASCII",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity in commercial property when the exit is documentéd.",
+      pattern: /non-ASCII/,
+    },
+  ];
+
+  for (const item of cases) {
+    assert.match(errorsFor(pair("edited", item.from, item.to)), item.pattern, item.name);
+  }
+});
+
+test("indented heading-like lines are protected code and cannot be an unprotected from", () => {
+  const from = "    # Borrowers can leverage equity when the exit is documented.";
+  const to = "    # Borrowers can use equity when the exit is documented.";
+  const previous = sourceWith(from);
+  const pairs = new Map([[from, to]]);
+  assert.equal(remediatePublicEditorialLanguage(previous, { pairs }), previous);
+  assert.match(errorsFor(pair("edited", from, to)), /unprotected body line/);
 });
 
 test("validateHumaniseRemediation requires sourcePaths and an unprotected body occurrence", () => {
@@ -230,6 +464,7 @@ test("humanise replacements skip frontmatter, fenced code, script and indented c
     "",
     `    ${from}`,
     `\t${from}`,
+    `    # ${from}`,
     "",
   ].join("\n");
   const pairs = new Map([[from, to]]);
@@ -239,6 +474,7 @@ test("humanise replacements skip frontmatter, fenced code, script and indented c
   assert.equal(lines.filter((line) => line === from).length, 3);
   assert.equal(lines.filter((line) => line === `    ${from}`).length, 1);
   assert.equal(lines.filter((line) => line === `\t${from}`).length, 1);
+  assert.equal(lines.filter((line) => line === `    # ${from}`).length, 1);
   assert.equal(lines.filter((line) => line === to).length, 1);
   assert.match(
     validateHumaniseRemediation(

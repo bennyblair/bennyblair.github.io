@@ -10,8 +10,9 @@ export const HUMANISE_SOURCE_PATH_RE = /^src\/content\/(?:guides|case-studies|in
 export const BOLD_LEAD_COLON_RE = /^(\s*(?:[-*]|\d+\.)\s+\*\*[^*\n]+\*\*)\s+\u2014\s+/;
 export const GENERIC_H2_RE = /^##\s+(?:Conclusion|Final Thoughts|Key Takeaways|Summary)\s*$/i;
 export const EM_DASH = "\u2014";
+export const HORIZONTAL_BAR = "\u2015";
 export const SPACED_EN_DASH_RE = / \u2013 /;
-export const EM_DASH_ENCODING_RE = /(?:\u2014|&mdash;|&#0*8212;|&#x0*2014;)/i;
+export const EM_DASH_ENCODING_RE = /(?:\u2014|\u2015|&mdash;?|&#0*8212(?![0-9]);?|&#x0*2014(?![0-9a-f]);?|&#0*8213(?![0-9]);?|&#x0*2015(?![0-9a-f]);?)/i;
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const HUMANISE_DATA_DIR = path.join(repoRoot, "data", "editorial-remediations");
@@ -39,41 +40,29 @@ const HUMANISE_TELL_RES = [
   SPACED_EN_DASH_RE,
 ];
 
+const CLAIM_TOKEN_RE = /\b(?:approves?|approved|approving|approvals?|lends?|lent|lending|lenders?|funders?|assured|guarantee\w*|licen[cs]e\w*|acl|membership)\b/gi;
+const CLAIM_PHRASE_CHECKS = [
+  { label: "consumer loan", re: /\bconsumer[- ]?loans?\b/gi },
+  { label: "business hours", re: /\bbusiness hours\b/gi },
+  { label: "funding is assured", re: /\bfunding is assured\b/gi },
+  { label: "we lend", re: /\bwe lend\b/gi },
+  { label: "years' experience", re: /years['’]\s*experience/gi },
+  { label: "years of experience", re: /years of experience/gi },
+  { label: "years experience claim", re: /\b\d+\+?\s*years['’]?(?:\s+\w+){0,4}\s+experience\b/gi },
+  { label: "spelled-out years", re: /\b(?:fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\s+years\b/gi },
+  { label: "success rate", re: /success rate/gi },
+  { label: "we funded|we lent|we settled|we approved|our lenders", re: /\bwe funded\b|\bwe lent\b|\bwe settled\b|\bwe approved\b|\bour lenders\b/gi },
+  { label: "caveat loan", re: /\bcaveat[- ]?loans?\b/gi },
+  { label: "client", re: /\bclients?\b/gi },
+  { label: "testimonial", re: /\btestimonial/gi },
+];
 const INTRODUCED_TERM_CHECKS = [
-  { label: "guarantee*", present: (text) => /\bguarantee/i.test(text) },
-  { label: "licen[cs]e*", present: (text) => /\blicen[cs]e/i.test(text) },
-  { label: "lender", present: (text) => /\blender\b/i.test(text) },
-  { label: "lenders", present: (text) => /\blenders\b/i.test(text) },
-  { label: "lending", present: (text) => /\blending\b/i.test(text) },
-  { label: "approved", present: (text) => /\bapproved\b/i.test(text) },
-  { label: "approval", present: (text) => /\bapproval\b/i.test(text) },
-  { label: "we lend", present: (text) => /\bwe lend\b/i.test(text) },
-  { label: "consumer loan", present: (text) => /\bconsumer loans?\b/i.test(text) },
-  { label: "ACL", present: (text) => /\bACL\b/i.test(text) },
-  { label: "years' experience", present: (text) => /years['’]\s*experience/i.test(text) },
-  { label: "years of experience", present: (text) => /years of experience/i.test(text) },
-  { label: "years experience claim", present: (text) => /\b\d+\+?\s*years['’]?(?:\s+\w+){0,4}\s+experience\b/i.test(text) || /\byears['’]\s+(?:\w+\s+){0,4}experience\b/i.test(text) },
-  { label: "spelled-out years", present: (text) => /\b(?:fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)\s+years\b/i.test(text) },
-  { label: "client", present: (text) => /\bclient\b/i.test(text) },
-  { label: "clients", present: (text) => /\bclients\b/i.test(text) },
-  { label: "testimonial", present: (text) => /\btestimonial/i.test(text) },
-  { label: "success rate", present: (text) => /success rate/i.test(text) },
-  { label: "we funded|we lent|we settled|we approved|our lenders", present: (text) => /\bwe funded\b|\bwe lent\b|\bwe settled\b|\bwe approved\b|\bour lenders\b/i.test(text) },
   { label: "I", present: (text) => /(^|[^\w'])I(?=['’]|(?:\b))/m.test(text) },
   { label: "my", present: (text) => /\bmy\b/i.test(text) },
-  { label: "caveat loan", present: (text) => /\bcaveat loans?\b/i.test(text) },
-  { label: "Emet ... lend", present: (text) => /\bEmet\b[\s\S]{0,120}?\blend/i.test(text) },
 ];
-
-const POLARITY_CLAIMS = [
-  { label: "guarantee*", re: /\bguarantee\w*/gi },
-  { label: "lender*", re: /\b(?:lend|lends|lent|lending|lender|lenders)\b/gi },
-  { label: "licen[cs]e*", re: /\blicen[cs]e\w*/gi },
-  { label: "approv*", re: /\bapprov\w*/gi },
-];
-
-const NEGATION_RE = /\b(?:not|never|no|isn['’]t|doesn['’]t|cannot|can['’]t|won['’]t|wasn['’]t|aren['’]t|without)\b/i;
-const CURRENCY_WORD_RE = /\b(?:million|billion|dollars?)\b/gi;
+const NEGATION_TOKEN_RE = /\b(?:not|never|no|without|cannot|can['’]?t|won['’]?t|isn['’]?t|aren['’]?t|wasn['’]?t|weren['’]?t|doesn['’]?t|didn['’]?t|wouldn['’]?t|couldn['’]?t|shouldn['’]?t|haven['’]?t|hasn['’]?t|hadn['’]?t|mustn['’]?t)\b/gi;
+const NUMBER_WORD_RE = /\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen|dollars?)\b/gi;
+const CURRENCY_CODE_RE = /\b(?:AUD|USD|NZD)\b/gi;
 
 export function sha256Utf8(value) {
   return createHash("sha256").update(String(value), "utf8").digest("hex");
@@ -118,14 +107,7 @@ function isScriptCloseLine(line) {
 }
 
 export function isIndentedCodeLine(line) {
-  if (/^\t/.test(line)) return true;
-  const spaces = line.match(/^( {4,})/);
-  if (!spaces) return false;
-  const rest = line.slice(spaces[1].length);
-  if (/^(?:[-*+]|\d+\.)\s/.test(rest)) return false;
-  if (/^>/.test(rest)) return false;
-  if (/^#{1,6}\s/.test(rest)) return false;
-  return true;
+  return /^\t/.test(line) || /^ {4}/.test(line);
 }
 
 function isProtectedLine(line, state) {
@@ -205,31 +187,59 @@ function wordCount(line) {
   return String(line).trim().split(/\s+/).filter(Boolean).length;
 }
 
-function stripTrailingUrlPunctuation(value) {
-  return String(value).replace(/[.,;:!?)]+$/g, "");
+export function claimScanText(line) {
+  return String(line).normalize("NFKC").replace(/\p{Cf}/gu, "");
+}
+
+function collectMatches(text, pattern) {
+  const tokens = [];
+  const re = new RegExp(pattern.source, pattern.flags.includes("g") ? pattern.flags : `${pattern.flags}g`);
+  let match;
+  while ((match = re.exec(text))) tokens.push(match[0]);
+  return tokens;
 }
 
 export function urlTokens(line) {
   const tokens = [];
-  const add = (raw, { keepEmpty = false } = {}) => {
+  const add = (raw) => {
     if (raw == null) return;
-    const cleaned = stripTrailingUrlPunctuation(String(raw).trim().replace(/^<(.+)>$/, "$1").split(/\s+/)[0]);
-    if (cleaned || keepEmpty) tokens.push(cleaned);
+    tokens.push(String(raw));
   };
   const value = String(line);
-  const markdown = /\]\(\s*(<[^>]+>|[^)\s]+)(?:\s+(?:["'][^"']*["']))?\s*\)/g;
   let match;
-  while ((match = markdown.exec(value))) add(match[1]);
   const attr = /\b(?:href|src)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
-  while ((match = attr.exec(value))) add(match[1] ?? match[2] ?? match[3] ?? "", { keepEmpty: true });
+  while ((match = attr.exec(value))) {
+    const full = match[1] ?? match[2] ?? match[3] ?? "";
+    add(full);
+    for (const piece of full.split(/\s+/).filter(Boolean)) add(piece);
+  }
+  const markdown = /\]\(\s*([^)]+?)\s*\)/g;
+  while ((match = markdown.exec(value))) add(match[1]);
   const auto = /<(https?:\/\/[^>\s]+)>/gi;
   while ((match = auto.exec(value))) add(match[1]);
   const bare = /https?:\/\/[^\s<>"'`)]+/gi;
   while ((match = bare.exec(value))) add(match[0]);
-  const reference = value.match(/^\s*\[[^\]]+\]:\s*(\S+)/);
-  if (reference) add(reference[1]);
-  const relative = /(?:^|[\s("'=])(\/[a-z0-9][a-z0-9\-/]*)/gi;
-  while ((match = relative.exec(value))) add(match[1]);
+  const protoRel = /(?:^|[\s("'=])(\/\/[^\s<>"'`)]+)/g;
+  while ((match = protoRel.exec(value))) add(match[1]);
+  const www = /(?:^|[\s("'=])((?:www\.)[^\s<>"'`)]+)/gi;
+  while ((match = www.exec(value))) add(match[1]);
+  const refUse = /\[([^\]]+)\]\[([^\]]+)\]/g;
+  while ((match = refUse.exec(value))) {
+    add(match[0]);
+    add(match[2]);
+  }
+  const definition = value.match(/^\s*\[([^\]]+)\]:\s*(\S+)/);
+  if (definition) {
+    add(definition[1]);
+    add(definition[2]);
+  }
+  for (const token of value.split(/\s+/)) {
+    const cleaned = token.replace(/^[('"<\[]+/, "").replace(/[.,;:!?)">\]]+$/g, "");
+    if (!cleaned) continue;
+    if (cleaned.includes("/") || /(?:www\.|\/\/)/i.test(cleaned) || /\.[a-z0-9]{1,10}$/i.test(cleaned)) {
+      add(cleaned);
+    }
+  }
   return tokens;
 }
 
@@ -245,8 +255,25 @@ export function nonAsciiDigits(line) {
   return [...String(line).matchAll(/\p{Nd}/gu)].map((match) => match[0]).filter((digit) => digit < "0" || digit > "9");
 }
 
-export function currencyWords(line) {
-  return (String(line).match(CURRENCY_WORD_RE) || []).map((word) => word.toLowerCase());
+export function numberWords(line) {
+  return collectMatches(line, NUMBER_WORD_RE).map((word) => word.toLowerCase());
+}
+
+export function currencyCodes(line) {
+  return collectMatches(line, CURRENCY_CODE_RE).map((word) => word.toUpperCase());
+}
+
+export function negationTokens(line) {
+  return collectMatches(line, NEGATION_TOKEN_RE).map((word) => word.toLowerCase().replace(/['’]/g, ""));
+}
+
+export function claimTokens(line) {
+  return collectMatches(line, CLAIM_TOKEN_RE).map((word) => word.toLowerCase());
+}
+
+export function extraNonAsciiChars(from, to) {
+  const allowed = new Set([...String(from)].filter((ch) => ch.charCodeAt(0) > 127));
+  return [...new Set([...String(to)].filter((ch) => ch.charCodeAt(0) > 127 && !allowed.has(ch)))];
 }
 
 function sortedCopy(values) {
@@ -289,39 +316,33 @@ function quote(value) {
   return text.length > 120 ? `${text.slice(0, 117)}...` : text;
 }
 
-function claimMatches(text, claimRe) {
-  const matches = [];
-  const pattern = new RegExp(claimRe.source, claimRe.flags.includes("g") ? claimRe.flags : `${claimRe.flags}g`);
-  let match;
-  while ((match = pattern.exec(text))) {
-    const before = text.slice(Math.max(0, match.index - 48), match.index);
-    matches.push({ value: match[0], negated: NEGATION_RE.test(before) });
+function addedTokens(fromValues, toValues) {
+  const remaining = [...fromValues];
+  const extra = [];
+  for (const value of toValues) {
+    const index = remaining.indexOf(value);
+    if (index === -1) extra.push(value);
+    else remaining.splice(index, 1);
   }
-  return matches;
-}
-
-function negationFlipErrors(from, to, prefix) {
-  const errors = [];
-  for (const claim of POLARITY_CLAIMS) {
-    const previous = claimMatches(from, claim.re);
-    const next = claimMatches(to, claim.re);
-    if (previous.some((item) => item.negated) && next.some((item) => !item.negated)) {
-      errors.push(`${prefix} strips negation from ${claim.label}`);
-    }
-  }
-  return errors;
+  return extra;
 }
 
 function validatePairInvariants(from, to, index) {
   const errors = [];
   const prefix = `lines[${index}]`;
+  const fromScan = claimScanText(from);
+  const toScan = claimScanText(to);
   if (containsEmDashEncoding(to)) {
-    errors.push(`${prefix} to contains an em dash (U+2014) or em-dash encoding`);
+    errors.push(`${prefix} to contains an em dash (U+2014/U+2015) or em-dash encoding`);
+  }
+  const extraChars = extraNonAsciiChars(from, to);
+  if (extraChars.length) {
+    errors.push(`${prefix} introduces non-ASCII characters not present in from`);
   }
   if (!sameMultiset(urlTokens(from), urlTokens(to))) {
     errors.push(`${prefix} edited pair must keep the same URL tokens`);
   }
-  if (!sameMultiset(numericTokens(from), numericTokens(to))) {
+  if (!sameMultiset(numericTokens(from), numericTokens(to)) || !sameMultiset(numericTokens(fromScan), numericTokens(toScan))) {
     errors.push(`${prefix} edited pair must keep the same numeric tokens`);
   }
   if (!sameMultiset(dollarSigns(from), dollarSigns(to))) {
@@ -330,8 +351,27 @@ function validatePairInvariants(from, to, index) {
   if (!sameMultiset(nonAsciiDigits(from), nonAsciiDigits(to))) {
     errors.push(`${prefix} edited pair must not introduce non-ASCII digits`);
   }
-  if (!sameMultiset(currencyWords(from), currencyWords(to))) {
-    errors.push(`${prefix} edited pair must not add dollar, million or billion wording`);
+  const extraNumberWords = addedTokens(numberWords(fromScan), numberWords(toScan));
+  if (extraNumberWords.length) {
+    errors.push(`${prefix} edited pair must not add number words (${extraNumberWords.join(", ")})`);
+  }
+  const extraCodes = addedTokens(currencyCodes(fromScan), currencyCodes(toScan));
+  if (extraCodes.length) {
+    errors.push(`${prefix} edited pair must not add currency codes (${extraCodes.join(", ")})`);
+  }
+  if (!sameMultiset(negationTokens(fromScan), negationTokens(toScan))) {
+    errors.push(`${prefix} edited pair must keep the same negation set`);
+  }
+  const extraClaims = addedTokens(claimTokens(fromScan), claimTokens(toScan));
+  if (extraClaims.length) {
+    errors.push(`${prefix} introduces ${extraClaims.join(", ")}`);
+  }
+  for (const check of CLAIM_PHRASE_CHECKS) {
+    const previous = collectMatches(fromScan, check.re);
+    const next = collectMatches(toScan, check.re);
+    if (addedTokens(previous.map((item) => item.toLowerCase()), next.map((item) => item.toLowerCase())).length) {
+      errors.push(`${prefix} introduces ${check.label}`);
+    }
   }
   if (!sameLineStructure(from, to)) {
     errors.push(`${prefix} edited pair must keep heading level, list marker, ordered-list number, blockquote prefix and table pipe count`);
@@ -342,11 +382,10 @@ function validatePairInvariants(from, to, index) {
     errors.push(`${prefix} word count of to must be within 0.5–1.5× from`);
   }
   for (const check of INTRODUCED_TERM_CHECKS) {
-    if (check.present(to) && !check.present(from)) {
+    if (check.present(toScan) && !check.present(fromScan)) {
       errors.push(`${prefix} introduces ${check.label}`);
     }
   }
-  errors.push(...negationFlipErrors(from, to, prefix));
   return errors;
 }
 
@@ -431,7 +470,7 @@ export function validateHumaniseRemediation(data, options = {}) {
       errors.push(`${prefix} from and to must differ`);
     }
     if (containsEmDashEncoding(line.to)) {
-      errors.push(`${prefix} to contains an em dash (U+2014) or em-dash encoding`);
+      errors.push(`${prefix} to contains an em dash (U+2014/U+2015) or em-dash encoding`);
     }
     if (!isHumaniseTriggerLine(line.from)) {
       errors.push(`${prefix} from must contain an em dash, listed AI tell, spaced en dash, or generic H2`);

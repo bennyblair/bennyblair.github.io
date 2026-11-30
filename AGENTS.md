@@ -20,7 +20,7 @@ The auto-merge workflow (`.github/workflows/auto-merge-bot-prs.yml`) squash-merg
 
 ## Humanise line remediation
 
-Exact whole-line editorial remediations for package `humanise-20261201` live in `data/editorial-remediations/humanise-*.json` and are applied by `remediatePublicEditorialLanguage` after the existing heading and `exactReplacements` steps. Replacements are exact whole-line equality on body lines only (never YAML frontmatter, fenced code, indented code, or `<script>` blocks), and only for the `sourcePaths` declared on each pair. Invalid data files are ignored, so those edits are treated as material. An unlisted file is never an exact humanise remediation.
+Exact whole-line editorial remediations for package `humanise-20261201` live in `data/editorial-remediations/humanise-*.json` and are applied by `remediatePublicEditorialLanguage` after the existing heading and `exactReplacements` steps. Replacements are exact whole-line equality on body lines only (never YAML frontmatter, fenced code, indented code — any tab or 4+ space line — or `<script>` blocks), and only for the `sourcePaths` declared on each pair. Invalid data files are ignored, so those edits are treated as material. An unlisted file is never an exact humanise remediation. Claim, number and negation checks use NFKC text with format characters stripped and fail closed on a changed negation set, a new claim token, a new number word or currency code, a URL-token change, an em-dash encoding, or a new non-ASCII character.
 
 Workflow for each sweep PR (PR-H4..H7): generate a draft data file, fill every remaining `edited` pair from the TODO report, `apply` the file, then `check` it.
 

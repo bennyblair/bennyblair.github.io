@@ -22,6 +22,6 @@ Schema v1:
 }
 ```
 
-Pairs apply as exact whole-line equality on body lines only: never inside YAML frontmatter, fenced code, indented code blocks, or `<script>` blocks. `kind: "bold-lead-colon"` must equal `boldLeadColon(from)`. `kind: "edited"` is punctuation and wording only; every URL token and numeric token stays frozen; new `$` / `＄`, currency words, non-ASCII digits, em-dash encodings, claim terms, and negation flips are rejected. Each `from` must occur as an unprotected body line in every declared `sourcePath`.
+Pairs apply as exact whole-line equality on body lines only: never inside YAML frontmatter, fenced code, indented code (any tab or 4+ space line), or `<script>` blocks. `kind: "bold-lead-colon"` must equal `boldLeadColon(from)`. `kind: "edited"` is punctuation and wording only. Claim, number and negation checks run on NFKC text with format characters stripped. The negation set of the line must stay identical. New claim tokens, number words, currency codes, `$` / `＄`, digits, URL-like tokens, em-dash encodings (with or without a semicolon, including U+2015), and any non-ASCII character not already in `from` are rejected. Each `from` must occur as an unprotected body line in every declared `sourcePath`.
 
 Data files are trusted only after independent review of the PR that adds them. The independent reviewer must read every `edited` pair.
