@@ -68,7 +68,7 @@ const CommercialPropertyDevelopment = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -97,10 +97,10 @@ const CommercialPropertyDevelopment = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Who This Service Is For</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Development finance serves property developers, construction companies, builders, investors, and companies undertaking property projects. Experienced developers funding multiple projects, first-time developers entering the market, and builders constructing spec projects all utilize development finance. Property investors creating subdivision developments, commercial entities building owner-occupied premises, and joint venture partners financing collaborative projects benefit from tailored development funding solutions.
+                Development finance serves property developers, construction companies, builders, investors, and companies undertaking property projects. Experienced developers funding multiple projects, first-time developers entering the market, and builders constructing spec projects all use development finance. Property investors creating subdivision developments, commercial entities building owner-occupied premises, and joint venture partners financing collaborative projects can use development funding that fits the project.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require demonstrated development experience or experienced professional teams, detailed project feasibility, appropriate approvals or approval pathways, and equity contributions typically ranging from 20-40% of total project costs. Both seasoned developers and appropriately supported new entrants benefit from development finance tailored to project scale and complexity.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require demonstrated development experience or experienced professional teams, detailed project feasibility, appropriate approvals or approval pathways, and equity contributions typically ranging from 20-40% of total project costs. Both seasoned developers and appropriately supported new entrants can use development finance that fits project scale and complexity.
               </p>
             </ServiceChapter>
 
@@ -165,7 +165,7 @@ const CommercialPropertyDevelopment = () => {
                   <CardHeader>
                     <CardTitle className="flex items-center text-lg">
                       <FileText className="mr-2 h-5 w-5 text-accent" />
-                      Comprehensive Process
+                      Coordinated process
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -217,7 +217,7 @@ const CommercialPropertyDevelopment = () => {
                     <BookOpen className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">Complete Construction Finance Guide</h3>
-                      <p className="text-muted-foreground mb-3">Comprehensive guide to construction and development finance—from land acquisition to project completion.</p>
+                      <p className="text-muted-foreground mb-3">A guide to construction and development finance, from land acquisition to project completion.</p>
                       <span className="text-accent font-medium inline-flex items-center">
                         Read Complete Guide <ArrowRight className="ml-2 h-4 w-4" />
                       </span>
@@ -278,7 +278,7 @@ const CommercialPropertyDevelopment = () => {
 
           {/* Related Reading */}
           <RelatedReading articles={[
-            { title: "Commercial Property Development Finance Guide", slug: "commercial-property-development-finance", description: "Comprehensive guide to development finance structures and requirements" },
+            { title: "Commercial Property Development Finance Guide", slug: "commercial-property-development-finance", description: "A guide to development finance structures and requirements" },
             { title: "Building & Development Loans: Funding Guide", slug: "building-development-loans-funding-guide", description: "Understanding construction loan processes and requirements" },
             { title: "Construction Finance Australia", slug: "construction-finance-australia-complete-guide", description: "How staged construction funding and cost-to-complete controls work" }
           ] as RelatedArticle[]} />

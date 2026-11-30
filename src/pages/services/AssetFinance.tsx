@@ -65,7 +65,7 @@ const AssetFinance = () => {
               <Button size="lg" asChild className="bg-primary hover:bg-primary/90">
                 <Link to="/contact">
                   <FileText className="w-5 h-5 mr-2" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button variant="outline" size="lg" asChild>
@@ -84,7 +84,7 @@ const AssetFinance = () => {
           <ServiceChapter>
             <h2 className="text-3xl font-bold text-foreground mb-4">What is Asset Finance?</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              Asset finance enables businesses to acquire essential equipment, vehicles, and machinery without significant upfront capital outlay. This financing method provides funding specifically secured against the asset being purchased, allowing businesses to preserve working capital while accessing necessary operational tools. Asset finance encompasses both purchase financing and leasing arrangements, with structures tailored to business cash flow and asset depreciation characteristics.
+              Asset finance enables businesses to acquire essential equipment, vehicles, and machinery without a large upfront outlay. This financing method provides funding specifically secured against the asset being purchased, allowing businesses to preserve working capital while accessing necessary operational tools. Asset finance covers both purchase financing and leasing arrangements, with structures that can match cash flow and asset depreciation.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Funding applies to diverse asset types including vehicles, construction equipment, manufacturing machinery, medical equipment, technology systems, agricultural equipment, and specialized industry tools. Both new and used assets may qualify depending on age, condition, and lender criteria. Repayment structures align with asset useful life and business revenue patterns, providing flexibility in managing equipment acquisition costs.
@@ -98,7 +98,7 @@ const AssetFinance = () => {
               Asset finance serves business owners, companies, contractors, and operators across all industries requiring equipment and machinery for commercial operations. Manufacturing businesses utilize equipment finance for production machinery, while transport operators access vehicle finance for fleet expansion. Construction companies, medical practices, agricultural businesses, and technology firms all benefit from asset-backed funding solutions.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              This is commercial and business-purpose lending only—no consumer equipment finance is provided. Borrowers require appropriate business structures (ABN/ACN) and seek funding for assets used in commercial operations. Both established businesses and those upgrading or expanding equipment holdings benefit from flexible asset finance solutions tailored to commercial lending requirements.
+              This is commercial and business-purpose lending only. No consumer equipment finance is provided. Borrowers require appropriate business structures (ABN/ACN) and seek funding for assets used in commercial operations. Both established businesses and those upgrading or expanding equipment holdings can use asset finance that fits commercial lending requirements.
             </p>
           </ServiceChapter>
 
@@ -163,7 +163,7 @@ const AssetFinance = () => {
                 <CardHeader>
                   <CardTitle className="flex items-center text-lg">
                     <FileText className="mr-2 h-5 w-5 text-accent" />
-                    Streamlined Process
+                    Coordinated process
                   </CardTitle>
                 </CardHeader>
                 <CardContent>

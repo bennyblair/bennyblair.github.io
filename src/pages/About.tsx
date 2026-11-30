@@ -2,13 +2,10 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { AnimatedCounter } from "@/components/ui/animated-counter";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import SEO from "@/components/SEO";
 import { 
-  Award,
-  Users,
   Target,
   Shield,
   Clock,
@@ -36,13 +33,9 @@ const About = () => {
     icon: LucideIcon;
     label: string;
     description: string;
-    value?: number;
-    prefix?: string;
-    suffix?: string;
-    decimals?: number;
   }[] = [
-    { icon: Award, label: "Years Experience", value: 15, prefix: "", suffix: "+", description: "Combined team experience" },
-    { icon: Users, label: "Deals Completed", value: 500, prefix: "", suffix: "+", description: "Successful transactions" },
+    { icon: Handshake, label: "Commercial and private lending specialists", description: "Business-purpose finance from bank, non-bank and private lenders" },
+    { icon: Scale, label: "Broker, not a lender", description: "We compare lenders and set out your case. The lender decides." },
     { icon: Star, label: "Google reviews", description: "reviews from clients on Google" }
   ];
 
@@ -50,7 +43,7 @@ const About = () => {
     {
       icon: Target,
       title: "Client-Focused",
-      description: "Every solution is tailored to your unique business requirements and circumstances."
+      description: "Every option is matched to your business requirements and circumstances."
     },
     {
       icon: Clock,
@@ -72,8 +65,8 @@ const About = () => {
   const whyChooseUs = [
     "Extensive network of private and institutional lenders",
     "Success-based fee structure - We'll discuss our complete fee approach upfront",
-    "Competitive rates negotiated through our lending relationships", 
-    "Streamlined application and approval processes",
+    "Rates and terms compared across lenders that fit the file", 
+    "Clear application steps, with assessment run by the lender",
     "Australia-wide service coverage",
     "Flexible lending criteria and creative structuring",
     "Ongoing support throughout the loan lifecycle",
@@ -113,18 +106,7 @@ const About = () => {
             <Card className="premium-card text-center">
               <CardContent className="p-6">
                 <stat.icon className="h-10 w-10 text-accent mx-auto mb-4" />
-                {typeof stat.value === "number" ? (
-                  <AnimatedCounter
-                    end={stat.value}
-                    prefix={stat.prefix ?? ""}
-                    suffix={stat.suffix ?? ""}
-                    decimals={stat.decimals ?? 0}
-                    className="text-3xl font-bold gradient-text mb-2"
-                  />
-                ) : (
-                  <div className="text-3xl font-bold gradient-text mb-2">Client reviews</div>
-                )}
-                <div className="font-semibold text-foreground mb-1">{stat.label}</div>
+                <div className="text-3xl font-bold gradient-text mb-2">{stat.label}</div>
                 <div className="text-sm text-muted-foreground">{stat.description}</div>
               </CardContent>
             </Card>
@@ -145,7 +127,7 @@ const About = () => {
               Emet Capital was founded by commercial lending professionals who understood the gap between what businesses need and what traditional banks can deliver. Our founding team brings decades of combined experience from Australia's leading financial institutions.
             </p>
             <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-              We've lived the complexities of commercial lending from both sides - as practitioners within major institutions and as brokers helping businesses access the finance they need. This unique perspective allows us to navigate challenges and structure solutions that work.
+              We've lived the complexities of commercial lending from both sides: as practitioners within major institutions and as brokers helping businesses access the finance they need. That view of both credit and borrower files helps us structure options that can actually be assessed.
             </p>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
               Today, we maintain relationships with a diverse network of private lenders, non-bank institutions, and alternative funding sources across Australia, ensuring we can match the right solution to your specific requirements.
@@ -176,7 +158,7 @@ const About = () => {
                   </div>
                   <div className="flex items-start space-x-3">
                     <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                    <span className="text-sm">Tailored solutions for unique business requirements</span>
+                    <span className="text-sm">Solutions matched to specific business requirements</span>
                   </div>
                 </div>
               </CardContent>
@@ -199,15 +181,15 @@ const About = () => {
             <div>
               <h3 className="text-2xl font-semibold mb-4">The Role of a Commercial Finance Broker</h3>
               <p className="text-muted-foreground mb-4 leading-relaxed">
-                A commercial finance broker acts as an intermediary between businesses seeking funding and the lenders who provide it. Unlike dealing directly with a single bank, a broker maintains relationships across multiple lending institutions—including private lenders, non-bank financiers, and traditional banks—to source the most appropriate financing solution for each client's unique circumstances.
+                A commercial finance broker acts as an intermediary between businesses seeking funding and the lenders who provide it. Unlike dealing directly with a single bank, a broker maintains relationships across multiple lending institutions, including private lenders, non-bank financiers, and traditional banks, to source the most appropriate financing solution for each client's circumstances.
               </p>
               <p className="text-muted-foreground mb-6 leading-relaxed">
-                As a commercial finance broker in Australia, Emet Capital specialises in connecting property investors, developers, and business owners with tailored lending solutions. We analyse your requirements, identify suitable funding options, and negotiate terms on your behalf.
+                As a commercial finance broker in Australia, Emet Capital specialises in connecting property investors, developers, and business owners with lending options that fit the file. We analyse your requirements, identify suitable funding options, and set out your case to the lenders that fit.
               </p>
 
               <h3 className="text-2xl font-semibold mb-4">How We Operate</h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our process begins with understanding your funding needs, timeline, and financial position. We then leverage our network of lenders to identify options that align with your requirements. That can include <Link to="/services/bridging-finance" className="text-accent hover:underline">bridging finance</Link> for a time-sensitive acquisition, <Link to="/services/commercial-property-development" className="text-accent hover:underline">development finance</Link> for a construction project, <Link to="/services/working-capital" className="text-accent hover:underline">working capital</Link> to support business growth, <Link to="/services/private-lending" className="text-accent hover:underline">private lending</Link> for situations outside bank criteria, or <Link to="/services/asset-backed-lending" className="text-accent hover:underline">asset-backed lending</Link> secured against business assets.
+                Our process begins with understanding your funding needs, timeline, and financial position. We then use our network of lenders to identify options that align with your requirements. That can include <Link to="/services/bridging-finance" className="text-accent hover:underline">bridging finance</Link> for a time-sensitive acquisition, <Link to="/services/commercial-property-development" className="text-accent hover:underline">development finance</Link> for a construction project, <Link to="/services/working-capital" className="text-accent hover:underline">working capital</Link> to support business growth, <Link to="/services/private-lending" className="text-accent hover:underline">private lending</Link> for situations outside bank criteria, or <Link to="/services/asset-backed-lending" className="text-accent hover:underline">asset-backed lending</Link> secured against business assets.
               </p>
             </div>
 
@@ -263,7 +245,7 @@ const About = () => {
                 </div>
                 <h3 className="text-lg font-semibold mb-3 text-center">Advocacy & Negotiation</h3>
                 <p className="text-sm text-muted-foreground text-center leading-relaxed">
-                  We present your case to lenders professionally, negotiate terms, and advocate for the best possible outcome—saving you time and potentially securing better rates.
+                  We set out your case for the lenders that fit, compare what comes back, and explain the trade-offs.
                 </p>
               </CardContent>
             </Card>
@@ -273,9 +255,9 @@ const About = () => {
                 <div className="mx-auto mb-4 p-4 bg-accent/10 rounded-2xl w-fit">
                   <Target className="h-8 w-8 text-accent" />
                 </div>
-                <h3 className="text-lg font-semibold mb-3 text-center">Tailored Solutions</h3>
+                <h3 className="text-lg font-semibold mb-3 text-center">Matched solutions</h3>
                 <p className="text-sm text-muted-foreground text-center leading-relaxed">
-                  Every business situation is different. We structure solutions that match your specific requirements, whether you're acquiring property, funding growth, or managing cash flow.
+                  Every business situation is different. We structure solutions that match your requirements: a property purchase, a growth plan, or a cash-flow gap.
                 </p>
               </CardContent>
             </Card>
@@ -287,29 +269,29 @@ const About = () => {
               <div className="space-y-3">
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Time efficiency</strong> — We do the research and legwork, presenting you with vetted options</span>
+                  <span className="text-muted-foreground"><strong>Time efficiency</strong>: We do the research and legwork, presenting you with vetted options</span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Broader access</strong> — Reach lenders you may not know exist or qualify for directly</span>
+                  <span className="text-muted-foreground"><strong>Broader access</strong>: Reach lenders you may not know exist or qualify for directly</span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Complex situations</strong> — Brokers specialise in non-standard scenarios that banks often decline</span>
+                  <span className="text-muted-foreground"><strong>Complex situations</strong>: Brokers specialise in non-standard scenarios that banks often decline</span>
                 </div>
               </div>
               <div className="space-y-3">
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Expert guidance</strong> — Navigate lending criteria, documentation, and structuring with professional support</span>
+                  <span className="text-muted-foreground"><strong>Expert guidance</strong>: Work through lending criteria, documentation, and structuring with professional support</span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Speed</strong> — Established relationships can accelerate approvals when timing is critical</span>
+                  <span className="text-muted-foreground"><strong>Speed</strong>: Established relationships can help a complete file move faster when timing is tight</span>
                 </div>
                 <div className="flex items-start space-x-3">
                   <CheckCircle className="w-5 h-5 text-accent mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground"><strong>Ongoing relationship</strong> — A broker who understands your business can support future funding needs</span>
+                  <span className="text-muted-foreground"><strong>Ongoing relationship</strong>: A broker who understands your business can support future funding needs</span>
                 </div>
               </div>
             </div>

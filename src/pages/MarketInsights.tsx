@@ -40,7 +40,7 @@ const MarketInsights = () => {
   const insights = [
     {
       title: "Australian Commercial Lending Market Update: Q4 2024",
-      excerpt: "Comprehensive analysis of current market conditions, rate trends, and lending appetite across major Australian commercial lenders.",
+      excerpt: "A look at current market conditions, rate trends, and lending appetite across major Australian commercial lenders.",
       category: "Market Trends",
       readTime: "8 min",
       publishDate: "2024-01-15",
@@ -85,7 +85,7 @@ const MarketInsights = () => {
     },
     {
       title: "Alternative Lenders Gaining Market Share",
-      excerpt: "The rise of non-bank lenders and how they're changing the commercial lending landscape in Australia.",
+      excerpt: "The rise of non-bank lenders and how they are changing commercial lending in Australia.",
       category: "Market Trends",
       readTime: "7 min",
       publishDate: "2024-01-03",
@@ -400,7 +400,7 @@ const MarketInsights = () => {
               Need Market-Specific Information?
             </h2>
             <p className="text-primary-foreground/90 mb-6">
-              Our market insights provide general trends, but your specific situation deserves tailored information. Connect with our specialists for industry-specific financing options.
+              Our market insights provide general trends, but your situation may need a closer look. Connect with our specialists for industry-specific financing options.
             </p>
             <Button 
               asChild 

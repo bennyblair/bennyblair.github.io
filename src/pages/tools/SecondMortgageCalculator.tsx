@@ -118,7 +118,7 @@ const SecondMortgageCalculator = () => {
               Calculate mortgage rates, equity requirements, and monthly payments for business second mortgages in Australia.
             </p>
             <p className="text-sm text-foreground/75 italic">
-              Tell us your scenario—we'll map lenders and likely structures.
+              Tell us your scenario. We'll map lenders and likely structures.
             </p>
           </div>
 
@@ -267,8 +267,8 @@ const SecondMortgageCalculator = () => {
           <section className="mb-12">
             <h2 className="text-3xl font-bold text-foreground mb-6">Second Mortgage for Business: Quick Overview</h2>
             <div className="max-w-none mb-8 space-y-4 text-foreground/85">
-              <p>Thinking about mortgage rates for second mortgage? Below we cover the practical bits—use-cases, eligibility, typical pricing, timelines—and the way we arrange it with credit teams.</p>
-              <p><span className="font-semibold text-foreground">What is a second mortgage for business?</span> It's a commercial finance solution used by Australian businesses. We arrange and negotiate terms with lenders, then coordinate credit and settlement.</p>
+              <p>Thinking about mortgage rates for a second mortgage? Below we cover the practical bits: use-cases, eligibility, typical pricing, timelines, and how we arrange it with credit teams.</p>
+              <p><span className="font-semibold text-foreground">What is a second mortgage for business?</span> It's a commercial finance structure used by Australian businesses. We set out your case to lenders, compare what comes back, and coordinate credit and settlement.</p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-8">
@@ -372,7 +372,7 @@ const SecondMortgageCalculator = () => {
                 Ready to Explore Second Mortgage Options?
               </h2>
               <p className="text-white/90 mb-6">
-                Our calculator provides estimates, but every property and business situation is unique. Connect with our commercial lending specialists for tailored second mortgage solutions.
+                Our calculator provides estimates, but every property and business situation is unique. Connect with our commercial lending specialists to discuss second mortgage options.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 

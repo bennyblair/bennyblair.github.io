@@ -20,7 +20,7 @@ const ResourcesHub = () => {
     {
       icon: BookOpen,
       title: "Guides",
-      description: "Comprehensive guides covering all aspects of commercial lending in Australia.",
+      description: "Guides covering the main parts of commercial lending in Australia.",
       href: "/resources/guides",
       features: ["Step-by-step processes", "Industry insights", "Best practices"],
       count: "15+ Guides"
@@ -103,7 +103,7 @@ const ResourcesHub = () => {
     <div className="min-h-screen py-8">
       <SEO 
         title="Commercial Lending Resources | Guides, Tools & Insights | Emet Capital"
-        description="Free commercial lending resources including guides, calculators, case studies, FAQs and market insights. Expert knowledge to help Australian businesses secure financing."
+        description="Free commercial lending resources including guides, calculators, case studies, FAQs and market insights. Practical information for Australian businesses comparing finance options."
         canonical="/resources"
         keywords="commercial lending resources, business finance guides, loan calculators, case studies, commercial lending FAQs"
       />
@@ -120,7 +120,7 @@ const ResourcesHub = () => {
             Commercial Lending Resources
           </h1>
           <p className="text-xl text-muted-foreground mb-8">
-            Comprehensive insights, tools, and information to help you navigate Australia's commercial lending landscape. Everything you need to make informed financing decisions.
+            Insights, tools, and information to help you compare commercial lending options in Australia and make clearer financing decisions.
           </p>
           <Button 
             asChild 
@@ -172,7 +172,7 @@ const ResourcesHub = () => {
           <CardContent className="p-8">
             <h2 className="text-2xl font-bold text-secondary-blue-foreground mb-6 flex items-center">
               <Star className="w-6 h-6 mr-3 text-accent" />
-              Key Takeaways from Our Resources
+              What these resources help you compare
             </h2>
             <div className="grid md:grid-cols-2 gap-4">
               {keyTakeaways.map((takeaway, index) => (

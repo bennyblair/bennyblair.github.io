@@ -172,7 +172,7 @@ const RefinancingSolutions = () => {
                 Refinancing serves business owners, property investors, commercial property owners, and companies seeking better loan terms or accessing equity. Borrowers approaching loan maturity, experiencing improved financial positions, or requiring capital for expansion benefit from refinancing solutions. Investment property owners managing portfolio debt, SMEs requiring working capital, and businesses transitioning from bank to non-bank facilities utilize refinancing to optimize financial structures.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated servicing capacity, and typically commercial or investment property as security. Both established businesses and growth-stage companies benefit from refinancing solutions tailored to commercial lending requirements and strategic financial objectives.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated servicing capacity, and typically commercial or investment property as security. Both established businesses and growth-stage companies can use refinancing options that fit commercial lending requirements and the commercial objective.
               </p>
             </ServiceChapter>
 
@@ -237,12 +237,12 @@ const RefinancingSolutions = () => {
                   <CardHeader>
                     <CardTitle className="flex items-center text-lg">
                       <FileText className="mr-2 h-5 w-5 text-accent" />
-                      Streamlined Process
+                      Coordinated process
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
                     <p className="text-sm text-muted-foreground">
-                      Comprehensive refinancing assessment and lender comparison. Broker expertise manages exit calculations, valuations, and settlement coordination.
+                      A full refinancing review and lender comparison. A broker manages exit calculations, valuations, and settlement coordination.
                     </p>
                   </CardContent>
                 </Card>
@@ -253,7 +253,7 @@ const RefinancingSolutions = () => {
             <ServiceChapter>
               <h2 className="text-3xl font-bold text-foreground mb-4">Eligibility & Next Steps</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), demonstrated capacity to service refinanced debt, and typically commercial or investment property as security. Documentation includes business financial statements, existing loan details, and property valuations. Security requirements vary by lender and refinancing purpose, from straightforward property security to comprehensive business asset arrangements.
+                Eligibility requires business purpose (no consumer lending), appropriate business structure (ABN/ACN), demonstrated capacity to service refinanced debt, and typically commercial or investment property as security. Documentation includes business financial statements, existing loan details, and property valuations. Security requirements vary by lender and refinancing purpose, from straightforward property security to broader business asset arrangements.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
                 To proceed, contact our team for a refinancing assessment. We'll evaluate your existing loans, financial position, and objectives to identify optimal refinancing solutions. Our process includes benefit analysis, lender recommendation, and guidance through to settlement and loan replacement.
