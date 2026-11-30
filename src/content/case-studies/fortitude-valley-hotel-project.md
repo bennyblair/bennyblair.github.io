@@ -23,6 +23,8 @@ challenge: "Tourism recovery post-COVID and complex hospitality requirements"
 location: "Fortitude Valley, Brisbane"
 propertyType: "Boutique Hotel Development"
 lvr: "68%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # Fortitude Valley Boutique Hotel: $6.2M Development Finance Success
