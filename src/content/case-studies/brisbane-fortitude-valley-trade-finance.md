@@ -1,6 +1,6 @@
 ---
-title: "Fortitude Valley Import Co: $1.2M Trade Finance for Asian Homeware"
-description: "How a Brisbane import business used trade finance to scale from $3M to $9M revenue, securing container shipments and supplier terms through the Port of Brisbane."
+title: "Trade Finance in Brisbane: An Importer Example Scenario"
+description: "An illustrative trade finance scenario for a Brisbane homewares importer using the Port of Brisbane. Not a client result. Emet Capital is a commercial finance broker, not a lender."
 date: "2026-01-20"
 category: "Case Studies"
 slug: "brisbane-fortitude-valley-trade-finance"
@@ -13,512 +13,186 @@ author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
-featuredImage: "/assets/brisbane-trade.jpg"
-loanAmount: "$1.2M"
+featuredImage: "/images/articles/brisbane-fortitude-valley-trade-finance.webp"
+featuredImageAlt: "Abstract illustration of container blocks on a quay linked to a warehouse shape on a dark field, with no people, logos or text"
 loanType: "Trade Finance Facility"
 industry: "Import/Wholesale Trade"
-duration: "Rolling 120-day facilities"
-outcome: "Illustrative scenario showing how trade finance may support revenue growth, supplier relationships, and margin improvement"
-challenge: "Seasonal import cycles, currency exposure, supplier payment terms, container deposit requirements"
+challenge: "Supplier deposits, shipping and border timing, and delayed customer receipts"
 location: "Fortitude Valley, Brisbane QLD"
 propertyType: "Commercial Warehouse"
-lvr: "N/A (inventory and receivables security)"
+primaryQuery: "trade finance Brisbane"
+searchIntent: "commercial investigation"
+intentCluster: "trade-finance"
+designatedServicePage: "/services/trade-finance"
+contentRisk: "high"
+qualityContractVersion: 1
+metaTitle: "Trade Finance in Brisbane: Importer Scenario"
+metaDescription: "Brisbane importer trade-finance scenario: lender checks, structures, documents, GST and duty timing, repayment and risks. Not a client result."
+sources:
+  - label: "business.gov.au, Apply for a business loan (trade finance)"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+  - label: "Australian Border Force, GST and other taxes when importing"
+    url: "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes"
+  - label: "Australian Border Force, How to import"
+    url: "https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import"
+  - label: "Port of Brisbane"
+    url: "https://www.portbris.com.au/"
 ---
 
-# Fortitude Valley Import Co: $1.2M Trade Finance for Asian Homeware
-
-*Example scenario — illustrative of the commercial finance situations Emet Capital is positioned to support. Not based on a specific client matter.*
-
-When a Brisbane import and wholesale business specialising in homewares from Vietnam, Thailand, and China identifies major retail chain expansion opportunities, traditional working capital may not support the 3-4 month payment cycles required for overseas suppliers and shipping. In this illustrative scenario, a $1.2M trade finance facility could enable container purchases, strengthen supplier relationships, and support revenue growth from $3M to $9M over 18 months through the Port of Brisbane.
-
-## The Business
-
-**Location:** Fortitude Valley, Brisbane QLD - Central distribution and warehouse precinct  
-**Business:** Import and wholesale of homewares, furniture, and décor  
-**Established:** 6 years  
-**Structure:** Family-owned, second-generation importers  
-**Revenue:** $3.2M annually  
-**Staff:** 8 employees (procurement, logistics, sales, warehouse)  
-**Customers:** Independent retailers, online stores, interior designers, small chains
-
-### Product Categories
-
-**Import Sources:**
-- Vietnam: Furniture, rattan products, textiles (40% of volume)
-- China: Ceramics, lighting, decorative items (35% of volume)
-- Thailand: Handicrafts, carved wood, sculptures (15% of volume)
-- Indonesia: Baskets, natural fiber products (10% of volume)
-
-**Distribution Channels:**
-- Independent homewares retailers: 45% of revenue
-- Online furniture stores: 30% of revenue
-- Interior designers and stylists: 15% of revenue
-- Small retail chains (3-8 stores): 10% of revenue
-
-**Warehouse & Logistics:**
-- 850sqm warehouse in Fortitude Valley
-- 3km from Port of Brisbane
-- Container receiving and distribution hub
-- Pick-pack-dispatch for customer orders
-
-## The Growth Opportunity
-
-### Major Retail Chain Opportunity
-
-**Illustrative new customer:** National homewares chain (45 stores across Australia)
-**Initial Order:** $850K (8 containers) for Spring 2025 range  
-**Ongoing:** Quarterly orders $600-800K  
-**Payment Terms:** 60 days from delivery (standard retail chain terms)  
-**Requirements:** Consistent supply, quality control, exclusive designs
-
-### Market Expansion
-
-**E-commerce Growth:**
-- Existing online customers growing rapidly post-COVID
-- 3 customers planning marketplace expansion (Amazon, eBay)
-- Demand for curated Asian homewares increasing
-- Direct-to-consumer opportunities through own website
-
-**Design Trends:**
-- Sustainable and natural materials trending
-- Artisan and handcrafted products premium pricing
-- Asian-inspired interior design gaining popularity
-- Coastal/tropical aesthetic strong in Queensland market
-
-### Competitive Advantage
-
-**Supplier Relationships:**
-- Direct factory relationships (no intermediaries)
-- Exclusive designs and custom products
-- Quality control at source
-- 6-year track record and trust
-
-**Market Position:**
-- Faster turnaround than large importers (more flexible)
-- Better pricing than retail direct imports (volume)
-- Curated selection vs mass-market products
-- Personal service and design consultation
-
-## The Challenge
-
-**Supplier Payment Terms:** 50% deposit on order, 50% before shipping (standard Asian supplier terms)  
-**Shipping Timeline:** 4-6 weeks sea freight + 1-2 weeks customs/delivery  
-**Customer Payment:** 30-60 days from delivery  
-**Cash Conversion Cycle:** 90-120 days from supplier payment to customer payment
-
-### Capital Requirements for Growth
-
-**Immediate (Major Chain Order):**
-- Supplier deposits: $425K (50% of $850K)
-- Balance payment before shipping: $425K
-- Shipping and logistics: $85K (containers, freight, insurance)
-- Customs and duties: $110K
-- **Total upfront:** $1.045M
-
-**Ongoing (Quarterly Orders):**
-- Average quarterly import requirement: $1.8M
-- Peak season (Spring): $2.4M
-- 4 containers in transit at any time
-- Working capital locked in inventory and receivables
-
-### Specific Hurdles
-
-1. **Cash Flow Gap:** 90-120 days between supplier payment and customer payment
-2. **Currency Risk:** AUD/USD, AUD/VND, AUD/CNY exposure on container commitments
-3. **Seasonal Demand:** Spring and pre-Christmas peaks requiring inventory build
-4. **Supplier Relationships:** Payment delays risk supply and exclusive designs
-5. **Deposit Requirements:** Container deposits ($8-12K per container) straining cash
-6. **Bank Limitations:** Traditional working capital insufficient for import cycles
-
-## Indicative Trade Finance Structure
-
-**Facility Amount:** $1.2M trade finance facility  
-**Structure:** Revolving letter of credit and documentary collection facility  
-**Term:** 12 months (renewable annually)  
-**Payment Cycles:** 120-day rolling facilities per container shipment  
-**Security:** Inventory (imported goods) + accounts receivable + directors' guarantees  
-**Indicative assessment window:** 7 business days from application to facility establishment, subject to complete documentation, lender assessment, security, and trade evidence
-
-### Trade Finance Structure
-
-**Letter of Credit Component: $800K**
-- Bank guarantee to overseas suppliers for payment
-- Triggered upon proof of shipment (bill of lading)
-- Supplier confidence in payment certainty
-- Eliminates wire transfer delays and risk
-
-**Documentary Collection: $400K**
-- Payment against shipping documents
-- Inventory financed until customer payment
-- Cash flow bridging for 60-90 day receivables
-- Flexible drawdown per container
-
-**Illustrative facility features:**
-- Sub-limits per supplier and country
-- Currency risk management through forward contracts
-- Container-by-container drawdown (flexibility)
-- Repayment from customer receipts
-- Rolling availability as containers repaid
-
-### Inventory and Receivables Security
-
-**Inventory Valuation:**
-- Landed cost security (container value + freight + duties)
-- Regular stock audits (quarterly)
-- 70% advance rate on inventory value
-- Lien over all imported goods until sold
-
-**Receivables Security:**
-- Assignment of customer invoices
-- 80% advance rate on approved receivables
-- Major chain invoices 90% advance (lower risk)
-- Payment directed to facility account
-
-### Why Trade Finance Was Essential
-
-1. **Import Cycles:** Structure matched 90-120 day cash conversion cycle
-2. **Supplier Confidence:** Letters of credit strengthened supplier relationships
-3. **Scalability:** Facility grows with business (more containers)
-4. **Cash Flow:** Bridge between supplier payment and customer payment
-5. **Flexibility:** Draw only on containers needed, repay as sold
-
-## Deal Structure and Timeline
-
-### Week 1: Application and Assessment
-- Business financial statements and trade history
-- Supplier relationship documentation
-- Customer contracts and payment terms
-- Inventory valuation and turnover analysis
-- Cash flow projections for 18 months
-
-### Week 2: Facility Assessment
-- Credit assessment could be completed
-- Inventory and receivables security established
-- Letter of credit arrangements with banking partner
-- Conditional approval could be received around Day 7, subject to lender assessment
-- Documentation commenced
-
-### Week 3: Facility Establishment
-- Security documentation executed
-- Banking relationships established for LCs
-- Supplier notification of LC availability
-- First container drawdown could be approved
-- Major chain order confirmed
-
-### Import Cycle Management
-
-**Illustrative container 1 (major chain - Vietnam furniture):**
-- Day 0: $110K deposit drawn, order placed
-- Day 30: $110K balance drawn, shipping commenced
-- Day 65: Container arrives Port of Brisbane, customs cleared
-- Day 72: Delivered to customer warehouse
-- Day 132: Customer payment received ($142K retail value)
-- Illustrative net profit: $22K after facility cost ($4.8K)
-
-**Scaling Pattern:**
-- Month 1-3: 6 containers for major chain initial order
-- Month 4-6: 8 containers (chain reorders + existing customers)
-- Month 7-9: 10 containers (peak pre-Christmas)
-- Month 10-12: 12 containers (ongoing operations)
-
-## Illustrative Results
-
-### Financial Performance (18 Months)
-
-**Revenue Growth:**
-- Starting revenue: $3.2M annually
-- 18-month revenue scenario: $9.1M (284% increase)
-- Major chain contribution: $3.8M (42% of revenue)
-- Existing customers: Growth from $3.2M to $5.3M (65% increase)
-
-**Profitability:**
-- Gross margin: Could improve from 28% to 32% (volume discounts and direct sourcing)
-- EBITDA: $1.46M (16% margin)
-- Net profit: $820K
-- Return on trade finance: 68% ROI
-
-**Cash Flow:**
-- Facility utilization: Average 75% ($900K drawn at any time)
-- Peak utilization: 95% during Spring/Christmas
-- Lowest utilization: 45% post-peak season
-- Illustrative facility cost: $98K annually (effective cost depends on lender pricing, timing, fees, currency, and utilisation)
-- Net profit after finance costs: $722K
-
-### Operational Achievements
-
-**Container Volume:**
-- Starting volume: 18 containers per year
-- Scenario volume: 54 containers per year (300% increase)
-- Average container value: $105K (landed cost)
-- Total imported value: $5.67M annually
-
-**Supplier Relationships:**
-- Could add 4 new premium suppliers (exclusive designs)
-- Payment reliability could strengthen negotiating position
-- 8% volume discounts could be achieved (vs 3% previously)
-- Priority production scheduling may become available during peak seasons
-- Exclusive design rights may be negotiated for the Australian market
-
-**Customer Expansion:**
-- Major retail chain: 45 stores nationally, quarterly orders
-- 2 additional small chains: 12 stores combined
-- Online customer growth: 180% increase in volume
-- Interior designer network: 40 active accounts
-- Repeat customer rate: 82% (up from 68%)
-
-**Warehouse & Logistics:**
-- Expanded warehouse to 1,400sqm (Albion location)
-- Implemented inventory management system
-- Container receiving 4-6 per week (vs 1-2 previously)
-- Pick-pack efficiency improved 35%
-- Same-day dispatch for metro Brisbane customers
-
-### Currency Management
-
-**Illustrative hedging strategy:**
-- Forward contracts for 60% of container commitments
-- Could lock in USD/AUD ranges for selected commitments
-- Could protect margin during AUD weakness
-- Illustrative savings: $47K over 18 months
-
-**Currency Exposure:**
-- USD exposure: 70% of imports (quoted in USD)
-- VND exposure: 20% (Vietnam suppliers)
-- CNY exposure: 10% (China suppliers)
-- Monthly review and hedging decisions
-
-## Fortitude Valley & Brisbane Trade Sector
-
-Fortitude Valley represents Brisbane's central business and distribution hub:
-
-**Strategic Location:**
-- 1km from Brisbane CBD
-- 3km from Port of Brisbane (container terminals)
-- Direct access to Gateway Motorway (national distribution)
-- Rail freight terminal proximity
-
-**Trade Infrastructure:**
-- Port of Brisbane: Australia's 3rd largest container port
-- 1.5M TEU annual capacity (growing)
-- Direct shipping routes: Asia, North America, Pacific
-- 30+ international shipping lines
-
-**Industry Strengths:**
-- Import/distribution: Asian goods for Australian market
-- Wholesale trade: Queensland and Northern NSW distribution
-- E-commerce fulfillment: Growing online retail sector
-- Value-add services: Customization, quality control, packaging
-
-**Economic Drivers:**
-- Population growth: Queensland fastest-growing state
-- Consumer spending: Strong retail market
-- Tourism recovery: Homeware and gift demand
-- New housing construction: Furniture and décor demand
-
-**Regional Advantages:**
-- Lower warehouse costs than Sydney (35-40% cheaper)
-- Port efficiency (faster container turnaround)
-- Asian time zone alignment (supplier communication)
-- Growing consumer market (Queensland + Northern NSW)
-
-## Lessons for Import Businesses
-
-### Trade Finance Considerations
-
-1. **Cash Flow Planning:** Map complete import cycle (payment to receipt)
-2. **Facility Sizing:** Allow for peak season and growth (1.5x current need)
-3. **Supplier Relationships:** Letters of credit strengthen credibility
-4. **Currency Management:** Hedge major commitments to protect margins
-5. **Documentation:** Organized shipping and customs records essential
-
-### Success Factors
-
-1. **Supplier Trust:** Direct relationships and payment reliability
-2. **Quality Control:** Pre-shipment inspection preventing issues
-3. **Market Research:** Understanding consumer trends and demand
-4. **Logistics Planning:** Container scheduling and warehouse capacity
-5. **Customer Diversification:** Balance major chains with smaller accounts
-
-### Import Business Risks
-
-**Supply Chain:**
-- Shipping delays (weather, port congestion, customs)
-- Quality issues requiring returns or credits
-- Supplier reliability and production capacity
-- Currency fluctuations impacting margins
-
-**Demand:**
-- Retail customer payment delays or defaults
-- Seasonal demand forecasting accuracy
-- Fashion trends changing rapidly
-- Competitive pressure from direct importers
-
-**Mitigation Strategies:**
-- Multiple suppliers per product category
-- Quality inspection before shipment
-- Trade credit insurance on major customers
-- Inventory turnover targets (4-6x annually)
-- Diversified customer base
-
-## Port of Brisbane & International Trade
-
-### Brisbane's Trade Advantages
-
-**Shipping Routes:**
-- Direct services to Asia (10-14 days)
-- Vietnam: Weekly services, 12-day transit
-- China: 3x weekly services, 10-14 day transit
-- Thailand: Weekly services, 14-day transit
-
-**Port Efficiency:**
-- Container turnaround: 3.2 days (vs 5.1 Sydney)
-- Wharf to warehouse: Same day for Fortitude Valley locations
-- 24/7 operations (limited industrial action history)
-- Modern container terminals (automation investment)
-
-**Customs Processing:**
-- Brisbane efficient for non-complex imports
-- Trusted Trader programs available
-- Biosecurity screening (furniture and timber)
-- Duty and GST payment arrangements
-
-**Cost Comparison:**
-- Port charges: 15-20% lower than Sydney
-- Warehouse costs: 35-40% lower than Sydney
-- Labor costs: 10-15% lower than Sydney
-- Total landed cost advantage: 8-12%
-
-### Asian Import Market Trends
-
-**Growth Sectors:**
-- Homewares and furniture: 12% annual growth
-- Sustainable and natural products: Premium pricing
-- Artisan and handcrafted: 25% growth
-- E-commerce direct: 30% annual growth
-
-**Consumer Preferences:**
-- Quality over price (post-COVID shift)
-- Unique and curated products
-- Sustainable sourcing and materials
-- Australian business support (not overseas direct)
-
-## Tax and Duty Considerations
-
-### Import Duties and GST
-
-**Duty Rates:**
-- Furniture: 0-5% depending on materials
-- Ceramics and lighting: 5% standard rate
-- Textiles and soft furnishings: 0-5%
-- Handicrafts: 5% or free (depending on classification)
-
-**GST Treatment:**
-- 10% GST on imported goods value
-- Deferred GST scheme available (cash flow benefit)
-- Input tax credit claimed on BAS
-- Net impact: Cash flow timing, not cost
-
-**Customs Valuation:**
-- Transaction value method (invoice price)
-- Plus shipping and insurance (landed cost)
-- Currency conversion at time of import
-- Valuation rulings for complex products
-
-### Tax Structure Benefits
-
-**Deferred GST:**
-- Pay GST when lodge BAS (not at border)
-- Cash flow benefit: 30-60 days
-- $1M imports = $100K GST deferred
-- Significant working capital benefit
-
-**Duty Drawback:**
-- Reclaim duties on re-exported goods
-- Applicable if supplying overseas customers
-- Administrative process but worthwhile
-
-## Future Growth Strategy
-
-With an illustrative trade finance facility and a proven operating model, a business in this position might pursue:
-
-**Short-term (Next 12 months):**
-- Expand major chain relationship to 65 stores nationally
-- Add 2 additional retail chain customers (20+ stores each)
-- Launch own e-commerce website (direct-to-consumer)
-- Exclusive licensing for 3 designer collections
-- Revenue target: $14M
-
-**Medium-term (Years 2-3):**
-- Establish Vietnam office for quality control and sourcing
-- Develop private label brand for major retailers
-- Expand into commercial furnishings (hotels, offices)
-- Container frequency: 80-100 annually
-- Revenue target: $22M
-
-**Long-term (Years 3-5):**
-- Acquire smaller importers for market consolidation
-- Establish showroom in Sydney (national expansion)
-- Develop manufacturing partnerships (custom products)
-- Export Australian-designed products to Asia (reverse trade)
-- Revenue target: $35M, potential exit to larger importer or retail group
-
-## Trade Finance Facility Evolution
-
-**Current Facility: $1.2M**
-- Utilization: 75% average
-- Supports 54 containers annually
-- Comfortable headroom for growth
-
-**Proposed Increase: $2.5M (Year 2)**
-- Support 100 containers annually
-- Major chain expansion to 65 stores
-- New retail chain relationships
-- E-commerce inventory build
-
-**Future Structure (Year 3-5): $4-5M**
-- Multi-currency facilities (USD, EUR for design products)
-- Supplier financing programs (extended terms)
-- Receivables factoring for faster cash conversion
-- Property-backed component for Sydney showroom
-
-## Conclusion
-
-This Fortitude Valley scenario demonstrates how trade finance may help import businesses scale by bridging the cash flow gap inherent in international trade. By structuring finance around container cycles, supplier payment terms, and customer receipts, a business in this position could grow revenue from $3M to $9M over 18 months while strengthening supplier relationships and expanding its customer base.
-
-For import and wholesale businesses in Brisbane and Southeast Queensland, trade finance may provide the working capital flexibility needed to capitalise on growth opportunities, secure supplier terms, and manage the complexities of international trade including currency risk, shipping cycles, and customer payment terms.
-
-Brisbane's position as Australia's third-largest container port, with efficient operations and strong Asian trade routes, combined with Queensland's growing consumer market, ensures continued demand for imported homewares and furniture. Trade finance will remain essential for ambitious importers seeking to scale beyond cash-limited growth.
-
-## Related Services
-
-- [Trade Finance](/services/trade-finance) - Import and export financing solutions
-- [Working Capital](/services/working-capital) - Operating cash flow and inventory funding
-- [Asset Finance](/services/asset-finance) - Warehouse equipment and logistics assets
-
-## Related Resources
-
-- [Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports) - Complete guide to import financing
-- [Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes) - Southeast Queensland business finance options
-- [Debtor Finance and Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia) - Cash-flow and import-cycle support
-
----
-
-*Emet Capital provides specialised commercial finance broking support for import and export businesses in Brisbane and Southeast Queensland. This scenario is illustrative only and is not a claim that Emet Capital arranged or settled this specific facility.*
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Case Study: Fortitude Valley Import Business Trade Finance Success",
-  "description": "How a Brisbane import business used trade finance to scale from $3M to $9M revenue, securing container shipments and supplier terms through the Port of Brisbane.",
-  "author": { "@type": "Organization", "name": "Emet Capital" },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Emet Capital",
-    "logo": { "@type": "ImageObject", "url": "https://emetcapital.com.au/images/emet-capital-logo.png" }
-  },
-  "datePublished": "2026-01-20",
-  "dateModified": "2026-01-20",
-  "mainEntityOfPage": "https://emetcapital.com.au/resources/case-studies/brisbane-fortitude-valley-trade-finance"
-}
-</script>
+This page is an illustrative example scenario, not a client result and not a record of a specific transaction. It walks through a situation an importer of homewares in Brisbane might face when looking at trade finance. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve or settle loans.
+
+Nothing here is a quote, an indicative facility, or a prediction. Dollar amounts and revenue jumps are not used. This page does not claim a lender will decide in a set number of days. Where a statutory figure appears, it is attributed to the cited source.
+
+This is the Brisbane importer walk-through. For the national product map, use [trade finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports). Do not treat the two pages as copies of each other.
+
+## What this Brisbane importer scenario covers
+
+The operator in this example is a wholesaler of homewares, furniture and décor, bringing containers from Asian factories and selling to independent retailers, small chains, interior designers and online stores. The warehouse and showroom sit in inner Brisbane, including a Fortitude Valley-style site. Goods come through the [Port of Brisbane](https://www.portbris.com.au/), Queensland's container port at the mouth of the Brisbane River, which records regular liner services as well as bulk and general cargo. That is the local setting. This page does not invent throughput figures, berth times or a distance from Fortitude Valley to the port precinct.
+
+The cash problem is the cycle, not a slogan about "scaling". A supplier wants a deposit to lock production, then the balance before the vessel sails. Freight and insurance are payable on the move. [Australian Border Force](https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/how-to-import) requires import declarations to clear goods from customs control. Customers pay after delivery, often on trading terms. The facility, if any, has to match that cycle. A general overdraft that ignores bills of lading and entries for home consumption is a different product.
+
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) describes trade finance as a way to manage cash flow when buying or selling goods, especially when there is a gap between paying suppliers and being paid by customers, and says it is most useful for importers and exporters. That is the frame for this page.
+
+## The situation an importer of homewares might be in
+
+A useful file starts with one shipment, then asks whether the same shape repeats.
+
+The factory issues a pro forma. The importer pays a deposit. Production finishes. The balance is due before shipping, sometimes against a copy of the bill of lading, sometimes against an inspection. The container goes on the water. It arrives in the Port of Brisbane precinct, is entered, and is trucked to the warehouse or, in some chain orders, to the customer's site. The customer then pays on invoice terms. Until that receipt lands, the importer's cash is sitting in a deposit, a container, a duty payment, or a debtor.
+
+Seasonal ranges make the cycle worse, not better. A spring or pre-Christmas programme means more containers committed before the first retail payment.
+
+Currency can move the landed cost if the factory invoices in a foreign currency. That is a banking discussion, not a reason to invent a hedge "saving". A forward contract does not replace [trade finance](/services/trade-finance). It also does not repair a shipment that was never going to be paid for.
+
+None of this needs a named company, a named chain, or a made-up jump from one turnover band to another. The facts that matter are the supplier terms, the shipping documents, the border charges, the customer terms and the warehouse.
+
+## What a lender typically looks at
+
+business.gov.au says a borrower should understand income, expenses, debts and cash flow, decide how much is needed and how it will be repaid, and compare products from multiple lenders before applying. Paperwork often includes identification, a business plan, financial reports, cash-flow statements or forecasts, lease agreements and personal financial information. For an importer, add the trade evidence.
+
+On a Brisbane homewares file that usually means:
+
+- Who the borrower is, and who will give guarantees.
+- Trading history that matches BAS, accounts and bank statements.
+- Supplier list, country of origin, and how long those relationships have actually run.
+- Customer list and payment terms, including concentration on one retailer.
+- A shipment-level cash map: deposit, balance, freight, duty, GST, warehouse, then customer receipt.
+- Open orders, goods in transit, and stock already landed but unsold.
+- Aged debtors and any history of claims, returns or slow payers.
+- Warehouse lease and the ability to receive containers without demurrage stacking up. See [container demurrage finance](/resources/guides/container-demurrage-finance-australian-importers) if the pressure is storage and detention rather than the purchase itself.
+- Security that exists: inventory, debtors, a general security agreement, guarantees, or other business-use property. A leased warehouse is not the same as owned freehold.
+- An exit that is the customer receipt or a contracted sale, not a hope that the next range "lands well".
+
+ABF's [GST and other taxes when importing](https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes) page is part of that map. ABF collects GST on taxable importations. It states GST is 10 per cent of the value of the taxable importation, being customs value plus international transport and insurance plus any customs duty (and wine equalisation, if it applies). Unless the importer is in the deferred GST scheme, GST is payable to ABF at clearance, in the same manner as duty. Customs duty is still payable before goods are released even if GST is deferred. Eligibility for deferral, on that ABF page, includes an ABN, GST registration, monthly BAS lodged online, and electronic payment.
+
+A lender will want to know which of those border amounts are cash-at-clearance and which sit on the BAS. Mixing them up is how a "facility sized to the stock cycle" is still too small.
+
+## Structures a broker might compare
+
+business.gov.au lists trade finance beside loans, lines of credit, overdrafts and invoice finance, and says to compare products from multiple lenders, including non-bank lenders. A broker comparison is that shopping step. It is not a credit decision.
+
+| Structure | When it may fit | When it does not fit |
+|---|---|---|
+| [Trade finance](/services/trade-finance) facility around the import cycle | Confirmed orders or a repeating container programme, with documents that match each draw | The business needs general overhead money with no shipment to point to |
+| Letter of credit | A supplier will not ship on open account and needs a bank undertaking against documents | The factory already ships on trust and the only gap is local debtors after delivery |
+| Documentary collection | The parties will exchange documents through banks without a full letter of credit | The supplier wants payment certainty before production, not only at document exchange |
+| Invoice or [debtor finance](/resources/guides/debtor-finance-supply-chain-finance-australia) | Goods are delivered and invoices are collectable | The cash is still sitting with the factory or on the water |
+| [Inventory finance](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow) | Stock is landed, titled, and turning | The stock is unsold seasonal remainder with no realistic outlet |
+| [Working capital](/services/working-capital) line or overdraft | Small repeating gaps around an otherwise funded cycle | The gap is a full container programme that will max the line on day one |
+| [Supplier deposit finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia) | The binding problem is the deposit on a large order | The deposit is small and the real gap is freight, duty and debtors |
+
+A letter of credit is a bank instrument. Emet Capital does not issue one. A broker can still compare lenders that arrange trade facilities which use letters of credit, collections, or straight import funding. The issuing bank, the advising bank and the lender on a cash facility may not be the same party.
+
+Invoice finance does not pay a factory in Vietnam. It may help after the Brisbane customer is invoiced. Inventory finance does not pay a deposit before production. [Import GST and customs duty finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses) is the narrower page if the only hole is the border invoice.
+
+If the operator also exports, that is a different evidence set. This scenario is inbound homewares through Brisbane.
+
+## Documents that usually sit on the file
+
+A trade file is a document file. Typical items:
+
+- Identification and entity documents.
+- Accounts, BAS and bank statements, including the months when several containers overlap.
+- Purchase orders, pro formas, and supplier contracts or emails that show deposit and balance terms.
+- Shipping documents: bill of lading or air waybill, packing list, commercial invoice, insurance.
+- Import declarations and ABF receipts or deferral evidence. ABF describes N10 entries for sea or air cargo as the import declaration used to enter goods.
+- Warehouse lease, stock lists, and evidence of how landed goods are stored and insured.
+- Customer orders, invoices and aged receivables.
+- A shipment-level cash-flow, not only an annual total.
+- Existing facilities, bonds, and any open letters of credit.
+- A repayment note that follows customer receipts, container by container, including a late-payer case.
+
+If the customs broker holds the entries, say who can produce them. A lender cannot assess "the broker has it" as a document.
+
+## Timing realities for a Brisbane importer
+
+There are several clocks, and they do not move together.
+
+Factory production is the supplier's clock. Sea transit is the carrier's clock. Port of Brisbane operations sit in the port precinct at the river mouth; this page does not invent a turnaround time. ABF clearance depends on a complete entry, duty, GST or deferred GST status, and any other agency holds (for timber furniture, biosecurity is a common extra). Then the truck, the warehouse, the customer, and the customer's payment run.
+
+Deferred GST, where the importer is eligible, moves the GST amount onto the monthly BAS. It does not move customs duty. ABF states duty is still payable before release from customs control. It also does not move the supplier's deposit. Operators who treat deferral as "the border is free" run out of cash on duty and freight.
+
+Demurrage and detention start when the container is not returned on time. That cost is not trade finance. If the warehouse cannot take the box, fixing the yard plan matters more than adding a product name. The demurrage guide covers that hole.
+
+This page does not claim a lender will decide in a set number of days. business.gov.au says applying is more than a form and that an interview may follow. A complete pack can be sent. The lender decides whether to assess it.
+
+## Exit and repayment
+
+The ordinary exit on this scenario is the customer receipt as each shipment is sold down. A revolving trade facility is then meant to come back for the next container, not to remain drawn against old stock.
+
+Other exits can include invoice finance after delivery, a later working-capital refinance, or a contracted on-sale. None of those is real until the take-out exists.
+
+If one retailer is most of the book, the exit is that retailer's paying habit. A lender may cap sub-limits for that name. That is not a comment on the retailer's brand. It is concentration.
+
+If stock misses the season, the exit is a discount or a long warehouse stay. Neither is a reason to invent a margin "improvement". It is a reason to size the facility to stock that can actually clear.
+
+Guarantees and a general security agreement mean directors are in the exit too. Read those documents with a solicitor and accountant.
+
+## Where this path does not fit
+
+Trade finance is the wrong path if there is no trade: no supplier, no shipment, no customer, only a wish to hold more stock. Use a different working-capital comparison, or do not borrow.
+
+It is the wrong path if the importer cannot produce entries, invoices and a cash map. Adding "letter of credit" to the enquiry will not create those papers.
+
+It is the wrong path if the stock is a fashion miss already sitting in the warehouse. Funding more of the same range does not fix the first range.
+
+It is the wrong path if the borrowing purpose is personal. Emet Capital only arranges business-purpose finance.
+
+It is the wrong path if the operator wants a result story: a made-up jump in turnover, a promised number of containers, or a date by which a lender will have said yes. Those belong in advertising. They do not belong on this page.
+
+If the live issue is only GST and duty timing, start with the import GST and customs duty finance guide rather than a full import facility.
+
+## How a broker is involved
+
+Emet Capital reviews the cycle, the documents, the security and the proposed repayment, then compares lender options that may fit. It does not lend, fund, approve, settle or guarantee any facility. It does not issue letters of credit. Availability and appetite vary. business.gov.au notes that some brokers charge a fee and others are paid by the lender. Ask which applies before work starts.
+
+Bring the accounts, BAS, bank statements, supplier terms, shipping documents, entries, stock and debtor lists, and a shipment-level cash-flow. The proposed lender makes the credit decision. The importer's customs broker and accountant handle entries, GST deferral and duty classification. The importer's solicitor handles security documents.
+
+## Frequently Asked Questions
+
+### Is this a real Brisbane client deal?
+
+No. It is an illustrative example for an importer of homewares using the Port of Brisbane. There is no named business, no invented people, and no claimed turnover result. Do not read it as a case history or as evidence of a past facility.
+
+### Does trade finance pay GST and customs duty as well as the factory?
+
+Only if the product and the drawdown terms say so. ABF collects GST on taxable importations at 10 per cent of the value of the taxable importation, and collects duty before release. Deferred GST, where eligible, moves GST onto the monthly BAS but leaves duty payable at the border. Ask which amounts sit inside the limit.
+
+### Can a Fortitude Valley warehouse be the main security?
+
+A leased warehouse is occupation, not title. Lenders may take security over inventory and debtors, a general security agreement, and director guarantees. That is not the same as a mortgage over freehold. If the only "security" is a rented shed in inner Brisbane, say that plainly. Do not describe the lease as property backing.
+
+### What usually delays these files?
+
+Packs with annual totals and no shipment map. Missing bills of lading or import declarations. Supplier terms that do not match the cash-flow. One retailer dominating the book with no concentration discussion. Stock lists that ignore goods already slow to sell. Each of those is a delay, not a small omission.
+
+### Should the importer use invoice finance instead of trade finance?
+
+Invoice finance helps after a customer has been invoiced. Trade finance is the comparison while money is still with the factory, on the water, or at the border. Some importers use both at different points in the same cycle. Using invoice finance to pay a deposit overseas usually means the product does not fit.
+
+## Related Guides
+
+- [Trade finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports): national product map for letters of credit, collections and import funding.
+- [Import GST and customs duty finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses): the border-invoice timing gap, separate from a full import facility.
+- [Debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia): invoices and supplier terms after the goods are in the local cycle.
+
+This article is for informational purposes only and does not constitute financial advice.
