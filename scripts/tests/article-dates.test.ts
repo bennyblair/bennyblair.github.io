@@ -57,16 +57,26 @@ function passingIndependentReviewGuideSlugs(): Set<string> {
   return slugs;
 }
 
+/** independently reviewed PR-H3 (#296) PASS at 7ef751f0 */
+const INDEPENDENT_REVIEW_CASE_STUDY_SLUGS = new Set([
+  "brisbane-fortitude-valley-trade-finance",
+  "newcastle-hamilton-working-capital",
+]);
+
 /**
  * Guides whose frontmatter has the canonical independent reviewer and a reviewedAt
  * on a later Australia/Sydney day than the publish date, and that appear in a
- * passing seo-repairs independent-review manifest (score >= 85, no blockers).
+ * passing seo-repairs independent-review manifest (score >= 85, no blockers),
+ * plus an explicit allow-list of independently reviewed case studies.
  */
 function expectedVisibleUpdateSlugs(): string[] {
   const passingRepairSlugs = passingIndependentReviewGuideSlugs();
   return INDEXED_ARTICLES
     .filter((article) => {
-      if (article.contentType !== "guides" || !passingRepairSlugs.has(article.slug)) return false;
+      const fromRepairManifest = article.contentType === "guides" && passingRepairSlugs.has(article.slug);
+      const fromIndependentCaseStudyReview =
+        article.contentType === "case-studies" && INDEPENDENT_REVIEW_CASE_STUDY_SLUGS.has(article.slug);
+      if (!fromRepairManifest && !fromIndependentCaseStudyReview) return false;
       const { data } = matter(fs.readFileSync(article.sourcePath, "utf8"));
       return Boolean(
         getVisibleArticleUpdateDate({

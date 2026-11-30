@@ -6,9 +6,9 @@
     "assetId": "office"
   },
   "/resources/case-studies/brisbane-fortitude-valley-trade-finance": {
-    "src": "/assets/brisbane-trade.jpg",
-    "alt": "Brick facade of the former Broughton House warehouse in Sydney; representative property photograph.",
-    "caption": "Representative property photograph; not a client property or the project described.",
+    "src": "/images/articles/brisbane-fortitude-valley-trade-finance.webp",
+    "alt": "Abstract illustration of container blocks on a quay linked to a warehouse shape on a dark field, with no people, logos or text",
+    "caption": "Abstract illustration for an importer example scenario; not a client warehouse or shipment.",
     "assetId": "warehouse"
   },
   "/resources/case-studies/gold-coast-surfers-second-mortgage": {
@@ -36,9 +36,9 @@
     "assetId": "commercial"
   },
   "/resources/case-studies/newcastle-hamilton-working-capital": {
-    "src": "/assets/newcastle-hospitality.jpg",
-    "alt": "Brick facade of the former Broughton House warehouse in Sydney; representative property photograph.",
-    "caption": "Representative property photograph; not a client property or the project described.",
+    "src": "/images/articles/newcastle-hamilton-working-capital.webp",
+    "alt": "Abstract illustration of stacked venue blocks linked to a cash-cycle diagram on a dark field, with no people, logos or text",
+    "caption": "Abstract illustration for a hospitality example scenario; not a client venue.",
     "assetId": "warehouse"
   },
   "/resources/case-studies/newcastle-wickham-business-acquisition": {

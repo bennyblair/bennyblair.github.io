@@ -1422,8 +1422,8 @@
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
-        "primaryQuery": "Fortitude Valley Import Co: $1.2M Trade Finance for Asian Homeware",
-        "intent": "informational",
+        "primaryQuery": "trade finance Brisbane",
+        "intent": "commercial investigation",
         "designatedServicePagePath": "/services/trade-finance",
         "designatedServicePageId": "pg_7443acce88374e0eb4b0ae31e3cf1d0f",
         "serviceOwnershipException": null,
@@ -1726,7 +1726,7 @@
       "metadataConfidence": "low",
       "targeting": {
         "primaryQuery": "working capital finance Newcastle",
-        "intent": "informational",
+        "intent": "commercial investigation",
         "designatedServicePagePath": "/services/working-capital",
         "designatedServicePageId": "pg_cdc22adf500d4db8aa6380ff6b39c265",
         "serviceOwnershipException": null,
@@ -22443,5 +22443,5 @@
       "programIds": []
     }
   ],
-  "checksum": "2aadb4dabaf10d9b1ee7c24aa0f768dfff3d70e26c3e94867cac1b492198c566"
+  "checksum": "f4665adf4e52ccf81e4d5d28b26dda78ac4ba4a155bb2a16fb45d0b5f527829b"
 }
