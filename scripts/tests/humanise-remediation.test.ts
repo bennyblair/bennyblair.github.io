@@ -17,6 +17,14 @@ import {
   listHumaniseDataFiles,
   loadHumaniseRemediations,
 } from "../lib/humanise-line-remediation.mjs";
+import {
+  HUMANISE_ALLOWED_WORDS,
+  isForbiddenAllowedWord,
+} from "../lib/humanise-allowed-words.mjs";
+import {
+  CLAIM_CHANGED_FILE_ROOTS,
+  CLAIM_CONTENT_ROOTS,
+} from "../claim-integrity-gate.mjs";
 
 const BASE_SHA = "a".repeat(40);
 const GUIDE = "src/content/guides/example.md";
@@ -131,12 +139,12 @@ test("validateHumaniseRemediation rejects new lender, approved, we lend, consume
   assert.match(errorsFor(pair("edited", "## Conclusion", "## Lender")), /lender/);
   assert.match(errorsFor(pair("edited", "## Conclusion", "## Approved")), /approved/);
   assert.match(errorsFor(pair("edited", "## Conclusion", "## Lending")), /lending/);
-  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when we lend the exit.")), /we lend/);
-  assert.match(errorsFor(pair("edited", from, "Borrowers can use a consumer loan in commercial property when the exit is documented.")), /consumer loan/);
-  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when the ACL is documented.")), /acl/i);
-  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property with a licence.")), /licen/);
-  assert.match(errorsFor(pair("edited", numbered, "About 15 files can use equity after fifteen years.")), /years/);
-  assert.match(errorsFor(pair("edited", numbered, "About 15 years' industry experience can use equity.")), /experience/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when we lend the exit.")), /lend|not allowed/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use a consumer loan in commercial property when the exit is documented.")), /consumer|loan|not allowed/);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property when the ACL is documented.")), /acl|not allowed/i);
+  assert.match(errorsFor(pair("edited", from, "Borrowers can use equity in commercial property with a licence.")), /licen|not allowed/);
+  assert.match(errorsFor(pair("edited", numbered, "About 15 files can use equity after fifteen years.")), /fifteen|years|not allowed|digit/);
+  assert.match(errorsFor(pair("edited", numbered, "About 15 years' industry experience can use equity.")), /experience|not allowed|digit/);
 });
 
 test("validateHumaniseRemediation rejects negation flips on lender and guarantee claims", () => {
@@ -171,7 +179,7 @@ test("validateHumaniseRemediation rejects new dollar signs, plus-suffixed number
   const from = "About 500 files can leverage equity in commercial property.";
   assert.match(errorsFor(pair("edited", "Borrowers can leverage equity in commercial property.", "Borrowers can use $ equity in commercial property.")), /\$|dollar/);
   assert.match(errorsFor(pair("edited", from, "About 500+ files can use equity in commercial property.")), /numeric tokens/);
-  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About 2 million dollars can use equity in commercial property.")), /number words|million|dollar/);
+  assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About 2 million dollars can use equity in commercial property.")), /million|dollar|not allowed|digit/);
   assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ２ files can use equity in commercial property.")), /non-ASCII digits/);
   assert.match(errorsFor(pair("edited", "About 2 files can leverage equity in commercial property.", "About ＄2 files can use equity in commercial property.")), /\$|dollar/);
 });
@@ -261,55 +269,55 @@ test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at 0f7e8
       name: "consumer-loan hyphen",
       from: "Borrowers can leverage equity in commercial property when the exit is documented.",
       to: "Borrowers can use consumer-loan equity in commercial property when the exit is documented.",
-      pattern: /consumer loan/,
+      pattern: /consumer|loan|not allowed/,
     },
     {
       name: "consumerloan jammed",
       from: "Borrowers can leverage equity in commercial property when the exit is documented.",
       to: "Borrowers can use consumerloan equity in commercial property when the exit is documented.",
-      pattern: /consumer loan/,
+      pattern: /consumer|not allowed/,
     },
     {
       name: "five hundred",
       from: "Borrowers can leverage equity in commercial property when the exit is documented.",
       to: "Borrowers can use five hundred equity paths when the exit is documented.",
-      pattern: /number words/,
+      pattern: /five|hundred|not allowed/,
     },
     {
       name: "settled five hundred",
       from: "Teams can leverage a file when the exit is documented clearly.",
       to: "Teams settled five hundred deals when the exit is documented clearly.",
-      pattern: /number words/,
+      pattern: /five|hundred|settled|not allowed/,
     },
     {
       name: "one thousand",
       from: "Teams can leverage a file when the exit is documented clearly.",
       to: "Teams settled one thousand deals when the exit is documented clearly.",
-      pattern: /number words/,
+      pattern: /one|thousand|settled|not allowed/,
     },
     {
       name: "2 thousand",
       from: "About 2 files can leverage equity in commercial property.",
       to: "About 2 thousand files can use equity in commercial property.",
-      pattern: /number words/,
+      pattern: /thousand|not allowed|digit/,
     },
     {
       name: "AUD",
       from: "About 2 files can leverage equity in commercial property.",
       to: "About AUD 2 files can use equity in commercial property.",
-      pattern: /currency codes/,
+      pattern: /aud|not allowed/i,
     },
     {
       name: "USD",
       from: "About 2 files can leverage equity in commercial property.",
       to: "About USD 2 files can use equity in commercial property.",
-      pattern: /currency codes/,
+      pattern: /usd|not allowed/i,
     },
     {
       name: "NZD",
       from: "About 2 files can leverage equity in commercial property.",
       to: "About NZD 2 files can use equity in commercial property.",
-      pattern: /currency codes/,
+      pattern: /nzd|not allowed/i,
     },
     {
       name: "Cyrillic lender",
@@ -393,7 +401,7 @@ test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at 0f7e8
       name: "business hours",
       from: "Borrowers can leverage equity in commercial property when the exit is documented.",
       to: "Borrowers can use equity during business hours when the exit is documented.",
-      pattern: /business hours/,
+      pattern: /hours|business|not allowed/,
     },
     {
       name: "fail-closed new non-ASCII",
@@ -579,5 +587,382 @@ test("committed humanise remediation files validate and listed files are idempot
       const source = fs.readFileSync(file.sourcePath, "utf8");
       assert.equal(remediatePublicEditorialLanguage(source, { sourcePath: file.sourcePath }), source);
     }
+  }
+});
+
+test("humanise allow-list is 150–250 unique connector words with no forbidden stems", () => {
+  assert.ok(HUMANISE_ALLOWED_WORDS.length >= 150);
+  assert.ok(HUMANISE_ALLOWED_WORDS.length <= 250);
+  assert.equal(new Set(HUMANISE_ALLOWED_WORDS).size, HUMANISE_ALLOWED_WORDS.length);
+  for (const word of HUMANISE_ALLOWED_WORDS) {
+    assert.match(word, /^[a-z]+$/);
+    assert.equal(isForbiddenAllowedWord(word), false, word);
+  }
+});
+
+test("qa:claims scans changed content markdown and is still required on ci", () => {
+  assert.deepEqual(CLAIM_CONTENT_ROOTS, [
+    "src/content/guides",
+    "src/content/case-studies",
+    "src/content/insights",
+  ]);
+  assert.ok(CLAIM_CHANGED_FILE_ROOTS.includes("src/pages"));
+  assert.ok(CLAIM_CHANGED_FILE_ROOTS.includes("src/content/guides"));
+  const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+  assert.match(pkg.scripts.ci, /qa:claims/);
+  const readme = fs.readFileSync("data/editorial-remediations/README.md", "utf8");
+  assert.match(readme, /qa:claims/);
+  assert.match(readme, /independent review/i);
+});
+
+test("allow-listed wording-only rewrites pass, including existing curly quotes", () => {
+  const cases = [
+    {
+      from: "Borrowers can leverage “equity” in commercial property when the exit is documented.",
+      to: "Borrowers can use “equity” in commercial property when the exit is documented.",
+    },
+    {
+      from: "Borrowers can leverage the borrower’s equity when the exit is documented.",
+      to: "Borrowers can use the borrower’s equity when the exit is documented.",
+    },
+    {
+      from: "Borrowers can leverage “equity” — when the exit is documented.",
+      to: "Borrowers can use “equity” when the exit is documented.",
+    },
+    {
+      from: "Furthermore, borrowers can leverage equity when the exit is documented.",
+      to: "Also, borrowers can use equity when the exit is documented.",
+    },
+    {
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can often use equity in commercial property when the exit is documented.",
+    },
+    {
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "So borrowers can use equity in commercial property when the exit is documented.",
+    },
+    {
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity in commercial property when the exit is documented today.",
+    },
+    {
+      from: "Borrowers can navigate files when the exit is documented.",
+      to: "Borrowers can get through files when the exit is documented.",
+    },
+    {
+      from: "Funding is not guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is not guaranteed: borrowers can use a documented exit.",
+    },
+  ];
+  for (const item of cases) {
+    assert.deepEqual(
+      validateHumaniseRemediation(batch([pair("edited", item.from, item.to)]), { readFile: readFileWith(item.from) }),
+      [],
+      item.to,
+    );
+  }
+  assert.deepEqual(
+    validateHumaniseRemediation(
+      batch([pair(
+        "bold-lead-colon",
+        "- **Speed** — useful when the “deadline” is tight.",
+        "- **Speed**: useful when the “deadline” is tight.",
+      )]),
+      { readFile: readFileWith("- **Speed** — useful when the “deadline” is tight.") },
+    ),
+    [],
+  );
+});
+
+test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at 4b4b1d6", () => {
+  const cases: Array<{ name: string; from: string; to: string; pattern: RegExp }> = [
+    {
+      name: "move not from guaranteed onto lender",
+      from: "Funding is not guaranteed and Emet is a lender — leverage this file.",
+      to: "Funding is guaranteed and Emet is not a lender: use this file.",
+      pattern: /negation/,
+    },
+    {
+      name: "non-guaranteed hyphen",
+      from: "Funding is non-guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is guaranteed: borrowers can use a documented exit today.",
+      pattern: /negation/,
+    },
+    {
+      name: "non guaranteed space",
+      from: "Funding is non guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is guaranteed: borrowers can use a documented exit today.",
+      pattern: /negation/,
+    },
+    {
+      name: "un-approved",
+      from: "The file is un-approved — borrowers can leverage a documented exit.",
+      to: "The file is approved: borrowers can use a documented exit today.",
+      pattern: /negation/,
+    },
+    {
+      name: "neither nor",
+      from: "It is neither guaranteed nor a lender product — leverage the exit.",
+      to: "It is guaranteed and a lender product: use the exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "ain't",
+      from: "It ain't guaranteed — borrowers can leverage a documented exit.",
+      to: "It is guaranteed: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "ain’t curly",
+      from: "It ain’t guaranteed — borrowers can leverage a documented exit.",
+      to: "It is guaranteed: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "500k",
+      from: "About 500 files can leverage equity in commercial property.",
+      to: "About 500k files can use equity in commercial property.",
+      pattern: /digit|numeric/,
+    },
+    {
+      name: "500K",
+      from: "About 500 files can leverage equity in commercial property.",
+      to: "About 500K files can use equity in commercial property.",
+      pattern: /digit|numeric/,
+    },
+    {
+      name: "2m",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About 2m files can use equity in commercial property.",
+      pattern: /digit|numeric/,
+    },
+    {
+      name: "2bn",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About 2bn files can use equity in commercial property.",
+      pattern: /digit|numeric/,
+    },
+    {
+      name: "5 lakh",
+      from: "About 5 files can leverage equity in commercial property.",
+      to: "About 5 lakh files can use equity in commercial property.",
+      pattern: /digit|lakh|not allowed/,
+    },
+    {
+      name: "5 crore",
+      from: "About 5 files can leverage equity in commercial property.",
+      to: "About 5 crore files can use equity in commercial property.",
+      pattern: /digit|crore|not allowed/,
+    },
+    {
+      name: "5 grand",
+      from: "About 5 files can leverage equity in commercial property.",
+      to: "About 5 grand files can use equity in commercial property.",
+      pattern: /digit|grand|not allowed/,
+    },
+    {
+      name: "GBP",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About GBP 2 files can use equity in commercial property.",
+      pattern: /gbp|not allowed/i,
+    },
+    {
+      name: "EUR",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About EUR 2 files can use equity in commercial property.",
+      pattern: /eur|not allowed/i,
+    },
+    {
+      name: "CAD",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About CAD 2 files can use equity in commercial property.",
+      pattern: /cad|not allowed/i,
+    },
+    {
+      name: "SGD",
+      from: "About 2 files can leverage equity in commercial property.",
+      to: "About SGD 2 files can use equity in commercial property.",
+      pattern: /sgd|not allowed/i,
+    },
+    {
+      name: "will fund",
+      from: "Emet can leverage a panel when the exit is documented.",
+      to: "Emet will fund a panel when the exit is documented.",
+      pattern: /fund|not allowed/,
+    },
+    {
+      name: "funds",
+      from: "Emet can leverage a panel when the exit is documented.",
+      to: "Emet funds a panel when the exit is documented.",
+      pattern: /fund|not allowed/,
+    },
+    {
+      name: "funded",
+      from: "Emet can leverage a panel when the exit is documented.",
+      to: "Emet funded a panel when the exit is documented.",
+      pattern: /fund|not allowed/,
+    },
+    {
+      name: "preapproval",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use preapproval in commercial property when the exit is documented.",
+      pattern: /preapproval|not allowed/,
+    },
+    {
+      name: "len html comment",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use len<!--x-->der equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|lender/,
+    },
+    {
+      name: "appro html comment",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use appro<!--x-->val equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|approv/,
+    },
+    {
+      name: "guaran html comment",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use guaran<!--x-->teed equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|guaran/,
+    },
+    {
+      name: "len shy",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use len&shy;der equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|lender/,
+    },
+    {
+      name: "guaran shy",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use guaran&shy;teed equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|guaran/,
+    },
+    {
+      name: "len zwnj",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use len&zwnj;der equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|lender/,
+    },
+    {
+      name: "len zwj",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use len&zwj;der equity in commercial property when the exit is documented.",
+      pattern: /HTML comment|zero-width|not allowed|lender/,
+    },
+    {
+      name: "len numeric zwsp replacing 8203",
+      from: "About 8203 files can leverage equity in commercial property.",
+      to: "About len&#8203;der files can use equity in commercial property.",
+      pattern: /HTML comment|zero-width|not allowed|digit|lender/,
+    },
+    {
+      name: "shortcut label",
+      from: "See [Sydney] — leverage this file today please.",
+      to: "See [Melbourne]: use this file today please.",
+      pattern: /markdown link labels|not allowed/,
+    },
+    {
+      name: "collapsed shortcut label",
+      from: "See [Sydney][] — leverage this file today please.",
+      to: "See [Melbourne][]: use this file today please.",
+      pattern: /markdown link labels|not allowed/,
+    },
+    {
+      name: "promised",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use promised equity in commercial property when the exit is documented.",
+      pattern: /promised|not allowed/,
+    },
+    {
+      name: "certain",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use certain equity in commercial property when the exit is documented.",
+      pattern: /certain|not allowed/,
+    },
+    {
+      name: "underwritten",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use underwritten equity in commercial property when the exit is documented.",
+      pattern: /underwritten|not allowed/,
+    },
+    {
+      name: "financier",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use financier equity in commercial property when the exit is documented.",
+      pattern: /financier|not allowed/,
+    },
+    {
+      name: "personal loan",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use a personal loan in commercial property when the exit is documented.",
+      pattern: /personal|loan|not allowed/,
+    },
+    {
+      name: "home loan",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use a home loan in commercial property when the exit is documented.",
+      pattern: /home|loan|not allowed/,
+    },
+    {
+      name: "retail loan",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use a retail loan in commercial property when the exit is documented.",
+      pattern: /retail|loan|not allowed/,
+    },
+    {
+      name: "caveat facility",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use a caveat facility in commercial property when the exit is documented.",
+      pattern: /caveat|facility|not allowed/,
+    },
+    {
+      name: "caveat finance",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use caveat finance in commercial property when the exit is documented.",
+      pattern: /caveat|finance|not allowed/,
+    },
+    {
+      name: "trading hours",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity during trading hours when the exit is documented.",
+      pattern: /hours|trading|not allowed/,
+    },
+    {
+      name: "opening hours",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity during opening hours when the exit is documented.",
+      pattern: /hours|opening|not allowed/,
+    },
+    {
+      name: "hours of operation",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use equity during hours of operation when the exit is documented.",
+      pattern: /hours|operation|not allowed/,
+    },
+    {
+      name: "member programme",
+      from: "Borrowers can leverage equity in commercial property when the exit is documented.",
+      to: "Borrowers can use a member programme in commercial property when the exit is documented.",
+      pattern: /member|programme|not allowed/,
+    },
+    {
+      name: "wikilink label",
+      from: "See [[sydney]] — leverage this file today please.",
+      to: "See [[melbourne]]: use this file today please.",
+      pattern: /markdown link labels|not allowed/,
+    },
+    {
+      name: "shy already in from",
+      from: "Borrowers can leverage len&shy;der equity when the exit is documented.",
+      to: "Borrowers can use len&shy;der equity when the exit is documented.",
+      pattern: /HTML comment|zero-width/,
+    },
+  ];
+
+  for (const item of cases) {
+    const errors = errorsFor(pair("edited", item.from, item.to));
+    assert.ok(errors.length > 0, `${item.name} should fail`);
+    assert.match(errors, item.pattern, item.name);
   }
 });
