@@ -273,14 +273,7 @@ export function negationBindings(line) {
   const bindings = [];
   for (let index = 0; index < words.length; index += 1) {
     if (!NEGATION_MARKERS.has(words[index])) continue;
-    let next = "";
-    for (let look = index + 1; look < words.length; look += 1) {
-      if (NEGATION_MARKERS.has(words[look])) continue;
-      if (HUMANISE_ALLOWED_WORD_SET.has(words[look])) continue;
-      next = words[look];
-      break;
-    }
-    bindings.push(`${words[index]}:${next}`);
+    bindings.push(`${words[index]}:${words[index + 1] ?? ""}`);
   }
   return bindings;
 }
@@ -290,14 +283,18 @@ export function whitespaceTokens(line) {
 }
 
 export function digitFollowerPairs(line) {
+  return digitNeighborTriples(line);
+}
+
+export function digitNeighborTriples(line) {
   const tokens = whitespaceTokens(line);
-  const pairs = [];
+  const triples = [];
   for (let index = 0; index < tokens.length; index += 1) {
     if (/\d/.test(tokens[index])) {
-      pairs.push(`${tokens[index]}\n${tokens[index + 1] ?? ""}`);
+      triples.push(`${tokens[index - 1] ?? ""}\n${tokens[index]}\n${tokens[index + 1] ?? ""}`);
     }
   }
-  return pairs;
+  return triples;
 }
 
 export function markdownLinkLabels(line) {
@@ -440,8 +437,8 @@ function validatePairInvariants(from, to, index) {
   if (!sameMultiset(numericTokens(from), numericTokens(to)) || !sameMultiset(numericTokens(fromScan), numericTokens(toScan))) {
     errors.push(`${prefix} edited pair must keep the same numeric tokens`);
   }
-  if (!sameMultiset(digitFollowerPairs(from), digitFollowerPairs(to))) {
-    errors.push(`${prefix} edited pair must keep the same digit tokens and the following token`);
+  if (!sameMultiset(digitNeighborTriples(from), digitNeighborTriples(to))) {
+    errors.push(`${prefix} edited pair must keep the same digit tokens and the surrounding tokens`);
   }
   if (!sameMultiset(dollarSigns(from), dollarSigns(to))) {
     errors.push(`${prefix} edited pair must not add or remove $ or ＄`);

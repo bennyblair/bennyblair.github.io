@@ -19,6 +19,8 @@ import {
 } from "../lib/humanise-line-remediation.mjs";
 import {
   HUMANISE_ALLOWED_WORDS,
+  HUMANISE_ALLOWED_WORD_SET,
+  HUMANISE_CLAIM_CREATING_WORDS,
   isForbiddenAllowedWord,
 } from "../lib/humanise-allowed-words.mjs";
 import {
@@ -600,6 +602,14 @@ test("humanise allow-list is 150–250 unique connector words with no forbidden 
   }
 });
 
+test("allow-list excludes claim-creating modals, subjects and intensifiers", () => {
+  assert.ok(HUMANISE_CLAIM_CREATING_WORDS.length > 0);
+  for (const word of HUMANISE_CLAIM_CREATING_WORDS) {
+    assert.equal(HUMANISE_ALLOWED_WORD_SET.has(word), false, word);
+    assert.equal(isForbiddenAllowedWord(word), true, word);
+  }
+});
+
 test("qa:claims scans changed content markdown and is still required on ci", () => {
   assert.deepEqual(CLAIM_CONTENT_ROOTS, [
     "src/content/guides",
@@ -652,6 +662,18 @@ test("allow-listed wording-only rewrites pass, including existing curly quotes",
     {
       from: "Funding is not guaranteed — borrowers can leverage a documented exit.",
       to: "Funding is not guaranteed: borrowers can use a documented exit.",
+    },
+    {
+      from: "The timing is crucial when borrowers leverage a documented exit.",
+      to: "The timing is important when borrowers use a documented exit.",
+    },
+    {
+      from: "Borrowers can delve into equity when the exit is documented.",
+      to: "Borrowers can look at equity when the exit is documented.",
+    },
+    {
+      from: "Emet is not a lender — it can leverage a panel for business borrowers.",
+      to: "Emet is not a lender: it can use a panel for business borrowers.",
     },
   ];
   for (const item of cases) {
@@ -957,6 +979,101 @@ test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at 4b4b1
       from: "Borrowers can leverage len&shy;der equity when the exit is documented.",
       to: "Borrowers can use len&shy;der equity when the exit is documented.",
       pattern: /HTML comment|zero-width/,
+    },
+  ];
+
+  for (const item of cases) {
+    const errors = errorsFor(pair("edited", item.from, item.to));
+    assert.ok(errors.length > 0, `${item.name} should fail`);
+    assert.match(errors, item.pattern, item.name);
+  }
+});
+
+test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at ab2a481", () => {
+  const cases: Array<{ name: string; from: string; to: string; pattern: RegExp }> = [
+    {
+      name: "not only guaranteed",
+      from: "Funding is not guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is not only guaranteed: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "not just guaranteed",
+      from: "Funding is not guaranteed — borrowers can leverage a documented exit.",
+      to: "Funding is not just guaranteed: borrowers can use a documented exit.",
+      pattern: /negation/,
+    },
+    {
+      name: "not only a lender",
+      from: "Emet is not a lender — it can leverage a panel for business borrowers.",
+      to: "Emet is not only a lender: it can use a panel for business borrowers.",
+      pattern: /negation/,
+    },
+    {
+      name: "may to will approve",
+      from: "A lender may approve a file — borrowers can leverage the exit.",
+      to: "A lender will approve a file: borrowers can use the exit.",
+      pattern: /will|not allowed/,
+    },
+    {
+      name: "could to will approve",
+      from: "A lender could approve a file — borrowers can leverage the exit.",
+      to: "A lender will approve a file: borrowers can use the exit.",
+      pattern: /will|not allowed/,
+    },
+    {
+      name: "we can lend",
+      from: "A lender can lend when borrowers leverage a documented exit.",
+      to: "We can lend when borrowers use a documented exit.",
+      pattern: /we|not allowed/i,
+    },
+    {
+      name: "we will approve",
+      from: "A lender may approve a file — borrowers can leverage the exit.",
+      to: "We will approve a file: borrowers can use the exit.",
+      pattern: /we|will|not allowed/i,
+    },
+    {
+      name: "our lenders",
+      from: "Specialist lenders can leverage a panel when the exit is documented.",
+      to: "Our lenders can use a panel when the exit is documented.",
+      pattern: /our|not allowed/i,
+    },
+    {
+      name: "over 50 lenders",
+      from: "About 50 lenders can leverage a file when the exit is documented.",
+      to: "Over 50 lenders can use a file when the exit is documented.",
+      pattern: /digit|surrounding/,
+    },
+    {
+      name: "up to 50 lenders",
+      from: "About 50 lenders can leverage a file when the exit is documented.",
+      to: "Up to 50 lenders can use a file when the exit is documented.",
+      pattern: /digit|surrounding/,
+    },
+    {
+      name: "well over 50 lenders",
+      from: "About 50 lenders can leverage a file when the exit is documented.",
+      to: "Well over 50 lenders can use a file when the exit is documented.",
+      pattern: /digit|surrounding/,
+    },
+    {
+      name: "over 15 years",
+      from: "About 15 years can leverage a file when the exit is documented.",
+      to: "Over 15 years can use a file when the exit is documented.",
+      pattern: /digit|surrounding/,
+    },
+    {
+      name: "always possible composed sentence",
+      from: "Borrowers can leverage equity when the exit is documented.",
+      to: "It is always possible. Borrowers can use equity when the exit is documented.",
+      pattern: /always|possible|not allowed/,
+    },
+    {
+      name: "we will help",
+      from: "Borrowers can leverage equity when the exit is documented.",
+      to: "We will help borrowers use equity when the exit is documented.",
+      pattern: /we|will|not allowed/i,
     },
   ];
 

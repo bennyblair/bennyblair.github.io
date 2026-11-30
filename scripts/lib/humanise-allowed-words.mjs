@@ -11,7 +11,6 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "again",
   "also",
   "although",
-  "always",
   "an",
   "and",
   "another",
@@ -110,7 +109,6 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "is",
   "it",
   "its",
-  "just",
   "keep",
   "keeping",
   "keeps",
@@ -143,17 +141,14 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "of",
   "often",
   "on",
-  "only",
   "or",
   "other",
   "otherwise",
-  "our",
   "out",
   "over",
   "particularly",
   "perhaps",
   "plain",
-  "possible",
   "prepare",
   "prepared",
   "prepares",
@@ -181,7 +176,6 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "set",
   "sets",
   "setting",
-  "shall",
   "should",
   "show",
   "showed",
@@ -224,7 +218,6 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "typically",
   "until",
   "up",
-  "us",
   "use",
   "used",
   "useful",
@@ -233,7 +226,6 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "usually",
   "very",
   "was",
-  "we",
   "well",
   "were",
   "what",
@@ -244,23 +236,37 @@ export const HUMANISE_ALLOWED_WORDS = Object.freeze([
   "while",
   "who",
   "why",
-  "will",
   "with",
   "within",
   "work",
   "worked",
   "working",
   "works",
-  "would",
   "you",
   "your",
 ]);
 
 export const HUMANISE_ALLOWED_WORD_SET = new Set(HUMANISE_ALLOWED_WORDS);
 
+export const HUMANISE_CLAIM_CREATING_WORDS = Object.freeze([
+  "will",
+  "would",
+  "shall",
+  "we",
+  "our",
+  "us",
+  "always",
+  "only",
+  "just",
+  "possible",
+  "sure",
+  "every",
+  "all",
+]);
+
 // Whole-word stems this list must never contain. Prefix checks in
 // `isForbiddenAllowedWord` also reject `non-` and `un-` forms other than `until`.
-export const HUMANISE_FORBIDDEN_ALLOWLIST_RE = /^(?:not|no|never|neither|nor|none|nobody|nothing|cannot|cant|wont|isnt|arent|wasnt|werent|doesnt|didnt|dont|wouldnt|couldnt|shouldnt|havent|hasnt|hadnt|mustnt|mightnt|neednt|oughtnt|shant|aint|non|un|without|lend|lent|lends|lender|lenders|lending|loan|loans|fund|funds|funded|funding|funder|financier|financiers|approves?|approved|approving|approval|approvals|preapproves?|preapproved|preapproving|preapproval|guarantee\w*|assured|certain|promised|underwritten|licen[cs]e\w*|acl|membership|member|members|hour|hours|dollar|dollars|pound|pounds|euro|euros|aud|usd|nzd|gbp|eur|cad|sgd|million|billion|thousand|hundred|dozen|lakh|crore|grand|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|zero|client|clients|testimonial|testimonials)$/i;
+export const HUMANISE_FORBIDDEN_ALLOWLIST_RE = /^(?:not|no|never|neither|nor|none|nobody|nothing|cannot|cant|wont|isnt|arent|wasnt|werent|doesnt|didnt|dont|wouldnt|couldnt|shouldnt|havent|hasnt|hadnt|mustnt|mightnt|neednt|oughtnt|shant|aint|non|un|without|will|would|shall|we|our|us|always|only|just|possible|sure|every|all|lend|lent|lends|lender|lenders|lending|loan|loans|fund|funds|funded|funding|funder|financier|financiers|approves?|approved|approving|approval|approvals|preapproves?|preapproved|preapproving|preapproval|guarantee\w*|assured|certain|promised|underwritten|licen[cs]e\w*|acl|membership|member|members|hour|hours|dollar|dollars|pound|pounds|euro|euros|aud|usd|nzd|gbp|eur|cad|sgd|million|billion|thousand|hundred|dozen|lakh|crore|grand|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|zero|client|clients|testimonial|testimonials)$/i;
 
 export function isForbiddenAllowedWord(word) {
   const value = String(word || "");
