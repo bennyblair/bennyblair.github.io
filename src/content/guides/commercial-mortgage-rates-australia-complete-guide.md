@@ -110,9 +110,9 @@ A useful lender submission answers five questions before asking for a rate:
 
 Incomplete information often produces indicative terms with broad conditions. A complete pack makes it easier to identify whether a pricing difference is real or simply based on different assumptions.
 
-## Illustrative comparison — not a market quote
+## Illustrative comparison: not a market quote
 
-An owner-occupier compares a longer-term bank refinance with a shorter non-bank facility. The bank indication has a lower headline rate but needs additional financial evidence and time. The non-bank indication has a higher total cost but may fit the transaction deadline. The right comparison includes the cost of delay, all lender fees, refinance risk and the business’s ability to service either structure—not a claim that one lender type is always better.
+An owner-occupier compares a longer-term bank refinance with a shorter non-bank facility. The bank indication has a lower headline rate but needs additional financial evidence and time. The non-bank indication has a higher total cost but may fit the transaction deadline. The right comparison includes the cost of delay, all lender fees, refinance risk and the business’s ability to service either structure: not a claim that one lender type is always better.
 
 This example is hypothetical and contains no current rate, approval or settlement representation.
 

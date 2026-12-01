@@ -25,12 +25,12 @@ This guide explains how unsecured business loans work for eligible commercial bo
 
 ### Related In-Depth Guides
 
-- **[Unsecured Business Loan Lenders](/resources/guides/unsecured-business-loan-lenders-australia)** — compare lender types and broker-side selection factors.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — understand broader cash-flow funding options.
-- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)** — compare security, structure, and repayment trade-offs.
-- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)** — see when business assets may support a stronger facility.
-- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — compare revolving credit with one-off loans.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand non-bank commercial lending options.
+- **[Unsecured Business Loan Lenders](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender types and broker-side selection factors.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: understand broader cash-flow funding options.
+- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)**: compare security, structure, and repayment trade-offs.
+- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: see when business assets may support a stronger facility.
+- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: compare revolving credit with one-off loans.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand non-bank commercial lending options.
 
 ## At a Glance
 
@@ -86,13 +86,13 @@ Unsecured business loan assessment focuses on the business’s ability to repay 
 
 Typical assessment factors include:
 
-1. **Revenue consistency** — whether deposits are regular and explainable.
-2. **Bank conduct** — dishonours, overdrawn accounts, returned payments, and unusual transfers.
-3. **Business age** — established businesses usually have more lender options than startups.
-4. **Existing repayment load** — current loans, overdrafts, merchant advances, and equipment finance.
-5. **Purpose of funds** — whether the requested amount connects to a real business need.
-6. **Director profile** — credit history, guarantees, and previous insolvency issues.
-7. **Industry risk** — some sectors need more explanation because revenue is seasonal or project-based.
+1. **Revenue consistency**: whether deposits are regular and explainable.
+2. **Bank conduct**: dishonours, overdrawn accounts, returned payments, and unusual transfers.
+3. **Business age**: established businesses usually have more lender options than startups.
+4. **Existing repayment load**: current loans, overdrafts, merchant advances, and equipment finance.
+5. **Purpose of funds**: whether the requested amount connects to a real business need.
+6. **Director profile**: credit history, guarantees, and previous insolvency issues.
+7. **Industry risk**: some sectors need more explanation because revenue is seasonal or project-based.
 
 A strong application tells a simple story: what the money is for, why it is needed now, and how the business will repay it from normal trading.
 
@@ -164,11 +164,11 @@ If the issue is urgent and property security is available, borrowers sometimes c
 
 ## Related Guides
 
-- **[Unsecured Business Loan Lenders in Australia](/resources/guides/unsecured-business-loan-lenders-australia)** — compare lender channels before applying.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader cash-flow finance options for SMEs.
-- **[Secured Business Loans in Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)** — understand asset and property-backed alternatives.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank funding paths.
-- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)** — consider asset finance where the funding need is equipment-related.
+- **[Unsecured Business Loan Lenders in Australia](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender channels before applying.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader cash-flow finance options for SMEs.
+- **[Secured Business Loans in Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)**: understand asset and property-backed alternatives.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank funding paths.
+- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)**: consider asset finance where the funding need is equipment-related.
 
 ## Frequently Asked Questions
 

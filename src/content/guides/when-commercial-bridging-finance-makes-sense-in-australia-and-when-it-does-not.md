@@ -43,10 +43,10 @@ For property investors, developers, and business owners, the right question is n
 
 ## Related In-Depth Guides
 
-- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Core guide to how bridging facilities are commonly structured.
-- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)** — Useful for hard settlement dates and auction risk.
-- **[Swing Loans Explained: Seamless Property Transitions](/resources/guides/swing-loans-explained-seamless-property-transitions)** — Helpful if the bridge is tied to one property sale funding another purchase.
-- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Relevant if the deal is being shaped by lender fit and timing.
+- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Core guide to how bridging facilities are commonly structured.
+- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)**: Useful for hard settlement dates and auction risk.
+- **[Swing Loans Explained: Seamless Property Transitions](/resources/guides/swing-loans-explained-seamless-property-transitions)**: Helpful if the bridge is tied to one property sale funding another purchase.
+- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Relevant if the deal is being shaped by lender fit and timing.
 
 ## At a Glance
 

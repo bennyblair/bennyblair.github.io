@@ -40,10 +40,10 @@ This guide explains how private debt works for Australian business owners, prope
 
 ## Related In-Depth Guides
 
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how non-bank funding differs from traditional bank credit.
-- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — when private credit replaces bank finance for businesses.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — practical SME borrower scenarios.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial property finance context.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how non-bank funding differs from traditional bank credit.
+- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: when private credit replaces bank finance for businesses.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: practical SME borrower scenarios.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property finance context.
 
 ## At a Glance
 
@@ -169,11 +169,11 @@ When a commercial deal may fit private debt, Emet Capital can help compare [priv
 
 ## Related Guides
 
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — core guide to non-bank private lending.
-- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)** — terminology and borrower implications.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — SME-focused private loan scenarios.
-- **[Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)** — property-backed private mortgage structures.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader property finance context.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: core guide to non-bank private lending.
+- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)**: terminology and borrower implications.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: SME-focused private loan scenarios.
+- **[Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)**: property-backed private mortgage structures.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader property finance context.
 
 ## FAQ: Private Debt Australia
 

@@ -29,12 +29,12 @@ This guide explains how to triage a declined commercial property loan, when non-
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The pillar guide for commercial property lending structures, assessment, and security.
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)** — How to choose a broker for complex commercial property scenarios.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — How lender types differ in policy, speed, and appetite.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Strategic comparison of mainstream and private credit pathways.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant where the declined bank application was part of a refinance.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Broader context for private credit and scenario-led lending.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The pillar guide for commercial property lending structures, assessment, and security.
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: How to choose a broker for complex commercial property scenarios.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: How lender types differ in policy, speed, and appetite.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Strategic comparison of mainstream and private credit pathways.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant where the declined bank application was part of a refinance.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Broader context for private credit and scenario-led lending.
 
 ## At a Glance
 
@@ -147,11 +147,11 @@ Then match the decline reason to lender appetite. A serviceability issue needs i
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Start here for the full commercial property lending framework.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Compare lender types after a decline.
-- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Understand what lenders usually check.
-- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Useful before resubmitting a property finance file.
-- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)** — Relevant if the decline is tied to an existing facility problem.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Start here for the full commercial property lending framework.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Compare lender types after a decline.
+- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Understand what lenders usually check.
+- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Useful before resubmitting a property finance file.
+- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)**: Relevant if the decline is tied to an existing facility problem.
 
 ## FAQs
 

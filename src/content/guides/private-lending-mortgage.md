@@ -38,12 +38,12 @@ A private lending mortgage is not automatically better than a bank loan. It can 
 
 ## Related In-Depth Guides
 
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — the core private lending explainer for commercial borrowers.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare flexibility, speed, documentation, cost, and risk.
-- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — a related guide focused on mortgage-backed private credit structures.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — mainstream commercial property loan mechanics and assessment.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — when a registered second mortgage may be used behind an existing first mortgage.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance pathways once the short-term issue is resolved.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: the core private lending explainer for commercial borrowers.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexibility, speed, documentation, cost, and risk.
+- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: a related guide focused on mortgage-backed private credit structures.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: mainstream commercial property loan mechanics and assessment.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: when a registered second mortgage may be used behind an existing first mortgage.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance pathways once the short-term issue is resolved.
 
 ### At a Glance
 
@@ -146,9 +146,9 @@ No. An approval is not promised. Interest rates, lender appetite, and settlement
 
 ## Related Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — educational guide to how caveat lending works in the Australian market.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — compare short-term finance linked to sale or refinance events.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — consider whether the real issue is multiple debts rather than a new facility.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand mainstream commercial property loan assessment.
+- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: educational guide to how caveat lending works in the Australian market.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: compare short-term finance linked to sale or refinance events.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consider whether the real issue is multiple debts rather than a new facility.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand mainstream commercial property loan assessment.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

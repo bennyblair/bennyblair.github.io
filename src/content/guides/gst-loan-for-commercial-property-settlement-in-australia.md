@@ -39,12 +39,12 @@ GST treatment is transaction-specific. The ATO's purchaser-withholding guidance 
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Helpful if you need to understand where GST funding pressure usually appears.
-- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how commercial property borrowing is usually structured.
-- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Useful when the issue is short-term timing rather than permanent debt.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Good background if the settlement solution sits outside standard bank policy.
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Relevant when the real issue is borrower contribution, structure, and lender fit.
-- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Useful if settlement risk is being caused by preparation gaps.
+- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Helpful if you need to understand where GST funding pressure usually appears.
+- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how commercial property borrowing is usually structured.
+- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Useful when the issue is short-term timing rather than permanent debt.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Good background if the settlement solution sits outside standard bank policy.
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Relevant when the real issue is borrower contribution, structure, and lender fit.
+- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Useful if settlement risk is being caused by preparation gaps.
 
 ## At a Glance
 

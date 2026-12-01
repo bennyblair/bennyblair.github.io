@@ -24,12 +24,12 @@ That is why Perth borrowers often need more than a generic national loan explana
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — The core national guide to structures, deposits, and lender expectations.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Relevant if a mainstream lender is too slow or too conservative.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful for Perth borrowers replacing maturing or unsuitable debt.
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Important when a WA settlement cannot wait for standard approval timing.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Helps explain why some Perth assets attract stronger terms than others.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — A practical comparison when certainty matters more than a headline rate.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: The core national guide to structures, deposits, and lender expectations.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Relevant if a mainstream lender is too slow or too conservative.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful for Perth borrowers replacing maturing or unsuitable debt.
+- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Important when a WA settlement cannot wait for standard approval timing.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Helps explain why some Perth assets attract stronger terms than others.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A practical comparison when certainty matters more than a headline rate.
 
 ## At a Glance
 
@@ -99,7 +99,7 @@ If the transaction is a refinance, payout detail and timing pressure should be e
 
 ## Local Scenario Examples
 
-A fabrication business in Kewdale may refinance an owner-occupied industrial site to replace a lender nearing maturity and unlock a cleaner long-term structure. An investor in West Perth may seek funding against a tenanted office asset where lease strength supports the debt but valuation discipline still matters. A borrower buying a small industrial facility in Osborne Park may need fast settlement support before a mainstream lender can finish the deal.
+A fabrication business in Kewdale may refinance an owner-occupied industrial site to replace a lender nearing maturity and get a cleaner long-term structure. An investor in West Perth may seek funding against a tenanted office asset where lease strength supports the debt but valuation discipline still matters. A borrower buying a small industrial facility in Osborne Park may need fast settlement support before a mainstream lender can finish the deal.
 
 The details change, but the rule stays the same. Perth commercial property finance works best when the lender can clearly see the asset, the borrower, and the exit lining up.
 

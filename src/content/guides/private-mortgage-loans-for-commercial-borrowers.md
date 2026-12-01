@@ -40,11 +40,11 @@ For the broader lending category, start with [what private lending is in Austral
 
 ## Related In-Depth Guides
 
-- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — the core private lending explainer for commercial borrowers.
-- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — how private mortgage structures are assessed and documented.
-- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)** — a closely related guide on property-backed private lending.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare timing, flexibility, and trade-offs.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial property finance context.
+- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: the core private lending explainer for commercial borrowers.
+- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: how private mortgage structures are assessed and documented.
+- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)**: a closely related guide on property-backed private lending.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare timing, flexibility, and trade-offs.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property finance context.
 
 ## At a Glance
 
@@ -165,9 +165,9 @@ Emet Capital is a commercial finance brokerage. We help eligible business borrow
 
 ## Related Guides
 
-- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — deeper detail on lender assessment and structure.
-- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)** — related property-backed private lending guide.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial mortgage context.
-- **[Commercial Property Refinancing](/services/refinancing-solutions)** — options when a longer-term refinance is possible.
+- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: deeper detail on lender assessment and structure.
+- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)**: related property-backed private lending guide.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial mortgage context.
+- **[Commercial Property Refinancing](/services/refinancing-solutions)**: options when a longer-term refinance is possible.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker: it does not lend or fund loans, and it helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

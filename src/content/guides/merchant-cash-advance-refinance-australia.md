@@ -26,12 +26,12 @@ For Emet Capital, the key question is not whether a merchant cash advance was go
 
 ### Related In-Depth Guides
 
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — how business borrowers consolidate multiple debts into a cleaner structure.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — practical working-capital finance options for Australian businesses.
-- **[Cashflow Facility Stack](/resources/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance)** — compare line of credit, working capital, and invoice finance structures.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — where private commercial loans may fit after bank timing or policy constraints.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank lending paths.
-- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)** — use business assets and receivables to support funding where appropriate.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: how business borrowers consolidate multiple debts into a cleaner structure.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: practical working-capital finance options for Australian businesses.
+- **[Cashflow Facility Stack](/resources/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance)**: compare line of credit, working capital, and invoice finance structures.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: where private commercial loans may fit after bank timing or policy constraints.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank lending paths.
+- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)**: use business assets and receivables to support funding where appropriate.
 
 ## At a Glance
 
@@ -142,11 +142,11 @@ Yes. If the pressure involves tax, supplier arrears, payroll, or solvency concer
 
 ## Related Guides
 
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — useful if more than one facility needs to be cleaned up.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare structured funding for day-to-day cash-flow needs.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — relevant when slow-paying debtors are the main pressure.
-- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand flexible non-bank options for commercial borrowers.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — compare lender types before choosing a pathway.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: useful if more than one facility needs to be cleaned up.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare structured funding for day-to-day cash-flow needs.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: relevant when slow-paying debtors are the main pressure.
+- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand flexible non-bank options for commercial borrowers.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: compare lender types before choosing a pathway.
 
 ## Disclaimer
 

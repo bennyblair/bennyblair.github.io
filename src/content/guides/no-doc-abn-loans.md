@@ -87,9 +87,9 @@ Ask for the interest basis, establishment, valuation, legal, broker, review, ext
 
 Never submit invented figures, altered statements or a false business purpose to fit a “no doc” policy. Incomplete evidence is different from misleading evidence.
 
-## Illustrative evidence pathway — not a client outcome
+## Illustrative evidence pathway: not a client outcome
 
-A business owner has current bank statements and BAS but the latest annual financial statements are still being prepared. The lender may consider the available trading evidence, property security, current debts, use of funds and refinance exit. That is an alternative evidence assessment—not an absence of documents or an approval promise.
+A business owner has current bank statements and BAS but the latest annual financial statements are still being prepared. The lender may consider the available trading evidence, property security, current debts, use of funds and refinance exit. That is an alternative evidence assessment: not an absence of documents or an approval promise.
 
 This example is hypothetical and contains no rate, leverage or timing claim.
 

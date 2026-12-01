@@ -27,12 +27,12 @@ This guide explains SMSF commercial property loan refinance options in Australia
 
 ### Related In-Depth Guides
 
-- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)** — The main guide to SMSF commercial property lending.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader commercial property lending structures and assessment.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — How commercial property refinance works for business borrowers and investors.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess commercial property-backed scenarios.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How income, rent and borrower capacity affect loan size.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type changes timing, documentation and flexibility.
+- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)**: The main guide to SMSF commercial property lending.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broader commercial property lending structures and assessment.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: How commercial property refinance works for business borrowers and investors.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess commercial property-backed scenarios.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How income, rent and borrower capacity affect loan size.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type changes timing, documentation and flexibility.
 
 ## At a Glance
 
@@ -208,10 +208,10 @@ The biggest risk is assuming the refinance is only a property valuation exercise
 
 ## Related Guides
 
-- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)** — Core guide to SMSF commercial property borrowing.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — General commercial refinance pathways.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Main commercial property finance hub.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Private credit assessment for commercial borrowers.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Comparing lender flexibility, timing and documentation.
+- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)**: Core guide to SMSF commercial property borrowing.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: General commercial refinance pathways.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Main commercial property finance hub.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Private credit assessment for commercial borrowers.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Comparing lender flexibility, timing and documentation.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

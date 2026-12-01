@@ -106,11 +106,11 @@ Both lenders examine borrower identity, purpose, cash flow, property, valuation,
 
 Compare interest and all establishment, valuation, legal, broker, consent, priority, review, extension, discharge and default costs. Model the expected term and a delayed exit. Preserving a low-cost first loan can be valuable, but not if the second facility’s total cost or maturity creates a worse overall position.
 
-The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security – something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.
+The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.
 
-## Illustrative Structure Choice — Not a Client Outcome
+## Illustrative Structure Choice: Not a Client Outcome
 
-A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback—not an assumption that one structure is always cheaper.
+A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback: not an assumption that one structure is always cheaper.
 
 This example is hypothetical and contains no rate, leverage, approval or timing claim.
 

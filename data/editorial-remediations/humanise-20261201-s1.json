@@ -1,0 +1,2544 @@
+{
+  "schemaVersion": 1,
+  "packageId": "humanise-20261201",
+  "batchId": "s1",
+  "baseSha": "7d6387cbd70c884b80ac0049584e4cdf900b7b5a",
+  "files": [
+    {
+      "sourcePath": "src/content/guides/asset-backed-lending-and-asset-finance.md",
+      "beforeSha256": "537186623f92f8d58eb5a6b8ed91b714fd1eb162e28df12fcad56a673b2da471",
+      "afterSha256": "70bda484bdf5cb70b64088f9b2ae2f4c8998264372cca84756ced150d47ccf4b"
+    },
+    {
+      "sourcePath": "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md",
+      "beforeSha256": "7eae4768d7a9bdbb1096dd8e55dc8be1b2b7c66256f0dd288113774a5d7480c9",
+      "afterSha256": "11f0eb54c016b4029841c9bbc2be77734432e0678e0f24710aa7de13768efdc3"
+    },
+    {
+      "sourcePath": "src/content/guides/business-line-of-credit-australia.md",
+      "beforeSha256": "695a6d4ee683c87b05cc1524228a47adaa4ec43edbc0f2aefa9a3d65bd16c8ac",
+      "afterSha256": "beaaaa4b65d383a57f6829a48dcadc276a6d9427bb9cede0c4d959b035234a31"
+    },
+    {
+      "sourcePath": "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md",
+      "beforeSha256": "34b24d60e77aba8343c44996c3a543a23dffca780c81360225366c10f6f2324a",
+      "afterSha256": "2eea35b6b7630b9aab008d11ba82d241be352a58bc422899ec1359a8f622dd50"
+    },
+    {
+      "sourcePath": "src/content/guides/business-loan-terms-explained-australia.md",
+      "beforeSha256": "764b739d2b51c812981f7fceb4a65c5b8083866f8021f11efb046999b468d897",
+      "afterSha256": "1cfb032af28d7b4d36e598daf1101fd8d69e4fb8b6009d8f8bdf56b914009cc0"
+    },
+    {
+      "sourcePath": "src/content/guides/business-loans-secured-by-residential-property-in-australia.md",
+      "beforeSha256": "136b96f36932f5b612b7afc1e585ad20b4e8e6a951a80acca03786942b1cb85d",
+      "afterSha256": "d78031597f1758a2a24683d55d36689cc8ef620b2b63a63920efacd1ac6f4042"
+    },
+    {
+      "sourcePath": "src/content/guides/commercial-mortgage-rates-australia-complete-guide.md",
+      "beforeSha256": "1591aac681425b9731042e6d1348613b06a8dcdfe50dd0e8a2e4d4659d266684",
+      "afterSha256": "7821fb10b15859b075dd1c41369e77c338294f78109d2684ae4e658bce1fdd0e"
+    },
+    {
+      "sourcePath": "src/content/guides/commercial-property-finance-perth-wa-market-insights.md",
+      "beforeSha256": "8f18d44774a33c4d2df1f7a0c6c6b677c7e6902ca50877fa9e8fb7349693a4a9",
+      "afterSha256": "f81df44da7365de545951625ee84cd6e076ba3becf401cd2d4918916ac5f280a"
+    },
+    {
+      "sourcePath": "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md",
+      "beforeSha256": "9fa55798a7d84f782a1dd4b02c02f3403885a9ad6e79e312a1c63ffd20e90b05",
+      "afterSha256": "52f0969da880bb76b4770c600f764147d0ca1370fb7ab92fbaf1b7146ec77d5e"
+    },
+    {
+      "sourcePath": "src/content/guides/commercial-property-loan-deposits-how-much-do-you-need.md",
+      "beforeSha256": "4984cd05b59c7a166febf9b94135b0091009de6b11f13671189ec5170071381b",
+      "afterSha256": "61f8f33ed4de0d05fef0d09eecb4e0083fc2042d9e2a193b8a349092584c7e35"
+    },
+    {
+      "sourcePath": "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md",
+      "beforeSha256": "55344db2974eca93cc27cd6b2c7602f32eacc31f603e99bed5b0e6e47c099cff",
+      "afterSha256": "230540566c0670e5224f859ee1ec9df811f6a1fcb1e9f131c2e81256f9bfd737"
+    },
+    {
+      "sourcePath": "src/content/guides/construction-retention-finance-for-builders-australia.md",
+      "beforeSha256": "bc74f5ba727c343bdc45490a8f786926289f4b2a61f09078b14d2f58aa46f225",
+      "afterSha256": "1b4844fb61455c8b0032d6220e99bab89791556f33bb5373a4efd2c7fe3af75b"
+    },
+    {
+      "sourcePath": "src/content/guides/equipment-finance-and-leasing-australia.md",
+      "beforeSha256": "6142fdf8d4ac87a3b50b6978433d3f964107a7048bea6095e6d40425baaa70b8",
+      "afterSha256": "81aadcdf0a95d6ebe9be546e4aaa1a63fdb331c5c8ddda277cc472cb7ffc9341"
+    },
+    {
+      "sourcePath": "src/content/guides/first-mortgage-loans-primary-property-finance.md",
+      "beforeSha256": "7d50473944453d4b264410640b2d4cb73d3935f2c9a17695bfe6a7c335676a9f",
+      "afterSha256": "491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10"
+    },
+    {
+      "sourcePath": "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md",
+      "beforeSha256": "1862ebd0ecff196820b1a9f2a51005884bfa76a442d25f2c8bdc17a913620f3c",
+      "afterSha256": "c16ae32776b2b2fa130bd4b33e1aee496103e7989d4266bb8c3bf8a2ab0253a2"
+    },
+    {
+      "sourcePath": "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md",
+      "beforeSha256": "81fd41b103d789f3bdfd28300b563fd10d5d468e6bd2c66151ea417ef4674487",
+      "afterSha256": "62e00a1c4cc6fce7ca8d413b7a43d6c7c1dedca2f3e83f6ea881749a460e2b68"
+    },
+    {
+      "sourcePath": "src/content/guides/how-to-get-a-business-loan-australia.md",
+      "beforeSha256": "3559d6c1f58605c4ea570fabab7092a2ffd3f855c7052d6244efe076eec75acb",
+      "afterSha256": "fbbb4b490e2c1fb137cb6e7374be7db11ca4481351b0e8a7b7dcb5ff2b6718de"
+    },
+    {
+      "sourcePath": "src/content/guides/low-doc-business-finance.md",
+      "beforeSha256": "82951ae0fb007de48ff325c8ce3765129bb79d1b0aa216b853c23ec4ea9610d3",
+      "afterSha256": "8cf35760ee3725068b8e638c562cbeff1a8f2a7a1315bf721bb7f9013f42c71f"
+    },
+    {
+      "sourcePath": "src/content/guides/merchant-cash-advance-refinance-australia.md",
+      "beforeSha256": "81e88cd2f4b9c115d98618f14bf593c830cca2b868b2b6f57966d99480f83d56",
+      "afterSha256": "e194f6a730b72056d405fb2ec923d25ea7ddea8ded4d31750cfdd37a4587c72e"
+    },
+    {
+      "sourcePath": "src/content/guides/no-doc-abn-loans.md",
+      "beforeSha256": "418acf8a71adc06a2c99e64113786ad5b05c602a83e5ff69f123a81e6b05db4b",
+      "afterSha256": "3a1de69d20dbf7b826a2a6e3be1a5bcaf2aa28b0e1e1a2dfd3068faf15f4f118"
+    },
+    {
+      "sourcePath": "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md",
+      "beforeSha256": "d3aeba231e8a2aeac1fb47d1a91eef51780f31a9da78c1ee2e6f739b0edc7a6d",
+      "afterSha256": "60811020508a8e65f5b552775959ef0722a544e40824ab079c219f663dc3cc1c"
+    },
+    {
+      "sourcePath": "src/content/guides/private-credit-refinance-commercial-property-australia.md",
+      "beforeSha256": "af0b3168cb3b9733955c8d4e5d80d5902ebe5bd0f87ce614d54ac618ec349f8d",
+      "afterSha256": "af59d1ca690a44f880234bcd658634b7262f43d9afdb44430c592f21de020f2b"
+    },
+    {
+      "sourcePath": "src/content/guides/private-debt-australia.md",
+      "beforeSha256": "b4053d11c9bd10748a025b11262f684557467d8664757e064cce300cf9567726",
+      "afterSha256": "805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01"
+    },
+    {
+      "sourcePath": "src/content/guides/private-debt-vs-private-lending-australia.md",
+      "beforeSha256": "dfcc6313bcd06715ac6db15b9a3e9988b9915817ab2c91817e65ffda9e281581",
+      "afterSha256": "2e952aa6145a57d8d5620f4e28e9a8c95ddfcace0672e36b2506beffcd87ac58"
+    },
+    {
+      "sourcePath": "src/content/guides/private-lending-mortgage.md",
+      "beforeSha256": "3e99c3146d1109125d7d382702c11ed984dd3d4a70ff59f7d91bb0d8cda28671",
+      "afterSha256": "34df5f1bdbdc5b89584dd77258b9e69ef1db554913569d514f530ef89be5f572"
+    },
+    {
+      "sourcePath": "src/content/guides/private-lending-vs-bank-lending-which-is-better.md",
+      "beforeSha256": "149843fb83b40adf4793efdcf751f0e2b3540534b501b9a863666968cbec02dc",
+      "afterSha256": "7432f25280f470f45c8483e7e710f332cec1618eccb0b37b96b4cbdf804a9490"
+    },
+    {
+      "sourcePath": "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md",
+      "beforeSha256": "36a9e7fb9aafbcc682d9d39a169a52024e37dd2c29f085b0cbe4c0cb1b0b3b6c",
+      "afterSha256": "067424feb5024b2f92cc87ec89fb2f9b96f07bb429bbba2f65c6a820a7343f92"
+    },
+    {
+      "sourcePath": "src/content/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock.md",
+      "beforeSha256": "27034531676f8880c380d6801b78c3e6f2990eccbd8cf0b7128907230ff70618",
+      "afterSha256": "e6c235eb365023a1ced20fe0771771d1cdbde75c1bcd2414f3d001e3471a0cdb"
+    },
+    {
+      "sourcePath": "src/content/guides/second-mortgage-consent-refused-australia.md",
+      "beforeSha256": "c0035bb167c99c5841331bdace9c94a7a13ae7e20770589cc391389938db3889",
+      "afterSha256": "8749ad6fc3f058fff1d64e604bc302f22dbf1bf3fcb9c85fbeb755e40f472edf"
+    },
+    {
+      "sourcePath": "src/content/guides/second-mortgage-loan-equity-access-strategies.md",
+      "beforeSha256": "a214244963103db06ef6307f0533908e3e742d911bf0b7d83ae9608e9682baa3",
+      "afterSha256": "a25e1bf899bbb935b85e5422e1d2568c8c5b2db8ce96d0c622e68c5efad231ce"
+    },
+    {
+      "sourcePath": "src/content/guides/secured-vs-unsecured-business-loans-australia.md",
+      "beforeSha256": "3834498c536205bd34ceaf56381334d99c4e0f37e2bf57d918264bdb64b96c47",
+      "afterSha256": "fb5a97886eaf45c3e0aae8ce2dbfaa43e859ae14aaf4de14aa40297c30eaf052"
+    },
+    {
+      "sourcePath": "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md",
+      "beforeSha256": "ad68c5357a7710ec8e7edea2d503e71c1a74475ee0739c90b7d1e8555d4514b6",
+      "afterSha256": "8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354"
+    },
+    {
+      "sourcePath": "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md",
+      "beforeSha256": "88881391a9ecd3af9433a5ce68a4609d84bc267c102fa6de30074242bae02f04",
+      "afterSha256": "b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00"
+    },
+    {
+      "sourcePath": "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md",
+      "beforeSha256": "ef939ba83acbfa238d55c548d378b1f987323c22ef291364de976fe83b4291ee",
+      "afterSha256": "78203d27e8e816081b550d07f0a0dc53e3e062f5954cce7f3b641b6d02a97d53"
+    },
+    {
+      "sourcePath": "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md",
+      "beforeSha256": "7bf4465ce06de97419758bd53988df4978793b3518c82f19265e56f677fdf3cb",
+      "afterSha256": "e905dd0ba89b0d0a4ba54a912c049e16dc9548a980cfce6ff5157aa6a67a2c8c"
+    },
+    {
+      "sourcePath": "src/content/guides/understanding-secondary-mortgage-markets-australia.md",
+      "beforeSha256": "57b74161d480c4648ec05ac08f6a74034b5ce217336b1549286d35be140416b5",
+      "afterSha256": "70221d9f53f43a1fa498cefb24313bbbf1e1c1850ba9b3dbbd6f0bfe2424bff6"
+    },
+    {
+      "sourcePath": "src/content/guides/unsecured-business-loans-australia.md",
+      "beforeSha256": "42cd2d2701108a0ee061b982e92c87fab22d74ae2ce5fd26b8ad479a805ea9e4",
+      "afterSha256": "dc4f13ff91f434c5548c4922c714b2b86d7cc25f28dc229c42eeb3f00514d486"
+    },
+    {
+      "sourcePath": "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md",
+      "beforeSha256": "bee7a7c8d4037b3a3eedf1fb50eb8f4a3cac45f14976ab0ad301841dc327ca46",
+      "afterSha256": "b36f5d9d277f79b777ac6c5431e7ccd8a968789c3dccbfce65d6577e3253958c"
+    },
+    {
+      "sourcePath": "src/content/guides/what-is-private-lending-australia.md",
+      "beforeSha256": "1907f3c536eb3769e8b494c40ea22e99f63439ee0c14bdab3767f283966e39b8",
+      "afterSha256": "0ad21e250c99664ce867f4a0a9f9243c154cd7dd6a32ae0edef689ef9eae785d"
+    },
+    {
+      "sourcePath": "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md",
+      "beforeSha256": "c2afbf3fd99a15fd1d85f826b9d0db595865a1c755e853c7026688877e800046",
+      "afterSha256": "13c23ceccbf919ca51d552c409eae48c6fd47bd9bfd74eb751eb67930529c53b"
+    },
+    {
+      "sourcePath": "src/content/guides/working-capital-loans-for-smes.md",
+      "beforeSha256": "f63a4574fe87ff1635fa1ca2c0bccab476b633bacdcc9c675fbb60b23a81123c",
+      "afterSha256": "89091494a9256bb1258f588de8dbd33e955e0d160246ea65f2a026a840541c05"
+    }
+  ],
+  "lines": [
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Equipment Finance & Leasing](/resources/guides/equipment-finance-and-leasing-australia)** — Financing business equipment, vehicles, and machinery purchases",
+      "to": "- **[Equipment Finance & Leasing](/resources/guides/equipment-finance-and-leasing-australia)**: Financing business equipment, vehicles, and machinery purchases",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how commercial property lending is structured.",
+      "to": "- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how commercial property lending is structured.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Useful if you are comparing bank debt with specialist or private capital.",
+      "to": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Useful if you are comparing bank debt with specialist or private capital.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Breaks down what lenders usually assess.",
+      "to": "- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Breaks down what lenders usually assess.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Helpful if valuation strength may shape lender appetite.",
+      "to": "- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Helpful if valuation strength may shape lender appetite.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant if you are switching lender types.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant if you are switching lender types.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)** — Useful when lender fit matters more than rate-shopping alone.",
+      "to": "- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: Useful when lender fit matters more than rate-shopping alone.",
+      "sourcePaths": [
+        "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar for operating capital.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating capital.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when revolving credit is not enough to fix creditor pressure.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when revolving credit is not enough to fix creditor pressure.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — receivables-led funding as an alternative.",
+      "to": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-led funding as an alternative.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — lender category comparison.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender category comparison.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial finance context.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed commercial finance context.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — asset-specific finance where a line of credit is not the right fit.",
+      "to": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: asset-specific finance where a line of credit is not the right fit.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — private business finance options.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: private business finance options.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — comparing lender fit under time pressure.",
+      "to": "- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: comparing lender fit under time pressure.",
+      "sourcePaths": [
+        "src/content/guides/business-line-of-credit-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)** — relevant when full financials are not available.",
+      "to": "- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: relevant when full financials are not available.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)** — explains property-backed business funding.",
+      "to": "- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)**: explains property-backed business funding.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compares bank and private lender assessment approaches.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compares bank and private lender assessment approaches.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — core guide for day-to-day cash-flow funding.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: core guide for day-to-day cash-flow funding.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)** — options where full financials are incomplete.",
+      "to": "- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: options where full financials are incomplete.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — funding supported by business or property assets.",
+      "to": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: funding supported by business or property assets.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — private and non-bank commercial loan pathways.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: private and non-bank commercial loan pathways.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — the documents and assessment points lenders usually review before issuing terms.",
+      "to": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: the documents and assessment points lenders usually review before issuing terms.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — how short-term facilities support operating cash flow.",
+      "to": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: how short-term facilities support operating cash flow.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — how revolving credit differs from a fixed loan term.",
+      "to": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: how revolving credit differs from a fixed loan term.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — when restructuring several debts into one facility may or may not help.",
+      "to": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: when restructuring several debts into one facility may or may not help.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending](/resources/guides/asset-backed-lending-and-asset-finance)** — how equipment, receivables, and other assets can affect loan structure.",
+      "to": "- **[Asset-Backed Lending](/resources/guides/asset-backed-lending-and-asset-finance)**: how equipment, receivables, and other assets can affect loan structure.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — how non-bank commercial lenders may structure faster or more flexible terms.",
+      "to": "- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: how non-bank commercial lenders may structure faster or more flexible terms.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — prepare the documents lenders usually ask for.",
+      "to": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: prepare the documents lenders usually ask for.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — compare operating cash-flow options.",
+      "to": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: compare operating cash-flow options.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand property-backed commercial finance.",
+      "to": "- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand property-backed commercial finance.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — compare senior and second-ranking security structures.",
+      "to": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: compare senior and second-ranking security structures.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)** — review terms for acquisition funding scenarios.",
+      "to": "- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)**: review terms for acquisition funding scenarios.",
+      "sourcePaths": [
+        "src/content/guides/business-loan-terms-explained-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — How second-ranking property security can support commercial funding.",
+      "to": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: How second-ranking property security can support commercial funding.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — The broader mortgage-security framework for business borrowers.",
+      "to": "- **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: The broader mortgage-security framework for business borrowers.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — How property-backed commercial lending is assessed.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: How property-backed commercial lending is assessed.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Why lender type affects speed, flexibility and risk.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Why lender type affects speed, flexibility and risk.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — When caveat security may be used for urgent business funding.",
+      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: When caveat security may be used for urgent business funding.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)** — Comparing secured and unsecured commercial finance.",
+      "to": "- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: Comparing secured and unsecured commercial finance.",
+      "sourcePaths": [
+        "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — The core national guide to structures, deposits, and lender expectations.",
+      "to": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: The core national guide to structures, deposits, and lender expectations.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Relevant if a mainstream lender is too slow or too conservative.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Relevant if a mainstream lender is too slow or too conservative.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful for Perth borrowers replacing maturing or unsuitable debt.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful for Perth borrowers replacing maturing or unsuitable debt.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Important when a WA settlement cannot wait for standard approval timing.",
+      "to": "- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Important when a WA settlement cannot wait for standard approval timing.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Helps explain why some Perth assets attract stronger terms than others.",
+      "to": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Helps explain why some Perth assets attract stronger terms than others.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — A practical comparison when certainty matters more than a headline rate.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A practical comparison when certainty matters more than a headline rate.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The pillar guide for commercial property lending structures, assessment, and security.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The pillar guide for commercial property lending structures, assessment, and security.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)** — How to choose a broker for complex commercial property scenarios.",
+      "to": "- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: How to choose a broker for complex commercial property scenarios.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — How lender types differ in policy, speed, and appetite.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: How lender types differ in policy, speed, and appetite.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Strategic comparison of mainstream and private credit pathways.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Strategic comparison of mainstream and private credit pathways.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant where the declined bank application was part of a refinance.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant where the declined bank application was part of a refinance.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Broader context for private credit and scenario-led lending.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Broader context for private credit and scenario-led lending.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Start here for the full commercial property lending framework.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Start here for the full commercial property lending framework.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Compare lender types after a decline.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Compare lender types after a decline.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Understand what lenders usually check.",
+      "to": "- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Understand what lenders usually check.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Useful before resubmitting a property finance file.",
+      "to": "- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Useful before resubmitting a property finance file.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)** — Relevant if the decline is tied to an existing facility problem.",
+      "to": "- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)**: Relevant if the decline is tied to an existing facility problem.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broad overview of structures, lender types, and approval criteria.",
+      "to": "- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broad overview of structures, lender types, and approval criteria.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-deposits-how-much-do-you-need.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property LVR Explained: Maximise Your Borrowing](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)** — How lenders compare proposed debt with the value they accept.",
+      "to": "- **[Commercial Property LVR Explained: Maximise Your Borrowing](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)**: How lenders compare proposed debt with the value they accept.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-deposits-how-much-do-you-need.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Serviceability: How Much Can You Borrow?](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How income, expenses and existing debt feed the borrowing discussion.",
+      "to": "- **[Commercial Property Loan Serviceability: How Much Can You Borrow?](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How income, expenses and existing debt feed the borrowing discussion.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loan-deposits-how-much-do-you-need.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — The national pillar guide covering structures, LVRs, and lender expectations.",
+      "to": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: The national pillar guide covering structures, LVRs, and lender expectations.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful if your Brisbane deal is really a refinance or maturity problem.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful if your Brisbane deal is really a refinance or maturity problem.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Relevant when settlement timing is tighter than a standard bank process.",
+      "to": "- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Relevant when settlement timing is tighter than a standard bank process.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Helps when a bank is too slow or too conservative for the scenario.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Helps when a bank is too slow or too conservative for the scenario.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Explains how valuation risk affects Brisbane borrowing capacity.",
+      "to": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Explains how valuation risk affects Brisbane borrowing capacity.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — Breaks down how lenders test repayment capacity.",
+      "to": "- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Breaks down how lenders test repayment capacity.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar for operating cash flow.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating cash flow.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)** — broader construction and development funding context.",
+      "to": "- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: broader construction and development funding context.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Property Development Loans](/resources/guides/property-development-loans-complete-funding-guide)** — funding structures for property developers and staged projects.",
+      "to": "- **[Property Development Loans](/resources/guides/property-development-loans-complete-funding-guide)**: funding structures for property developers and staged projects.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — receivables-backed cash-flow funding.",
+      "to": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-backed cash-flow funding.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when short-term pressure needs a cleaner debt structure.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when short-term pressure needs a cleaner debt structure.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how lender appetite changes when timing or documents are imperfect.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite changes when timing or documents are imperfect.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — operating cash-flow funding for commercial borrowers.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: operating cash-flow funding for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — funding linked to receivables.",
+      "to": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding linked to receivables.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)** — funding context for stalled or incomplete projects.",
+      "to": "- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)**: funding context for stalled or incomplete projects.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — restructuring pressure from multiple obligations.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring pressure from multiple obligations.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — comparing lender pathways where timing and documents matter.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing lender pathways where timing and documents matter.",
+      "sourcePaths": [
+        "src/content/guides/construction-retention-finance-for-builders-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Helpful if you need to understand where GST funding pressure usually appears.",
+      "to": "- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Helpful if you need to understand where GST funding pressure usually appears.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how commercial property borrowing is usually structured.",
+      "to": "- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how commercial property borrowing is usually structured.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Useful when the issue is short-term timing rather than permanent debt.",
+      "to": "- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Useful when the issue is short-term timing rather than permanent debt.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Good background if the settlement solution sits outside standard bank policy.",
+      "to": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Good background if the settlement solution sits outside standard bank policy.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Relevant when the real issue is borrower contribution, structure, and lender fit.",
+      "to": "- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Relevant when the real issue is borrower contribution, structure, and lender fit.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Useful if settlement risk is being caused by preparation gaps.",
+      "to": "- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Useful if settlement risk is being caused by preparation gaps.",
+      "sourcePaths": [
+        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — the documents and assessment factors commercial lenders usually review.",
+      "to": "- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: the documents and assessment factors commercial lenders usually review.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — how term length, repayment structure, covenants, and exit conditions work.",
+      "to": "- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: how term length, repayment structure, covenants, and exit conditions work.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — funding options for operating cash-flow pressure.",
+      "to": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: funding options for operating cash-flow pressure.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — how revolving credit differs from a fixed-term business loan.",
+      "to": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: how revolving credit differs from a fixed-term business loan.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — when consolidating business debts may simplify cash flow.",
+      "to": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: when consolidating business debts may simplify cash flow.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — how private lenders assess eligible commercial borrowers.",
+      "to": "- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: how private lenders assess eligible commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main guide for commercial property-backed facilities.",
+      "to": "- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main guide for commercial property-backed facilities.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Short-Term Business Finance](/resources/guides/short-term-business-finance-australia)** — how short-term facilities work when timing is the main issue.",
+      "to": "- **[Short-Term Business Finance](/resources/guides/short-term-business-finance-australia)**: how short-term facilities work when timing is the main issue.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — understand the conditions inside a lender proposal.",
+      "to": "- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: understand the conditions inside a lender proposal.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — options for trading cash-flow gaps.",
+      "to": "- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: options for trading cash-flow gaps.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare lender assessment styles.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender assessment styles.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinancing pathways for commercial borrowers.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinancing pathways for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/how-to-get-a-business-loan-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — options where plant, equipment, or other assets support the deal.",
+      "to": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: options where plant, equipment, or other assets support the deal.",
+      "sourcePaths": [
+        "src/content/guides/low-doc-business-finance.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Contact Emet Capital](/contact)** — speak with a broker about a reduced-doc commercial scenario.",
+      "to": "- **[Contact Emet Capital](/contact)**: speak with a broker about a reduced-doc commercial scenario.",
+      "sourcePaths": [
+        "src/content/guides/low-doc-business-finance.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — how business borrowers consolidate multiple debts into a cleaner structure.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: how business borrowers consolidate multiple debts into a cleaner structure.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — practical working-capital finance options for Australian businesses.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: practical working-capital finance options for Australian businesses.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Cashflow Facility Stack](/resources/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance)** — compare line of credit, working capital, and invoice finance structures.",
+      "to": "- **[Cashflow Facility Stack](/resources/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance)**: compare line of credit, working capital, and invoice finance structures.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — where private commercial loans may fit after bank timing or policy constraints.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: where private commercial loans may fit after bank timing or policy constraints.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank lending paths.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank lending paths.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)** — use business assets and receivables to support funding where appropriate.",
+      "to": "- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)**: use business assets and receivables to support funding where appropriate.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — useful if more than one facility needs to be cleaned up.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: useful if more than one facility needs to be cleaned up.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare structured funding for day-to-day cash-flow needs.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare structured funding for day-to-day cash-flow needs.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — relevant when slow-paying debtors are the main pressure.",
+      "to": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: relevant when slow-paying debtors are the main pressure.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand flexible non-bank options for commercial borrowers.",
+      "to": "- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand flexible non-bank options for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — compare lender types before choosing a pathway.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: compare lender types before choosing a pathway.",
+      "sourcePaths": [
+        "src/content/guides/merchant-cash-advance-refinance-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — The main guide to buying an established business with debt and equity.",
+      "to": "- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: The main guide to buying an established business with debt and equity.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — How commercial property security can support business lending.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: How commercial property security can support business lending.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets can strengthen a commercial finance application.",
+      "to": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can strengthen a commercial finance application.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Funding fitout, dispensary equipment and operational assets.",
+      "to": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Funding fitout, dispensary equipment and operational assets.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Funding day-to-day cash flow after settlement.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Funding day-to-day cash flow after settlement.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Comparing mainstream and private lender assessment styles.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Comparing mainstream and private lender assessment styles.",
+      "sourcePaths": [
+        "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — the main refinance hub for business and investor scenarios.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: the main refinance hub for business and investor scenarios.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — explains private lender assessment and commercial use cases.",
+      "to": "- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: explains private lender assessment and commercial use cases.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)** — useful when refinance pressure comes from a covenant issue.",
+      "to": "- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)**: useful when refinance pressure comes from a covenant issue.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Finance for Short-WALE Assets](/resources/guides/commercial-property-finance-short-wale-assets-australia)** — relevant where lease profile is affecting lender appetite.",
+      "to": "- **[Commercial Property Finance for Short-WALE Assets](/resources/guides/commercial-property-finance-short-wale-assets-australia)**: relevant where lease profile is affecting lender appetite.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compares bank and private lending trade-offs.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compares bank and private lending trade-offs.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — explains lender type differences for commercial borrowers.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: explains lender type differences for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main commercial property finance hub.",
+      "to": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main commercial property finance hub.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — practical refinance pathways and lender assessment.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: practical refinance pathways and lender assessment.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — how private lending works for commercial borrowers.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: how private lending works for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — what valuation evidence lenders review.",
+      "to": "- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: what valuation evidence lenders review.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — broader private commercial lending scenarios.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: broader private commercial lending scenarios.",
+      "sourcePaths": [
+        "src/content/guides/private-credit-refinance-commercial-property-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how non-bank funding differs from traditional bank credit.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how non-bank funding differs from traditional bank credit.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — when private credit replaces bank finance for businesses.",
+      "to": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: when private credit replaces bank finance for businesses.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — practical SME borrower scenarios.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: practical SME borrower scenarios.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial property finance context.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property finance context.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md",
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — core guide to non-bank private lending.",
+      "to": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: core guide to non-bank private lending.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)** — terminology and borrower implications.",
+      "to": "- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)**: terminology and borrower implications.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — SME-focused private loan scenarios.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: SME-focused private loan scenarios.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)** — property-backed private mortgage structures.",
+      "to": "- **[Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)**: property-backed private mortgage structures.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader property finance context.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader property finance context.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — the main private lending pillar guide for business borrowers.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending pillar guide for business borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — how private credit can replace bank finance in some files.",
+      "to": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: how private credit can replace bank finance in some files.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and private lender assessment.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and private lender assessment.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — practical private commercial loan structures for SMEs.",
+      "to": "- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: practical private commercial loan structures for SMEs.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial finance fundamentals.",
+      "to": "- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed commercial finance fundamentals.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — using property equity behind an existing first mortgage.",
+      "to": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: using property equity behind an existing first mortgage.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)** — private mortgage lender context for property-backed business borrowing.",
+      "to": "- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)**: private mortgage lender context for property-backed business borrowing.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)** — how short-term private lender files are assessed.",
+      "to": "- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term private lender files are assessed.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)** — refinance pathways for commercial borrowers.",
+      "to": "- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)**: refinance pathways for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — urgent property-backed business funding context.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: urgent property-backed business funding context.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when consolidation may be more suitable than short-term private debt.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when consolidation may be more suitable than short-term private debt.",
+      "sourcePaths": [
+        "src/content/guides/private-debt-vs-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — the core private lending explainer for commercial borrowers.",
+      "to": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: the core private lending explainer for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare flexibility, speed, documentation, cost, and risk.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexibility, speed, documentation, cost, and risk.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — a related guide focused on mortgage-backed private credit structures.",
+      "to": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: a related guide focused on mortgage-backed private credit structures.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — mainstream commercial property loan mechanics and assessment.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: mainstream commercial property loan mechanics and assessment.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — when a registered second mortgage may be used behind an existing first mortgage.",
+      "to": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: when a registered second mortgage may be used behind an existing first mortgage.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance pathways once the short-term issue is resolved.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance pathways once the short-term issue is resolved.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — educational guide to how caveat lending works in the Australian market.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: educational guide to how caveat lending works in the Australian market.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — compare short-term finance linked to sale or refinance events.",
+      "to": "- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: compare short-term finance linked to sale or refinance events.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — consider whether the real issue is multiple debts rather than a new facility.",
+      "to": "- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consider whether the real issue is multiple debts rather than a new facility.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand mainstream commercial property loan assessment.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand mainstream commercial property loan assessment.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-mortgage.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Broader explanation of private credit, lender appetite, and use cases",
+      "to": "- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Broader explanation of private credit, lender appetite, and use cases",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — Best reference for timing-sensitive transactions",
+      "to": "- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: Best reference for timing-sensitive transactions",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Useful where speed matters and property security is available",
+      "to": "- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Useful where speed matters and property security is available",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)** — Compare property-backed private lender types and positioning",
+      "to": "- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)**: Compare property-backed private lender types and positioning",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant when private lending is being used as a transition into longer-term debt",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when private lending is being used as a transition into longer-term debt",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Helpful if the structure may involve layered or second-position security",
+      "to": "- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Helpful if the structure may involve layered or second-position security",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — the core private lending explainer for commercial borrowers.",
+      "to": "- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: the core private lending explainer for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — how private mortgage structures are assessed and documented.",
+      "to": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: how private mortgage structures are assessed and documented.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)** — a closely related guide on property-backed private lending.",
+      "to": "- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)**: a closely related guide on property-backed private lending.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare timing, flexibility, and trade-offs.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare timing, flexibility, and trade-offs.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)** — deeper detail on lender assessment and structure.",
+      "to": "- **[Private Mortgage Lending](/resources/guides/private-mortgage-lending-commercial-borrowers)**: deeper detail on lender assessment and structure.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)** — related property-backed private lending guide.",
+      "to": "- **[Private Lending Mortgage](/resources/guides/private-lending-mortgage)**: related property-backed private lending guide.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial mortgage context.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial mortgage context.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing](/services/refinancing-solutions)** — options when a longer-term refinance is possible.",
+      "to": "- **[Commercial Property Refinancing](/services/refinancing-solutions)**: options when a longer-term refinance is possible.",
+      "sourcePaths": [
+        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — how second mortgages work for commercial borrowers.",
+      "to": "- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: how second mortgages work for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)** — options when the first loan is staying in place.",
+      "to": "- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: options when the first loan is staying in place.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Getting a Second Mortgage](/services/first-second-mortgages)** — borrower preparation and approval considerations.",
+      "to": "- **[Getting a Second Mortgage](/services/first-second-mortgages)**: borrower preparation and approval considerations.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)** — documents that make a file easier to assess.",
+      "to": "- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: documents that make a file easier to assess.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — when refinance is cleaner than adding a second mortgage.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: when refinance is cleaner than adding a second mortgage.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how lender appetite differs across the market.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite differs across the market.",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-consent-refused-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The main guide to commercial property finance structures and lender assessment.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The main guide to commercial property finance structures and lender assessment.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Fast Commercial Property Loans for Urgent Settlement](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)** — How urgent settlement finance works when timing is compressed.",
+      "to": "- **[Fast Commercial Property Loans for Urgent Settlement](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: How urgent settlement finance works when timing is compressed.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Key finance milestones before commercial settlement.",
+      "to": "- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Key finance milestones before commercial settlement.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — Short-term funding for timing gaps between property events.",
+      "to": "- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: Short-term funding for timing gaps between property events.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Fast property-backed finance where a caveat structure may be appropriate.",
+      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Fast property-backed finance where a caveat structure may be appropriate.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Accessing equity without replacing an existing first mortgage.",
+      "to": "- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Accessing equity without replacing an existing first mortgage.",
+      "sourcePaths": [
+        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)** — The main guide to SMSF commercial property lending.",
+      "to": "- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)**: The main guide to SMSF commercial property lending.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader commercial property lending structures and assessment.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broader commercial property lending structures and assessment.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — How commercial property refinance works for business borrowers and investors.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: How commercial property refinance works for business borrowers and investors.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess commercial property-backed scenarios.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess commercial property-backed scenarios.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How income, rent and borrower capacity affect loan size.",
+      "to": "- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How income, rent and borrower capacity affect loan size.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type changes timing, documentation and flexibility.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type changes timing, documentation and flexibility.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)** — Core guide to SMSF commercial property borrowing.",
+      "to": "- **[SMSF Loans for Commercial Property](/resources/guides/smsf-loans-for-commercial-property)**: Core guide to SMSF commercial property borrowing.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — General commercial refinance pathways.",
+      "to": "- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: General commercial refinance pathways.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Main commercial property finance hub.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Main commercial property finance hub.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Private credit assessment for commercial borrowers.",
+      "to": "- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Private credit assessment for commercial borrowers.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Comparing lender flexibility, timing and documentation.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Comparing lender flexibility, timing and documentation.",
+      "sourcePaths": [
+        "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — compare confirmed-order funding with broader trade-cycle finance.",
+      "to": "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare confirmed-order funding with broader trade-cycle finance.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — useful when cash is tied up after goods arrive.",
+      "to": "- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: useful when cash is tied up after goods arrive.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — compare funding after invoices have been issued.",
+      "to": "- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: compare funding after invoices have been issued.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Import GST and Customs Duty Finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses)** — relevant where customs charges create the timing gap.",
+      "to": "- **[Import GST and Customs Duty Finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses)**: relevant where customs charges create the timing gap.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader business cash-flow funding context.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader business cash-flow funding context.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — compare supplier, import, and confirmed-order funding structures.",
+      "to": "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare supplier, import, and confirmed-order funding structures.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Unsecured Business Loan Lenders](/resources/guides/unsecured-business-loan-lenders-australia)** — compare lender types and broker-side selection factors.",
+      "to": "- **[Unsecured Business Loan Lenders](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender types and broker-side selection factors.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — understand broader cash-flow funding options.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: understand broader cash-flow funding options.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)** — compare security, structure, and repayment trade-offs.",
+      "to": "- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)**: compare security, structure, and repayment trade-offs.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)** — see when business assets may support a stronger facility.",
+      "to": "- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: see when business assets may support a stronger facility.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — compare revolving credit with one-off loans.",
+      "to": "- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: compare revolving credit with one-off loans.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand non-bank commercial lending options.",
+      "to": "- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand non-bank commercial lending options.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "1. **Revenue consistency** — whether deposits are regular and explainable.",
+      "to": "1. **Revenue consistency**: whether deposits are regular and explainable.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "2. **Bank conduct** — dishonours, overdrawn accounts, returned payments, and unusual transfers.",
+      "to": "2. **Bank conduct**: dishonours, overdrawn accounts, returned payments, and unusual transfers.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "3. **Business age** — established businesses usually have more lender options than startups.",
+      "to": "3. **Business age**: established businesses usually have more lender options than startups.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "4. **Existing repayment load** — current loans, overdrafts, merchant advances, and equipment finance.",
+      "to": "4. **Existing repayment load**: current loans, overdrafts, merchant advances, and equipment finance.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "5. **Purpose of funds** — whether the requested amount connects to a real business need.",
+      "to": "5. **Purpose of funds**: whether the requested amount connects to a real business need.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "6. **Director profile** — credit history, guarantees, and previous insolvency issues.",
+      "to": "6. **Director profile**: credit history, guarantees, and previous insolvency issues.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "7. **Industry risk** — some sectors need more explanation because revenue is seasonal or project-based.",
+      "to": "7. **Industry risk**: some sectors need more explanation because revenue is seasonal or project-based.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Unsecured Business Loan Lenders in Australia](/resources/guides/unsecured-business-loan-lenders-australia)** — compare lender channels before applying.",
+      "to": "- **[Unsecured Business Loan Lenders in Australia](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender channels before applying.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader cash-flow finance options for SMEs.",
+      "to": "- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader cash-flow finance options for SMEs.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Secured Business Loans in Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)** — understand asset and property-backed alternatives.",
+      "to": "- **[Secured Business Loans in Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)**: understand asset and property-backed alternatives.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank funding paths.",
+      "to": "- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank funding paths.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)** — consider asset finance where the funding need is equipment-related.",
+      "to": "- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)**: consider asset finance where the funding need is equipment-related.",
+      "sourcePaths": [
+        "src/content/guides/unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)** — The main guide to funding established business purchases.",
+      "to": "- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)**: The main guide to funding established business purchases.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess secured commercial transactions.",
+      "to": "- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess secured commercial transactions.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — When non-bank debt may replace bank funding.",
+      "to": "- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: When non-bank debt may replace bank funding.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Which borrowers tend to fit different lender types.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Which borrowers tend to fit different lender types.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — Related owner-transition funding using property equity.",
+      "to": "- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: Related owner-transition funding using property equity.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How tangible assets may support business funding.",
+      "to": "- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How tangible assets may support business funding.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — Useful if the acquisition includes restructuring existing business liabilities.",
+      "to": "- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: Useful if the acquisition includes restructuring existing business liabilities.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Loan Rates: Banks vs Private Lenders](/resources/guides/commercial-mortgage-rates-australia-complete-guide)** — How to compare lender pricing without focusing only on headline rates.",
+      "to": "- **[Commercial Loan Rates: Banks vs Private Lenders](/resources/guides/commercial-mortgage-rates-australia-complete-guide)**: How to compare lender pricing without focusing only on headline rates.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Loan Guarantors](/resources/guides/guarantor-requirements-for-commercial-property-loans)** — Relevant where directors or property owners support the facility.",
+      "to": "- **[Commercial Property Loan Guarantors](/resources/guides/guarantor-requirements-for-commercial-property-loans)**: Relevant where directors or property owners support the facility.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Second Mortgage for Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — Related transition finance for ownership changes.",
+      "to": "- **[Second Mortgage for Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: Related transition finance for ownership changes.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — Useful if the buyer's funding path has already been declined by a bank.",
+      "to": "- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: Useful if the buyer's funding path has already been declined by a bank.",
+      "sourcePaths": [
+        "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Core guide to how bridging facilities are commonly structured.",
+      "to": "- **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Core guide to how bridging facilities are commonly structured.",
+      "sourcePaths": [
+        "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)** — Useful for hard settlement dates and auction risk.",
+      "to": "- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)**: Useful for hard settlement dates and auction risk.",
+      "sourcePaths": [
+        "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Swing Loans Explained: Seamless Property Transitions](/resources/guides/swing-loans-explained-seamless-property-transitions)** — Helpful if the bridge is tied to one property sale funding another purchase.",
+      "to": "- **[Swing Loans Explained: Seamless Property Transitions](/resources/guides/swing-loans-explained-seamless-property-transitions)**: Helpful if the bridge is tied to one property sale funding another purchase.",
+      "sourcePaths": [
+        "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md"
+      ]
+    },
+    {
+      "kind": "bold-lead-colon",
+      "from": "- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Relevant if the deal is being shaped by lender fit and timing.",
+      "to": "- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Relevant if the deal is being shaped by lender fit and timing.",
+      "sourcePaths": [
+        "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Asset-backed lending represents a sophisticated financing approach where businesses leverage their existing assets as security for working capital, growth funding, or strategic initiatives. Unlike traditional unsecured lending that relies primarily on cash flow and creditworthiness, asset-backed facilities focus on the value and quality of underlying business assets to determine lending capacity and terms. For businesses seeking [asset-backed lending solutions](/services/asset-backed-lending), understanding these principles is crucial for maximizing borrowing capacity.",
+      "to": "Asset-backed lending represents a sophisticated financing approach where businesses use their existing assets as security for working capital, growth funding, or strategic initiatives. Unlike traditional unsecured lending that relies primarily on cash flow and creditworthiness, asset-backed facilities focus on the value and quality of underlying business assets to determine lending capacity and terms. For businesses seeking [asset-backed lending solutions](/services/asset-backed-lending), understanding these principles is important for maximizing borrowing capacity.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Asset-backed lending encompasses various structures including inventory financing, receivables funding, plant and equipment loans, and comprehensive asset-based facilities that combine multiple asset categories. Pricing and structure vary by lender, asset type, security quality, business profile, facility term, and exit or repayment pathway.",
+      "to": "Asset-backed lending encompasses various structures including inventory financing, receivables funding, plant and equipment loans, and asset-based facilities that combine multiple asset categories. Pricing and structure vary by lender, asset type, security quality, business profile, facility term, and exit or repayment pathway.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "This comprehensive guide examines asset-backed lending and asset finance options available to Australian businesses, covering structures, eligibility criteria, application processes, and strategic considerations. Whether seeking working capital solutions, expansion funding, or acquisition finance, understanding asset-backed lending principles helps businesses optimise their financing arrangements while managing associated risks and maximising operational benefits.",
+      "to": "This guide examines asset-backed lending and asset finance options available to Australian businesses, covering structures, eligibility criteria, application processes, and strategic considerations. Whether seeking working capital solutions, expansion funding, or acquisition finance, understanding asset-backed lending principles helps businesses optimise their financing arrangements while managing associated risks and maximising operational benefits.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "> **📚 Complete Guide**: This is Emet Capital's comprehensive guide to asset finance in Australia. Whether you're exploring this financing option for the first time or comparing solutions for a specific transaction, this guide covers everything from fundamentals to advanced strategies.",
+      "to": "> **📚 Complete Guide**: This is Emet Capital's guide to asset finance in Australia. If you are exploring this financing option for the first time or comparing solutions for a specific transaction, this guide covers everything from fundamentals to advanced strategies.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Lenders conduct comprehensive asset valuations using professional appraisers, market analysis, and liquidation value assessments to determine appropriate advance rates. These rates vary by asset type and lender policy depending on liquidity, market demand, and disposal characteristics.",
+      "to": "Lenders conduct asset valuations using professional appraisers, market analysis, and liquidation value assessments to determine appropriate advance rates. These rates vary by asset type and lender policy depending on liquidity, market demand, and disposal characteristics.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Asset-backed lending encompasses various specialised structures tailored to different asset types and business requirements. Understanding these options helps businesses select appropriate facilities for their specific circumstances and asset profiles.",
+      "to": "Asset-backed lending encompasses various specialised structures specific to different asset types and business requirements. Understanding these options helps businesses select appropriate facilities for their specific circumstances and asset profiles.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Receivables financing advances funds against outstanding customer invoices, with availability depending on debtor quality, invoice verification, concentration risk, and lender policy. For comprehensive solutions covering the complete invoicing cycle, [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) provides detailed structures for managing accounts receivable funding.",
+      "to": "Receivables financing advances funds against outstanding customer invoices, with availability depending on debtor quality, invoice verification, concentration risk, and lender policy. For solutions covering the complete invoicing cycle, [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) provides detailed structures for managing accounts receivable funding.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Equipment-based lending utilises existing plant, machinery, and equipment as security for various funding purposes beyond original purchase financing. For businesses considering new equipment acquisitions, [equipment finance and leasing](/resources/guides/equipment-finance-and-leasing-australia) offers comprehensive options for machinery and vehicle purchases.",
+      "to": "Equipment-based lending utilises existing plant, machinery, and equipment as security for various funding purposes beyond original purchase financing. For businesses considering new equipment acquisitions, [equipment finance and leasing](/resources/guides/equipment-finance-and-leasing-australia) offers options for machinery and vehicle purchases.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "### Comprehensive Asset-Based Facilities",
+      "to": "### Asset-Based Facilities",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Multi-asset facilities combine inventory, receivables, equipment, and other assets into single borrowing arrangements with aggregate lending limits. For businesses requiring ongoing operational funding, [working capital loans](/resources/guides/working-capital-loans-for-smes) provide tailored solutions that complement asset-backed facilities.",
+      "to": "Multi-asset facilities combine inventory, receivables, equipment, and other assets into single borrowing arrangements with aggregate lending limits. For businesses requiring ongoing operational funding, [working capital loans](/resources/guides/working-capital-loans-for-smes) provide specific solutions that complement asset-backed facilities.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Comprehensive facilities suit larger businesses with diverse asset bases requiring substantial funding capacity and preferring single-source solutions over multiple specialist arrangements with different lenders and varying terms.",
+      "to": "These facilities suit larger businesses with diverse asset bases requiring substantial funding capacity and preferring single-source solutions over multiple specialist arrangements with different lenders and varying terms.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Asset-backed facilities require comprehensive documentation including asset registers, insurance policies, storage agreements, and security registrations. Regular reporting obligations include asset movements, valuations updates, and compliance certifications.",
+      "to": "Asset-backed facilities require documentation including asset registers, insurance policies, storage agreements, and security registrations. Regular reporting obligations include asset movements, valuations updates, and compliance certifications.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Opportunity cost analysis should consider alternative funding sources including equity injection, asset disposal, or operational improvements that might reduce funding requirements. Professional advice helps optimise financing decisions based on comprehensive cost-benefit assessment.",
+      "to": "Opportunity cost analysis should consider alternative funding sources including equity injection, asset disposal, or operational improvements that might reduce funding requirements. Professional advice helps optimise financing decisions based on cost-benefit assessment.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "### Comprehensive Documentation Requirements",
+      "to": "### Documentation Requirements",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Asset-backed lending involves specific risks related to asset values, market conditions, and operational factors that require comprehensive management strategies to ensure successful facility outcomes.",
+      "to": "Asset-backed lending involves specific risks related to asset values, market conditions, and operational factors that require management strategies to ensure successful facility outcomes.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Understanding the various asset-backed lending structures, from inventory and receivables financing to comprehensive multi-asset facilities, helps businesses select optimal arrangements for their specific asset profiles and funding requirements. Professional asset management and robust operational systems enhance facility performance and often enable improved terms.",
+      "to": "Understanding the various asset-backed lending structures, from inventory and receivables financing to multi-asset facilities, helps businesses select optimal arrangements for their specific asset profiles and funding requirements. Professional asset management and robust operational systems enhance facility performance and often enable improved terms.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The application process requires comprehensive documentation and professional presentation to demonstrate asset quality and management capability. Businesses that invest in appropriate systems and professional advice typically achieve better facility terms and stronger borrowing-base treatment than those with basic approaches.",
+      "to": "The application process requires documentation and professional presentation to demonstrate asset quality and management capability. Businesses that invest in appropriate systems and professional advice typically achieve better facility terms and stronger borrowing-base treatment than those with basic approaches.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Risk management remains crucial in asset-backed lending, requiring attention to asset values, market conditions, and operational factors that could impact facility performance. Conservative structuring, appropriate insurance coverage, and professional management help mitigate these risks effectively.",
+      "to": "Risk management remains important in asset-backed lending, requiring attention to asset values, market conditions, and operational factors that could impact facility performance. Conservative structuring, appropriate insurance coverage, and professional management help mitigate these risks effectively.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The Australian asset-backed lending market continues evolving with new technologies, specialised lenders, and innovative structures expanding options for businesses seeking asset-based financing solutions. Those who understand these developments and maintain sophisticated asset management practices can leverage asset-backed lending strategically to support growth and operational excellence across diverse industry sectors and business circumstances.",
+      "to": "The Australian asset-backed lending market continues evolving with new technologies, specialised lenders, and innovative structures expanding options for businesses seeking asset-based financing solutions. Those who understand these developments and maintain sophisticated asset management practices can use asset-backed lending strategically to support growth and operational excellence across diverse industry sectors and business circumstances.",
+      "sourcePaths": [
+        "src/content/guides/asset-backed-lending-and-asset-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative comparison — not a market quote",
+      "to": "## Illustrative comparison: not a market quote",
+      "sourcePaths": [
+        "src/content/guides/commercial-mortgage-rates-australia-complete-guide.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "An owner-occupier compares a longer-term bank refinance with a shorter non-bank facility. The bank indication has a lower headline rate but needs additional financial evidence and time. The non-bank indication has a higher total cost but may fit the transaction deadline. The right comparison includes the cost of delay, all lender fees, refinance risk and the business’s ability to service either structure—not a claim that one lender type is always better.",
+      "to": "An owner-occupier compares a longer-term bank refinance with a shorter non-bank facility. The bank indication has a lower headline rate but needs additional financial evidence and time. The non-bank indication has a higher total cost but may fit the transaction deadline. The right comparison includes the cost of delay, all lender fees, refinance risk and the business’s ability to service either structure: not a claim that one lender type is always better.",
+      "sourcePaths": [
+        "src/content/guides/commercial-mortgage-rates-australia-complete-guide.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "A fabrication business in Kewdale may refinance an owner-occupied industrial site to replace a lender nearing maturity and unlock a cleaner long-term structure. An investor in West Perth may seek funding against a tenanted office asset where lease strength supports the debt but valuation discipline still matters. A borrower buying a small industrial facility in Osborne Park may need fast settlement support before a mainstream lender can finish the deal.",
+      "to": "A fabrication business in Kewdale may refinance an owner-occupied industrial site to replace a lender nearing maturity and get a cleaner long-term structure. An investor in West Perth may seek funding against a tenanted office asset where lease strength supports the debt but valuation discipline still matters. A borrower buying a small industrial facility in Osborne Park may need fast settlement support before a mainstream lender can finish the deal.",
+      "sourcePaths": [
+        "src/content/guides/commercial-property-finance-perth-wa-market-insights.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The finance decision can still be valid when an asset does not produce revenue directly—for example, safety or compliance equipment—but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.",
+      "to": "The finance decision can still be valid when an asset does not produce revenue directly, for example, safety or compliance equipment, but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.",
+      "sourcePaths": [
+        "src/content/guides/equipment-finance-and-leasing-australia.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "When you're securing finance for commercial property, you'll likely encounter the term \"[first mortgage](/resources/guides/second-mortgages-for-business-guide) loan.\" It's the most common form of property lending in Australia, but understanding how it works—and why it takes priority over other debts—can make a significant difference to your borrowing capacity and interest rate.",
+      "to": "When you're securing finance for commercial property, you'll likely encounter the term \"[first mortgage](/resources/guides/second-mortgages-for-business-guide) loan.\" It's the most common form of property lending in Australia, but understanding how it works, and why it takes priority over other debts, can make a significant difference to your borrowing capacity and interest rate.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "For business owners and property investors, first mortgages represent the foundation of [commercial property](/resources/guides/commercial-property-loans-australia-complete-guide) finance. Whether you're purchasing an office building in Melbourne, a warehouse in Brisbane, or a retail space in Perth, your first mortgage will likely provide 60-70% of the property's value. The security position, loan terms, and interest rates all differ significantly from second-tier lending options.",
+      "to": "For business owners and property investors, first mortgages represent the foundation of [commercial property](/resources/guides/commercial-property-loans-australia-complete-guide) finance. If you are purchasing an office building in Melbourne, a warehouse in Brisbane, or a retail space in Perth, your first mortgage will likely provide 60-70% of the property's value. The security position, loan terms, and interest rates all differ significantly from second-tier lending options.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Documentation and approval processes also differ. First mortgage applications typically involve comprehensive financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.",
+      "to": "Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Loan-to-value ratios for first mortgages typically max out at 65-70% for most commercial properties. Premium assets in high-demand locations—like retail spaces in established Melbourne shopping districts—might qualify for 75% LVR. Industrial properties, specialised assets, or properties in regional areas often face stricter limits around 60-65% LVR. Your deposit or equity requirement will be 30-40% of the property's value.",
+      "to": "Loan-to-value ratios for first mortgages typically max out at 65-70% for most commercial properties. Premium assets in high-demand locations, like retail spaces in established Melbourne shopping districts, might qualify for 75% LVR. Industrial properties, specialised assets, or properties in regional areas often face stricter limits around 60-65% LVR. Your deposit or equity requirement will be 30-40% of the property's value.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Interest rate structure—fixed versus variable—requires careful thought for commercial first mortgages. Fixed rates provide certainty for budgeting but typically carry break costs if you need to exit early. Variable rates offer flexibility but expose you to rate increases. Many businesses split their first mortgage between fixed and variable portions, balancing certainty and flexibility. A $2 million first mortgage might be 50% fixed at 7.1% for five years, 50% variable starting at 7.4%.",
+      "to": "Interest rate structure, fixed versus variable, requires careful thought for commercial first mortgages. Fixed rates provide certainty for budgeting but typically carry break costs if you need to exit early. Variable rates offer flexibility but expose you to rate increases. Many businesses split their first mortgage between fixed and variable portions, balancing certainty and flexibility. A $2 million first mortgage might be 50% fixed at 7.1% for five years, 50% variable starting at 7.4%.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Professional advice from experienced finance brokers, accountants, and lawyers is valuable before committing to a commercial first mortgage. The loan structure, entity ownership, tax implications, and security arrangements all require specialist knowledge. Discuss their fee structure upfront—brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models. This investment in professional guidance often saves significantly more than it costs.",
+      "to": "Professional advice from experienced finance brokers, accountants, and lawyers is valuable before committing to a commercial first mortgage. The loan structure, entity ownership, tax implications, and security arrangements all require specialist knowledge. Discuss their fee structure upfront: brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models. This investment in professional guidance often saves significantly more than it costs.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Refinancing involves applying for a new first mortgage with a different lender to pay out your existing first mortgage. The process mirrors obtaining an original first mortgage—the new lender conducts fresh valuations, serviceability assessments, and credit checks. If approved, the new lender pays out your existing first mortgage at settlement, and their security interest replaces the previous lender's position. Refinancing makes sense when you can secure rates 0.5%+ lower, need to access equity, or want different loan terms.",
+      "to": "Refinancing involves applying for a new first mortgage with a different lender to pay out your existing first mortgage. The process mirrors obtaining an original first mortgage: the new lender conducts fresh valuations, serviceability assessments, and credit checks. If approved, the new lender pays out your existing first mortgage at settlement, and their security interest replaces the previous lender's position. Refinancing makes sense when you can secure rates 0.5%+ lower, need to access equity, or want different loan terms.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "First mortgage loans represent the cornerstone of commercial property finance in Australia, offering businesses the most competitive rates and largest loan amounts available in the property lending market. Understanding how these loans work—from security positions to LVR calculations to interest rate structures—helps you make informed decisions about whether a first mortgage suits your property acquisition or refinancing needs.",
+      "to": "First mortgage loans represent the cornerstone of commercial property finance in Australia, offering businesses the most competitive rates and largest loan amounts available in the property lending market. Understanding how these loans work, from security positions to LVR calculations to interest rate structures, helps you make informed decisions about whether a first mortgage suits your property acquisition or refinancing needs.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare comprehensive applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.",
+      "to": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security – something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.",
+      "to": "The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative Structure Choice — Not a Client Outcome",
+      "to": "## Illustrative Structure Choice: Not a Client Outcome",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback—not an assumption that one structure is always cheaper.",
+      "to": "A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback: not an assumption that one structure is always cheaper.",
+      "sourcePaths": [
+        "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative evidence pathway — not a client outcome",
+      "to": "## Illustrative evidence pathway: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/no-doc-abn-loans.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "A business owner has current bank statements and BAS but the latest annual financial statements are still being prepared. The lender may consider the available trading evidence, property security, current debts, use of funds and refinance exit. That is an alternative evidence assessment—not an absence of documents or an approval promise.",
+      "to": "A business owner has current bank statements and BAS but the latest annual financial statements are still being prepared. The lender may consider the available trading evidence, property security, current debts, use of funds and refinance exit. That is an alternative evidence assessment: not an absence of documents or an approval promise.",
+      "sourcePaths": [
+        "src/content/guides/no-doc-abn-loans.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "> **Direct answer:** Neither private nor bank lending is universally better. Bank debt often suits stable, well-evidenced, longer-term needs that fit policy; private lending may suit a defined commercial transition where structure or timing matters. Compare total cost, conditions, certainty, security, term and exit—not the lender label alone.",
+      "to": "> **Direct answer:** Neither private nor bank lending is universally better. Bank debt often suits stable, well-evidenced, longer-term needs that fit policy; private lending may suit a defined commercial transition where structure or timing matters. Compare total cost, conditions, certainty, security, term and exit: not the lender label alone.",
+      "sourcePaths": [
+        "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "> **Direct answer:** A residual stock loan is post-completion finance secured by completed but unsold development stock. It can refinance construction debt, release part of the developer’s capital or fund an orderly sell-down. Lenders assess completion evidence, individual titles, valuation, existing presales, remaining stock quality, holding costs, sales evidence and the exit—not simply the project’s original end value.",
+      "to": "> **Direct answer:** A residual stock loan is post-completion finance secured by completed but unsold development stock. It can refinance construction debt, release part of the developer’s capital or fund an orderly sell-down. Lenders assess completion evidence, individual titles, valuation, existing presales, remaining stock quality, holding costs, sales evidence and the exit: not simply the project’s original end value.",
+      "sourcePaths": [
+        "src/content/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative residual-stock file — not a client outcome",
+      "to": "## Illustrative residual-stock file: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative example — not a client outcome",
+      "to": "## Illustrative example: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/second-mortgage-loan-equity-access-strategies.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative decision example — not a client outcome",
+      "to": "## Illustrative decision example: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/secured-vs-unsecured-business-loans-australia.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "A secured loan is backed up by collateral or security – something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Then compare the facility with the realistic cost of waiting, selling an asset, negotiating with the creditor, using receivables finance, or taking a longer conventional process. A transaction can be urgent and still fail the cost-benefit test.",
+      "to": "A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Then compare the facility with the realistic cost of waiting, selling an asset, negotiating with the creditor, using receivables finance, or taking a longer conventional process. A transaction can be urgent and still fail the cost-benefit test.",
+      "sourcePaths": [
+        "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "A wholesaler can buy discounted stock but has no firm customer orders and already has slow-moving inventory. Fast debt may secure the purchase, yet it also magnifies inventory and cash-flow risk. Purchase-order, trade or inventory finance—or declining the purchase—may be safer than property-backed debt.",
+      "to": "A wholesaler can buy discounted stock but has no firm customer orders and already has slow-moving inventory. Fast debt may secure the purchase, yet it also magnifies inventory and cash-flow risk. Purchase-order, trade or inventory finance, or declining the purchase, may be safer than property-backed debt.",
+      "sourcePaths": [
+        "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "This comprehensive guide examines trade finance solutions available to Australian businesses, covering application processes, cost structures, risk management strategies, and strategic considerations for different trade scenarios. Whether managing regular import cycles, pursuing export growth opportunities, or handling complex international transactions, understanding trade finance principles helps businesses optimize their international trade operations while managing associated risks effectively.",
+      "to": "This guide examines trade finance solutions available to Australian businesses, covering application processes, cost structures, risk management strategies, and strategic considerations for different trade scenarios. Whether managing regular import cycles, pursuing export growth opportunities, or handling complex international transactions, understanding trade finance principles helps businesses optimize their international trade operations while managing associated risks effectively.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Import documentary credit facilities combine letters of credit with funding arrangements, providing both supplier payment guarantees and working capital to manage cash flow requirements. For broader supply chain funding, [debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia) provides comprehensive solutions for managing international trade receivables.",
+      "to": "Import documentary credit facilities combine letters of credit with funding arrangements, providing both supplier payment guarantees and working capital to manage cash flow requirements. For broader supply chain funding, [debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia) provides solutions for managing international trade receivables.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can leverage inventory alongside other business assets for comprehensive working capital solutions.",
+      "to": "Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can leverage inventory alongside other business assets for working capital solutions.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Trade finance involves various risks including commercial, political, currency, and operational factors that require comprehensive management strategies to protect business interests and ensure successful transaction outcomes.",
+      "to": "Trade finance involves various risks including commercial, political, currency, and operational factors that require management strategies to protect business interests and ensure successful transaction outcomes.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Trade finance applications require comprehensive documentation demonstrating transaction viability, party creditworthiness, and appropriate risk mitigation measures. Understanding these requirements expedites approval processes and ensures optimal facility structuring.",
+      "to": "Trade finance applications require documentation demonstrating transaction viability, party creditworthiness, and appropriate risk mitigation measures. Understanding these requirements expedites approval processes and ensures optimal facility structuring.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Know Your Customer (KYC) and Anti-Money Laundering (AML) documentation ensures compliance with regulatory requirements across multiple jurisdictions, requiring comprehensive due diligence on all transaction parties.",
+      "to": "Know Your Customer (KYC) and Anti-Money Laundering (AML) documentation ensures compliance with regulatory requirements across multiple jurisdictions, requiring due diligence on all transaction parties.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Detailed applications require comprehensive documentation packages including financial analysis, transaction structures, risk assessments, and legal documentation for formal approval processes.",
+      "to": "Detailed applications require documentation packages including financial analysis, transaction structures, risk assessments, and legal documentation for formal approval processes.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The facility enables the export opportunity while providing comprehensive risk management, generating estimated profit margins of $350,000 after all costs including finance and insurance expenses.",
+      "to": "The facility enables the export opportunity while providing risk management, generating estimated profit margins of $350,000 after all costs including finance and insurance expenses.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Margin pricing reflects risk assessment including customer credit quality, country risks, transaction complexity, and security arrangements. Established trading relationships and comprehensive risk mitigation often enable competitive pricing.",
+      "to": "Margin pricing reflects risk assessment including customer credit quality, country risks, transaction complexity, and security arrangements. Established trading relationships and risk mitigation often enable competitive pricing.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Trade finance provides essential infrastructure supporting Australian businesses' participation in international markets through sophisticated risk management, payment security, and working capital solutions. The diversity of available instruments enables tailored solutions for different business circumstances and transaction requirements.",
+      "to": "Trade finance provides essential infrastructure supporting Australian businesses' participation in international markets through sophisticated risk management, payment security, and working capital solutions. The diversity of available instruments enables specific solutions for different business circumstances and transaction requirements.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The application process requires comprehensive documentation and professional presentation, though established trading relationships and proven track records often enable streamlined processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.",
+      "to": "The application process requires documentation and professional presentation, though established trading relationships and proven track records often enable streamlined processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "Risk management remains central to successful trade finance utilization, requiring attention to commercial, political, currency, and operational factors through appropriate mitigation strategies. Professional advice and comprehensive planning help optimize risk-return profiles for international trading activities.",
+      "to": "Risk management remains central to successful trade finance utilization, requiring attention to commercial, political, currency, and operational factors through appropriate mitigation strategies. Professional advice and planning help optimize risk-return profiles for international trading activities.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "The Australian trade finance market continues evolving with technological advances, regulatory changes, and new market entrants expanding options and improving efficiency. Businesses that understand these developments and maintain current knowledge can leverage trade finance strategically to support international growth objectives while managing associated risks effectively.",
+      "to": "The Australian trade finance market continues evolving with technological advances, regulatory changes, and new market entrants expanding options and improving efficiency. Businesses that understand these developments and maintain current knowledge can use trade finance strategically to support international growth objectives while managing associated risks effectively.",
+      "sourcePaths": [
+        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "This structure is crucial for non-bank lenders. Unlike big banks, non-banks cannot take customer deposits (savings accounts) to fund their loans. They rely almost entirely on the securitisation market (and warehouse facilities provided by major banks) to fund their lending books. The [Reserve Bank of Australia](https://www.rba.gov.au/publications/bulletin/2026/feb/recent-changes-in-credit-markets-and-their-implications-for-monetary-policy.html) has observed that the growth of non-bank and specialist lenders has been partly underpinned by favourable conditions in wholesale debt and securitisation markets, which have lowered non-bank lenders' funding costs.",
+      "to": "This structure is important for non-bank lenders. Unlike big banks, non-banks cannot take customer deposits (savings accounts) to fund their loans. They rely almost entirely on the securitisation market (and warehouse facilities provided by major banks) to fund their lending books. The [Reserve Bank of Australia](https://www.rba.gov.au/publications/bulletin/2026/feb/recent-changes-in-credit-markets-and-their-implications-for-monetary-policy.html) has observed that the growth of non-bank and specialist lenders has been partly underpinned by favourable conditions in wholesale debt and securitisation markets, which have lowered non-bank lenders' funding costs.",
+      "sourcePaths": [
+        "src/content/guides/understanding-secondary-mortgage-markets-australia.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "However, this reliance on capital markets means non-banks are more exposed to global volatility. If global bond yields rise or investor sentiment sours (as happened during the GFC and the early days of COVID-19), funding costs for non-banks can spike, forcing them to raise rates or tighten lending criteria. Thus, the liquidity of the secondary market is a direct barometer of the health and competitiveness of the Australian lending landscape.",
+      "to": "However, this reliance on capital markets means non-banks are more exposed to global volatility. If global bond yields rise or investor sentiment sours (as happened during the GFC and the early days of COVID-19), funding costs for non-banks can spike, forcing them to raise rates or tighten lending criteria. Thus, the liquidity of the secondary market is a direct barometer of the health and competitiveness of Australian lending.",
+      "sourcePaths": [
+        "src/content/guides/understanding-secondary-mortgage-markets-australia.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative scenario — not a client outcome",
+      "to": "## Illustrative scenario: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/what-is-private-lending-australia.md"
+      ]
+    },
+    {
+      "kind": "edited",
+      "from": "## Illustrative working-capital cycle — not a client outcome",
+      "to": "## Illustrative working-capital cycle: not a client outcome",
+      "sourcePaths": [
+        "src/content/guides/working-capital-loans-for-smes.md"
+      ]
+    }
+  ]
+}

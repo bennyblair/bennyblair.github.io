@@ -121,7 +121,7 @@ The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-f
 
 For layered lender documentation, see [priority agreements in second mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean).
 
-## Illustrative example — not a client outcome
+## Illustrative example: not a client outcome
 
 A profitable business needs capital for a partner buyout and owns property with an existing first mortgage. A second mortgage may preserve the first facility, but only if the buyout documents, post-transaction cash flow, property value, first-lender position and refinance or repayment exit all support the additional debt. A full refinance or staged vendor payment may be more suitable if the layered structure creates excessive cost or consent risk.
 

@@ -33,7 +33,7 @@ keywords: ["residual stock loans", "residual stock finance", "developer residual
 
 # Residual Stock Loans in Australia
 
-> **Direct answer:** A residual stock loan is post-completion finance secured by completed but unsold development stock. It can refinance construction debt, release part of the developer’s capital or fund an orderly sell-down. Lenders assess completion evidence, individual titles, valuation, existing presales, remaining stock quality, holding costs, sales evidence and the exit—not simply the project’s original end value.
+> **Direct answer:** A residual stock loan is post-completion finance secured by completed but unsold development stock. It can refinance construction debt, release part of the developer’s capital or fund an orderly sell-down. Lenders assess completion evidence, individual titles, valuation, existing presales, remaining stock quality, holding costs, sales evidence and the exit: not simply the project’s original end value.
 
 This page owns the post-completion residual-stock intent. It is distinct from [property development loans](/resources/guides/property-development-loans-complete-funding-guide), which fund acquisition and construction, and from a general [bridging loan](/resources/guides/bridging-finance-australia-complete-property-guide).
 
@@ -101,7 +101,7 @@ Compare interest, establishment, valuation, legal, line, review, extension, disc
 
 Model a base sell-down and a delayed or discounted case. A residual facility can create false comfort if its term is shorter than the realistic marketing period.
 
-## Illustrative residual-stock file — not a client outcome
+## Illustrative residual-stock file: not a client outcome
 
 A completed townhouse project has settled most presales and retains several unsold lots. The construction lender wants repayment. A residual lender would need the payout, completion and title evidence, lot-by-lot valuation, sales history, campaign, holding-cost budget and release-price waterfall. Equity release is only considered after those items show enough buffer for the debt and a slower exit.
 

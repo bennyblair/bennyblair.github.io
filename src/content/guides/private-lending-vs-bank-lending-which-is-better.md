@@ -33,7 +33,7 @@ sources:
 
 # Private Lending vs Bank Lending: Which Is Better?
 
-> **Direct answer:** Neither private nor bank lending is universally better. Bank debt often suits stable, well-evidenced, longer-term needs that fit policy; private lending may suit a defined commercial transition where structure or timing matters. Compare total cost, conditions, certainty, security, term and exit—not the lender label alone.
+> **Direct answer:** Neither private nor bank lending is universally better. Bank debt often suits stable, well-evidenced, longer-term needs that fit policy; private lending may suit a defined commercial transition where structure or timing matters. Compare total cost, conditions, certainty, security, term and exit: not the lender label alone.
 
 Private lending and bank lending are not competing versions of the same product. They solve different problems. Our [private lending options](/services/private-lending) page explains when a broker would put a deal to private lenders.
 
@@ -51,12 +51,12 @@ If you get that part wrong, you can waste weeks chasing the wrong credit path. I
 
 Explore these guides if you are comparing lender types across different commercial scenarios:
 
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Broader explanation of private credit, lender appetite, and use cases
-- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — Best reference for timing-sensitive transactions
-- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Useful where speed matters and property security is available
-- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)** — Compare property-backed private lender types and positioning
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant when private lending is being used as a transition into longer-term debt
-- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Helpful if the structure may involve layered or second-position security
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Broader explanation of private credit, lender appetite, and use cases
+- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: Best reference for timing-sensitive transactions
+- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Useful where speed matters and property security is available
+- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)**: Compare property-backed private lender types and positioning
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when private lending is being used as a transition into longer-term debt
+- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Helpful if the structure may involve layered or second-position security
 
 ---
 

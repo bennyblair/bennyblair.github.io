@@ -567,10 +567,15 @@ test("empty humanise data leaves remediatePublicEditorialLanguage identical to h
   assert.match(corePublicEditorialRemediation(closer), /## What Is Working Capital Finance\?/);
 });
 
-test("content:humanise check with no data files exits 0", () => {
+test("content:humanise check exits 0 for zero or more data files", () => {
   const result = spawnSync(process.execPath, ["scripts/humanise-remediation.mjs", "check"], { encoding: "utf8" });
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /0 data files/);
+  const files = listHumaniseDataFiles();
+  if (files.length === 0) {
+    assert.match(result.stdout, /0 data files/);
+  } else {
+    assert.match(result.stdout, /Checked /);
+  }
 });
 
 test("committed humanise remediation files validate and listed files are idempotent at HEAD", () => {
