@@ -25,12 +25,12 @@ For a construction business, the finance question is practical: can the builder 
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar for operating cash flow.
-- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)** — broader construction and development funding context.
-- **[Property Development Loans](/resources/guides/property-development-loans-complete-funding-guide)** — funding structures for property developers and staged projects.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — receivables-backed cash-flow funding.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when short-term pressure needs a cleaner debt structure.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how lender appetite changes when timing or documents are imperfect.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating cash flow.
+- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: broader construction and development funding context.
+- **[Property Development Loans](/resources/guides/property-development-loans-complete-funding-guide)**: funding structures for property developers and staged projects.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-backed cash-flow funding.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when short-term pressure needs a cleaner debt structure.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite changes when timing or documents are imperfect.
 
 ## At a Glance
 
@@ -145,11 +145,11 @@ If the pressure relates to a broader cash-flow stack, compare [line of credit, w
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — operating cash-flow funding for commercial borrowers.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — funding linked to receivables.
-- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)** — funding context for stalled or incomplete projects.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — restructuring pressure from multiple obligations.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — comparing lender pathways where timing and documents matter.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: operating cash-flow funding for commercial borrowers.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding linked to receivables.
+- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)**: funding context for stalled or incomplete projects.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring pressure from multiple obligations.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing lender pathways where timing and documents matter.
 
 ## Frequently Asked Questions
 

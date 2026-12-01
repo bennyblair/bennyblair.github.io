@@ -26,12 +26,12 @@ For investors, developers, and business owners, the practical question is not �
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how commercial property lending is structured.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Useful if you are comparing bank debt with specialist or private capital.
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Breaks down what lenders usually assess.
-- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Helpful if valuation strength may shape lender appetite.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant if you are switching lender types.
-- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)** — Useful when lender fit matters more than rate-shopping alone.
+- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how commercial property lending is structured.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Useful if you are comparing bank debt with specialist or private capital.
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Breaks down what lenders usually assess.
+- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Helpful if valuation strength may shape lender appetite.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant if you are switching lender types.
+- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: Useful when lender fit matters more than rate-shopping alone.
 
 ## At a Glance
 

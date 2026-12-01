@@ -38,12 +38,12 @@ In Australia, it is commonly used for working capital, supplier payments, stock 
 
 ## Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar for operating capital.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when revolving credit is not enough to fix creditor pressure.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — receivables-led funding as an alternative.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — lender category comparison.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial finance context.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — asset-specific finance where a line of credit is not the right fit.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating capital.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when revolving credit is not enough to fix creditor pressure.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-led funding as an alternative.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender category comparison.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed commercial finance context.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: asset-specific finance where a line of credit is not the right fit.
 
 ## At a Glance
 
@@ -178,8 +178,8 @@ If the business has already been declined, read [private commercial loans after 
 
 ## Related Guides
 
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — private business finance options.
-- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — comparing lender fit under time pressure.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: private business finance options.
+- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: comparing lender fit under time pressure.
 
 ## Frequently Asked Questions
 

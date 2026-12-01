@@ -44,8 +44,8 @@ Low doc business finance is usually a documentation solution, not a credit short
 For borrowers comparing structures, low doc funding often sits between full-doc [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide), short-term private lending, and asset-backed facilities. The right path depends on the quality of the evidence, not just the number of documents missing.
 
 ### Related In-Depth Guides
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — options where plant, equipment, or other assets support the deal.
-- **[Contact Emet Capital](/contact)** — speak with a broker about a reduced-doc commercial scenario.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: options where plant, equipment, or other assets support the deal.
+- **[Contact Emet Capital](/contact)**: speak with a broker about a reduced-doc commercial scenario.
 
 ## What low doc business finance usually means
 

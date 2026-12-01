@@ -129,7 +129,7 @@ Include:
 - discharge, settlement and ongoing review fees; and
 - the net amount actually available after retained costs and payouts.
 
-A secured loan is backed up by collateral or security – something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Then compare the facility with the realistic cost of waiting, selling an asset, negotiating with the creditor, using receivables finance, or taking a longer conventional process. A transaction can be urgent and still fail the cost-benefit test.
+A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Then compare the facility with the realistic cost of waiting, selling an asset, negotiating with the creditor, using receivables finance, or taking a longer conventional process. A transaction can be urgent and still fail the cost-benefit test.
 
 ## Exit Planning
 
@@ -164,7 +164,7 @@ A commercial property owner has a confirmed maturity date, current lease income 
 
 ### Example 2: Stock Opportunity With Uncertain Demand
 
-A wholesaler can buy discounted stock but has no firm customer orders and already has slow-moving inventory. Fast debt may secure the purchase, yet it also magnifies inventory and cash-flow risk. Purchase-order, trade or inventory finance—or declining the purchase—may be safer than property-backed debt.
+A wholesaler can buy discounted stock but has no firm customer orders and already has slow-moving inventory. Fast debt may secure the purchase, yet it also magnifies inventory and cash-flow risk. Purchase-order, trade or inventory finance, or declining the purchase, may be safer than property-backed debt.
 
 ### Example 3: Tax Deadline Inside a Wider Viability Problem
 

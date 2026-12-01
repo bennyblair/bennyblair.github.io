@@ -109,7 +109,7 @@ Emet Capital’s editorial process for a comparison file is:
 
 For property-supported requests, see [business loans secured by residential property](/resources/guides/business-loans-secured-by-residential-property-in-australia). For lender-market context, see [unsecured business loan lenders](/resources/guides/unsecured-business-loan-lenders-australia). If a bank has declined a property-secured request or cannot meet the date, Emet Capital compares [private lenders for business loans](/services/private-lending) as a broker.
 
-## Illustrative decision example — not a client outcome
+## Illustrative decision example: not a client outcome
 
 A wholesaler needs funds for inventory tied to confirmed seasonal orders. It owns equipment but needs that equipment to keep operating. A secured offer may provide more capacity, while an unsecured offer may preserve the equipment from a specific charge but create a tighter repayment schedule. The decision should compare order evidence, repayment timing, all fees, guarantees, security consequences and the downside if customers pay late.
 

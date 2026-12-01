@@ -25,12 +25,12 @@ For a business borrower, the difference matters because the label can affect who
 
 ### Related In-Depth Guides
 
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — the main private lending pillar guide for business borrowers.
-- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — how private credit can replace bank finance in some files.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and private lender assessment.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — practical private commercial loan structures for SMEs.
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial finance fundamentals.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — using property equity behind an existing first mortgage.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending pillar guide for business borrowers.
+- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: how private credit can replace bank finance in some files.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and private lender assessment.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: practical private commercial loan structures for SMEs.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed commercial finance fundamentals.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: using property equity behind an existing first mortgage.
 
 ## At a Glance
 
@@ -139,10 +139,10 @@ A borrower should compare lender type, capital source, security requirements, to
 
 ## Related Guides
 
-- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)** — private mortgage lender context for property-backed business borrowing.
-- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)** — how short-term private lender files are assessed.
-- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)** — refinance pathways for commercial borrowers.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — urgent property-backed business funding context.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when consolidation may be more suitable than short-term private debt.
+- **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)**: private mortgage lender context for property-backed business borrowing.
+- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term private lender files are assessed.
+- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)**: refinance pathways for commercial borrowers.
+- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: urgent property-backed business funding context.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when consolidation may be more suitable than short-term private debt.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

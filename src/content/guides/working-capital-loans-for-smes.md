@@ -93,7 +93,7 @@ A product with a higher stated rate may cost less for a short, self-liquidating 
 6. Stress customer delay, margin loss and slower inventory turnover.
 7. Set a limit-reduction or repayment plan.
 
-## Illustrative working-capital cycle — not a client outcome
+## Illustrative working-capital cycle: not a client outcome
 
 A wholesaler receives confirmed orders, pays suppliers before dispatch and collects customers later. Trade finance may align with the supplier stage; invoice finance may align after delivery and invoicing. A generic term loan may provide cash but not match either stage. The comparison should use order quality, margin, timing, customer risk and all costs.
 

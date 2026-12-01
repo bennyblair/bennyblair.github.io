@@ -29,13 +29,13 @@ This guide explains how to get a business loan in Australia from a commercial bo
 
 ### Related In-Depth Guides
 
-- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — the documents and assessment factors commercial lenders usually review.
-- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — how term length, repayment structure, covenants, and exit conditions work.
-- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — funding options for operating cash-flow pressure.
-- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — how revolving credit differs from a fixed-term business loan.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — when consolidating business debts may simplify cash flow.
-- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — how private lenders assess eligible commercial borrowers.
-- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main guide for commercial property-backed facilities.
+- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: the documents and assessment factors commercial lenders usually review.
+- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: how term length, repayment structure, covenants, and exit conditions work.
+- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: funding options for operating cash-flow pressure.
+- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: how revolving credit differs from a fixed-term business loan.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: when consolidating business debts may simplify cash flow.
+- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: how private lenders assess eligible commercial borrowers.
+- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main guide for commercial property-backed facilities.
 
 ## At a Glance
 
@@ -193,10 +193,10 @@ The biggest mistake is applying before the borrower can explain the purpose, rep
 
 ## Related Guides
 
-- **[Short-Term Business Finance](/resources/guides/short-term-business-finance-australia)** — how short-term facilities work when timing is the main issue.
-- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — understand the conditions inside a lender proposal.
-- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — options for trading cash-flow gaps.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare lender assessment styles.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinancing pathways for commercial borrowers.
+- **[Short-Term Business Finance](/resources/guides/short-term-business-finance-australia)**: how short-term facilities work when timing is the main issue.
+- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: understand the conditions inside a lender proposal.
+- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: options for trading cash-flow gaps.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender assessment styles.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinancing pathways for commercial borrowers.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

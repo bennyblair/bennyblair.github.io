@@ -37,12 +37,12 @@ This guide explains the practical funding options, what to prepare before settle
 
 ## Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The main guide to commercial property finance structures and lender assessment.
-- **[Fast Commercial Property Loans for Urgent Settlement](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)** — How urgent settlement finance works when timing is compressed.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Key finance milestones before commercial settlement.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — Short-term funding for timing gaps between property events.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Fast property-backed finance where a caveat structure may be appropriate.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Accessing equity without replacing an existing first mortgage.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The main guide to commercial property finance structures and lender assessment.
+- **[Fast Commercial Property Loans for Urgent Settlement](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: How urgent settlement finance works when timing is compressed.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Key finance milestones before commercial settlement.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: Short-term funding for timing gaps between property events.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Fast property-backed finance where a caveat structure may be appropriate.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Accessing equity without replacing an existing first mortgage.
 
 ## At a Glance
 
@@ -94,7 +94,7 @@ A shortfall is easier to solve when the reason is clear. For example, a valuatio
 
 The cleanest solution is sometimes not a loan. If the vendor, counterparty or existing lender will agree to more time, a reduced deposit requirement or amended settlement terms, that may reduce pressure and avoid short-term funding costs.
 
-This path depends on negotiation leverage. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.
+This path depends on negotiation work. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.
 
 ## Option 2: Commercial Property Refinance
 

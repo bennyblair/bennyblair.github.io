@@ -41,12 +41,12 @@ For the wider acquisition-funding context, start with [business acquisition fina
 
 ## Related In-Depth Guides
 
-- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)** — The main guide to funding established business purchases.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess secured commercial transactions.
-- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — When non-bank debt may replace bank funding.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Which borrowers tend to fit different lender types.
-- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — Related owner-transition funding using property equity.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How tangible assets may support business funding.
+- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)**: The main guide to funding established business purchases.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess secured commercial transactions.
+- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: When non-bank debt may replace bank funding.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Which borrowers tend to fit different lender types.
+- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: Related owner-transition funding using property equity.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How tangible assets may support business funding.
 
 ## At a Glance
 
@@ -173,11 +173,11 @@ Avoid choosing based only on speed. A fast structure with unclear security, weak
 
 ## Related Guides
 
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — Useful if the acquisition includes restructuring existing business liabilities.
-- **[Commercial Loan Rates: Banks vs Private Lenders](/resources/guides/commercial-mortgage-rates-australia-complete-guide)** — How to compare lender pricing without focusing only on headline rates.
-- **[Commercial Property Loan Guarantors](/resources/guides/guarantor-requirements-for-commercial-property-loans)** — Relevant where directors or property owners support the facility.
-- **[Second Mortgage for Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — Related transition finance for ownership changes.
-- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — Useful if the buyer's funding path has already been declined by a bank.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: Useful if the acquisition includes restructuring existing business liabilities.
+- **[Commercial Loan Rates: Banks vs Private Lenders](/resources/guides/commercial-mortgage-rates-australia-complete-guide)**: How to compare lender pricing without focusing only on headline rates.
+- **[Commercial Property Loan Guarantors](/resources/guides/guarantor-requirements-for-commercial-property-loans)**: Relevant where directors or property owners support the facility.
+- **[Second Mortgage for Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: Related transition finance for ownership changes.
+- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: Useful if the buyer's funding path has already been declined by a bank.
 
 ## FAQ
 

@@ -41,12 +41,12 @@ This guide explains how pharmacy acquisition finance works, what lenders look fo
 
 ## Related In-Depth Guides
 
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — The main guide to buying an established business with debt and equity.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — How commercial property security can support business lending.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets can strengthen a commercial finance application.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Funding fitout, dispensary equipment and operational assets.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Funding day-to-day cash flow after settlement.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Comparing mainstream and private lender assessment styles.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: The main guide to buying an established business with debt and equity.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: How commercial property security can support business lending.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can strengthen a commercial finance application.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Funding fitout, dispensary equipment and operational assets.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Funding day-to-day cash flow after settlement.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Comparing mainstream and private lender assessment styles.
 
 ## At a Glance
 

@@ -196,7 +196,7 @@ Often, because industrial uses can leave contamination that affects value and al
 
 Warehouses with standard specifications often suit more tenant types, including logistics, distribution and storage. Manufacturing buildings are often more specialised, so lenders may treat them more conservatively unless the shell and services could serve another occupier without major works.
 
-## Conclusion
+## What follows
 
 Industrial property finance is a security and repayment assessment, not a special exemption from commercial lending. Lenders look at use, specification, location, tenant and lease, valuation, environmental issues and the borrower's business-purpose plan.
 

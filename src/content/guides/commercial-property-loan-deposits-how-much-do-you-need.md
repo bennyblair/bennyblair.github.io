@@ -55,9 +55,9 @@ Emet Capital is a commercial finance broker, not a lender. If you want help work
 
 ## Related In-Depth Guides
 
-- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broad overview of structures, lender types, and approval criteria.
-- **[Commercial Property LVR Explained: Maximise Your Borrowing](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)** — How lenders compare proposed debt with the value they accept.
-- **[Commercial Property Loan Serviceability: How Much Can You Borrow?](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How income, expenses and existing debt feed the borrowing discussion.
+- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broad overview of structures, lender types, and approval criteria.
+- **[Commercial Property LVR Explained: Maximise Your Borrowing](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)**: How lenders compare proposed debt with the value they accept.
+- **[Commercial Property Loan Serviceability: How Much Can You Borrow?](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How income, expenses and existing debt feed the borrowing discussion.
 
 ## At a Glance
 

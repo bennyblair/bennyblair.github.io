@@ -32,7 +32,7 @@ slug: "first-mortgage-vs-second-mortgage-key-differences"
 category: "1st & 2nd Mortgages for Business"
 ---
 
-> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage — also called a 2nd mortgage — usually ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.
+> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage, also called a 2nd mortgage usually, ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.
 
 This page owns the ranking and structure comparison. For equity-release strategy, read [second mortgage loans for business equity access](/resources/guides/second-mortgage-loan-equity-access-strategies). For lender-to-lender documents, read [priority agreements](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean). For a live deal, see our [business first and second mortgage options](/services/first-second-mortgages).
 
@@ -106,11 +106,11 @@ Both lenders examine borrower identity, purpose, cash flow, property, valuation,
 
 Compare interest and all establishment, valuation, legal, broker, consent, priority, review, extension, discharge and default costs. Model the expected term and a delayed exit. Preserving a low-cost first loan can be valuable, but not if the second facility’s total cost or maturity creates a worse overall position.
 
-The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security – something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.
+The [business.gov.au loan guide](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains how to prepare a business loan application. It’s a good idea to compare loan products from multiple lenders before applying. A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don’t repay the loan, the lender can take the security to cover their losses. Obtain written lender terms rather than relying on a generic online range.
 
-## Illustrative Structure Choice — Not a Client Outcome
+## Illustrative Structure Choice: Not a Client Outcome
 
-A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback—not an assumption that one structure is always cheaper.
+A business owner has an existing first mortgage and needs funds for a documented acquisition. A full refinance may provide one facility but could involve break and replacement costs. A 2nd mortgage may preserve the first but adds subordinate pricing, consent and exit risk. The correct comparison uses the same funding amount, term, security, acquisition cash flow and fallback: not an assumption that one structure is always cheaper.
 
 This example is hypothetical and contains no rate, leverage, approval or timing claim.
 

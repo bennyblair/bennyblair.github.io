@@ -40,12 +40,12 @@ This guide explains the common terms Australian business owners see when compari
 
 ## Related In-Depth Guides
 
-- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — the documents and assessment points lenders usually review before issuing terms.
-- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — how short-term facilities support operating cash flow.
-- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — how revolving credit differs from a fixed loan term.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — when restructuring several debts into one facility may or may not help.
-- **[Asset-Backed Lending](/resources/guides/asset-backed-lending-and-asset-finance)** — how equipment, receivables, and other assets can affect loan structure.
-- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — how non-bank commercial lenders may structure faster or more flexible terms.
+- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: the documents and assessment points lenders usually review before issuing terms.
+- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: how short-term facilities support operating cash flow.
+- **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)**: how revolving credit differs from a fixed loan term.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: when restructuring several debts into one facility may or may not help.
+- **[Asset-Backed Lending](/resources/guides/asset-backed-lending-and-asset-finance)**: how equipment, receivables, and other assets can affect loan structure.
+- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: how non-bank commercial lenders may structure faster or more flexible terms.
 
 ## At a Glance
 
@@ -191,10 +191,10 @@ A borrower should compare length, repayment structure, and security and conditio
 
 ## Related Guides
 
-- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — prepare the documents lenders usually ask for.
-- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — compare operating cash-flow options.
-- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand property-backed commercial finance.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — compare senior and second-ranking security structures.
-- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)** — review terms for acquisition funding scenarios.
+- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: prepare the documents lenders usually ask for.
+- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: compare operating cash-flow options.
+- **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand property-backed commercial finance.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: compare senior and second-ranking security structures.
+- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)**: review terms for acquisition funding scenarios.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

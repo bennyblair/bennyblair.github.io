@@ -40,9 +40,9 @@ This guide explains the practical requirements Australian business owners should
 
 ## Related In-Depth Guides
 
-- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)** — relevant when full financials are not available.
-- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)** — explains property-backed business funding.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compares bank and private lender assessment approaches.
+- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: relevant when full financials are not available.
+- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)**: explains property-backed business funding.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compares bank and private lender assessment approaches.
 
 ## At a Glance
 
@@ -192,10 +192,10 @@ Prepare clean documents, explain the purpose clearly, disclose existing debts, m
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — core guide for day-to-day cash-flow funding.
-- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)** — options where full financials are incomplete.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — funding supported by business or property assets.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — private and non-bank commercial loan pathways.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: core guide for day-to-day cash-flow funding.
+- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: options where full financials are incomplete.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: funding supported by business or property assets.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: private and non-bank commercial loan pathways.
 
 ## Key Takeaway
 

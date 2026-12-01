@@ -82,7 +82,7 @@ The lender controls approval and timing. A complete, accurate pack can reduce av
 
 A productive asset should be tested under a conservative operating case. Estimate utilisation, revenue or cost savings, downtime, maintenance, consumables, insurance, staffing and replacement. Compare those cash flows with repayments and any end-of-term obligation.
 
-The finance decision can still be valid when an asset does not produce revenue directly—for example, safety or compliance equipment—but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.
+The finance decision can still be valid when an asset does not produce revenue directly, for example, safety or compliance equipment, but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.
 
 If the asset need is uncertain, staged acquisition, rental, used equipment or outsourcing may reduce commitment. If the business needs general liquidity rather than an identified asset, [working capital finance](/services/working-capital) or another purpose-specific facility may fit better.
 

@@ -42,12 +42,12 @@ For borrowers comparing options, this guide should be read beside [commercial pr
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — the main refinance hub for business and investor scenarios.
-- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — explains private lender assessment and commercial use cases.
-- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)** — useful when refinance pressure comes from a covenant issue.
-- **[Commercial Property Finance for Short-WALE Assets](/resources/guides/commercial-property-finance-short-wale-assets-australia)** — relevant where lease profile is affecting lender appetite.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compares bank and private lending trade-offs.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — explains lender type differences for commercial borrowers.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: the main refinance hub for business and investor scenarios.
+- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: explains private lender assessment and commercial use cases.
+- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)**: useful when refinance pressure comes from a covenant issue.
+- **[Commercial Property Finance for Short-WALE Assets](/resources/guides/commercial-property-finance-short-wale-assets-australia)**: relevant where lease profile is affecting lender appetite.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compares bank and private lending trade-offs.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: explains lender type differences for commercial borrowers.
 
 ## At a Glance
 
@@ -163,11 +163,11 @@ No. Emet Capital provides commercial lending solutions and information for eligi
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main commercial property finance hub.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — practical refinance pathways and lender assessment.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — how private lending works for commercial borrowers.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — what valuation evidence lenders review.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — broader private commercial lending scenarios.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main commercial property finance hub.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: practical refinance pathways and lender assessment.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: how private lending works for commercial borrowers.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: what valuation evidence lenders review.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: broader private commercial lending scenarios.
 
 ## Key Takeaway
 

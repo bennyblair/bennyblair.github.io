@@ -37,12 +37,12 @@ That matters because Brisbane is no longer a secondary market in lenders' eyes. 
 
 ## Related In-Depth Guides
 
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — The national pillar guide covering structures, LVRs, and lender expectations.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful if your Brisbane deal is really a refinance or maturity problem.
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Relevant when settlement timing is tighter than a standard bank process.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — Helps when a bank is too slow or too conservative for the scenario.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Explains how valuation risk affects Brisbane borrowing capacity.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — Breaks down how lenders test repayment capacity.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: The national pillar guide covering structures, LVRs, and lender expectations.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful if your Brisbane deal is really a refinance or maturity problem.
+- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Relevant when settlement timing is tighter than a standard bank process.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Helps when a bank is too slow or too conservative for the scenario.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Explains how valuation risk affects Brisbane borrowing capacity.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Breaks down how lenders test repayment capacity.
 
 ## At a Glance
 
@@ -138,7 +138,7 @@ Sometimes. If the property is good but a mainstream lender cannot complete in ti
 
 ### What is the main mistake Brisbane borrowers make?
 
-They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating leverage. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.
+They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating work. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.
 
 ### Can commercial property loans help with refinancing an existing Brisbane asset?
 

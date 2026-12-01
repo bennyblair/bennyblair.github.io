@@ -117,7 +117,7 @@ A practical application checklist is to prepare one pack containing:
 
 This reduces contradictory submissions and makes offers easier to compare.
 
-## Illustrative scenario — not a client outcome
+## Illustrative scenario: not a client outcome
 
 A commercial property owner has a bank facility approaching maturity while a longer-term refinance remains under assessment. A private bridge may be considered if the borrower can evidence the refinance path, service the interim period, meet the private facility’s total cost and manage a fallback sale or alternate refinance. Without those elements, the bridge may only move the maturity problem forward.
 

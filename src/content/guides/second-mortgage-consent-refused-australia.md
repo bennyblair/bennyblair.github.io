@@ -36,12 +36,12 @@ A second mortgage can support business-purpose funding where there is usable pro
 
 ### Related In-Depth Guides
 
-- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — how second mortgages work for commercial borrowers.
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)** — options when the first loan is staying in place.
-- **[Getting a Second Mortgage](/services/first-second-mortgages)** — borrower preparation and approval considerations.
-- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)** — documents that make a file easier to assess.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — when refinance is cleaner than adding a second mortgage.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how lender appetite differs across the market.
+- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: how second mortgages work for commercial borrowers.
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: options when the first loan is staying in place.
+- **[Getting a Second Mortgage](/services/first-second-mortgages)**: borrower preparation and approval considerations.
+- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: documents that make a file easier to assess.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: when refinance is cleaner than adding a second mortgage.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite differs across the market.
 
 ### At a Glance
 
