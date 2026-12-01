@@ -214,6 +214,14 @@ function hex40(value) {
   return typeof value === "string" && /^[a-fA-F0-9]{40}$/.test(value);
 }
 
+export function classifyHumaniseFileBytes(contents, file = {}) {
+  const hash = sha256Utf8(contents);
+  if (hex64(file.afterSha256) && hash === file.afterSha256) return "applied";
+  if (hex64(file.beforeSha256) && hash === file.beforeSha256) return "pending";
+  if (hex64(file.afterSha256) || hex64(file.beforeSha256)) return "drift";
+  return "unknown";
+}
+
 function wordCount(line) {
   return String(line).trim().split(/\s+/).filter(Boolean).length;
 }
@@ -491,6 +499,7 @@ export function validateHumaniseRemediation(data, options = {}) {
   }
 
   const sourcePaths = new Set();
+  const filesByPath = new Map();
   for (const [index, file] of (Array.isArray(data.files) ? data.files : []).entries()) {
     const prefix = `files[${index}]`;
     if (!file || typeof file !== "object" || Array.isArray(file)) {
@@ -504,6 +513,7 @@ export function validateHumaniseRemediation(data, options = {}) {
       errors.push(`${prefix} duplicate sourcePath ${sourcePath}`);
     } else {
       sourcePaths.add(sourcePath);
+      filesByPath.set(sourcePath, file);
     }
     for (const key of ["beforeSha256", "afterSha256"]) {
       if (file[key] == null || file[key] === "") continue;
@@ -578,9 +588,16 @@ export function validateHumaniseRemediation(data, options = {}) {
 
   if (typeof readFile === "function") {
     const fileContents = new Map();
+    const fileStates = new Map();
     for (const sourcePath of sourcePaths) {
       try {
-        fileContents.set(sourcePath, readFile(sourcePath));
+        const contents = readFile(sourcePath);
+        fileContents.set(sourcePath, contents);
+        const state = classifyHumaniseFileBytes(contents, filesByPath.get(sourcePath));
+        fileStates.set(sourcePath, state);
+        if (state === "drift") {
+          errors.push(`${sourcePath}: bytes drifted from beforeSha256 and afterSha256`);
+        }
       } catch (error) {
         errors.push(`cannot read listed file ${sourcePath}: ${error instanceof Error ? error.message : String(error)}`);
       }
@@ -593,7 +610,9 @@ export function validateHumaniseRemediation(data, options = {}) {
         if (frontmatter.split("\n").includes(pair.from)) {
           errors.push(`from occurs in frontmatter of ${sourcePath}: ${quote(pair.from)}`);
         }
-        if (options.requireFromPresent !== false) {
+        const state = fileStates.get(sourcePath);
+        const requireFromPresent = options.requireFromPresent !== false && state !== "applied" && state !== "drift";
+        if (requireFromPresent) {
           const unprotected = findUnprotectedFromLines(contents, [pair.from]);
           if (!unprotected.length) {
             errors.push(`from does not occur as an unprotected body line in ${sourcePath}: ${quote(pair.from)}`);

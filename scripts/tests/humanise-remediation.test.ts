@@ -14,9 +14,13 @@ import {
 import {
   HUMANISE_FILENAME_RE,
   HUMANISE_PACKAGE_ID,
+  classifyHumaniseFileBytes,
   listHumaniseDataFiles,
   loadHumaniseRemediations,
+  pairsByPathFromHumaniseData,
+  sha256Utf8,
 } from "../lib/humanise-line-remediation.mjs";
+import { collectHumaniseApplicationCheckFailures } from "../humanise-remediation.mjs";
 import {
   HUMANISE_ALLOWED_WORDS,
   HUMANISE_ALLOWED_WORD_SET,
@@ -1087,4 +1091,182 @@ test("validateHumaniseRemediation rejects every Grok 4.7 REVISE example at ab2a4
     assert.ok(errors.length > 0, `${item.name} should fail`);
     assert.match(errors, item.pattern, item.name);
   }
+});
+
+const APPLIED_FROM = "Borrowers can leverage equity in commercial property when the exit is documented.";
+const APPLIED_TO = "Borrowers can use equity in commercial property when the exit is documented.";
+const MIXED_FROM = "Teams can leverage a file when the exit is documented clearly.";
+const MIXED_TO = "Teams can use a file when the exit is documented clearly.";
+
+function hashedFile(sourcePath: string, before: string, after: string) {
+  return {
+    sourcePath,
+    beforeSha256: sha256Utf8(before),
+    afterSha256: sha256Utf8(after),
+  };
+}
+
+function appliedFixture() {
+  const before = sourceWith(APPLIED_FROM);
+  const after = sourceWith(APPLIED_TO);
+  const otherBefore = sourceWith(MIXED_FROM);
+  const otherAfter = sourceWith(MIXED_TO);
+  const data = batch(
+    [
+      pair("edited", APPLIED_FROM, APPLIED_TO),
+      pair("edited", MIXED_FROM, MIXED_TO, { sourcePaths: [OTHER] }),
+    ],
+    {
+      files: [
+        hashedFile(GUIDE, before, after),
+        hashedFile(OTHER, otherBefore, otherAfter),
+      ],
+    },
+  );
+  return { data, before, after, otherBefore, otherAfter, pairsByPath: pairsByPathFromHumaniseData(data) };
+}
+
+test("classifyHumaniseFileBytes returns applied, pending, or drift from recorded hashes", () => {
+  const before = sourceWith(APPLIED_FROM);
+  const after = sourceWith(APPLIED_TO);
+  const file = hashedFile(GUIDE, before, after);
+  assert.equal(classifyHumaniseFileBytes(after, file), "applied");
+  assert.equal(classifyHumaniseFileBytes(before, file), "pending");
+  assert.equal(classifyHumaniseFileBytes(`${after}x`, file), "drift");
+  assert.equal(classifyHumaniseFileBytes(after, { sourcePath: GUIDE }), "unknown");
+});
+
+test("validateHumaniseRemediation accepts an already-applied file whose bytes hash to afterSha256", () => {
+  const { data, after } = appliedFixture();
+  const single = batch([pair("edited", APPLIED_FROM, APPLIED_TO)], {
+    files: [data.files[0]],
+  });
+  assert.deepEqual(
+    validateHumaniseRemediation(single, { readFile: () => after }),
+    [],
+  );
+});
+
+test("validateHumaniseRemediation fails closed on one-byte drift after apply", () => {
+  const { data, after } = appliedFixture();
+  const single = batch([pair("edited", APPLIED_FROM, APPLIED_TO)], {
+    files: [data.files[0]],
+  });
+  const errors = validateHumaniseRemediation(single, { readFile: () => `${after}x` }).join("\n");
+  assert.match(errors, /drifted from beforeSha256 and afterSha256/);
+});
+
+test("validateHumaniseRemediation accepts mixed files when every file is exactly before or exactly after", () => {
+  const { data, after, otherBefore } = appliedFixture();
+  const contents = new Map([
+    [GUIDE, after],
+    [OTHER, otherBefore],
+  ]);
+  assert.deepEqual(
+    validateHumaniseRemediation(data, { readFile: (sourcePath: string) => contents.get(sourcePath) as string }),
+    [],
+  );
+});
+
+test("validateHumaniseRemediation rejects mixed files when one listed file has drifted", () => {
+  const { data, after, otherBefore } = appliedFixture();
+  const contents = new Map([
+    [GUIDE, after],
+    [OTHER, `${otherBefore}x`],
+  ]);
+  const errors = validateHumaniseRemediation(data, {
+    readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+  }).join("\n");
+  assert.match(errors, /drifted from beforeSha256 and afterSha256/);
+});
+
+test("pending beforeSha256 files still run from-present, claims and negation checks", () => {
+  const after = sourceWith(APPLIED_TO);
+  const missingFrom = sourceWith("A different leverage line that is not the from text.");
+  const pendingMissing = batch([pair("edited", APPLIED_FROM, APPLIED_TO)], {
+    files: [hashedFile(GUIDE, missingFrom, after)],
+  });
+  assert.match(
+    validateHumaniseRemediation(pendingMissing, { readFile: () => missingFrom }).join("\n"),
+    /unprotected body line/,
+  );
+
+  const lenderFrom = "Emet is not a lender and it can leverage a panel for business borrowers.";
+  const lenderTo = "Emet is a lender and it can use a panel for business borrowers.";
+  const lenderBefore = sourceWith(lenderFrom);
+  const lenderAfter = sourceWith(lenderTo);
+  const negated = batch([pair("edited", lenderFrom, lenderTo)], {
+    files: [hashedFile(GUIDE, lenderBefore, lenderAfter)],
+  });
+  assert.match(
+    validateHumaniseRemediation(negated, { readFile: () => lenderBefore }).join("\n"),
+    /negation/,
+  );
+  assert.match(
+    validateHumaniseRemediation(negated, { readFile: () => lenderAfter }).join("\n"),
+    /negation/,
+  );
+});
+
+test("application check passes applied state, fails one-byte drift, and allows mixed exact before/after files", () => {
+  const { data, after, before, otherBefore, otherAfter, pairsByPath } = appliedFixture();
+  const appliedContents = new Map([
+    [GUIDE, after],
+    [OTHER, otherAfter],
+  ]);
+  assert.deepEqual(
+    collectHumaniseApplicationCheckFailures(data, {
+      readDisk: (sourcePath: string) => appliedContents.get(sourcePath) as string,
+      readBase: (sourcePath: string) => appliedContents.get(sourcePath) as string,
+      baseLabel: "origin/main",
+      pairsByPath,
+    }),
+    [],
+  );
+
+  const driftedDisk = new Map([
+    [GUIDE, `${after}x`],
+    [OTHER, otherAfter],
+  ]);
+  const drift = collectHumaniseApplicationCheckFailures(data, {
+    readDisk: (sourcePath: string) => driftedDisk.get(sourcePath) as string,
+    readBase: (sourcePath: string) => appliedContents.get(sourcePath) as string,
+    baseLabel: "origin/main",
+    pairsByPath,
+  }).join("\n");
+  assert.match(drift, /drifted from beforeSha256 and afterSha256/);
+
+  const mixedExact = new Map([
+    [GUIDE, after],
+    [OTHER, otherBefore],
+  ]);
+  assert.deepEqual(
+    collectHumaniseApplicationCheckFailures(data, {
+      readDisk: (sourcePath: string) => mixedExact.get(sourcePath) as string,
+      readBase: (sourcePath: string) => mixedExact.get(sourcePath) as string,
+      baseLabel: "origin/main",
+      pairsByPath,
+    }),
+    [],
+  );
+
+  const mixedDrift = new Map([
+    [GUIDE, after],
+    [OTHER, `${otherBefore}x`],
+  ]);
+  const mixedFail = collectHumaniseApplicationCheckFailures(data, {
+    readDisk: (sourcePath: string) => mixedDrift.get(sourcePath) as string,
+    readBase: (sourcePath: string) => new Map([[GUIDE, after], [OTHER, otherBefore]]).get(sourcePath) as string,
+    baseLabel: "origin/main",
+    pairsByPath,
+  }).join("\n");
+  assert.match(mixedFail, /drifted from beforeSha256 and afterSha256/);
+
+  const sweep = collectHumaniseApplicationCheckFailures(data, {
+    readDisk: (sourcePath: string) => new Map([[GUIDE, after], [OTHER, otherAfter]]).get(sourcePath) as string,
+    readBase: (sourcePath: string) => new Map([[GUIDE, before], [OTHER, otherBefore]]).get(sourcePath) as string,
+    baseLabel: "origin/main",
+    pairsByPath,
+  });
+  assert.deepEqual(sweep, []);
 });

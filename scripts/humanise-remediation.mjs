@@ -1,10 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import {
   HUMANISE_PACKAGE_ID,
   HUMANISE_SCHEMA_VERSION,
   HUMANISE_SOURCE_PATH_RE,
+  classifyHumaniseFileBytes,
   collectHumaniseCandidates,
   findUnprotectedFromLines,
   humaniseRepoRoot,
@@ -250,17 +252,47 @@ function apply(jsonPath) {
   console.log(`Applied ${relative} to ${nextFiles.length} file(s).`);
 }
 
-function check(jsonPath) {
-  const { relative, data } = readJson(jsonPath);
-  const base = comparisonBase();
-  validateOrThrow(data, relative, (sourcePath) => gitShow(base, sourcePath), true);
-  const byPath = pairsByPathFor(data);
-  const fromValues = new Set(pairsFromHumaniseData(data).keys());
-  const listed = new Set(data.files.map((file) => normalizeRepoPath(file.sourcePath)));
+export function collectHumaniseApplicationCheckFailures(data, options = {}) {
+  const readDisk = options.readDisk;
+  const readBase = options.readBase;
+  const baseLabel = options.baseLabel || "base";
+  const byPath = options.pairsByPath instanceof Map ? options.pairsByPath : pairsByPathFromHumaniseData(data);
+  const listed = new Set((Array.isArray(data?.files) ? data.files : []).map((file) => normalizeRepoPath(file.sourcePath)));
+  const filesByPath = new Map();
+  for (const file of Array.isArray(data?.files) ? data.files : []) {
+    filesByPath.set(normalizeRepoPath(file.sourcePath), file);
+  }
   const failures = [];
+  const baseStateByPath = new Map();
+  const baseContentsByPath = new Map();
 
   for (const sourcePath of listed) {
-    const contents = diskRead(sourcePath);
+    const meta = filesByPath.get(sourcePath);
+    const contents = readDisk(sourcePath);
+    const diskState = classifyHumaniseFileBytes(contents, meta);
+    if (diskState === "drift") {
+      failures.push(`${sourcePath}: on-disk bytes drifted from beforeSha256 and afterSha256`);
+    }
+
+    let previous;
+    try {
+      previous = readBase(sourcePath);
+    } catch {
+      failures.push(`${sourcePath}: could not read ${baseLabel}:${sourcePath}`);
+      continue;
+    }
+    baseContentsByPath.set(sourcePath, previous);
+    const baseState = classifyHumaniseFileBytes(previous, meta);
+    baseStateByPath.set(sourcePath, baseState);
+    if (baseState === "drift") {
+      failures.push(`${sourcePath}: ${baseLabel} bytes drifted from beforeSha256 and afterSha256`);
+    }
+    if (baseState === "applied" && diskState !== "applied") {
+      failures.push(`${sourcePath}: applied file must match afterSha256 exactly`);
+    }
+
+    if (diskState === "pending") continue;
+
     const pathFroms = new Set((byPath.get(sourcePath) || new Map()).keys());
     const remaining = findUnprotectedFromLines(contents, pathFroms);
     if (remaining.length) {
@@ -269,19 +301,14 @@ function check(jsonPath) {
     if (remediatePublicEditorialLanguage(contents, { sourcePath, pairsByPath: byPath }) !== contents) {
       failures.push(`${sourcePath}: not idempotent under remediatePublicEditorialLanguage`);
     }
-    let previous;
-    try {
-      previous = gitShow(base, sourcePath);
-    } catch {
-      failures.push(`${sourcePath}: could not read ${base}:${sourcePath}`);
-      continue;
-    }
-    if (!isExactPublicEditorialRemediation(previous, contents, { sourcePath, pairsByPath: byPath })) {
-      failures.push(`${sourcePath}: isExactPublicEditorialRemediation(${base}, HEAD) is false`);
+    if (baseState !== "applied") {
+      if (!isExactPublicEditorialRemediation(previous, contents, { sourcePath, pairsByPath: byPath })) {
+        failures.push(`${sourcePath}: isExactPublicEditorialRemediation(${baseLabel}, HEAD) is false`);
+      }
     }
   }
 
-  for (const [index, line] of data.lines.entries()) {
+  for (const [index, line] of (Array.isArray(data?.lines) ? data.lines : []).entries()) {
     const declared = lineSourcePaths(line);
     if (!declared.length) {
       failures.push(`lines[${index}]: unused pair has no sourcePaths`);
@@ -293,16 +320,30 @@ function check(jsonPath) {
         failures.push(`lines[${index}]: sourcePath is out of scope: ${sourcePath}`);
         continue;
       }
-      let previous;
-      try {
-        previous = gitShow(base, sourcePath);
-      } catch {
-        continue;
-      }
-      if (findUnprotectedFromLines(previous, [line.from]).length) used = true;
+      const previous = baseContentsByPath.get(sourcePath);
+      if (previous == null) continue;
+      const needle = baseStateByPath.get(sourcePath) === "applied" ? line.to : line.from;
+      if (findUnprotectedFromLines(previous, [needle]).length) used = true;
     }
     if (!used) failures.push(`lines[${index}]: unused pair (from not in a listed unprotected body)`);
   }
+
+  return failures;
+}
+
+function check(jsonPath) {
+  const { relative, data } = readJson(jsonPath);
+  const base = comparisonBase();
+  validateOrThrow(data, relative, (sourcePath) => gitShow(base, sourcePath), true);
+  const byPath = pairsByPathFor(data);
+  const fromValues = new Set(pairsFromHumaniseData(data).keys());
+  const listed = new Set(data.files.map((file) => normalizeRepoPath(file.sourcePath)));
+  const failures = collectHumaniseApplicationCheckFailures(data, {
+    readDisk: diskRead,
+    readBase: (sourcePath) => gitShow(base, sourcePath),
+    baseLabel: base,
+    pairsByPath: byPath,
+  });
 
   const pending = [];
   for (const sourcePath of allContentMarkdown()) {
@@ -341,22 +382,25 @@ function checkAll() {
   for (const file of files) check(file);
 }
 
-try {
-  const { command, flags, positional } = parseArgs(process.argv.slice(2));
-  if (!command || command === "--help" || command === "-h" || flags.help) {
-    usage(command === "--help" || command === "-h" || flags.help ? 0 : 1);
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
+  try {
+    const { command, flags, positional } = parseArgs(process.argv.slice(2));
+    if (!command || command === "--help" || command === "-h" || flags.help) {
+      usage(command === "--help" || command === "-h" || flags.help ? 0 : 1);
+    }
+    if (command === "generate") generate({ files: flags.files, batch: flags.batch, out: flags.out });
+    else if (command === "apply") {
+      if (!positional[0]) usage();
+      apply(positional[0]);
+    } else if (command === "check") {
+      if (positional[0]) check(positional[0]);
+      else checkAll();
+    } else {
+      throw new Error(`unknown command ${command}`);
+    }
+  } catch (error) {
+    console.error(error instanceof Error ? error.message : String(error));
+    process.exit(1);
   }
-  if (command === "generate") generate({ files: flags.files, batch: flags.batch, out: flags.out });
-  else if (command === "apply") {
-    if (!positional[0]) usage();
-    apply(positional[0]);
-  } else if (command === "check") {
-    if (positional[0]) check(positional[0]);
-    else checkAll();
-  } else {
-    throw new Error(`unknown command ${command}`);
-  }
-} catch (error) {
-  console.error(error instanceof Error ? error.message : String(error));
-  process.exit(1);
 }
