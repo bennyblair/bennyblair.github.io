@@ -93,7 +93,7 @@ ASIC's commercial-loan information notes that misleading conduct, unconscionable
 
 ## Exit strategy framework
 
-A robust exit is specific, evidenced and time-bounded.
+A clear exit is specific, evidenced and time-bounded.
 
 ### Property sale exit
 

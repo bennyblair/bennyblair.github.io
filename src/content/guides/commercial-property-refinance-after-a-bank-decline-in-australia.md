@@ -26,12 +26,12 @@ For business owners, investors, and developers, the practical question is not �
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how commercial property lending works and how refinance fits.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Broader overview of refinance pathways for different borrower profiles.
-- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Useful when the real issue is lender fit, not just the decline itself.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Helpful if the next refinance step may sit outside mainstream bank policy.
-- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Important if the decline was driven by valuation, lease strength, or property quality.
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Breaks down what lenders usually assess before approval.
+- **[Commercial Property Loans Australia: Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how commercial property lending works and how refinance fits.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Broader overview of refinance pathways for different borrower profiles.
+- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Useful when the real issue is lender fit, not just the decline itself.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Helpful if the next refinance step may sit outside mainstream bank policy.
+- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Important if the decline was driven by valuation, lease strength, or property quality.
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Breaks down what lenders usually assess before approval.
 
 ## At a Glance
 

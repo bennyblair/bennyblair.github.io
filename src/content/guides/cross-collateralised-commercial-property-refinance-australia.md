@@ -28,12 +28,12 @@ The structure can be useful, but it also connects assets that might otherwise st
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Main guide to refinancing commercial property debt.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader guide to commercial property lending.
-- **[Commercial Property Equity Release](/resources/guides/commercial-property-equity-release-when-leases-have-expired-australia)** — Using equity when property income or leases are imperfect.
-- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)** — Non-bank refinance pathways for commercial property.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — When a second-ranking facility may be compared.
-- **[Commercial Property Valuation Dispute](/resources/guides/commercial-property-valuation-dispute-finance-options-australia)** — Options after a conservative valuation.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Main guide to refinancing commercial property debt.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broader guide to commercial property lending.
+- **[Commercial Property Equity Release](/resources/guides/commercial-property-equity-release-when-leases-have-expired-australia)**: Using equity when property income or leases are imperfect.
+- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)**: Non-bank refinance pathways for commercial property.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: When a second-ranking facility may be compared.
+- **[Commercial Property Valuation Dispute](/resources/guides/commercial-property-valuation-dispute-finance-options-australia)**: Options after a conservative valuation.
 
 ### At a Glance
 
@@ -70,7 +70,7 @@ It can also help where one property has a temporary issue that is expected to im
 
 ## When Not To Use It
 
-Cross-collateralisation is not automatically better just because it unlocks more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.
+Cross-collateralisation is not automatically better just because it gives more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.
 
 It may be unsuitable where the borrower only needs a small amount of funding, where one clean property can support the refinance alone, or where the borrower wants to preserve flexibility to sell or refinance assets separately. A [single-property commercial refinance](/services/refinancing-solutions) may be cleaner if it achieves the same outcome.
 

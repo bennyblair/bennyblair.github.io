@@ -159,7 +159,7 @@ This is hypothetical, not a client result. If the remaining value or exit cannot
 
 ## Alternatives
 
-Compare additional sponsor equity, vendor finance, a reduced transaction size, senior debt restructure, asset sale, joint venture, preferred equity or delayed completion. The right comparison depends on control, cash cost, dilution, security, certainty and the downside—not just the amount available.
+Compare additional sponsor equity, vendor finance, a reduced transaction size, senior debt restructure, asset sale, joint venture, preferred equity or delayed completion. The right comparison depends on control, cash cost, dilution, security, certainty and the downside, not just the amount available.
 
 ## Frequently asked questions
 

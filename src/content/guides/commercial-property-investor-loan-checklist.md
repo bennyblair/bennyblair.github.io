@@ -45,12 +45,12 @@ Emet Capital uses this style of checklist when helping business borrowers, prope
 
 ## Related In-Depth Guides
 
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main guide to commercial property loan structures and assessment.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — how rent, business income, and borrower capacity are tested.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** — deposit and contribution planning for investors.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — what lenders look for in valuation evidence.
-- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — broader legal and property checks before exchange or settlement.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank pathways when timing or criteria are tight.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main guide to commercial property loan structures and assessment.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: how rent, business income, and borrower capacity are tested.
+- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: deposit and contribution planning for investors.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: what lenders look for in valuation evidence.
+- **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: broader legal and property checks before exchange or settlement.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank pathways when timing or criteria are tight.
 
 ## At a Glance
 
@@ -165,10 +165,10 @@ No. This checklist is general information for commercial property investors and 
 
 ## Related Guides
 
-- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — understand the borrower and property factors behind lender approval.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — compare refinance options for existing investors.
-- **[Commercial Property Loan After Bank Decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia)** — review non-bank options after a declined application.
-- **[Commercial Property LVR Explained](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)** — see how leverage affects borrowing capacity.
-- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)** — useful where a specialist credit pathway is being considered.
+- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: understand the borrower and property factors behind lender approval.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare refinance options for existing investors.
+- **[Commercial Property Loan After Bank Decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia)**: review non-bank options after a declined application.
+- **[Commercial Property LVR Explained](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)**: see how leverage affects borrowing capacity.
+- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)**: useful where a specialist credit pathway is being considered.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

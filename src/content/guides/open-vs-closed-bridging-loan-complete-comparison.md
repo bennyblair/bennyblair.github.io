@@ -83,11 +83,11 @@ That is also why borrowers should not choose the structure based on marketing la
 
 Whether the bridge is open or closed, lenders usually focus on five issues:
 
-1. **The security** — what asset supports the loan and how marketable it is.
-2. **The leverage** — how much debt sits against the property today.
-3. **The timeline** — how fast settlement is required and whether documents can be completed in time.
-4. **The exit** — sale, refinance, equity injection, or another clear repayment event.
-5. **The fallback** — what happens if the primary exit is delayed.
+1. **The security**: what asset supports the loan and how marketable it is.
+2. **The leverage**: how much debt sits against the property today.
+3. **The timeline**: how fast settlement is required and whether documents can be completed in time.
+4. **The exit**: sale, refinance, equity injection, or another clear repayment event.
+5. **The fallback**: what happens if the primary exit is delayed.
 
 The stronger those five points are, the easier the bridging conversation becomes. If the security is good but the exit is vague, the file feels much more like speculative short-term debt than genuine bridging finance.
 
@@ -115,7 +115,7 @@ Closed bridges are often a strong fit for business owners or investors who have 
 
 ### Closed-bridge drawbacks
 
-The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A "closed" bridge is safer only if the exit really is robust.
+The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A "closed" bridge is safer only if the exit really is clear.
 
 That is why many experienced borrowers still model the downside. If the supposed closed exit slips, the lender will immediately look at the fallback strategy.
 

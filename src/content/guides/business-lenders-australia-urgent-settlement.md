@@ -27,12 +27,12 @@ Emet Capital helps Australian business owners compare urgent business lender opt
 
 ### Related In-Depth Guides
 
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — the main private lending guide for business-purpose borrowers.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — business finance options when operating cash flow is the pressure point.
-- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)** — urgent commercial property settlement funding explained.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — how private commercial loans are assessed for small and medium businesses.
-- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)** — what to do when a mainstream lender process stalls.
-- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)** — how short-term lender files are structured.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending guide for business-purpose borrowers.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business finance options when operating cash flow is the pressure point.
+- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: urgent commercial property settlement funding explained.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: how private commercial loans are assessed for small and medium businesses.
+- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)**: what to do when a mainstream lender process stalls.
+- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term lender files are structured.
 
 ## At a Glance
 
@@ -135,10 +135,10 @@ No. Urgent business finance can relate to commercial property, supplier payments
 
 ## Related Guides
 
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare flexible private assessment with mainstream bank processes.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — understand settlement timing and finance pressure points.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — how commercial property loan files are assessed.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding where a caveat structure may be relevant.
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)** — when a second-ranking facility may avoid disturbing an existing first mortgage.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexible private assessment with mainstream bank processes.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: understand settlement timing and finance pressure points.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property loan files are assessed.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding where a caveat structure may be relevant.
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: when a second-ranking facility may avoid disturbing an existing first mortgage.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

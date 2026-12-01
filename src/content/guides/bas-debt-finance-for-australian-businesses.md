@@ -40,12 +40,12 @@ A BAS debt can become urgent because GST, PAYG withholding, and other activity s
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar for operating cash flow.
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — broader finance context for ATO liabilities.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — comparing payment arrangements and external funding.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — restructuring multiple business debts.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — lender appetite when timing is compressed.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — property-backed funding behind an existing mortgage.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating cash flow.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: broader finance context for ATO liabilities.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: comparing payment arrangements and external funding.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring multiple business debts.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender appetite when timing is compressed.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: property-backed funding behind an existing mortgage.
 
 ## At a Glance
 
@@ -159,11 +159,11 @@ If the business has already had bank issues, read [private commercial loans afte
 
 ## Related Guides
 
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — broader tax-debt funding context.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — comparison of payment plans and external funding.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — cash-flow finance for trading businesses.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — consolidating multiple business obligations.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — lender-pathway comparison for non-standard files.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: broader tax-debt funding context.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: comparison of payment plans and external funding.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow finance for trading businesses.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consolidating multiple business obligations.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender-pathway comparison for non-standard files.
 
 ## Frequently Asked Questions
 

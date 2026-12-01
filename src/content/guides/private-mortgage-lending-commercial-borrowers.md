@@ -38,7 +38,7 @@ sources:
     url: "https://www.rba.gov.au/publications/bulletin/2026/feb/recent-changes-in-credit-markets-and-their-implications-for-monetary-policy.html"
 ---
 
-Private mortgage lending for commercial borrowers is business-purpose finance secured by property and funded by a specialist private or non-bank lender. Australian business owners, property investors and developers may consider it for an urgent settlement, refinance, acquisition or working-capital timing gap when a bank process does not fit—provided the commercial purpose, security, supporting evidence and repayment exit are clear.
+Private mortgage lending for commercial borrowers is business-purpose finance secured by property and funded by a specialist private or non-bank lender. Australian business owners, property investors and developers may consider it for an urgent settlement, refinance, acquisition or working-capital timing gap when a bank process does not fit, provided the commercial purpose, security, supporting evidence and repayment exit are clear.
 
 In plain terms, private mortgage lending is not a retail home-loan substitute. It is a commercial funding pathway for eligible business borrowers where the lender is focused on security, equity, loan purpose, repayment capacity, documents, and a defined exit strategy. Emet Capital helps borrowers compare [private lending options](/services/private-lending) with second mortgages, bridging finance, and [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide).
 
@@ -134,7 +134,7 @@ A headline interest rate is not enough to compare short-term commercial faciliti
 | Extension and default | The cost and conditions if the planned exit is delayed. |
 | Exit and discharge | Any early-repayment, discharge, settlement or other closing costs. |
 
-Model an expected exit date and a delayed case. The useful comparison is the total cash cost of reaching the exit—not just the advertised annual or monthly rate. For a broader decision framework, compare [private lending with bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better) and review the [commercial property settlement timeline](/resources/guides/commercial-property-settlement-process-finance-timeline).
+Model an expected exit date and a delayed case. The useful comparison is the total cash cost of reaching the exit, not just the advertised annual or monthly rate. For a broader decision framework, compare [private lending with bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better) and review the [commercial property settlement timeline](/resources/guides/commercial-property-settlement-process-finance-timeline).
 
 ## Documents To Prepare for Your Property Transaction
 
@@ -204,11 +204,11 @@ Prepare property details, existing debt statements, business bank statements, en
 
 ## Related Guides
 
-- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand the wider category before choosing a property-backed structure.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — relevant where another lender already holds first mortgage security.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — useful when the issue is a short-term timing gap.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — compare private mortgage lending with refinance pathways.
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)** — prepare questions before selecting a broker or lender path.
+- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand the wider category before choosing a property-backed structure.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: relevant where another lender already holds first mortgage security.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: useful when the issue is a short-term timing gap.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare private mortgage lending with refinance pathways.
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: prepare questions before selecting a broker or lender path.
 
 ## Disclaimer
 

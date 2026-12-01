@@ -41,13 +41,13 @@ For Emet Capital, business acquisition finance sits inside the business finance 
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — useful when the acquisition also needs post-settlement cash-flow support.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — explains how equipment, receivables, inventory, and property can support a transaction.
-- **[Vendor Finance vs Business Acquisition Loan](/resources/guides/vendor-finance-vs-business-acquisition-loan-in-australia)** — compares seller support with lender-funded acquisition debt.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — helps explain why lender type matters in complex or urgent files.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — relevant when property security forms part of the acquisition structure.
-- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — useful when the acquisition is really an ownership transition or partner exit.
-- **[Second Mortgage Partnership Buyout Financing](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — transition-process guide for valuation, documentation, and handover planning.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: useful when the acquisition also needs post-settlement cash-flow support.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: explains how equipment, receivables, inventory, and property can support a transaction.
+- **[Vendor Finance vs Business Acquisition Loan](/resources/guides/vendor-finance-vs-business-acquisition-loan-in-australia)**: compares seller support with lender-funded acquisition debt.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: helps explain why lender type matters in complex or urgent files.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: relevant when property security forms part of the acquisition structure.
+- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: useful when the acquisition is really an ownership transition or partner exit.
+- **[Second Mortgage Partnership Buyout Financing](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: transition-process guide for valuation, documentation, and handover planning.
 
 ## At a Glance
 
@@ -295,12 +295,12 @@ The biggest risk is overpaying for earnings that do not continue after settlemen
 
 ## Related Guides
 
-- **[Vendor Finance vs Business Acquisition Loan](/resources/guides/vendor-finance-vs-business-acquisition-loan-in-australia)** — compare seller funding with lender-funded acquisition debt.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — plan cash flow after settlement.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — use business assets to support commercial finance.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand property-backed commercial lending.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare lender types for non-standard transactions.
-- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)** — relevant when the acquisition is an ownership transition.
+- **[Vendor Finance vs Business Acquisition Loan](/resources/guides/vendor-finance-vs-business-acquisition-loan-in-australia)**: compare seller funding with lender-funded acquisition debt.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: plan cash flow after settlement.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: use business assets to support commercial finance.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand property-backed commercial lending.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender types for non-standard transactions.
+- **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: relevant when the acquisition is an ownership transition.
 
 ## Related decision guides
 

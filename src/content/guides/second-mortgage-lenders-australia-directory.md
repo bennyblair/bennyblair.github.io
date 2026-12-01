@@ -95,7 +95,7 @@ For property ranking, Titles Queensland’s [mortgage-priority manual](https://w
 
 One consistent pack helps a broker compare lender fit without conflicting submissions.
 
-## Illustrative lender search — not a client outcome
+## Illustrative lender search: not a client outcome
 
 A borrower wants capital for a documented business acquisition while retaining its first mortgage. The lender search should filter first for property and purpose, then consent and combined debt, then cash flow and exit. Only after those filters should the borrower compare total cost and execution. Sending the address to a long list of lenders without the acquisition and exit evidence does not create a reliable market test.
 

@@ -27,12 +27,12 @@ For Australian business owners, developers, and investors, asset-backed lending 
 
 ### Related In-Depth Guides
 
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — The broader pillar guide for structures and lender considerations.
-- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)** — A direct comparison of secured asset-based finance and unsecured lending.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — How equipment funding works when the asset is plant, vehicles, or machinery.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — How receivables can support working capital facilities.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Useful when the funding problem is liquidity rather than asset purchase.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Context for property-backed commercial debt.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: The broader pillar guide for structures and lender considerations.
+- **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: A direct comparison of secured asset-based finance and unsecured lending.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: How equipment funding works when the asset is plant, vehicles, or machinery.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: How receivables can support working capital facilities.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Useful when the funding problem is liquidity rather than asset purchase.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Context for property-backed commercial debt.
 
 ## Asset-backed lending definition
 
@@ -67,7 +67,7 @@ If the lender is comfortable, the facility is structured around an advance again
 
 ## Why businesses use asset-backed lending
 
-Businesses usually use asset-backed lending to unlock capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.
+Businesses usually use asset-backed lending to get capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.
 
 Common use cases include:
 

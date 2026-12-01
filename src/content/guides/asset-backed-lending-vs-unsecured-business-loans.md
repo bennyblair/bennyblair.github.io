@@ -27,12 +27,12 @@ A business with valuable equipment, inventory, receivables, or property may have
 
 ### Related In-Depth Guides
 
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — The main pillar guide for asset-secured commercial funding.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — How equipment-specific finance differs from broader asset-backed lending.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Relevant where the real issue is cash flow timing rather than asset purchase.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — A receivables-backed option for businesses with unpaid invoices.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type affects speed, flexibility, and credit appetite.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader property-backed commercial lending context.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: The main pillar guide for asset-secured commercial funding.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: How equipment-specific finance differs from broader asset-backed lending.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Relevant where the real issue is cash flow timing rather than asset purchase.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: A receivables-backed option for businesses with unpaid invoices.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type affects speed, flexibility, and credit appetite.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broader property-backed commercial lending context.
 
 ## What is the difference between asset-backed and unsecured business finance?
 
@@ -111,7 +111,7 @@ That statement has limits. The right structure still depends on the borrower, le
 
 ## Example scenarios
 
-A wholesale importer with stock and receivables may compare unsecured working capital with an asset-backed facility. If the business has strong debtors and predictable inventory turnover, asset-backed lending may provide a more tailored structure than a generic unsecured loan.
+A wholesale importer with stock and receivables may compare unsecured working capital with an asset-backed facility. If the business has strong debtors and predictable inventory turnover, asset-backed lending may provide a more specific structure than a generic unsecured loan.
 
 A consulting firm with recurring revenue but few hard assets may not have enough equipment or inventory to support asset-backed lending. If the amount is modest and revenue is stable, an unsecured facility may be more practical.
 

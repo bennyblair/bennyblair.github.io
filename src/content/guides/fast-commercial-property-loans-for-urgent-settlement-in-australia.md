@@ -27,12 +27,12 @@ This guide explains what can realistically move quickly, what slows urgent settl
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The main pillar guide for commercial property finance.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — How short-term bridging structures work for property timing gaps.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Fast property-backed finance for commercial scenarios.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Refinance pathways where an existing facility needs to be replaced.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — When second-ranking property security may support business funding.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type affects speed, flexibility, and assessment.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The main pillar guide for commercial property finance.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: How short-term bridging structures work for property timing gaps.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Fast property-backed finance for commercial scenarios.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Refinance pathways where an existing facility needs to be replaced.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: When second-ranking property security may support business funding.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type affects speed, flexibility, and assessment.
 
 ## At a Glance
 

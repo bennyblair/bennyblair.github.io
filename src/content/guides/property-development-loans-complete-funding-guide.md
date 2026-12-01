@@ -107,7 +107,7 @@ Legal advice should confirm priority, guarantees, presale-deposit treatment and 
 - drawdown plan; and
 - primary and fallback exits.
 
-## Illustrative project assessment — not a client outcome
+## Illustrative project assessment: not a client outcome
 
 A developer seeks finance for a small mixed-use project. The lender does not assess only the land value and build contract. It tests planning conditions, retail leasing assumptions, apartment sales evidence, builder capacity, contingency, interest through delay and the completed exit. If the retail space remains vacant, the fallback may require more equity or a different refinance structure.
 

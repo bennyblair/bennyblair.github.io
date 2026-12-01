@@ -25,12 +25,12 @@ This guide is for commercial borrowers, business owners, investors, and develope
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main hub for commercial property finance.
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)** — how to assess broker capability.
-- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)** — broker selection questions and red flags.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — why lender type matters.
-- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — when private capital may support complex files.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance pathways for existing assets.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main hub for commercial property finance.
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: how to assess broker capability.
+- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: broker selection questions and red flags.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: why lender type matters.
+- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: when private capital may support complex files.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance pathways for existing assets.
 
 ## At a Glance
 
