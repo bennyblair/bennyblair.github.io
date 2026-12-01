@@ -77,7 +77,7 @@
     {
       "sourcePath": "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md",
       "beforeSha256": "1862ebd0ecff196820b1a9f2a51005884bfa76a442d25f2c8bdc17a913620f3c",
-      "afterSha256": "74180ae6d4395b2a8432696aaf6638260960f26f129a4b364ac9884e84b67f89"
+      "afterSha256": "c16ae32776b2b2fa130bd4b33e1aee496103e7989d4266bb8c3bf8a2ab0253a2"
     },
     {
       "sourcePath": "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md",
@@ -2306,14 +2306,6 @@
       "to": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.",
       "sourcePaths": [
         "src/content/guides/first-mortgage-loans-primary-property-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage — also called a 2nd mortgage — usually ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.",
-      "to": "> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage, also called a 2nd mortgage , usually ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.",
-      "sourcePaths": [
-        "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md"
       ]
     },
     {
