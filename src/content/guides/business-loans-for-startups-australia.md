@@ -40,12 +40,12 @@ For a startup, the key question is not “can I get a loan?” The better questi
 
 ### Related In-Depth Guides
 
-- **[How to Get a Business Loan](/resources/guides/how-to-get-a-business-loan-australia)** — the broader application process for Australian commercial borrowers.
-- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — documents and evidence lenders usually ask for.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — how cash-flow facilities differ from startup establishment funding.
-- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)** — useful where the startup needs vehicles, machinery, or fitout assets.
-- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)** — relevant where the “startup” is buying an existing trading business.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — flexible non-bank funding for commercial scenarios with security and clear exits.
+- **[How to Get a Business Loan](/resources/guides/how-to-get-a-business-loan-australia)**: the broader application process for Australian commercial borrowers.
+- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: documents and evidence lenders usually ask for.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: how cash-flow facilities differ from startup establishment funding.
+- **[Equipment Finance and Leasing](/resources/guides/equipment-finance-and-leasing-australia)**: useful where the startup needs vehicles, machinery, or fitout assets.
+- **[Business Acquisition Finance](/resources/guides/business-acquisition-finance-australia)**: relevant where the “startup” is buying an existing trading business.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: flexible non-bank funding for commercial scenarios with security and clear exits.
 
 ## Can a Startup Business Get a Loan in Australia?
 

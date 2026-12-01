@@ -44,12 +44,12 @@ The bridge does not make registration happen or guarantee settlements. It carrie
 
 ### Related In-Depth Guides
 
-- **[Commercial Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — understand peak debt, security, exits, and downside planning.
-- **[Property Development Loans Complete Guide](/resources/guides/property-development-loans-complete-funding-guide)** — review the wider development funding cycle.
-- **[Partial Discharge Bridging Finance](/resources/guides/partial-discharge-bridging-finance-australia)** — see how staged lot releases interact with lender security.
-- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)** — test sale and refinance exits before funding.
-- **[Residual Stock Loans in Australia](/resources/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock)** — compare funding once completed titles and unsold stock exist.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — understand the role of private lenders in commercial timing gaps.
+- **[Commercial Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: understand peak debt, security, exits, and downside planning.
+- **[Property Development Loans Complete Guide](/resources/guides/property-development-loans-complete-funding-guide)**: review the wider development funding cycle.
+- **[Partial Discharge Bridging Finance](/resources/guides/partial-discharge-bridging-finance-australia)**: see how staged lot releases interact with lender security.
+- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)**: test sale and refinance exits before funding.
+- **[Residual Stock Loans in Australia](/resources/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock)**: compare funding once completed titles and unsold stock exist.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: understand the role of private lenders in commercial timing gaps.
 
 ## At a Glance
 
@@ -148,7 +148,7 @@ Model these contingencies:
 5. **Delayed refinance.** Track outstanding conditions and retain an independent secondary exit.
 6. **Changed legal position.** Ask the project solicitor to review contracts, notices, sunset provisions, and defaults.
 
-A robust [bridging loan exit strategy](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path) names the owner of each action, evidence required, target date, and fallback. It does not treat “titles soon” as an exit plan.
+A clear [bridging loan exit strategy](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path) names the owner of each action, evidence required, target date, and fallback. It does not treat “titles soon” as an exit plan.
 
 ## How Emet Capital Would Package the File
 
@@ -188,11 +188,11 @@ The biggest mistake is sizing the facility to an optimistic registration date in
 
 ## Related Guides
 
-- **[Commercial Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — calculate peak debt and assess open versus closed exits.
-- **[Partial Discharge Bridging Finance](/resources/guides/partial-discharge-bridging-finance-australia)** — understand staged releases once separate lots can settle.
-- **[Residual Stock Loans in Australia](/resources/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock)** — review the post-registration funding phase.
-- **[Property Development Loans Complete Guide](/resources/guides/property-development-loans-complete-funding-guide)** — connect the delay to the full project finance cycle.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — compare private lender roles in commercial property transactions.
+- **[Commercial Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: calculate peak debt and assess open versus closed exits.
+- **[Partial Discharge Bridging Finance](/resources/guides/partial-discharge-bridging-finance-australia)**: understand staged releases once separate lots can settle.
+- **[Residual Stock Loans in Australia](/resources/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock)**: review the post-registration funding phase.
+- **[Property Development Loans Complete Guide](/resources/guides/property-development-loans-complete-funding-guide)**: connect the delay to the full project finance cycle.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: compare private lender roles in commercial property transactions.
 
 ## Final Takeaway
 

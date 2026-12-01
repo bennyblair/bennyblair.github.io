@@ -26,12 +26,12 @@ That is why intercreditor agreements often appear in more complex commercial and
 
 ### Related In-Depth Guides
 
-- **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Foundation guide to mortgage priority and business use cases.
-- **[Subordination Agreements in Second Mortgages: What They Mean](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)** — How subordination differs from broader lender arrangements.
-- **[First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)** — Quick comparison of rights, risk, and control.
-- **[Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)** — Useful when comparing layered debt options.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — What happens when a second mortgage is meant to be temporary.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Why intercreditor issues show up more often in specialist structures.
+- **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Foundation guide to mortgage priority and business use cases.
+- **[Subordination Agreements in Second Mortgages: What They Mean](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: How subordination differs from broader lender arrangements.
+- **[First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: Quick comparison of rights, risk, and control.
+- **[Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)**: Useful when comparing layered debt options.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: What happens when a second mortgage is meant to be temporary.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Why intercreditor issues show up more often in specialist structures.
 
 ## At a Glance
 

@@ -27,12 +27,12 @@ The key issue is control. A partial discharge only works when the existing lende
 
 ### Related In-Depth Guides
 
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — understand the broader bridging finance framework.
-- **[What Is Bridging Finance](/resources/guides/what-is-bridging-finance)** — start with the basic mechanics of bridging loans.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — compare commercial property loan assessment and security issues.
-- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — review development funding and release scenarios.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — compare refinance exits after a short-term bridge.
-- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — understand second-ranking security where a full refinance is not possible.
+- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: understand the broader bridging finance framework.
+- **[What Is Bridging Finance](/resources/guides/what-is-bridging-finance)**: start with the basic mechanics of bridging loans.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: compare commercial property loan assessment and security issues.
+- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: review development funding and release scenarios.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare refinance exits after a short-term bridge.
+- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: understand second-ranking security where a full refinance is not possible.
 
 ## At a Glance
 
@@ -180,10 +180,10 @@ The main risk is relying on a title release before the existing lender, valuatio
 
 ## Related Guides
 
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — overview of bridging structures and risks.
-- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — development funding and staged-release context.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance exits for commercial property borrowers.
-- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — second-ranking options where full refinance is not available.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — private lender role in complex timing scenarios.
+- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: overview of bridging structures and risks.
+- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: development funding and staged-release context.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance exits for commercial property borrowers.
+- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: second-ranking options where full refinance is not available.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: private lender role in complex timing scenarios.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

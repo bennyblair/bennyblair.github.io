@@ -29,12 +29,12 @@ Emet Capital helps eligible business borrowers compare commercial finance struct
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare ordinary cash-flow funding with urgent debt pressure funding.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — useful when several commercial debts need to be restructured together.
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — relevant if tax debt sits behind the statutory demand pressure.
-- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)** — compare finance options after a payment-plan pathway fails.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — explains flexible property-backed lending for business-purpose files.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — relevant where usable equity can support business-purpose funding.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare ordinary cash-flow funding with urgent debt pressure funding.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: useful when several commercial debts need to be restructured together.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: relevant if tax debt sits behind the statutory demand pressure.
+- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)**: compare finance options after a payment-plan pathway fails.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: explains flexible property-backed lending for business-purpose files.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: relevant where usable equity can support business-purpose funding.
 
 ## At a Glance
 
@@ -162,11 +162,11 @@ Yes. Tax debt, ATO payment-plan issues, and creditor enforcement can create urge
 
 ## Related Guides
 
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — compare single-creditor funding with full debt-stack restructuring.
-- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)** — understand ordinary cash-flow finance before urgent creditor funding.
-- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)** — useful when the creditor pressure is tax-related.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand fast, flexible property-backed lender assessment.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — compare using equity without refinancing the first mortgage.
-- **[Commercial Property Refinancing](/services/refinancing-solutions)** — relevant where property security supports a longer-term restructure.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: compare single-creditor funding with full debt-stack restructuring.
+- **[Working Capital Loans](/resources/guides/working-capital-loans-for-smes)**: understand ordinary cash-flow finance before urgent creditor funding.
+- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)**: useful when the creditor pressure is tax-related.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand fast, flexible property-backed lender assessment.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: compare using equity without refinancing the first mortgage.
+- **[Commercial Property Refinancing](/services/refinancing-solutions)**: relevant where property security supports a longer-term restructure.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

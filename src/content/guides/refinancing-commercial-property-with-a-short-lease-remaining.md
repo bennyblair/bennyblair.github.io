@@ -43,12 +43,12 @@ For investors, developers, and business owners, the real question is not whether
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Core guide to how refinance structures are usually assessed.
-- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Useful if the refinance risk is really a valuation risk.
-- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Helpful when you need to compare lender fit, not just pricing.
-- **[When Commercial Bridging Finance Makes Sense in Australia — and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)** — Relevant for short-term timing gaps before a stronger refinance exit.
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Covers the wider credit issues lenders assess.
-- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Useful if you need to tighten the file before approaching lenders.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Core guide to how refinance structures are usually assessed.
+- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Useful if the refinance risk is really a valuation risk.
+- **[Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Helpful when you need to compare lender fit, not just pricing.
+- **[When Commercial Bridging Finance Makes Sense in Australia, and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)**: Relevant for short-term timing gaps before a stronger refinance exit.
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Covers the wider credit issues lenders assess.
+- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Useful if you need to tighten the file before approaching lenders.
 
 ## At a Glance
 
@@ -255,7 +255,7 @@ The best outcomes happen when the borrower is realistic about valuation risk, pr
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 - [Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)
 - [Bank vs Non-Bank Commercial Lending in Australia](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)
-- [When Commercial Bridging Finance Makes Sense in Australia — and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)
+- [When Commercial Bridging Finance Makes Sense in Australia, and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)
 - [Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

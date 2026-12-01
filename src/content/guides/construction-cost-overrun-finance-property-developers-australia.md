@@ -32,12 +32,12 @@ This guide explains how construction cost overrun finance works, when developers
 
 ### Related In-Depth Guides
 
-- **[Construction Finance Australia Complete Guide](/resources/guides/construction-finance-australia-complete-guide)** — the core guide to construction funding structures.
-- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — broader development finance, feasibility, and lender assessment.
-- **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)** — subordinated funding for layered property finance structures.
-- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — using second-ranking security for business-purpose finance.
-- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)** — when private credit fills a bank funding shortfall.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — commercial property finance fundamentals and lender assessment.
+- **[Construction Finance Australia Complete Guide](/resources/guides/construction-finance-australia-complete-guide)**: the core guide to construction funding structures.
+- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: broader development finance, feasibility, and lender assessment.
+- **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)**: subordinated funding for layered property finance structures.
+- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: using second-ranking security for business-purpose finance.
+- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)**: when private credit fills a bank funding shortfall.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: commercial property finance fundamentals and lender assessment.
 
 ### At a Glance
 
@@ -104,7 +104,7 @@ Additional borrower equity is often the least complicated funding source because
 
 The downside is availability and timing. Many developers do not keep enough liquid contingency outside the project, especially when multiple developments are running at once.
 
-Where equity is available, it can improve lender confidence. A borrower contribution shows the sponsor is still supporting the project and may help unlock a senior variation or private funding structure.
+Where equity is available, it can improve lender confidence. A borrower contribution shows the sponsor is still supporting the project and may help get a senior variation or private funding structure.
 
 ## Option 3: Mezzanine or Top-Up Funding
 
@@ -149,11 +149,11 @@ The key question is whether the project still works after the extra funding cost
 
 ## Related Guides
 
-- **[Construction Finance Australia Complete Guide](/resources/guides/construction-finance-australia-complete-guide)** — understand the base funding structure.
-- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — plan development feasibility and lender expectations.
-- **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)** — compare layered development funding.
-- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)** — see when private credit fills a shortfall.
-- **[Progress Claim Finance for Unapproved Variations](/resources/guides/progress-claim-finance-unapproved-variations-australia)** — related pressure when payment claims lag project costs.
+- **[Construction Finance Australia Complete Guide](/resources/guides/construction-finance-australia-complete-guide)**: understand the base funding structure.
+- **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: plan development feasibility and lender expectations.
+- **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)**: compare layered development funding.
+- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)**: see when private credit fills a shortfall.
+- **[Progress Claim Finance for Unapproved Variations](/resources/guides/progress-claim-finance-unapproved-variations-australia)**: related pressure when payment claims lag project costs.
 
 ## FAQ
 

@@ -28,12 +28,12 @@ At Emet Capital, we usually see bridging finance used where settlement timing, r
 
 ### Related In-Depth Guides
 
-- **[Bridging Finance Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Start here if you need the broad view of how bridging finance works.
-- **[Open vs Closed Bridging Loan Comparison](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)** — Useful for understanding certainty of repayment timing.
-- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)** — Relevant where the bridge is being used to meet a hard settlement deadline.
-- **[When Commercial Bridging Finance Makes Sense](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)** — Decision-focused guide on fit and misuse.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Important if your main exit is a refinance.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Helpful if your exit depends on settlement timing and legal coordination.
+- **[Bridging Finance Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Start here if you need the broad view of how bridging finance works.
+- **[Open vs Closed Bridging Loan Comparison](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)**: Useful for understanding certainty of repayment timing.
+- **[Commercial Bridging Finance for Auction Purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)**: Relevant where the bridge is being used to meet a hard settlement deadline.
+- **[When Commercial Bridging Finance Makes Sense](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)**: Decision-focused guide on fit and misuse.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Important if your main exit is a refinance.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Helpful if your exit depends on settlement timing and legal coordination.
 
 ## At a Glance
 

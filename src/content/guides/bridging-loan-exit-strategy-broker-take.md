@@ -24,12 +24,12 @@ My broker take is simple: the exit strategy is not a paragraph added at the end 
 
 ### Related In-Depth Guides
 
-- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — foundation guide to how bridging loans work for commercial borrowers.
-- **[When Commercial Bridging Finance Makes Sense](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)** — decision guide for timing gaps, exits, and risks.
-- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)** — practical repayment pathways for short-term bridge facilities.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — context for the longer-term facility that may replace the bridge.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — useful when the bridge is designed to be taken out by refinance.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — explains why private lenders often assess short-term bridging scenarios.
+- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: foundation guide to how bridging loans work for commercial borrowers.
+- **[When Commercial Bridging Finance Makes Sense](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)**: decision guide for timing gaps, exits, and risks.
+- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)**: practical repayment pathways for short-term bridge facilities.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: context for the longer-term facility that may replace the bridge.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: useful when the bridge is designed to be taken out by refinance.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: explains why private lenders often assess short-term bridging scenarios.
 
 ## At a Glance
 
@@ -52,7 +52,7 @@ It is not written for borrowers looking for a permanent working capital facility
 
 Use bridging finance when the funding gap is real, short term, and explainable. A good bridge usually starts with a sentence like: "We need to settle now, and the takeout event is already visible."
 
-Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that unlocks the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.
+Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that starts the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.
 
 The stronger files we see tend to connect the bridge with a broader strategy. A borrower may use [commercial bridging loans for property auctions](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide) to secure the asset, then refinance into a standard [commercial property loan](/resources/guides/commercial-property-loans-australia-complete-guide) once valuation, lease, and credit work are complete.
 
@@ -80,10 +80,10 @@ Borrowers often spend too much time explaining why they need the money and not e
 
 A clear exit has four parts:
 
-1. **Source** — where the repayment money comes from.
-2. **Timing** — when that money is realistically available.
-3. **Evidence** — what documents support the claim.
-4. **Fallback** — what happens if the first exit runs late.
+1. **Source** where the repayment money comes from.
+2. **Timing** when that money is realistically available.
+3. **Evidence** what documents support the claim.
+4. **Fallback** what happens if the first exit runs late.
 
 The fallback is where many files become weak. If the primary exit is a refinance, the fallback might be sale, additional security, a staged reduction, or another defined capital event. If the primary exit is sale, the fallback might be refinance or a lower-price disposal strategy. The point is not to be pessimistic. It is to show control.
 
@@ -163,11 +163,11 @@ You should at least start arranging and documenting the exit before applying. A 
 
 ## Related Guides
 
-- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)** — detailed exit planning framework.
-- **[Open vs Closed Bridging Loan](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)** — how exit certainty changes the structure.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance as a bridge takeout.
-- **[Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)** — alternative short-term property-backed structures.
-- **[What Is Bridging Finance?](/resources/guides/what-is-bridging-finance)** — plain-English overview for borrowers comparing options.
+- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)**: detailed exit planning framework.
+- **[Open vs Closed Bridging Loan](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)**: how exit certainty changes the structure.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance as a bridge takeout.
+- **[Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)**: alternative short-term property-backed structures.
+- **[What Is Bridging Finance?](/resources/guides/what-is-bridging-finance)**: plain-English overview for borrowers comparing options.
 
 ## Disclaimer
 
