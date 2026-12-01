@@ -32,7 +32,7 @@ protectedUntil: "2026-10-19T00:00:00+11:00"
 
 > **Direct answer:** Debtor finance funds eligible invoices after delivery; trade finance funds eligible supplier, shipment or inventory costs before the customer receipt. Choose by mapping the cash-conversion cycle from supplier payment to delivery, invoice and collection. A business may use both only if security, controls and repayment flows do not conflict.
 
-Debtor finance and trade finance both help businesses manage cash flow, but they solve different points in the working capital cycle. Debtor finance helps you unlock cash from invoices you have already issued. Trade finance helps you pay suppliers before you have converted stock into sales. If you are choosing between them, the real question is whether your pressure sits at the receivables stage or the supplier-payment stage.
+Debtor finance and trade finance both help businesses manage cash flow, but they solve different points in the working capital cycle. Debtor finance helps you get cash from invoices you have already issued. Trade finance helps you pay suppliers before you have converted stock into sales. If you are choosing between them, the real question is whether your pressure sits at the receivables stage or the supplier-payment stage.
 
 For Australian importers, wholesalers, distributors, and B2B operators, that distinction matters. A business waiting 30 to 60 days to collect from customers may suit [invoice finance](/resources/guides/invoice-finance-australia-complete-guide). A business needing to fund inventory purchases before goods ship or clear customs may be closer to [trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports). Many businesses eventually use both, but they should not be treated as interchangeable.
 
@@ -43,7 +43,7 @@ For Australian importers, wholesalers, distributors, and B2B operators, that dis
 | What does it fund? | Unpaid invoices | Supplier payments or stock purchases |
 | Where does it sit in the cash cycle? | After you invoice customers | Before you sell the goods |
 | Who often uses it? | B2B businesses with receivables | Importers, wholesalers, distributors |
-| Main strength | Unlocks cash already earned | Helps you secure stock and fulfil orders |
+| Main strength | Gets cash already earned | Helps you secure stock and fulfil orders |
 | Main risk point | Customer concentration and collections quality | Supplier risk, margin pressure, and exit timing |
 
 ## Who This Is For

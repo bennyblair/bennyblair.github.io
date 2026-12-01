@@ -28,12 +28,12 @@ This guide explains when private credit can replace bank finance, how it differs
 
 ### Related In-Depth Guides
 
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Core concepts behind privately funded commercial lending.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How bank and private lender assessment can differ.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Which borrower profiles tend to suit each lending channel.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader secured commercial lending landscape.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets can support funding outside standard bank policy.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Cash-flow funding options for Australian business owners.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Core concepts behind privately funded commercial lending.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How bank and private lender assessment can differ.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Which borrower profiles tend to suit each lending channel.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader secured commercial lending landscape.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can support funding outside standard bank policy.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Cash-flow funding options for Australian business owners.
 
 ## At a Glance
 
@@ -194,11 +194,11 @@ Private credit for SME borrowers is commercial debt from non-bank or private cap
 
 ## Related Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — How refinancing can restructure secured commercial debt.
-- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)** — When businesses refinance existing facilities.
-- **[Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)** — Property-backed funding for urgent commercial situations.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — How debt consolidation may simplify commercial obligations.
-- **[Mezzanine Finance Australia](/resources/guides/mezzanine-finance-australia-complete-guide)** — Funding structures for layered or complex capital stacks.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: How refinancing can restructure secured commercial debt.
+- **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)**: When businesses refinance existing facilities.
+- **[Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)**: Property-backed funding for urgent commercial situations.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: How debt consolidation may simplify commercial obligations.
+- **[Mezzanine Finance Australia](/resources/guides/mezzanine-finance-australia-complete-guide)**: Funding structures for layered or complex capital stacks.
 
 ## Frequently Asked Questions
 

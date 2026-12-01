@@ -26,12 +26,12 @@ This guide explains how inventory finance works in Australia, who it tends to su
 
 ### Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — Compare this when the cash gap starts at supplier payment or import stage.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — Useful if you are deciding between one-order funding and broader trade-cycle funding.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Best compared when the working-capital issue starts after invoices are raised.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Helpful when the business needs a broader cash-flow solution.
-- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — Useful for comparing stock-led funding with receivables-led structures.
-- **[Equipment Finance and Leasing in Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Relevant if the pressure is tied more to plant, machinery, or assets than to stock.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: Compare this when the cash gap starts at supplier payment or import stage.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: Useful if you are deciding between one-order funding and broader trade-cycle funding.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Best compared when the working-capital issue starts after invoices are raised.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Helpful when the business needs a broader cash-flow solution.
+- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: Useful for comparing stock-led funding with receivables-led structures.
+- **[Equipment Finance and Leasing in Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Relevant if the pressure is tied more to plant, machinery, or assets than to stock.
 
 ---
 
@@ -262,11 +262,11 @@ If that path is not visible, the answer is usually to fix the trading model firs
 
 ## Related Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — Start here if the pressure begins when suppliers need paying.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — Useful when one confirmed order is driving the funding need.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Best if the bottleneck starts after invoices are issued.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — A broader option when the problem is wider than inventory alone.
-- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — Helpful for comparing stock funding with broader supply-chain and receivables structures.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: Start here if the pressure begins when suppliers need paying.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: Useful when one confirmed order is driving the funding need.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Best if the bottleneck starts after invoices are issued.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: A broader option when the problem is wider than inventory alone.
+- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: Helpful for comparing stock funding with broader supply-chain and receivables structures.
 
 ---
 

@@ -32,12 +32,12 @@ This guide explains how commercial property lenders differ in Australia, what th
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Foundation guide to structures, deposits, terms, and lender assessment
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — Useful when a transaction does not fit a mainstream commercial property lender
-- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)** — Broker-selection guide for lender-market navigation
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Helpful for understanding how lenders assess borrower and property fit
-- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Checklist for getting lender-ready before submission
-- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Helps align approval expectations with transaction timing
+- **[Commercial Property Loans in Australia: The Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: Foundation guide to structures, deposits, terms, and lender assessment
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: Useful when a transaction does not fit a mainstream commercial property lender
+- **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: Broker-selection guide for lender-market navigation
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Helpful for understanding how lenders assess borrower and property fit
+- **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: Checklist for getting lender-ready before submission
+- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Helps align approval expectations with transaction timing
 
 ## At a Glance
 

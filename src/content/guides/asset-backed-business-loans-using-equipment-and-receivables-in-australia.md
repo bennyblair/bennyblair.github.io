@@ -27,12 +27,12 @@ This guide explains how equipment and receivables can support business finance, 
 
 ### Related In-Depth Guides
 
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — The main pillar guide for asset-secured commercial funding.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — How equipment purchase and refinance structures work.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — A receivables-backed pathway for businesses with unpaid invoices.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Broader cash-flow funding context for SMEs.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Property-backed finance context when business assets are not enough.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type affects flexibility and speed.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: The main pillar guide for asset-secured commercial funding.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: How equipment purchase and refinance structures work.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: A receivables-backed pathway for businesses with unpaid invoices.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Broader cash-flow funding context for SMEs.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Property-backed finance context when business assets are not enough.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type affects flexibility and speed.
 
 ## At a Glance
 

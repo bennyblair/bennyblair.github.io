@@ -27,12 +27,12 @@ This guide explains how progress-claim delays create cash flow pressure, when fu
 
 ### Related In-Depth Guides
 
-- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)** — The main guide to funding construction and development projects.
-- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)** — Funding pathways when a project has stalled before completion.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Short-term cash flow funding for operating businesses.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Using receivables to support working capital.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Property-backed commercial lending structures.
-- **[Trade Finance Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — Funding supplier and stock timing gaps.
+- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: The main guide to funding construction and development projects.
+- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)**: Funding pathways when a project has stalled before completion.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Short-term cash flow funding for operating businesses.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Using receivables to support working capital.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Property-backed commercial lending structures.
+- **[Trade Finance Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: Funding supplier and stock timing gaps.
 
 ## At a Glance
 

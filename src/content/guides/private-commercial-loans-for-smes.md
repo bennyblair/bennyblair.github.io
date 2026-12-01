@@ -25,12 +25,12 @@ A private commercial loan is not a shortcut around a weak business case. The str
 
 ### Related In-Depth Guides
 
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — the main private lending pillar guide for business borrowers.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — business finance options for operating cash-flow needs.
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — how commercial property-backed facilities are assessed.
-- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)** — what to do when mainstream approval timing slips.
-- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — when private credit may replace bank finance.
-- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)** — when documentation-light business finance may be considered.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending pillar guide for business borrowers.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business finance options for operating cash-flow needs.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property-backed facilities are assessed.
+- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)**: what to do when mainstream approval timing slips.
+- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: when private credit may replace bank finance.
+- **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: when documentation-light business finance may be considered.
 
 ## At a Glance
 
@@ -131,10 +131,10 @@ An SME should prepare a clear transaction summary, company documents, identifica
 
 ## Related Guides
 
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare flexibility, speed, and trade-offs.
-- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)** — how short-term private lender files are assessed.
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — options when tax timing creates business pressure.
-- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)** — using business assets and receivables as support.
-- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)** — compare facilities tied to invoices and supply chains.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexibility, speed, and trade-offs.
+- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term private lender files are assessed.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: options when tax timing creates business pressure.
+- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)**: using business assets and receivables as support.
+- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)**: compare facilities tied to invoices and supply chains.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

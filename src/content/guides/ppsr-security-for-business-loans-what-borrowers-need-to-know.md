@@ -29,12 +29,12 @@ This guide explains what PPSR security means, how lenders use it, and what comme
 
 ### Related In-Depth Guides
 
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — the main guide to using business assets as lending support.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — useful when the PPSR registration relates to funded equipment.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — context for cash-flow facilities that may use business asset security.
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — relevant when inventory, goods in transit, or supplier payments are involved.
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — helps compare PPSR-backed lending with property-secured structures.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — explains why non-bank lenders may take a different view of security.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: the main guide to using business assets as lending support.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: useful when the PPSR registration relates to funded equipment.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: context for cash-flow facilities that may use business asset security.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: relevant when inventory, goods in transit, or supplier payments are involved.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: helps compare PPSR-backed lending with property-secured structures.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: explains why non-bank lenders may take a different view of security.
 
 ## At a Glance
 
@@ -181,10 +181,10 @@ Emet Capital can help commercial borrowers understand available funding pathways
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — cash-flow funding options that may involve business asset security.
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — funding imports, supplier payments, and inventory cycles.
-- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — using stock and inventory to support business funding.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — compare property-backed lending with PPSR-backed structures.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — understand lender flexibility, speed, and security appetite.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow funding options that may involve business asset security.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: funding imports, supplier payments, and inventory cycles.
+- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: using stock and inventory to support business funding.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: compare property-backed lending with PPSR-backed structures.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: understand lender flexibility, speed, and security appetite.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

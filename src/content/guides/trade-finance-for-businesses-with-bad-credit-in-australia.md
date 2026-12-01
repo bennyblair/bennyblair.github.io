@@ -26,12 +26,12 @@ At Emet Capital, we usually see bad-credit trade finance work best when the stor
 
 ### Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — Core guide to how import and export funding works.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Broader short-term funding options for business cash flow.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Useful if repayment comes from receivables rather than stock turnover.
-- **[Debtor Finance and Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — Compare receivables-led and supplier-payment-led structures.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — Alternative capital when mainstream lenders are too rigid.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — Helpful when extra security strengthens the file.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: Core guide to how import and export funding works.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Broader short-term funding options for business cash flow.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Useful if repayment comes from receivables rather than stock turnover.
+- **[Debtor Finance and Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: Compare receivables-led and supplier-payment-led structures.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: Alternative capital when mainstream lenders are too rigid.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: Helpful when extra security strengthens the file.
 
 ## At a Glance
 

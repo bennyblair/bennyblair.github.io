@@ -233,7 +233,7 @@ Because private lending is usually used for a defined commercial purpose rather 
 
 ## Conclusion
 
-The Australian market for **private mortgage lenders** is broad, but it becomes easier to navigate once you stop treating it as one category.
+The Australian market for **private mortgage lenders** is broad, but it becomes easier to work through once you stop treating it as one category.
 
 The best directory is not the longest one. It is the one that helps you sort lender types, understand likely fit, and avoid bad applications. For business borrowers, investors, and developers, that often means focusing on structure first and lender name second.
 

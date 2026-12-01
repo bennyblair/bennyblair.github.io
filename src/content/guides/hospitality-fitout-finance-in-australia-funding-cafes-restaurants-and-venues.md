@@ -27,12 +27,12 @@ For wider context, our [Equipment Finance and Leasing Australia](/resources/guid
 
 ### Related In-Depth Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Core guide for funding machinery, equipment, and business assets.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — Explains how asset value can support business funding.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Useful when the fitout also needs a launch cash-flow buffer.
-- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — Relevant for stock, food, beverages, and opening inventory.
-- **[Medical Fitout Finance in Australia](/resources/guides/medical-fitout-finance-in-australia-funding-clinics-dental-practices-and-specialist-rooms)** — Adjacent fitout guide for staged works and professional premises.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Helps compare mainstream and private lender fit.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Core guide for funding machinery, equipment, and business assets.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: Explains how asset value can support business funding.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Useful when the fitout also needs a launch cash-flow buffer.
+- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: Relevant for stock, food, beverages, and opening inventory.
+- **[Medical Fitout Finance in Australia](/resources/guides/medical-fitout-finance-in-australia-funding-clinics-dental-practices-and-specialist-rooms)**: Adjacent fitout guide for staged works and professional premises.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Helps compare mainstream and private lender fit.
 
 ---
 

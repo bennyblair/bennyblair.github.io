@@ -43,11 +43,11 @@ For investors, developers, and business owners, the question is not just whether
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Core guide to how commercial refinance is commonly structured.
-- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Useful because vacant assets often create valuation pressure.
-- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — Helpful if borrower strength is likely to carry the deal.
-- **[Bank vs Non-Bank Commercial Lending in Australia: Which Borrowers Get Approved?](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — Useful when deciding which lender type is realistic.
-- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)** — Relevant if the refinance is tied to an approaching maturity or settlement deadline.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Core guide to how commercial refinance is commonly structured.
+- **[Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Useful because vacant assets often create valuation pressure.
+- **[Commercial Property Loan Eligibility: What You Need to Qualify](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Helpful if borrower strength is likely to carry the deal.
+- **[Bank vs Non-Bank Commercial Lending in Australia: Which Borrowers Get Approved?](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Useful when deciding which lender type is realistic.
+- **[Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)**: Relevant if the refinance is tied to an approaching maturity or settlement deadline.
 - **[When Commercial Bridging Finance Makes Sense in Australia — and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)** — Helpful when the vacancy issue is temporary rather than permanent.
 
 ## At a Glance

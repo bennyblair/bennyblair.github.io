@@ -28,12 +28,12 @@ The structure can be useful, but it also connects assets that might otherwise st
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Main guide to refinancing commercial property debt.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader guide to commercial property lending.
-- **[Commercial Property Equity Release](/resources/guides/commercial-property-equity-release-when-leases-have-expired-australia)** — Using equity when property income or leases are imperfect.
-- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)** — Non-bank refinance pathways for commercial property.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — When a second-ranking facility may be compared.
-- **[Commercial Property Valuation Dispute](/resources/guides/commercial-property-valuation-dispute-finance-options-australia)** — Options after a conservative valuation.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Main guide to refinancing commercial property debt.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Broader guide to commercial property lending.
+- **[Commercial Property Equity Release](/resources/guides/commercial-property-equity-release-when-leases-have-expired-australia)**: Using equity when property income or leases are imperfect.
+- **[Private Credit Refinance Commercial Property](/resources/guides/private-credit-refinance-commercial-property-australia)**: Non-bank refinance pathways for commercial property.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: When a second-ranking facility may be compared.
+- **[Commercial Property Valuation Dispute](/resources/guides/commercial-property-valuation-dispute-finance-options-australia)**: Options after a conservative valuation.
 
 ### At a Glance
 

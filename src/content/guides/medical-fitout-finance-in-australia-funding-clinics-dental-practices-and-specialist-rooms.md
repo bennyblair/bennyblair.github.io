@@ -43,12 +43,12 @@ For business borrowers, that usually means combining [equipment finance](/servic
 
 ### Related In-Depth Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Core guide to funding movable medical and practice equipment.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — Useful when multiple assets or broader security improve the structure.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Helps cover launch-period cash flow outside the fitout budget.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — Alternative funding when timing or structure is too complex for a bank.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Relevant if the fitout sits inside an owner-occupied property purchase.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful when a refinance is helping release capital for expansion.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Core guide to funding movable medical and practice equipment.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: Useful when multiple assets or broader security improve the structure.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Helps cover launch-period cash flow outside the fitout budget.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: Alternative funding when timing or structure is too complex for a bank.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Relevant if the fitout sits inside an owner-occupied property purchase.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful when a refinance is helping release capital for expansion.
 
 ## At a Glance
 

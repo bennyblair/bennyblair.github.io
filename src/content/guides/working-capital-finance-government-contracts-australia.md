@@ -45,12 +45,12 @@ The central question is whether the business can fund delivery without weakening
 
 ## Related In-Depth Guides
 
-- **[Contract Mobilisation Finance Australia](/resources/guides/contract-mobilisation-finance-australia)** — how to fund upfront delivery costs after a contract award.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the broader framework for managing operational cash gaps.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — how eligible issued invoices may support a revolving facility.
-- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)** — compare funding before and after an invoice is raised.
-- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)** — understand revolving access for variable business expenses.
-- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)** — how security changes commercial borrowing structure and risk.
+- **[Contract Mobilisation Finance Australia](/resources/guides/contract-mobilisation-finance-australia)**: how to fund upfront delivery costs after a contract award.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the broader framework for managing operational cash gaps.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: how eligible issued invoices may support a revolving facility.
+- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)**: compare funding before and after an invoice is raised.
+- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)**: understand revolving access for variable business expenses.
+- **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)**: how security changes commercial borrowing structure and risk.
 
 ## At a Glance
 
@@ -206,11 +206,11 @@ The request should be based on the maximum forecast cash deficit plus a reasoned
 
 ## Related Guides
 
-- **[Contract Mobilisation Finance Australia](/resources/guides/contract-mobilisation-finance-australia)** — structure funding around award, mobilisation and delivery evidence.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare common working capital uses and lender checks.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — understand receivables-based funding after invoicing.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — explore a core property-finance pathway where commercial property supports business funding.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — understand layered property-backed business finance and its risks.
+- **[Contract Mobilisation Finance Australia](/resources/guides/contract-mobilisation-finance-australia)**: structure funding around award, mobilisation and delivery evidence.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare common working capital uses and lender checks.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: understand receivables-based funding after invoicing.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: explore a core property-finance pathway where commercial property supports business funding.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: understand layered property-backed business finance and its risks.
 
 ## The Bottom Line
 
