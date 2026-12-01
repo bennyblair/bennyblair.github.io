@@ -11,7 +11,7 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test scripts/tests/*.test.ts",
-    "ci": "npm run typecheck && npm run lint && npm run test && npm run qa:seo-control-plane && npm run qa:seo-sprint && npm run qa:seo-new-pages && npm run qa:seo-risk && npm run qa:protected-cohort && npm run qa:claims && npm run qa:content && npm run audit:prod && npm run build && npm run qa:smoke && npm run qa:accessibility && npm run qa:lighthouse",
+    "ci": "npm run typecheck && npm run lint && npm run test && npm run qa:seo-control-plane && npm run qa:seo-sprint && npm run qa:seo-new-pages && npm run qa:seo-risk && npm run qa:protected-cohort && npm run qa:claims && npm run qa:content && npm run content:humanise -- check && npm run audit:prod && npm run build && npm run qa:smoke && npm run qa:accessibility && npm run qa:lighthouse",
     "preview": "vite preview",
     "qa:content": "node scripts/content-quality-gate.mjs",
     "qa:article": "node scripts/article-qa.mjs",
@@ -42,6 +42,7 @@
     "qa:motion": "node scripts/motion-qa.mjs",
     "qa:cylinder": "node scripts/cylinder-qa.mjs",
     "content:programme": "node scripts/content-programme.mjs",
+    "content:humanise": "node scripts/humanise-remediation.mjs",
     "qa:content-repair-scope": "node scripts/verify-content-repair-scope.mjs"
   },
   "dependencies": {

@@ -49,7 +49,7 @@ const changes = changedSourceFiles().flatMap((relativePath) => {
   } catch {
     return [{ relativePath, source }];
   }
-  if (isExactPublicEditorialRemediation(previous, source)) {
+  if (isExactPublicEditorialRemediation(previous, source, { sourcePath: relativePath })) {
     approvedEditorialCleanups += 1;
     return [];
   }

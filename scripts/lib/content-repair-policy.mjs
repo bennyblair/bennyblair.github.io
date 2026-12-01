@@ -98,11 +98,11 @@ export function publicHeadingCleanup(source) {
     .replace(/^(#{1,6})[ \t]+Citation-Ready Answer:[ \t]*(.+)$/gim, "$1 $2");
 }
 
-export function isExactEditorialMigration(previous, current) {
+export function isExactEditorialMigration(previous, current, sourcePath) {
   return previous !== current && (
     publicHeadingCleanup(previous) === current
     || nonfinancialEditorialCleanup(previous) === current
-    || isExactPublicEditorialRemediation(previous, current)
+    || isExactPublicEditorialRemediation(previous, current, { sourcePath })
   );
 }
 
@@ -232,7 +232,7 @@ export function validateRepairManifest({ manifest, policy, registry, protectedCo
       const valid = manifest.transform === "internal-link-destinations-v1" ? isInternalLinkOnlyChange(previous, current)
         : manifest.transform === "public-headings-v1" ? previous !== current && publicHeadingCleanup(previous) === current
         : manifest.transform === "nonfinancial-editorial-v1" ? previous !== current && nonfinancialEditorialCleanup(previous) === current
-        : manifest.transform === "public-editorial-v1" && !highRisk ? isExactPublicEditorialRemediation(previous, current)
+        : manifest.transform === "public-editorial-v1" && !highRisk ? isExactPublicEditorialRemediation(previous, current, { sourcePath: file })
         : false;
       if (!valid) errors.push("change is not the declared exact mechanical transformation: " + file);
       if (JSON.stringify(before) !== JSON.stringify(after)) errors.push("mechanical repair may not change frontmatter: " + file);
