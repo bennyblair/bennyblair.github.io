@@ -103,7 +103,7 @@ const Glossary = () => {
     <div className="min-h-screen py-8">
       <SEO 
         title="Commercial Lending Glossary | Finance Terms Explained | Emet Capital"
-        description="Comprehensive glossary of commercial lending and business finance terms. Understand LVR, DSCR, capitalised interest, and more."
+        description="A glossary of commercial lending and business finance terms. Understand LVR, DSCR, capitalised interest, and more."
         canonical="/resources/glossary"
         keywords="commercial lending glossary, finance terms, LVR meaning, DSCR explained, business loan terminology"
       />
@@ -121,7 +121,7 @@ const Glossary = () => {
             Commercial Lending Glossary
           </h1>
           <p className="text-xl text-muted-foreground">
-            Comprehensive definitions of commercial lending terms, concepts, and industry terminology to help you navigate the world of business finance.
+            Plain definitions of commercial lending terms, concepts, and industry language used in Australian business finance.
           </p>
         </div>
 

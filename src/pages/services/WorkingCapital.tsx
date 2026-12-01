@@ -87,7 +87,7 @@ const WorkingCapital = () => {
               <Button size="lg" asChild className="bg-accent hover:bg-accent/90">
                 <Link to="/contact">
                   <FileText className="mr-2 h-5 w-5" />
-                  Get Quote
+                  Enquire
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
@@ -119,7 +119,7 @@ const WorkingCapital = () => {
                 Working capital finance serves business owners, companies, contractors, and operators across all industries requiring operational funding. Retailers and wholesalers utilize working capital for inventory management, while service businesses access funding for operational expenses and growth initiatives. Manufacturing businesses fund production cycles, and seasonal businesses manage cash flow fluctuations through working capital facilities.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                This is commercial and business-purpose lending only—no consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated trading history, and capacity to service debt from business operations. Both established businesses and growing companies benefit from flexible working capital solutions tailored to commercial lending requirements and operational cash flow patterns.
+                This is commercial and business-purpose lending only. No consumer finance is provided. Borrowers require appropriate business structures (ABN/ACN), demonstrated trading history, and capacity to service debt from business operations. Both established businesses and growing companies can use working capital facilities that fit commercial lending requirements and operational cash-flow patterns.
               </p>
             </ServiceChapter>
 
@@ -184,7 +184,7 @@ const WorkingCapital = () => {
                   <CardHeader>
                     <CardTitle className="flex items-center text-lg">
                       <FileText className="mr-2 h-5 w-5 text-accent" />
-                      Streamlined Process
+                      Coordinated process
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
@@ -239,7 +239,7 @@ const WorkingCapital = () => {
                     <BookOpen className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">Working Capital Loans Guide</h3>
-                      <p className="text-muted-foreground mb-3">Complete guide to working capital finance for SMEs—options, costs, and how to choose the right facility.</p>
+                      <p className="text-muted-foreground mb-3">A guide to working capital finance for SMEs: options, costs, and how to choose the right facility.</p>
                       <span className="text-accent font-medium inline-flex items-center">
                         Read Complete Guide <ArrowRight className="ml-2 h-4 w-4" />
                       </span>
@@ -253,7 +253,7 @@ const WorkingCapital = () => {
                 className="block p-4 border border-border rounded-lg hover:border-accent/40 hover:bg-accent/5 transition-all"
               >
                 <h3 className="font-semibold text-foreground mb-2">Invoice Finance Guide</h3>
-                <p className="text-sm text-muted-foreground mb-2">Unlock cash tied up in unpaid invoices through factoring and discounting.</p>
+                <p className="text-sm text-muted-foreground mb-2">Free up cash tied up in unpaid invoices through factoring and discounting.</p>
                 <span className="text-accent text-sm inline-flex items-center">
                   Read Guide <ArrowRight className="ml-1 h-3 w-3" />
                 </span>
@@ -263,7 +263,7 @@ const WorkingCapital = () => {
                 className="block p-4 border border-border rounded-lg hover:border-accent/40 hover:bg-accent/5 transition-all"
               >
                 <h3 className="font-semibold text-foreground mb-2">Debtor & Supply Chain Finance</h3>
-                <p className="text-sm text-muted-foreground mb-2">Comprehensive receivables and supply chain funding solutions.</p>
+                <p className="text-sm text-muted-foreground mb-2">Receivables and supply chain funding options.</p>
                 <span className="text-accent text-sm inline-flex items-center">
                   Read Guide <ArrowRight className="ml-1 h-3 w-3" />
                 </span>

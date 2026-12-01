@@ -31,7 +31,7 @@ const Services = () => {
       id: 'property-finance',
       title: 'Property Finance',
       icon: Building2,
-      description: 'Comprehensive property financing solutions',
+      description: 'Property financing options for commercial purchases and projects',
       services: [
         {
           title: 'Commercial Property Finance',
@@ -128,7 +128,7 @@ const Services = () => {
         },
         {
           title: 'Asset Finance',
-          description: 'Comprehensive asset and equipment financing',
+          description: 'Asset and equipment financing for business-purpose purchases',
           link: '/services/asset-finance',
           loanRange: '$50K - $10M+',
           terms: '2-7 years'
@@ -177,7 +177,7 @@ const Services = () => {
     },
     {
       question: "Can startups access commercial finance?",
-      answer: "Yes, though requirements are stricter. New businesses typically need stronger personal guarantees, higher deposits, or additional security. We specialize in helping startups navigate commercial lending requirements."
+      answer: "Yes, though requirements are stricter. New businesses typically need stronger personal guarantees, higher deposits, or additional security. We help startups understand commercial lending requirements."
     },
     {
       question: "What industries do you serve?",
@@ -253,7 +253,7 @@ const Services = () => {
     {
       step: "02", 
       title: "Proposal & Structure",
-      description: "Present tailored lending options and terms",
+      description: "Present lending options and terms that fit the file",
       icon: FileText
     },
     {
@@ -265,7 +265,7 @@ const Services = () => {
     {
       step: "04",
       title: "Settlement & Funding",
-      description: "Complete documentation and release funds",
+      description: "Complete documentation so the lender can settle",
       icon: DollarSign
     }
   ];
@@ -305,7 +305,7 @@ const Services = () => {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link to="/contact">Get Custom Quote</Link>
+              <Link to="/contact">Make an enquiry</Link>
             </Button>
           </div>
         </div>
@@ -458,42 +458,42 @@ const Services = () => {
           </div>
         </section></details>
 
-        {/* Success Stories */}
+        {/* Illustrative example scenarios */}
         <details className="service-depth"><summary className="service-depth-heading"><h2 className="text-3xl font-bold mb-4">
               <Users className="inline-block w-8 h-8 mr-3 text-accent" />
-              Commercial Lending <span className="gradient-text">Success Stories</span>
+              Illustrative <span className="gradient-text">example scenarios</span>
             </h2><span aria-hidden="true">+</span></summary><section className="services-stories services-editorial-section">
           <div className="text-center mb-12">
 
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Real Australian businesses we've helped secure the right commercial finance solutions
+              These examples are illustrative only. They are not case studies or records of completed client deals.
             </p>
           </div>
           
           <div className="grid md:grid-cols-3 gap-6">
             {[
               {
-                amount: "$15M",
+                heading: "Staged development funding",
                 type: "Development Finance",
-                industry: "Property Development",
-                outcome: "Multi-stage residential development funding secured within 3 weeks",
-                challenge: "Complex staged funding requirements",
+                industry: "Illustrative example · Property Development",
+                structure: "Development finance compared across lenders that can fund in stages against a defined exit.",
+                scenario: "A multi-stage residential project needs construction funding released as works complete.",
                 link: "/services/commercial-property-development"
               },
               {
-                amount: "$2.8M", 
+                heading: "Plant replacement funding",
                 type: "Equipment Finance",
-                industry: "Manufacturing",
-                outcome: "Production line upgrade with flexible repayment terms",
-                challenge: "Seasonal cash flow variations",
+                industry: "Illustrative example · Manufacturing",
+                structure: "Equipment finance using the plant as security, with repayments considered against the trading cycle.",
+                scenario: "A manufacturer needs to replace a production line while cash flow still varies by season.",
                 link: "/services/equipment-finance"
               },
               {
-                amount: "$850K",
+                heading: "Expansion cash-flow gap",
                 type: "Working Capital",
-                industry: "Professional Services",
-                outcome: "Business expansion across 3 new locations",
-                challenge: "Rapid growth funding needs",
+                industry: "Illustrative example · Professional Services",
+                structure: "A working-capital facility sized to the expansion cash-flow gap, with repayment from trading receipts.",
+                scenario: "A professional services firm is opening additional offices and needs cash for fit-out and payroll timing.",
                 link: "/services/working-capital"
               }
             ].map((story, index) => (
@@ -501,18 +501,18 @@ const Services = () => {
                 <Card className="premium-card h-full hover:border-accent/40 transition-colors">
                   <CardContent className="p-6">
                     <div className="text-center mb-4">
-                      <div className="text-3xl font-bold gradient-text mb-2">{story.amount}</div>
+                      <div className="text-3xl font-bold gradient-text mb-2">{story.heading}</div>
                       <Badge className="bg-accent/20 text-accent mb-2">{story.type}</Badge>
                       <div className="text-sm text-muted-foreground">{story.industry}</div>
                     </div>
                     <div className="space-y-3">
                       <div>
-                        <span className="font-semibold text-sm">Challenge:</span>
-                        <p className="text-sm text-muted-foreground">{story.challenge}</p>
+                        <span className="font-semibold text-sm">Scenario:</span>
+                        <p className="text-sm text-muted-foreground">{story.scenario}</p>
                       </div>
                       <div>
-                        <span className="font-semibold text-sm">Outcome:</span>
-                        <p className="text-sm text-muted-foreground">{story.outcome}</p>
+                        <span className="font-semibold text-sm">Structure:</span>
+                        <p className="text-sm text-muted-foreground">{story.structure}</p>
                       </div>
                     </div>
                     <div className="mt-4 pt-4 border-t border-accent/20 text-center">
@@ -588,7 +588,7 @@ const Services = () => {
                       </div>
                       <div className="flex justify-between">
                         <span className="text-sm font-medium">Documentation:</span>
-                        <span className="text-sm">Streamlined</span>
+                        <span className="text-sm">Broker-prepared</span>
                       </div>
                       <div className="flex justify-between">
                         <span className="text-sm font-medium">Flexibility:</span>
@@ -732,7 +732,7 @@ const Services = () => {
               How Does Our Commercial Lending <span className="gradient-text">Process Work?</span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Simple, streamlined steps to get your commercial finance approved and settled across Australia
+              Simple steps from enquiry through lender assessment and settlement across Australia
             </p>
           </div>
           
@@ -786,7 +786,7 @@ const Services = () => {
               Looking for Flexible Commercial Lending in Australia?
             </h2>
             <p className="text-xl text-accent-foreground/90 mb-6">
-              Our expert commercial finance brokers will secure the right solution for your business needs.
+              Our commercial finance brokers will compare suitable lenders and explain the trade-offs for your file.
             </p>
             <div className="bg-accent-foreground/10 rounded-xl p-6 mb-8">
               <div className="grid md:grid-cols-3 gap-4 text-accent-foreground">

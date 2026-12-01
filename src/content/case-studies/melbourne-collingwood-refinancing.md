@@ -23,6 +23,8 @@ challenge: "Multiple high-cost loans, cash flow constraints, relationship with i
 location: "Collingwood, Melbourne VIC"
 propertyType: "Commercial Hospitality"
 lvr: "65%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # Collingwood Hospitality Group: $2.1M Refinancing Saves $185K Annually

@@ -80,7 +80,7 @@ const CommercialRealEstateCalculator = () => {
   return (
     <>
       <Helmet>
-        <title>Commercial Real Estate Loans Calculator — Investment Property Finance Australia | Emet Capital</title>
+        <title>Commercial Real Estate Loans Calculator | Investment Property Finance Australia | Emet Capital</title>
         <meta name="description" content="Calculate commercial real estate loan payments, ROI, and cash flow for Australian investment properties. Professional calculator for commercial property finance." />
         <meta name="keywords" content="commercial real estate loans calculator, commercial lending, investment property finance, Australia" />
       <link rel="canonical" href="https://emetcapital.com.au/resources/tools/commercial-real-estate-calculator" />
@@ -272,7 +272,7 @@ const CommercialRealEstateCalculator = () => {
             <h2 className="text-3xl font-bold text-foreground mb-6">Commercial Real Estate Loans Calculator: Quick Overview</h2>
             <div className="prose max-w-none text-muted-foreground mb-8">
               <p>If you're weighing up commercial real estate loans calculator for your business, this guide breaks down how it works in Australia, when it's useful, what it costs, and how we structure it with lenders.</p>
-              <p><strong>What is commercial real estate loans calculator?</strong> It's a commercial finance solution used by Australian businesses. We arrange and negotiate terms with lenders, then coordinate credit and settlement.</p>
+              <p><strong>What is a commercial real estate loans calculator?</strong> It's a planning tool for Australian commercial property. We help you compare lender terms, then coordinate credit and settlement if you proceed.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6">

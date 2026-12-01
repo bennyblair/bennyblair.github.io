@@ -316,7 +316,7 @@ const CommercialPropertyLoanCalculator = () => {
                       asChild 
                       className="w-full bg-gradient-to-r from-primary to-primary-light hover:from-primary-dark hover:to-primary text-primary-foreground"
                     >
-                      <Link to="/contact">Get Professional Quote</Link>
+                      <Link to="/contact">Discuss this scenario</Link>
                     </Button>
                   </div>
                 </div>
@@ -329,7 +329,7 @@ const CommercialPropertyLoanCalculator = () => {
             <h2 className="text-3xl font-bold text-foreground mb-6">Commercial Property Loan Calculator: Estimate Your Repayments</h2>
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-4">
               <p>
-                Calculating commercial property loan repayments involves multiple variables that can dramatically affect your monthly obligations and total interest costs over time. A $2 million commercial property loan at 7% over 25 years costs $14,139 monthly, while the same loan at 8% costs $15,431 monthly—a $1,292 difference that compounds to $387,600 over the full term.
+                Calculating commercial property loan repayments involves several variables that can change your monthly obligations and total interest over time. A small rate difference on a large loan can add a substantial extra cost across the full term.
               </p>
               <p>
                 Our commercial property loan calculator helps you model different scenarios before approaching lenders, enabling informed decisions about loan amounts, terms, and repayment structures. You can instantly compare interest-only versus principal-and-interest structures, evaluate how different interest rates affect affordability, and understand the total cost implications of various loan terms.
@@ -372,7 +372,7 @@ const CommercialPropertyLoanCalculator = () => {
                       Interest-only repayments cover only the interest charges, leaving the principal unchanged. A $2 million loan at 7.5% interest-only costs $12,500 monthly, significantly less than principal-and-interest repayments on the same loan.
                     </p>
                     <p className="text-sm">
-                      Principal-and-interest repayments include both interest and gradual principal reduction, building equity over time. The same $2 million loan at 7.5% over 25 years costs $14,777 monthly—$2,277 more than interest-only, but the loan balance decreases with each payment.
+                      Principal-and-interest repayments include both interest and gradual principal reduction, building equity over time. They cost more each month than interest-only, but the loan balance decreases with each payment.
                     </p>
                   </div>
                 </CardContent>
@@ -436,7 +436,7 @@ const CommercialPropertyLoanCalculator = () => {
                 <CardContent className="p-6">
                   <h3 className="text-xl font-semibold text-foreground mb-4">Loan-to-Value Ratio Impact</h3>
                   <p className="text-muted-foreground mb-3">
-                    Lower loan-to-value ratios enable better interest rates, with lenders offering discounts for conservative borrowing. A loan at 60% LVR might receive 6.8% while 75% LVR attracts 7.8%—the 1% difference costing $14,000 annually on a $1.4 million loan.
+                    Lower loan-to-value ratios often attract lower interest rates, because lenders price more conservatively when you borrow less against the asset. A modest rate gap can still add a large extra interest cost over a year.
                   </p>
                   <p className="text-sm text-muted-foreground">
                     Contributing additional deposit to reduce LVR often saves more in interest over time than the opportunity cost of deployed capital.
@@ -499,7 +499,7 @@ const CommercialPropertyLoanCalculator = () => {
                       Fixed rate loans provide payment certainty over 3-5 years but usually cost 0.3-0.8% more than variable rates. The calculator helps you compare fixed rate security against variable rate savings.
                     </p>
                     <p className="text-sm">
-                      Variable rate exposure creates risk if rates rise substantially. The calculator demonstrates that a 2% rate increase on $2 million variable loan increases repayments from $13,302 to $15,887 monthly—a $2,585 increase that could stress cashflow.
+                      Variable rate exposure creates risk if rates rise substantially. The calculator shows how a rate increase on a large variable loan can lift monthly repayments enough to stress cashflow.
                     </p>
                   </div>
                 </CardContent>
@@ -523,7 +523,7 @@ const CommercialPropertyLoanCalculator = () => {
 
           {/* Conclusion */}
           <section className="mb-12 max-w-4xl">
-            <h2 className="text-3xl font-bold text-foreground mb-6">Conclusion</h2>
+            <h2 className="text-3xl font-bold text-foreground mb-6">How to use these repayment estimates</h2>
             <div className="prose prose-lg max-w-none text-muted-foreground space-y-4">
               <p>
                 Our commercial property loan calculator provides essential insights for planning property investments, comparing loan structures, and understanding total borrowing costs before committing to finance. By modeling different loan amounts, interest rates, terms, and repayment types, you can make informed decisions about affordable purchase prices, optimal loan structures, and realistic investment returns.
@@ -535,7 +535,7 @@ const CommercialPropertyLoanCalculator = () => {
                 Use the calculator during property evaluation to assess whether potential purchases fit within your budget constraints and generate acceptable returns. Model various scenarios to understand how changing market conditions or different lender offers affect your financial position. The insights gained help you negotiate more effectively with lenders and make confident property acquisition decisions.
               </p>
               <p>
-                Remember that calculator outputs provide estimates for planning purposes—obtain formal loan quotes from lenders for exact repayment figures including all fees specific to your circumstances. Engage experienced finance brokers who can help you identify competitive loan offers and structure optimal finance arrangements for your commercial property investments.
+                Remember that calculator outputs are estimates for planning. Ask lenders for formal loan quotes with the fees that apply to your file. A broker can help you compare loan offers and structure finance for a commercial property purchase.
               </p>
             </div>
           </section>
@@ -556,10 +556,10 @@ const CommercialPropertyLoanCalculator = () => {
           <section className="text-center mt-16 py-12 bg-gradient-to-r from-primary to-primary-light rounded-2xl">
             <div className="max-w-2xl mx-auto px-8">
               <h2 className="text-2xl font-bold text-primary-foreground mb-4">
-                Ready to Secure Your Commercial Property Loan?
+                Ready to discuss a commercial property loan?
               </h2>
               <p className="text-primary-foreground/90 mb-6">
-                Our calculators provide estimates, but every property and business situation is unique. Connect with our commercial lending specialists for tailored solutions.
+                Our calculators provide estimates, but every property and business situation is unique. Connect with our commercial lending specialists to discuss options for your file.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button 

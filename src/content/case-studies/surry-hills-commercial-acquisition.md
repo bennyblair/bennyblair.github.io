@@ -23,6 +23,8 @@ challenge: "48-hour settlement required for prime location"
 location: "Surry Hills, Sydney"
 propertyType: "Commercial Hospitality"
 lvr: "75%"
+noindex: true
+indexingReason: "pending-transaction-evidence"
 ---
 
 # Surry Hills Restaurant Acquisition: $3.2M Short-Term Property-Secured Facility

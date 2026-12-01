@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { DollarSign, Building2, Clock, Filter, Star, TrendingUp } from "lucide-react";
+import { Building2, Clock, Star } from "lucide-react";
 import { getContentSummaries } from "@/lib/content";
 import { generateCollectionPageSchema } from "@/lib/schema-utils";
 import SEO from "@/components/SEO";
@@ -42,13 +42,13 @@ const CaseStudies = () => {
   return (
     <div className="case-directory-page min-h-screen py-8">
       <SEO 
-        title="Commercial Lending Case Studies | Success Stories | Emet Capital"
-        description="Read real success stories from Australian businesses. See how Emet Capital helped companies secure bridging loans, asset finance, development funding and more."
+        title="Commercial Finance Example Scenarios | Emet Capital"
+        description="Worked examples of situations business borrowers bring to a commercial finance broker. They are illustrative, not client results. Terms depend on security, documents, lender and timing."
         canonical="/resources/case-studies"
-        keywords="commercial lending case studies, business loan success stories, bridging finance examples, asset finance case study, Australian business loans"
+        keywords="commercial finance example scenarios, commercial lending case studies, bridging finance examples, asset finance examples, Australian business finance"
         schemas={[generateCollectionPageSchema(
-          "Commercial Lending Case Studies",
-          "Real success stories from Australian businesses that achieved their goals with our commercial lending solutions",
+          "Commercial Finance Example Scenarios",
+          "Worked examples of situations business borrowers bring to a commercial finance broker. They are illustrative, not client results.",
           "https://emetcapital.com.au/resources/case-studies",
           publishedCaseStudies.length
         )]}
@@ -60,10 +60,10 @@ const CaseStudies = () => {
         {/* Header */}
         <div className="page-header directory-header">
           <h1 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Commercial Lending Case Studies
+            Commercial Finance Example Scenarios
           </h1>
           <p className="text-xl text-muted-foreground">
-            Real success stories from Australian businesses that achieved their goals with our commercial lending solutions.
+            Worked examples of situations business borrowers bring to a commercial finance broker. They are illustrative, not client results. Terms and outcomes in a real application depend on the security, documents, lender and timing.
           </p>
         </div>
 
@@ -79,7 +79,7 @@ const CaseStudies = () => {
               <div>
                 <h3 className="font-semibold mb-2">Property-backed examples</h3>
                 <ul className="space-y-2">
-                  <li><Link className="underline" to="/resources/case-studies/rose-bay-property-development-bridging-loan">Rose Bay development bridging loan</Link> shows a short settlement-gap structure.</li>
+                  <li><Link className="underline" to="/resources/guides/bridging-finance-australia-complete-property-guide">Commercial bridging finance</Link> explains a short settlement-gap structure.</li>
                   <li><Link className="underline" to="/resources/guides/commercial-property-development-finance">Commercial property development finance</Link> explains the broader funding principles.</li>
                 </ul>
               </div>
@@ -171,19 +171,9 @@ const CaseStudies = () => {
                       Challenge: {featuredCase.challenge}
                     </p>
                   )}
-                  {featuredCase.outcome && (
-                    <p className="text-lg text-foreground font-medium mb-6">
-                      Outcome: {featuredCase.outcome}
-                    </p>
-                  )}
                 </div>
                 <div className="space-y-4">
                   <div className="case-entry-facts">
-                    <div className="bg-primary/10 p-4 rounded-lg text-center">
-                      <DollarSign className="w-8 h-8 text-primary mx-auto mb-2" />
-                      <div className="text-2xl font-bold text-primary">{featuredCase.loanAmount || "N/A"}</div>
-                      <div className="text-sm text-muted-foreground">Loan Amount</div>
-                    </div>
                     <div className="bg-secondary-blue p-4 rounded-lg text-center">
                       <Building2 className="w-8 h-8 text-secondary-blue-foreground mx-auto mb-2" />
                       <div className="text-lg font-bold text-secondary-blue-foreground">{featuredCase.industry || featuredCase.category}</div>
@@ -213,19 +203,6 @@ const CaseStudies = () => {
           {filteredCaseStudies.filter(study => selectedIndustry !== "All" || study.slug !== latestCaseStudy?.slug).map((study) => (
             <Card key={study.slug} className="case-directory-entry">
               <CardContent className="p-6">
-                <div className="case-entry-facts">
-                  <div className="bg-primary/10 p-3 rounded-lg text-center">
-                    <DollarSign className="w-6 h-6 text-primary mx-auto mb-1" />
-                    <div className="text-lg font-bold text-primary">{study.loanAmount || "N/A"}</div>
-                    <div className="text-xs text-muted-foreground">Amount</div>
-                  </div>
-                  <div className="bg-secondary-blue p-3 rounded-lg text-center">
-                    <Clock className="w-6 h-6 text-secondary-blue-foreground mx-auto mb-1" />
-                    <div className="text-sm font-bold text-secondary-blue-foreground">{study.duration || "N/A"}</div>
-                    <div className="text-xs text-muted-foreground">Duration</div>
-                  </div>
-                </div>
-                
                 <span className="inline-block text-sm font-medium text-accent bg-accent/10 px-3 py-1 rounded-full mb-3">
                   {study.industry || study.category}
                 </span>
@@ -239,12 +216,6 @@ const CaseStudies = () => {
                     <div>
                       <div className="text-sm font-medium text-foreground">Challenge:</div>
                       <div className="text-sm text-muted-foreground">{study.challenge}</div>
-                    </div>
-                  )}
-                  {study.outcome && (
-                    <div>
-                      <div className="text-sm font-medium text-foreground">Outcome:</div>
-                      <div className="text-sm text-foreground font-medium">{study.outcome}</div>
                     </div>
                   )}
                   {study.location && (
@@ -292,10 +263,10 @@ const CaseStudies = () => {
         <section className="interior-enquiry case-studies-closing-cta text-center mt-16 py-12 bg-gradient-to-r from-primary to-primary-light rounded-2xl">
           <div className="max-w-2xl mx-auto px-8">
             <h2 className="text-2xl font-bold text-primary-foreground mb-4">
-              Ready to Write Your Success Story?
+              Talk through your scenario
             </h2>
             <p className="text-primary-foreground/90 mb-6">
-              Join the hundreds of Australian businesses that have achieved their goals with our commercial lending expertise.
+              If a situation like these examples is in front of you, a commercial finance broker can walk through the security, documents, lender and timing with you.
             </p>
             <Button 
               asChild 

@@ -5,7 +5,8 @@ import { Helmet } from "react-helmet-async";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, MapPin, DollarSign, Calendar, Building2, TrendingUp } from "lucide-react";
+import { Alert, AlertDescription } from "@/components/ui/alert";
+import { ArrowLeft, MapPin, Calendar, Building2, TrendingUp } from "lucide-react";
 import { Link } from "react-router-dom";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { EnquiryCta } from "@/components/EnquiryCta";
@@ -144,20 +145,16 @@ const CaseStudyArticle = () => {
       "@type": "WebPage",
       "@id": `https://emetcapital.com.au/resources/case-studies/${article.slug}`
     },
-    "articleSection": article.category || "Case Study",
+    "articleSection": "Example scenario",
     "keywords": article.keywords?.join(', '),
     "wordCount": article.content.split(/\s+/).length,
     "inLanguage": "en-AU",
-    "isAccessibleForFree": true,
-    ...(article.loanAmount && { "about": {
-      "@type": "FinancialProduct",
-      "name": article.loanType || "Business Loan",
-      "amount": article.loanAmount,
-      ...(article.location && { "areaServed": article.location }),
-      ...(article.industry && { "applicationCategory": article.industry })
-    }})
+    "isAccessibleForFree": true
   };
-  const seoTitle = normalizeSeoTitle(`${article.title} | Emet Capital Case Studies`);
+  const exampleScenariosTitle = `${article.title} | Emet Capital Example Scenarios`;
+  const seoTitle = normalizeSeoTitle(
+    exampleScenariosTitle.length <= 60 ? exampleScenariosTitle : article.title,
+  );
   const seoDescription = normalizeSeoDescription(article.description);
 
   return (
@@ -196,7 +193,7 @@ const CaseStudyArticle = () => {
           <header className="page-header article-hero mb-12 text-center">
             <div className="article-hero-meta inline-flex items-center space-x-4 mb-6">
               <span className="bg-gradient-to-r from-primary to-primary-light text-primary-foreground px-4 py-2 rounded-full text-sm font-medium shadow-sm">
-                {article.category || 'Case Study'}
+                Example scenario
               </span>
               <div className="article-publication flex items-center text-sm text-muted-foreground">
                 <div className="flex items-center">
@@ -237,6 +234,11 @@ const CaseStudyArticle = () => {
                 ))}
               </div>
             )}
+            <Alert className="mt-8 max-w-3xl mx-auto text-left">
+              <AlertDescription>
+                Example scenario: illustrative only. Not a client result or a specific transaction. Emet Capital is a commercial finance broker, not a lender.
+              </AlertDescription>
+            </Alert>
           </header>
 
           {article.featuredImage && <figure className="article-image"><img src={article.featuredImage} alt={article.featuredImageAlt || article.title} width={1200} height={630} loading="lazy" />{article.featuredImageCaption && <figcaption>{article.featuredImageCaption}</figcaption>}</figure>}
@@ -252,19 +254,10 @@ const CaseStudyArticle = () => {
                 <CardHeader>
                   <CardTitle className="flex items-center">
                     <Building2 className="w-5 h-5 mr-2" />
-                    Case Study Details
+                    Scenario details
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  {article.loanAmount && (
-                    <div className="flex items-center justify-between">
-                      <span className="flex items-center text-sm text-muted-foreground">
-                        <DollarSign className="w-4 h-4 mr-1" />
-                        Loan Amount
-                      </span>
-                      <Badge variant="secondary">{article.loanAmount}</Badge>
-                    </div>
-                  )}
                   {article.loanType && (
                     <div className="flex items-center justify-between">
                       <span className="flex items-center text-sm text-muted-foreground">
@@ -283,15 +276,6 @@ const CaseStudyArticle = () => {
                       <Badge variant="secondary">{article.location}</Badge>
                     </div>
                   )}
-                  {article.duration && (
-                    <div className="flex items-center justify-between">
-                      <span className="flex items-center text-sm text-muted-foreground">
-                        <Calendar className="w-4 h-4 mr-1" />
-                        Duration
-                      </span>
-                      <Badge variant="outline">{article.duration}</Badge>
-                    </div>
-                  )}
                   {article.industry && (
                     <div className="flex items-center justify-between">
                       <span className="text-sm text-muted-foreground">Industry</span>
@@ -300,13 +284,6 @@ const CaseStudyArticle = () => {
                   )}
                 </CardContent>
               </Card>
-
-              {article.outcome && (
-                <Card className="border-primary/20 bg-primary/5">
-                  <CardHeader><CardTitle className="text-primary">Key Outcome</CardTitle></CardHeader>
-                  <CardContent><p className="text-sm text-foreground">{article.outcome}</p></CardContent>
-                </Card>
-              )}
 
               {article.challenge && (
                 <Card>

@@ -346,7 +346,7 @@ const Tools = () => {
               Need More Than Just Calculations?
             </h2>
             <p className="text-primary-foreground/90 mb-6">
-              Our tools provide estimates, but every business situation is unique. Connect with our commercial lending specialists for tailored solutions.
+              Our tools provide estimates, but every business situation is unique. Connect with our commercial lending specialists to discuss options for your file.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 

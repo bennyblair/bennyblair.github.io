@@ -13,7 +13,7 @@ designatedServicePage: "/services/bridging-finance"
 contentRisk: "high"
 qualityContractVersion: 1
 reviewedAt: "2026-11-24T08:10:58.000Z"
-reviewedBy: "Grok 4.6 writer editorial review"
+reviewedBy: "OpenClaw independent reviewer"
 reviewStatus: "automated-editorial-review"
 humanReviewRequired: false
 expiresAt: "2027-02-22T08:10:58.000Z"
