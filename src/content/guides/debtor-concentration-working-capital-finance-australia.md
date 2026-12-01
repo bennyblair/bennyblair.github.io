@@ -29,12 +29,12 @@ This guide explains when finance may help, when it may make the problem worse, a
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — how short-term business cash-flow facilities are assessed.
-- **[Debtor Finance and Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — finance structures linked to receivables and trade cycles.
-- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)** — when invoices, stock, and suppliers drive different funding choices.
-- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)** — using receivables, equipment, and other business assets as support.
-- **[Private Debt for SME Borrowers](/resources/guides/private-debt-for-sme-borrowers)** — non-bank funding options for commercial borrowers.
-- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — documents lenders usually ask for.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: how short-term business cash-flow facilities are assessed.
+- **[Debtor Finance and Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: finance structures linked to receivables and trade cycles.
+- **[Debtor Finance vs Trade Finance](/resources/guides/debtor-finance-vs-trade-finance-in-australia)**: when invoices, stock, and suppliers drive different funding choices.
+- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)**: using receivables, equipment, and other business assets as support.
+- **[Private Debt for SME Borrowers](/resources/guides/private-debt-for-sme-borrowers)**: non-bank funding options for commercial borrowers.
+- **[Business Loan Requirements](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: documents lenders usually ask for.
 
 ## At a Glance
 

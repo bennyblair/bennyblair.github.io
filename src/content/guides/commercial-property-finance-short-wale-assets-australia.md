@@ -25,12 +25,12 @@ A short WALE does not automatically make a property unfinanceable. It changes th
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — the main commercial property finance pillar.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — how lenders assess income and debt capacity.
-- **[Commercial Property Due Diligence Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — finance checks before buying.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance pathways when the current structure does not fit.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how lender appetite differs.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — short-term property funding context.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main commercial property finance pillar.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: how lenders assess income and debt capacity.
+- **[Commercial Property Due Diligence Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: finance checks before buying.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance pathways when the current structure does not fit.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite differs.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: short-term property funding context.
 
 ## At a Glance
 
@@ -151,11 +151,11 @@ If speed is the issue, read [fast commercial property loans for urgent settlemen
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — core commercial property lending guide.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — lender income assessment.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — valuation evidence lenders use.
-- **[Vacant Commercial Property Refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)** — related vacancy-risk lending context.
-- **[Refinancing Commercial Property With a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)** — adjacent short-lease refinance strategy.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: core commercial property lending guide.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: lender income assessment.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: valuation evidence lenders use.
+- **[Vacant Commercial Property Refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**: related vacancy-risk lending context.
+- **[Refinancing Commercial Property With a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)**: adjacent short-lease refinance strategy.
 
 ## Frequently Asked Questions
 

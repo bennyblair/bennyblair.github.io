@@ -50,12 +50,12 @@ This guide explains the funding workflow from Emet Capital's position as a broke
 
 ## Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — the core importer funding guide.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — compares supplier-stage and broader trade facilities.
-- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)** — separates customs programmes and finance.
-- **[Foreign Exchange Timing for Importers](/resources/guides/foreign-exchange-timing-trade-finance-importers-australia)** — maps currency settlement into landed cost.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — general operating liquidity options.
-- **[Secured Business Loans Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)** — security and business-purpose borrowing.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: the core importer funding guide.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compares supplier-stage and broader trade facilities.
+- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)**: separates customs programmes and finance.
+- **[Foreign Exchange Timing for Importers](/resources/guides/foreign-exchange-timing-trade-finance-importers-australia)**: maps currency settlement into landed cost.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: general operating liquidity options.
+- **[Secured Business Loans Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)**: security and business-purpose borrowing.
 
 ## At a Glance
 
@@ -235,11 +235,11 @@ Useful documents include purchase orders, supplier invoices, shipping records, c
 
 ## Related Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — supplier-to-customer trade-cycle funding.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — choosing a transaction structure.
-- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)** — keeping government schemes separate from lending.
-- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)** — revolving working capital for recurring gaps.
-- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — the private lending pillar and commercial assessment.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: supplier-to-customer trade-cycle funding.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: choosing a transaction structure.
+- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)**: keeping government schemes separate from lending.
+- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)**: revolving working capital for recurring gaps.
+- **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: the private lending pillar and commercial assessment.
 
 ## Disclaimer
 

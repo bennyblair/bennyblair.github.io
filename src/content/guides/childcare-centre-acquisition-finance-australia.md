@@ -32,12 +32,12 @@ This guide explains how childcare centre acquisition finance works in Australia,
 
 ### Related In-Depth Guides
 
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — the core guide to funding an operating business purchase.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — how commercial property security and income are assessed.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare bank and non-bank assessment differences.
-- **[Commercial Property Loan After Bank Decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia)** — options after a mainstream decline.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — funding the post-settlement operating buffer.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance planning after settlement or stabilisation.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: the core guide to funding an operating business purchase.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property security and income are assessed.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare bank and non-bank assessment differences.
+- **[Commercial Property Loan After Bank Decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia)**: options after a mainstream decline.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: funding the post-settlement operating buffer.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance planning after settlement or stabilisation.
 
 ### At a Glance
 
@@ -175,11 +175,11 @@ Where a short-term facility is used to complete the acquisition, the exit should
 
 ## Related Guides
 
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — understand acquisition funding fundamentals.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — assess property-backed commercial lending.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare speed, flexibility, documentation, and cost.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — plan the operating buffer after settlement.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — plan a refinance after acquisition or stabilisation.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: understand acquisition funding fundamentals.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: assess property-backed commercial lending.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare speed, flexibility, documentation, and cost.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: plan the operating buffer after settlement.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: plan a refinance after acquisition or stabilisation.
 
 ## FAQ
 

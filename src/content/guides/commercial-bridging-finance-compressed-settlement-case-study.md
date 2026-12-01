@@ -50,12 +50,12 @@ Borrowers wanting the broader product framework should read the pillar guide to 
 
 ## Related In-Depth Guides
 
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — map the finance, legal and settlement dependencies before setting a deadline.
-- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)** — test refinance, sale and contingency exits before taking short-term debt.
-- **[Open vs Closed Bridging Loans](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)** — understand how certainty of repayment changes the structure.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — review the broader commercial property finance framework.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand how specialist commercial funding differs from mainstream lending.
-- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)** — compare urgent funding pathways without assuming speed is guaranteed.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: map the finance, legal and settlement dependencies before setting a deadline.
+- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)**: test refinance, sale and contingency exits before taking short-term debt.
+- **[Open vs Closed Bridging Loans](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)**: understand how certainty of repayment changes the structure.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: review the broader commercial property finance framework.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand how specialist commercial funding differs from mainstream lending.
+- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: compare urgent funding pathways without assuming speed is guaranteed.
 
 ## At a Glance
 
@@ -259,10 +259,10 @@ A borrower should not rely on a bridge where the acquisition is unaffordable, th
 
 ## Related Guides
 
-- **[Pre-Settlement Finance for Commercial Property](/resources/guides/pre-settlement-finance-commercial-property-purchases-australia)** — prepare for a funding gap before the contractual deadline becomes critical.
-- **[Commercial Bridging Loans for Property Auctions](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)** — assess another fixed-deadline commercial purchase scenario.
-- **[Bridging Loan After a Bank Delay](/resources/guides/bridging-loan-bank-delay-australia)** — review the evidence needed when mainstream funding is running late.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare lender pathways, trade-offs and documentation expectations.
+- **[Pre-Settlement Finance for Commercial Property](/resources/guides/pre-settlement-finance-commercial-property-purchases-australia)**: prepare for a funding gap before the contractual deadline becomes critical.
+- **[Commercial Bridging Loans for Property Auctions](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)**: assess another fixed-deadline commercial purchase scenario.
+- **[Bridging Loan After a Bank Delay](/resources/guides/bridging-loan-bank-delay-australia)**: review the evidence needed when mainstream funding is running late.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender pathways, trade-offs and documentation expectations.
 
 ## Important Disclaimer
 

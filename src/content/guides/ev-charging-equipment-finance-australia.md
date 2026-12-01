@@ -172,9 +172,9 @@ No. Finance approval does not confirm electrical capacity, network access, techn
 
 ## Related Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — compare buying, leasing, ownership and end-of-term outcomes.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — understand why asset identity, value and existing security matter.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — assess project and operating costs that sit outside equipment finance.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — place charging infrastructure within a wider commercial property strategy.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: compare buying, leasing, ownership and end-of-term outcomes.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: understand why asset identity, value and existing security matter.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: assess project and operating costs that sit outside equipment finance.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: place charging infrastructure within a wider commercial property strategy.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

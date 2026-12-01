@@ -39,12 +39,12 @@ The best structure depends on what is being funded, whether the borrower is open
 
 ### Related In-Depth Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — fund plant, vehicles, and business equipment used in the fit-out.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — manage pre-opening and early trading cash-flow pressure.
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — compare finance when buying an existing franchise site.
-- **[Franchise Acquisition Finance in Australia](/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business)** — review funding issues for established franchise purchases.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand property and lease considerations in commercial lending.
-- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — compare non-bank options when timing or documents are outside bank settings.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: fund plant, vehicles, and business equipment used in the fit-out.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: manage pre-opening and early trading cash-flow pressure.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: compare finance when buying an existing franchise site.
+- **[Franchise Acquisition Finance in Australia](/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business)**: review funding issues for established franchise purchases.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand property and lease considerations in commercial lending.
+- **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: compare non-bank options when timing or documents are outside bank settings.
 
 ## At a Glance
 
@@ -196,10 +196,10 @@ The biggest risk is opening delay or undercapitalisation. If rent and repayments
 
 ## Related Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — finance tangible equipment used in the fit-out.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — fund launch cash-flow and short-term operating needs.
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — structure funding when buying an existing business.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — compare asset-supported business funding.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand non-bank funding where timing or structure is complex.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: finance tangible equipment used in the fit-out.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: fund launch cash-flow and short-term operating needs.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: structure funding when buying an existing business.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare asset-supported business funding.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand non-bank funding where timing or structure is complex.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

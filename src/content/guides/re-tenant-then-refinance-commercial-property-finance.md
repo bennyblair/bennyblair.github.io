@@ -27,12 +27,12 @@ This guide explains how a re-tenant then refinance strategy works, when it may f
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The main guide to commercial property lending structures and assessment.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — How refinance options work when an existing facility needs to be replaced.
-- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)** — What to consider when a lender covenant issue is driving refinance pressure.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — How short-term property-backed funding can cover a timing gap.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess commercial borrowers outside standard bank settings.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How rental income and borrower cash flow affect loan capacity.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The main guide to commercial property lending structures and assessment.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: How refinance options work when an existing facility needs to be replaced.
+- **[Commercial Property Loan Covenant Breach Refinance Options](/resources/guides/commercial-property-loan-covenant-breach-refinance-options)**: What to consider when a lender covenant issue is driving refinance pressure.
+- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: How short-term property-backed funding can cover a timing gap.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess commercial borrowers outside standard bank settings.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How rental income and borrower cash flow affect loan capacity.
 
 ## At a Glance
 
@@ -191,10 +191,10 @@ Prepare the current loan statement, title details, rent roll, lease documents, o
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Main commercial property finance guide.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Refinance pathways for existing borrowers.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — How lenders assess rental income and borrower capacity.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How lender type changes assessment and timing.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — How equity can sometimes be accessed without replacing the first mortgage.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Main commercial property finance guide.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Refinance pathways for existing borrowers.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: How lenders assess rental income and borrower capacity.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type changes assessment and timing.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: How equity can sometimes be accessed without replacing the first mortgage.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

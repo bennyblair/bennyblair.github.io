@@ -25,12 +25,12 @@ This guide explains how a bank-declined business finance file can be reviewed, w
 
 ### Related In-Depth Guides
 
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — the main pillar guide for private commercial lending.
-- **[Private Commercial Loans After Bank Decline](/resources/guides/private-commercial-loans-after-bank-decline)** — practical next steps when a bank says no.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare assessment style, timing, and risk.
-- **[Low Doc and No Doc Commercial Loans](/resources/guides/no-doc-abn-loans)** — when documentation gaps are part of the issue.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — how property security supports commercial borrowing.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — context for short-term business funding pressure.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: the main pillar guide for private commercial lending.
+- **[Private Commercial Loans After Bank Decline](/resources/guides/private-commercial-loans-after-bank-decline)**: practical next steps when a bank says no.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare assessment style, timing, and risk.
+- **[Low Doc and No Doc Commercial Loans](/resources/guides/no-doc-abn-loans)**: when documentation gaps are part of the issue.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: how property security supports commercial borrowing.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: context for short-term business funding pressure.
 
 ## At a Glance
 
@@ -163,11 +163,11 @@ If property security is central to the file, the [commercial property loans guid
 
 ## Related Guides
 
-- **[Private Commercial Loans After Bank Decline](/resources/guides/private-commercial-loans-after-bank-decline)** — detailed action plan after a bank says no.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — foundation guide to private commercial lending.
-- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)** — terminology and structure differences.
-- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — lender comparison context under deadline pressure.
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — short-term property-backed funding under urgency.
+- **[Private Commercial Loans After Bank Decline](/resources/guides/private-commercial-loans-after-bank-decline)**: detailed action plan after a bank says no.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: foundation guide to private commercial lending.
+- **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)**: terminology and structure differences.
+- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: lender comparison context under deadline pressure.
+- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)**: short-term property-backed funding under urgency.
 
 ## Frequently Asked Questions
 

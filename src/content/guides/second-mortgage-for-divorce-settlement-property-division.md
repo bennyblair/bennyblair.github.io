@@ -32,12 +32,12 @@ This is not a consumer home-loan article. It is a commercial guide for business 
 
 ### Related In-Depth Guides
 
-- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Core guide to how first and second mortgage structures work in commercial lending
-- **[First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)** — Compare ranking, risk, lender focus, and common use cases
-- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — Useful if the settlement timeline is unusually tight
-- **[Second Mortgage for Business](/resources/guides/second-mortgages-for-business-guide)** — Practical guide to using second mortgages for business-purpose funding
-- **[Subordination Agreements in Second Mortgages: What They Mean](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)** — Legal context if another lender already holds first position
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant when the second mortgage is only an interim step before refinance
+- **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Core guide to how first and second mortgage structures work in commercial lending
+- **[First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: Compare ranking, risk, lender focus, and common use cases
+- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: Useful if the settlement timeline is unusually tight
+- **[Second Mortgage for Business](/resources/guides/second-mortgages-for-business-guide)**: Practical guide to using second mortgages for business-purpose funding
+- **[Subordination Agreements in Second Mortgages: What They Mean](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: Legal context if another lender already holds first position
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when the second mortgage is only an interim step before refinance
 
 ## At a Glance
 

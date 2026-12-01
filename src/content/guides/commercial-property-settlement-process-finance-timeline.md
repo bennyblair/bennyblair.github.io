@@ -99,7 +99,7 @@ The statement should include purchase price, deposit already paid, duty and taxe
 
 The ATO’s [business-property guidance](https://www.ato.gov.au/api/public/content/0-184b2878-2f88-4d62-b42c-c1bb1b5f08a0) notes that commercial property can involve income tax, GST and capital-gains consequences. Obtain transaction-specific tax advice.
 
-## Illustrative coordination example — not a client outcome
+## Illustrative coordination example: not a client outcome
 
 A company contracts to buy its trading premises. The lender can assess financials and valuation, but the lease, purchasing entity, GST treatment, insurance and contribution must match the legal transaction. A change from company buyer to trust buyer late in the process can trigger new credit, identity and documentation work. Early entity advice prevents avoidable rework.
 

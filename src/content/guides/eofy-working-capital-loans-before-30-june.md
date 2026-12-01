@@ -25,12 +25,12 @@ The practical question is not simply “can we get funding before EOFY?” It is
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main guide to short-term business cash-flow funding.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — useful when EOFY pressure comes from several repayment obligations.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — compare payment arrangements with finance for tax timing gaps.
-- **[Supplier Deposit Finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia)** — relevant when stock or import deposits are the main cash-flow issue.
-- **[Payroll Tax Debt Finance](/resources/guides/payroll-tax-debt-finance-australia)** — covers state payroll tax arrears and payment-arrangement considerations.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — compare property, equipment, receivables, and other security-backed structures.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main guide to short-term business cash-flow funding.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: useful when EOFY pressure comes from several repayment obligations.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare payment arrangements with finance for tax timing gaps.
+- **[Supplier Deposit Finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia)**: relevant when stock or import deposits are the main cash-flow issue.
+- **[Payroll Tax Debt Finance](/resources/guides/payroll-tax-debt-finance-australia)**: covers state payroll tax arrears and payment-arrangement considerations.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare property, equipment, receivables, and other security-backed structures.
 
 ## At a Glance
 
@@ -132,11 +132,11 @@ Use this checklist before asking for indicative terms:
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader guide to business cash-flow lending.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — for borrowers managing several repayment obligations.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — for asset purchases before EOFY.
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — for supplier and import timing gaps.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare bank and non-bank pathways when timing matters.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader guide to business cash-flow lending.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: for borrowers managing several repayment obligations.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: for asset purchases before EOFY.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: for supplier and import timing gaps.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare bank and non-bank pathways when timing matters.
 
 ## Frequently Asked Questions
 

@@ -25,12 +25,12 @@ A useful business lender comparison does not start with the cheapest headline op
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the main business finance pillar guide.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — private lender assessment explained.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — strategic comparison between lender types.
-- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — lender options when deadline pressure matters.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial lending context.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — asset finance for business equipment.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar guide.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: private lender assessment explained.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: strategic comparison between lender types.
+- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: lender options when deadline pressure matters.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed commercial lending context.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: asset finance for business equipment.
 
 ## At a Glance
 
@@ -124,11 +124,11 @@ Before comparing lenders, prepare:
 
 ## Related Guides
 
-- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — deadline-driven lender selection.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — cash-flow funding options.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — private commercial lending for SMEs.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance-led structures.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — funding for business assets.
+- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: deadline-driven lender selection.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow funding options.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: private commercial lending for SMEs.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance-led structures.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: funding for business assets.
 
 ## Frequently Asked Questions
 
