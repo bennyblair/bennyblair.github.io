@@ -32,7 +32,7 @@
     {
       "sourcePath": "src/content/guides/bridging-loan-exit-strategy-broker-take.md",
       "beforeSha256": "7692b22f0624d20f73d8f9f0fb298afafde1b8a078cb460a136265e415159612",
-      "afterSha256": "32b126287163a78f234e78c6b259e346f3f711204043dc5cee40dcd78a3ab395"
+      "afterSha256": "0bbfdaa58d5a6aebf58ee4bd9058c35d773b881c633c1b1034a05ff0a2e900df"
     },
     {
       "sourcePath": "src/content/guides/business-loans-for-startups-australia.md",
@@ -2272,38 +2272,6 @@
       "to": "A clear [bridging loan exit strategy](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path) names the owner of each action, evidence required, target date, and fallback. It does not treat “titles soon” as an exit plan.",
       "sourcePaths": [
         "src/content/guides/bridging-finance-subdivision-registration-delay-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "1. **Source** — where the repayment money comes from.",
-      "to": "1. **Source** : where the repayment money comes from.",
-      "sourcePaths": [
-        "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "2. **Timing** — when that money is realistically available.",
-      "to": "2. **Timing** : when that money is realistically available.",
-      "sourcePaths": [
-        "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "3. **Evidence** — what documents support the claim.",
-      "to": "3. **Evidence** : what documents support the claim.",
-      "sourcePaths": [
-        "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "4. **Fallback** — what happens if the first exit runs late.",
-      "to": "4. **Fallback** : what happens if the first exit runs late.",
-      "sourcePaths": [
-        "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
       ]
     },
     {

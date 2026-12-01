@@ -80,10 +80,10 @@ Borrowers often spend too much time explaining why they need the money and not e
 
 A clear exit has four parts:
 
-1. **Source** : where the repayment money comes from.
-2. **Timing** : when that money is realistically available.
-3. **Evidence** : what documents support the claim.
-4. **Fallback** : what happens if the first exit runs late.
+1. **Source** — where the repayment money comes from.
+2. **Timing** — when that money is realistically available.
+3. **Evidence** — what documents support the claim.
+4. **Fallback** — what happens if the first exit runs late.
 
 The fallback is where many files become weak. If the primary exit is a refinance, the fallback might be sale, additional security, a staged reduction, or another defined capital event. If the primary exit is sale, the fallback might be refinance or a lower-price disposal strategy. The point is not to be pessimistic. It is to show control.
 
