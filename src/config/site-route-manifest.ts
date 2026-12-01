@@ -511,6 +511,36 @@ const retiredCaveatLoanRedirects: RedirectRule[] = [
   status: 301 as const,
 }));
 
+// humanise-20261201 PR-H9: 301 noindexed illustrative case studies to their designated service pages.
+// Direct /case-studies/:slug aliases sit in front of the legacy splat so those URLs are one hop.
+const retiredIllustrativeCaseStudies: ReadonlyArray<readonly [string, string]> = [
+  ["adelaide-cbd-asset-backed-lending", "/services/asset-backed-lending"],
+  ["adelaide-cbd-office-complex", "/services/commercial-property-finance"],
+  ["melbourne-richmond-asset-finance", "/services/asset-finance"],
+  ["newcastle-merewether-equipment-finance", "/services/equipment-finance"],
+  ["newcastle-wickham-business-acquisition", "/services/business-acquisition"],
+  ["perth-business-group-debt-consolidation", "/services/debt-consolidation"],
+  ["perth-fremantle-first-mortgage", "/services/first-second-mortgages"],
+  ["rose-bay-property-development-bridging-loan", "/services/commercial-property-development"],
+  ["south-yarra-apartment-development", "/services/commercial-property-development"],
+  ["case-study-bridging-loan-won-the-property-auction", "/services/bridging-finance"],
+  ["case-study-second-mortgage-saved-this-business-50k", "/services/debt-consolidation"],
+  ["fortitude-valley-hotel-project", "/services/commercial-property-development"],
+  ["gold-coast-surfers-second-mortgage", "/services/first-second-mortgages"],
+  ["melbourne-collingwood-refinancing", "/services/refinancing-solutions"],
+  ["newcastle-junction-smsf-lending", "/services/smsf-lending"],
+  ["parramatta-mixed-use-development", "/services/bridging-finance"],
+  ["second-mortgage-working-capital-case-study", "/services/first-second-mortgages"],
+  ["surry-hills-commercial-acquisition", "/services/first-second-mortgages"],
+];
+
+const retiredIllustrativeCaseStudyRedirects: RedirectRule[] = retiredIllustrativeCaseStudies.flatMap(
+  ([slug, to]) => [
+    { from: `/resources/case-studies/${slug}`, to, status: 301 as const },
+    { from: `/case-studies/${slug}`, to, status: 301 as const },
+  ],
+);
+
 export const redirectRules: RedirectRule[] = [
   { from: "http://emetcapital.com.au/*", to: `${DOMAIN}/:splat`, status: 301, force: true },
   { from: "https://www.emetcapital.com.au/*", to: `${DOMAIN}/:splat`, status: 301, force: true },
@@ -524,6 +554,7 @@ export const redirectRules: RedirectRule[] = [
   })),
   ...legacyToolAliases,
   ...commercialToolAliases,
+  ...retiredIllustrativeCaseStudyRedirects,
   { from: "/guides/*", to: "/resources/guides/:splat", status: 301 },
   { from: "/case-studies/:slug", to: "/resources/case-studies/:slug", status: 301 },
   { from: "/tools/:slug", to: "/resources/tools/:slug", status: 301 },

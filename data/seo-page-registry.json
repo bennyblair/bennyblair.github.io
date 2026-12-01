@@ -478,6 +478,780 @@
       "programIds": []
     },
     {
+      "pageId": "pg_25fe215115ef9263e3c9acf3f8d4adb0",
+      "path": "/case-studies/adelaide-cbd-asset-backed-lending",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_d3b14b2fbfc947bfb7c33661319a7e2b",
+      "redirectToPath": "/services/asset-backed-lending",
+      "targeting": {
+        "primaryQuery": "adelaide cbd asset backed lending legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_9596a284118a7bcb8844008ae25b5644",
+      "path": "/case-studies/adelaide-cbd-office-complex",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
+      "redirectToPath": "/services/commercial-property-finance",
+      "targeting": {
+        "primaryQuery": "adelaide cbd office complex legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_85a2c18560aa3cbee33e53c37f0ffdf7",
+      "path": "/case-studies/case-study-bridging-loan-won-the-property-auction",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
+      "redirectToPath": "/services/bridging-finance",
+      "targeting": {
+        "primaryQuery": "case study bridging loan won the property auction legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_9236fe0ea5163719def2134a2fc90d16",
+      "path": "/case-studies/case-study-second-mortgage-saved-this-business-50k",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
+      "redirectToPath": "/services/debt-consolidation",
+      "targeting": {
+        "primaryQuery": "case study second mortgage saved this business 50k legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_7d459b96ba6d5daadbd9155ac7f42877",
+      "path": "/case-studies/fortitude-valley-hotel-project",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
+      "targeting": {
+        "primaryQuery": "fortitude valley hotel project legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_6d09640de227f90b96502edf5f823e86",
+      "path": "/case-studies/gold-coast-surfers-second-mortgage",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
+      "targeting": {
+        "primaryQuery": "gold coast surfers second mortgage legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_71a32c11a9ac56a11241c3685de1d7a9",
+      "path": "/case-studies/melbourne-collingwood-refinancing",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
+      "redirectToPath": "/services/refinancing-solutions",
+      "targeting": {
+        "primaryQuery": "melbourne collingwood refinancing legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_29b1f56b1ce7dff4fa17b21239e21479",
+      "path": "/case-studies/melbourne-richmond-asset-finance",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_49c9349f78d04e0aa55ce40723df11db",
+      "redirectToPath": "/services/asset-finance",
+      "targeting": {
+        "primaryQuery": "melbourne richmond asset finance legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_dbf567af59b664c168f504766464c360",
+      "path": "/case-studies/newcastle-junction-smsf-lending",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_65a227e5d92746f4bef44328118dcd58",
+      "redirectToPath": "/services/smsf-lending",
+      "targeting": {
+        "primaryQuery": "newcastle junction smsf lending legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_8874ee35f6b291b839035681bf82ca19",
+      "path": "/case-studies/newcastle-merewether-equipment-finance",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
+      "redirectToPath": "/services/equipment-finance",
+      "targeting": {
+        "primaryQuery": "newcastle merewether equipment finance legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_6ddc70b71b135f0a786a8d1d3b144db9",
+      "path": "/case-studies/newcastle-wickham-business-acquisition",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_796e54e4ad01447a9f2032938f91b04b",
+      "redirectToPath": "/services/business-acquisition",
+      "targeting": {
+        "primaryQuery": "newcastle wickham business acquisition legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_7ea0438f46fb2ad009564686bca4f428",
+      "path": "/case-studies/parramatta-mixed-use-development",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
+      "redirectToPath": "/services/bridging-finance",
+      "targeting": {
+        "primaryQuery": "parramatta mixed use development legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_1589a82a8657a012d63c90232002cf71",
+      "path": "/case-studies/perth-business-group-debt-consolidation",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
+      "redirectToPath": "/services/debt-consolidation",
+      "targeting": {
+        "primaryQuery": "perth business group debt consolidation legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_7ef1bee2ce92ab53c39e9d8a340056d6",
+      "path": "/case-studies/perth-fremantle-first-mortgage",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
+      "targeting": {
+        "primaryQuery": "perth fremantle first mortgage legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_c868d1c28c89544b1ab5126c07b49db8",
+      "path": "/case-studies/rose-bay-property-development-bridging-loan",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
+      "targeting": {
+        "primaryQuery": "rose bay property development bridging loan legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_168447cf9bb997452fe53df84122af4f",
+      "path": "/case-studies/second-mortgage-working-capital-case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
+      "targeting": {
+        "primaryQuery": "second mortgage working capital case study legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_0bc81662b83c48d71d75f2041e8927d1",
+      "path": "/case-studies/south-yarra-apartment-development",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
+      "targeting": {
+        "primaryQuery": "south yarra apartment development legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
+      "pageId": "pg_cd6473866d22b67ff02bfcb7d5ce837f",
+      "path": "/case-studies/surry-hills-commercial-acquisition",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
+      "targeting": {
+        "primaryQuery": "surry hills commercial acquisition legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
+      },
+      "lifecycle": {
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
+      },
+      "programIds": []
+    },
+    {
       "pageId": "pg_289632c2faa84a2fb96d8635612c9a3f",
       "path": "/commercial-property-development",
       "sourcePath": "src/config/site-route-manifest.ts",
@@ -1328,9 +2102,11 @@
       "path": "/resources/case-studies/adelaide-cbd-asset-backed-lending",
       "sourcePath": "src/content/case-studies/adelaide-cbd-asset-backed-lending.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_d3b14b2fbfc947bfb7c33661319a7e2b",
+      "redirectToPath": "/services/asset-backed-lending",
       "targeting": {
         "primaryQuery": "Adelaide CBD Property Portfolio: $3.8M Asset Backed Lending Facility",
         "intent": "informational",
@@ -1353,7 +2129,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1373,9 +2149,11 @@
       "path": "/resources/case-studies/adelaide-cbd-office-complex",
       "sourcePath": "src/content/case-studies/adelaide-cbd-office-complex.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
+      "redirectToPath": "/services/commercial-property-finance",
       "targeting": {
         "primaryQuery": "commercial property loan Adelaide",
         "intent": "informational",
@@ -1398,7 +2176,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1461,9 +2239,11 @@
       "path": "/resources/case-studies/case-study-bridging-loan-won-the-property-auction",
       "sourcePath": "src/content/case-studies/case-study-bridging-loan-won-the-property-auction.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
+      "redirectToPath": "/services/bridging-finance",
       "targeting": {
         "primaryQuery": "bridging loan for auction",
         "intent": "informational",
@@ -1486,7 +2266,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1504,9 +2284,11 @@
       "path": "/resources/case-studies/case-study-second-mortgage-saved-this-business-50k",
       "sourcePath": "src/content/case-studies/case-study-second-mortgage-saved-this-business-50k.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
+      "redirectToPath": "/services/debt-consolidation",
       "targeting": {
         "primaryQuery": "second mortgage for debt consolidation",
         "intent": "informational",
@@ -1529,7 +2311,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1547,9 +2329,11 @@
       "path": "/resources/case-studies/fortitude-valley-hotel-project",
       "sourcePath": "src/content/case-studies/fortitude-valley-hotel-project.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
       "targeting": {
         "primaryQuery": "development finance Brisbane",
         "intent": "informational",
@@ -1572,7 +2356,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1590,9 +2374,11 @@
       "path": "/resources/case-studies/gold-coast-surfers-second-mortgage",
       "sourcePath": "src/content/case-studies/gold-coast-surfers-second-mortgage.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "second mortgage Gold Coast",
         "intent": "informational",
@@ -1615,7 +2401,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1633,9 +2419,11 @@
       "path": "/resources/case-studies/melbourne-collingwood-refinancing",
       "sourcePath": "src/content/case-studies/melbourne-collingwood-refinancing.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
+      "redirectToPath": "/services/refinancing-solutions",
       "targeting": {
         "primaryQuery": "Collingwood Hospitality Group: $2.1M Refinancing Saves $185K Annually",
         "intent": "informational",
@@ -1658,7 +2446,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1676,9 +2464,11 @@
       "path": "/resources/case-studies/melbourne-richmond-asset-finance",
       "sourcePath": "src/content/case-studies/melbourne-richmond-asset-finance.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_49c9349f78d04e0aa55ce40723df11db",
+      "redirectToPath": "/services/asset-finance",
       "targeting": {
         "primaryQuery": "Richmond Manufacturing: $850K Asset Finance for Production Equipment",
         "intent": "informational",
@@ -1701,7 +2491,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1764,9 +2554,11 @@
       "path": "/resources/case-studies/newcastle-junction-smsf-lending",
       "sourcePath": "src/content/case-studies/newcastle-junction-smsf-lending.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_65a227e5d92746f4bef44328118dcd58",
+      "redirectToPath": "/services/smsf-lending",
       "targeting": {
         "primaryQuery": "SMSF lending Newcastle",
         "intent": "informational",
@@ -1789,7 +2581,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1807,9 +2599,11 @@
       "path": "/resources/case-studies/newcastle-merewether-equipment-finance",
       "sourcePath": "src/content/case-studies/newcastle-merewether-equipment-finance.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
+      "redirectToPath": "/services/equipment-finance",
       "targeting": {
         "primaryQuery": "equipment finance Newcastle",
         "intent": "informational",
@@ -1832,7 +2626,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1852,9 +2646,11 @@
       "path": "/resources/case-studies/newcastle-wickham-business-acquisition",
       "sourcePath": "src/content/case-studies/newcastle-wickham-business-acquisition.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_796e54e4ad01447a9f2032938f91b04b",
+      "redirectToPath": "/services/business-acquisition",
       "targeting": {
         "primaryQuery": "business acquisition finance Newcastle",
         "intent": "informational",
@@ -1877,7 +2673,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1897,9 +2693,11 @@
       "path": "/resources/case-studies/parramatta-mixed-use-development",
       "sourcePath": "src/content/case-studies/parramatta-mixed-use-development.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
+      "redirectToPath": "/services/bridging-finance",
       "targeting": {
         "primaryQuery": "bridging finance Parramatta",
         "intent": "informational",
@@ -1922,7 +2720,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -1940,9 +2738,11 @@
       "path": "/resources/case-studies/perth-business-group-debt-consolidation",
       "sourcePath": "src/content/case-studies/perth-business-group-debt-consolidation.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
+      "redirectToPath": "/services/debt-consolidation",
       "targeting": {
         "primaryQuery": "Perth Business Group: $4.2M Debt Consolidation Saves $195K Annually",
         "intent": "informational",
@@ -1965,7 +2765,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -1985,9 +2785,11 @@
       "path": "/resources/case-studies/perth-fremantle-first-mortgage",
       "sourcePath": "src/content/case-studies/perth-fremantle-first-mortgage.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "first mortgage Perth",
         "intent": "informational",
@@ -2010,7 +2812,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -2030,9 +2832,11 @@
       "path": "/resources/case-studies/rose-bay-property-development-bridging-loan",
       "sourcePath": "src/content/case-studies/rose-bay-property-development-bridging-loan.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
       "targeting": {
         "primaryQuery": "Rose Bay",
         "intent": "informational",
@@ -2055,7 +2859,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -2075,9 +2879,11 @@
       "path": "/resources/case-studies/second-mortgage-working-capital-case-study",
       "sourcePath": "src/content/case-studies/second-mortgage-working-capital-case-study.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "second mortgage working capital case study",
         "intent": "informational",
@@ -2100,7 +2906,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -2118,9 +2924,11 @@
       "path": "/resources/case-studies/south-yarra-apartment-development",
       "sourcePath": "src/content/case-studies/south-yarra-apartment-development.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
+      "redirectToPath": "/services/commercial-property-development",
       "targeting": {
         "primaryQuery": "development finance Melbourne",
         "intent": "informational",
@@ -2143,7 +2951,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
@@ -2163,9 +2971,11 @@
       "path": "/resources/case-studies/surry-hills-commercial-acquisition",
       "sourcePath": "src/content/case-studies/surry-hills-commercial-acquisition.md",
       "pageType": "case-study",
-      "indexability": "noindex",
+      "indexability": "redirected",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "caveat loan Sydney",
         "intent": "informational",
@@ -2188,7 +2998,7 @@
       },
       "lifecycle": {
         "state": "closed",
-        "decision": "noindex",
+        "decision": "consolidate",
         "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
@@ -22443,5 +23253,5 @@
       "programIds": []
     }
   ],
-  "checksum": "f4665adf4e52ccf81e4d5d28b26dda78ac4ba4a155bb2a16fb45d0b5f527829b"
+  "checksum": "28a9718211602f6cbfc364676ad07b338dd02653b3e60bcacee18d61b200945a"
 }

@@ -127,8 +127,11 @@ try {
   await snapshot("contact-mobile-success");
 
   // Homepage has the same four journeys and a separate Netlify form name.
+  // Isolated harness serves dist/index.html immediately, so an h1 wait can pass
+  // before Homepage hydrates. Wait for the form's ready flag, as service pages do.
   await page.goto("https://enquiry-check.invalid/");
   await page.getByRole("heading", { level: 1 }).waitFor();
+  await page.locator('form[name="homepage-contact"][data-enquiry-ready="true"]').waitFor();
   assert.equal(await page.locator("[data-analytics-event=transaction_journey_select]").count(), 4);
   assert.equal(await page.getByRole("heading", { level: 1 }).count(), 1);
   await snapshot("homepage-mobile");
@@ -136,7 +139,9 @@ try {
   await page.locator("#homepage-contact-purpose").selectOption("equity_release");
   await contactDetails("homepage-contact");
   await page.locator(".home-contact-card").screenshot({ path: path.join(output, "homepage-mobile-contact-details.png") });
+  const homepagePost = waitForEnquiryPost();
   await submit();
+  assert.equal((await homepagePost).status(), 200);
   await page.getByRole("status").filter({ hasText: "Your enquiry has been submitted" }).waitFor();
   assert.equal(posts.at(-1)?.get("form-name"), "homepage-contact");
   assert.equal(posts.at(-1)?.get("transactionPurpose"), "equity_release");
