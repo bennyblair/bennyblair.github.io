@@ -158,7 +158,7 @@ If the business is comparing bank and non-bank options, [private lending versus 
 
 ## Related Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: understand the broader equipment finance.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: understand the broader equipment finance landscape.
 - **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare equipment, receivables, and property-backed security.
 - **[Equipment Sale and Leaseback Finance](/resources/guides/equipment-sale-and-leaseback-finance-australia)**: release capital from already-owned assets.
 - **[Equipment Finance Balloon Payment Refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia)**: manage an upcoming asset finance balloon.

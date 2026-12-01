@@ -45,7 +45,7 @@ For broader context, compare this page with the [second mortgages for business g
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: The core guide to commercial second mortgage lending.
 - **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: How priority, security and lender consent work.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial property lending.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial property lending landscape.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender appetite can differ across channels.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: When short-term funding is driven by settlement timing.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: How refinance may replace short-term second mortgage funding.

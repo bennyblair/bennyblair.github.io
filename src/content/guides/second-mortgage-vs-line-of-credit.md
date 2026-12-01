@@ -96,7 +96,7 @@ Business owners with multiple high-interest debts may consolidate into a single 
 Investors acquiring additional property may use a second mortgage against existing holdings to fund the deposit or full purchase. This is a one-time capital requirement with repayment linked to rental income or eventual property sale.
 
 **Time-sensitive opportunities:**
-When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities. A second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.
+When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.
 
 **Key advantages:**
 - Predictable repayment structure
@@ -185,7 +185,7 @@ The structure choice (second mortgage vs line of credit) generally doesn't affec
 
 ## Approval Process and Timeline
 
-Second mortgages often follow a more simple approval process. Lender assesses security value, existing debt, and borrower capacity to service the additional loan. Once approved, funds settle in a single advance.
+Second mortgages often follow a more streamlined approval process. Lender assesses security value, existing debt, and borrower capacity to service the additional loan. Once approved, funds settle in a single advance.
 
 Lines of credit require similar initial assessment but involve ongoing credit monitoring since the facility remains open with revolving access. Some lenders conduct annual reviews to confirm continued eligibility.
 
@@ -291,7 +291,7 @@ A business owner has accumulated $250,000 across multiple credit cards, short-te
 
 **Best choice:** Second mortgage. Consolidating into a single second mortgage at 11% p.a. reduces total interest costs and simplifies repayment. The business benefits from fixed monthly payments and certainty around debt clearance timeline.
 
-## What to check
+## Key Takeaways
 
 - Second mortgages provide lump sum funding with structured repayments, best for specific one-time capital needs
 - Lines of credit offer revolving access with interest charged only on drawn balances, ideal for fluctuating capital requirements

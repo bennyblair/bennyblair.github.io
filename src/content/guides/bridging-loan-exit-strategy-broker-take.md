@@ -52,7 +52,7 @@ It is not written for borrowers looking for a permanent working capital facility
 
 Use bridging finance when the funding gap is real, short term, and explainable. A good bridge usually starts with a sentence like: "We need to settle now, and the takeout event is already visible."
 
-Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that starts the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.
+Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that unlocks the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.
 
 The stronger files we see tend to connect the bridge with a broader strategy. A borrower may use [commercial bridging loans for property auctions](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide) to secure the asset, then refinance into a standard [commercial property loan](/resources/guides/commercial-property-loans-australia-complete-guide) once valuation, lease, and credit work are complete.
 
@@ -80,10 +80,10 @@ Borrowers often spend too much time explaining why they need the money and not e
 
 A clear exit has four parts:
 
-1. **Source** where the repayment money comes from.
-2. **Timing** when that money is realistically available.
-3. **Evidence** what documents support the claim.
-4. **Fallback** what happens if the first exit runs late.
+1. **Source** : where the repayment money comes from.
+2. **Timing** : when that money is realistically available.
+3. **Evidence** : what documents support the claim.
+4. **Fallback** : what happens if the first exit runs late.
 
 The fallback is where many files become weak. If the primary exit is a refinance, the fallback might be sale, additional security, a staged reduction, or another defined capital event. If the primary exit is sale, the fallback might be refinance or a lower-price disposal strategy. The point is not to be pessimistic. It is to show control.
 

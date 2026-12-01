@@ -32,7 +32,7 @@
     {
       "sourcePath": "src/content/guides/bridging-loan-exit-strategy-broker-take.md",
       "beforeSha256": "7692b22f0624d20f73d8f9f0fb298afafde1b8a078cb460a136265e415159612",
-      "afterSha256": "fdd8256102d45b7800454c5b105400f29aeddc4db25ed951dbfcbdb764bceab6"
+      "afterSha256": "32b126287163a78f234e78c6b259e346f3f711204043dc5cee40dcd78a3ab395"
     },
     {
       "sourcePath": "src/content/guides/business-loans-for-startups-australia.md",
@@ -42,7 +42,7 @@
     {
       "sourcePath": "src/content/guides/can-i-use-a-second-mortgage-to-buy-investment-property.md",
       "beforeSha256": "af337924bbdd50d830f3e614855df0e957a18fea7beb02f09e04264507c8c902",
-      "afterSha256": "c642901228cca391b87fb8b66928b540ad0d5cf61540308b670e25c595f11a6b"
+      "afterSha256": "fe969ee0cdd4312dbad698e7b66b3caceeb635560939481f5367fee57e11991e"
     },
     {
       "sourcePath": "src/content/guides/commercial-property-loan-covenant-breach-refinance-options.md",
@@ -72,7 +72,7 @@
     {
       "sourcePath": "src/content/guides/how-to-buy-commercial-property-step-by-step-guide.md",
       "beforeSha256": "08069a300ac0b74fa6cfdddbe3179b64face4290c541d2c6d6a39ffcbdde4191",
-      "afterSha256": "5070e41fa71e6953273a20c8991feb885146051f50a836b3eb2b6b14f8884ad5"
+      "afterSha256": "af97d6913522fe65af6f4e00aae3da6ff378b4c8f9977a8cc712e0c7c037721a"
     },
     {
       "sourcePath": "src/content/guides/intercreditor-agreements-second-mortgage-complexity.md",
@@ -127,7 +127,7 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-vs-line-of-credit.md",
       "beforeSha256": "fd8a75b8011b4b2a5f16159013addd063e780b007bcacb535b6623a07191fede",
-      "afterSha256": "ac1a15560293dcbfcb6b45af8a303d2f01a822347b5bce6c8b0c7e24a8c8050e"
+      "afterSha256": "f83d466c354475a8990779ee8b300e0bd48e10247e0f0846fdb1a456f097efd6"
     },
     {
       "sourcePath": "src/content/guides/statutory-demand-business-finance-options-australia.md",
@@ -142,7 +142,7 @@
     {
       "sourcePath": "src/content/guides/used-equipment-finance-second-hand-machinery-private-sales-australia.md",
       "beforeSha256": "df24701327a682c1e2cd73f0e00c0332f29291746d0aff7abbce79d67bfa8aa3",
-      "afterSha256": "7e4b674218436ca5344a4ff0f474e195ab23a7aea6dd847d5caecff72d407448"
+      "afterSha256": "003a544381fbef9da36d10bf08ec349f32dc3ec6b615edd624fd463e6f48f174"
     }
   ],
   "lines": [
@@ -707,9 +707,9 @@
       ]
     },
     {
-      "kind": "edited",
+      "kind": "bold-lead-colon",
       "from": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader commercial property lending landscape.",
-      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial property lending.",
+      "to": "- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial property lending landscape.",
       "sourcePaths": [
         "src/content/guides/can-i-use-a-second-mortgage-to-buy-investment-property.md"
       ]
@@ -2227,9 +2227,9 @@
       ]
     },
     {
-      "kind": "edited",
+      "kind": "bold-lead-colon",
       "from": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — understand the broader equipment finance landscape.",
-      "to": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: understand the broader equipment finance.",
+      "to": "- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: understand the broader equipment finance landscape.",
       "sourcePaths": [
         "src/content/guides/used-equipment-finance-second-hand-machinery-private-sales-australia.md"
       ]
@@ -2276,16 +2276,8 @@
     },
     {
       "kind": "edited",
-      "from": "Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that unlocks the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.",
-      "to": "Examples include a contracted property sale that will not settle in time, a bank refinance that is progressing but slow, an auction purchase with a hard deadline, or a project milestone that starts the next capital event. In each case, the bridge has a job to do and a defined point where that job should end.",
-      "sourcePaths": [
-        "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "1. **Source** — where the repayment money comes from.",
-      "to": "1. **Source** where the repayment money comes from.",
+      "to": "1. **Source** : where the repayment money comes from.",
       "sourcePaths": [
         "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
       ]
@@ -2293,7 +2285,7 @@
     {
       "kind": "edited",
       "from": "2. **Timing** — when that money is realistically available.",
-      "to": "2. **Timing** when that money is realistically available.",
+      "to": "2. **Timing** : when that money is realistically available.",
       "sourcePaths": [
         "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
       ]
@@ -2301,7 +2293,7 @@
     {
       "kind": "edited",
       "from": "3. **Evidence** — what documents support the claim.",
-      "to": "3. **Evidence** what documents support the claim.",
+      "to": "3. **Evidence** : what documents support the claim.",
       "sourcePaths": [
         "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
       ]
@@ -2309,7 +2301,7 @@
     {
       "kind": "edited",
       "from": "4. **Fallback** — what happens if the first exit runs late.",
-      "to": "4. **Fallback** what happens if the first exit runs late.",
+      "to": "4. **Fallback** : what happens if the first exit runs late.",
       "sourcePaths": [
         "src/content/guides/bridging-loan-exit-strategy-broker-take.md"
       ]
@@ -2381,7 +2373,7 @@
     {
       "kind": "edited",
       "from": "When a business opportunity requires immediate capital—such as stock purchases, contract deposits, or acquisition opportunities—a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.",
-      "to": "When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities. A second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.",
+      "to": "When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-vs-line-of-credit.md"
       ]
@@ -2428,22 +2420,6 @@
     },
     {
       "kind": "edited",
-      "from": "Second mortgages often follow a more streamlined approval process. Lender assesses security value, existing debt, and borrower capacity to service the additional loan. Once approved, funds settle in a single advance.",
-      "to": "Second mortgages often follow a more simple approval process. Lender assesses security value, existing debt, and borrower capacity to service the additional loan. Once approved, funds settle in a single advance.",
-      "sourcePaths": [
-        "src/content/guides/second-mortgage-vs-line-of-credit.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "## Key Takeaways",
-      "to": "## What to check",
-      "sourcePaths": [
-        "src/content/guides/second-mortgage-vs-line-of-credit.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "- [When Commercial Bridging Finance Makes Sense in Australia — and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)",
       "to": "- [When Commercial Bridging Finance Makes Sense in Australia, and When It Does Not](/resources/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not)",
       "sourcePaths": [
@@ -2462,14 +2438,6 @@
       "kind": "edited",
       "from": "Commercial property valuation requires analysing comparable property sales, rental yield assessment, and investment return modelling. Research recent sales of similar properties within 1-2km and 12 months provides market value benchmarks, adjusting for property size differences, building condition variations, tenant quality, and lease terms. Calculate property's net rental yield dividing annual net rental income after all outgoings by total purchase price including acquisition costs—yields below 5.5-6% may indicate overpricing unless exceptional capital growth prospects or premium tenant covenants justify lower yields. Investment return modelling incorporating rental income, anticipated capital growth of 3-5% annually, tax implications, and holding costs should target 8-12% total annual returns depending on property quality and location. Properties requiring negative cashflow subsidies or delivering total returns below 7-8% warrant careful consideration whether alternative investments deliver superior risk-adjusted returns. Engage professional property valuers costing $800-3,000 for independent valuation assessments if concerned about overpricing, particularly for higher-value properties where even 5-10% overpricing represents substantial excess expenditure.",
       "to": "Commercial property valuation requires analysing comparable property sales, rental yield assessment, and investment return modelling. Research recent sales of similar properties within 1-2km and 12 months provides market value benchmarks, adjusting for property size differences, building condition variations, tenant quality, and lease terms. Calculate property's net rental yield dividing annual net rental income after all outgoings by total purchase price including acquisition costs. Yields below 5.5-6% may indicate overpricing unless exceptional capital growth prospects or premium tenant covenants justify lower yields. Investment return modelling incorporating rental income, anticipated capital growth of 3-5% annually, tax implications, and holding costs should target 8-12% total annual returns depending on property quality and location. Properties requiring negative cashflow subsidies or delivering total returns below 7-8% warrant careful consideration whether alternative investments deliver superior risk-adjusted returns. Engage professional property valuers costing $800-3,000 for independent valuation assessments if concerned about overpricing, particularly for higher-value properties where even 5-10% overpricing represents substantial excess expenditure.",
-      "sourcePaths": [
-        "src/content/guides/how-to-buy-commercial-property-step-by-step-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Initial offers typically sit 10-15% below vendor asking price for properties without significant competition, escalating through negotiation rounds towards market value. Supporting initial offers with detailed justification referencing comparable sales, identified due diligence issues, or current market conditions demonstrates serious buyer intent rather than speculative low-balling risking vendor dismissal. Highlighting finance pre-approval status, unconditional purchase capacity, or flexible settlement timing provides negotiation advantages particularly for vendors requiring certainty or specific settlement dates. Properties with known issues including partial vacancies, deferred maintenance requirements, or lease expiry within 12 months warrant stronger price negotiation leverage reflecting genuine value impacts from these circumstances.",
-      "to": "Initial offers typically sit 10-15% below vendor asking price for properties without significant competition, escalating through negotiation rounds towards market value. Supporting initial offers with detailed justification referencing comparable sales, identified due diligence issues, or current market conditions demonstrates serious buyer intent rather than speculative low-balling risking vendor dismissal. Highlighting finance pre-approval status, unconditional purchase capacity, or flexible settlement timing provides negotiation advantages particularly for vendors requiring certainty or specific settlement dates. Properties with known issues including partial vacancies, deferred maintenance requirements, or lease expiry within 12 months warrant stronger price negotiation help reflecting genuine value impacts from these circumstances.",
       "sourcePaths": [
         "src/content/guides/how-to-buy-commercial-property-step-by-step-guide.md"
       ]
@@ -2549,7 +2517,7 @@
     {
       "kind": "edited",
       "from": "Commercial property due diligence encompasses substantially broader scope than residential property investigations, typically requiring 4-6 weeks completion compared to residential due diligence within 2-3 weeks. Comprehensive due diligence protects buyers from discovering costly issues after settlement, provides negotiation leverage for price reductions or vendor rectification of identified problems, and ensures properties genuinely suit intended purposes without regulatory restrictions or physical constraints preventing planned use. Contract terms typically include due diligence conditions enabling buyers to withdraw from purchases if investigations reveal unacceptable issues, though unreasonably extended due diligence periods or vague investigation scope may reduce vendor acceptance probability particularly in competitive markets with multiple interested buyers.",
-      "to": "Commercial property due diligence encompasses substantially broader scope than residential property investigations, typically requiring 4-6 weeks completion compared to residential due diligence within 2-3 weeks. Due diligence protects buyers from discovering costly issues after settlement, provides negotiation help for price reductions or vendor rectification of identified problems, and ensures properties genuinely suit intended purposes without regulatory restrictions or physical constraints preventing planned use. Contract terms typically include due diligence conditions enabling buyers to withdraw from purchases if investigations reveal unacceptable issues, though unreasonably extended due diligence periods or vague investigation scope may reduce vendor acceptance probability particularly in competitive markets with multiple interested buyers.",
+      "to": "Commercial property due diligence encompasses substantially broader scope than residential property investigations, typically requiring 4-6 weeks completion compared to residential due diligence within 2-3 weeks. Due diligence protects buyers from discovering costly issues after settlement, provides negotiation leverage for price reductions or vendor rectification of identified problems, and ensures properties genuinely suit intended purposes without regulatory restrictions or physical constraints preventing planned use. Contract terms typically include due diligence conditions enabling buyers to withdraw from purchases if investigations reveal unacceptable issues, though unreasonably extended due diligence periods or vague investigation scope may reduce vendor acceptance probability particularly in competitive markets with multiple interested buyers.",
       "sourcePaths": [
         "src/content/guides/how-to-buy-commercial-property-step-by-step-guide.md"
       ]
