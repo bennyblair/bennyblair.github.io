@@ -7,7 +7,7 @@
     {
       "sourcePath": "src/content/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia.md",
       "beforeSha256": "6c6026a5ba1d27d9ba0d077950da6b6a2dc4a5c023e264a04c30a486a5d786e5",
-      "afterSha256": "4f80f0a05507ffe0fb6e12253c7d6c06f9a4db22ca9d17f5f62d12993e5da31b"
+      "afterSha256": "f235ee1b171a610b6d210c60bc926e4ce9bc36617a2dc32e0627749477afd1c2"
     },
     {
       "sourcePath": "src/content/guides/asset-backed-lending-vs-unsecured-business-loans.md",
@@ -18,11 +18,6 @@
       "sourcePath": "src/content/guides/bas-debt-finance-for-australian-businesses.md",
       "beforeSha256": "83d1d6aeae4cc4c0147987bd9a8ce7e497e1fa423b010853e49545821bc4fce1",
       "afterSha256": "590b6e61e2763d9e3200ac8542ad31ed7bc232d595b8abfe04288231f0b72fe6"
-    },
-    {
-      "sourcePath": "src/content/guides/bridging-finance-australia-complete-property-guide.md",
-      "beforeSha256": "448dfff926f540c58687025586c5b14cfa2b1bdfedb51fca85da6ed40c2b23f5",
-      "afterSha256": "e7e866fd0d76164b91890b9c36407b7180294a96433d259df0d01661f1b13a57"
     },
     {
       "sourcePath": "src/content/guides/business-acquisition-finance-australia.md",
@@ -62,17 +57,12 @@
     {
       "sourcePath": "src/content/guides/construction-finance-australia-complete-guide.md",
       "beforeSha256": "3faf8ad5ee42f27537f9da796f8b8f9003d37d9b2120ba5bc78ed273e1f709b2",
-      "afterSha256": "bf6cecd322146bea69e97e12ad655c97df0f0662b5a55eb282f6b4359ca2ae57"
+      "afterSha256": "8c653550b9c0b766ae872e36849e9b364bb2a6c5de82d82b36c1f29f4e196c53"
     },
     {
       "sourcePath": "src/content/guides/cross-collateralised-commercial-property-refinance-australia.md",
       "beforeSha256": "eaf5a33808d4d3da96095cf5d76a4dc95dd3d8852769795955e26a7aa7da0d45",
-      "afterSha256": "a9a230ca1a550033b88c35a5e3e84a5709b86220582486b7ea47b3a7b7c8a3fb"
-    },
-    {
-      "sourcePath": "src/content/guides/debtor-finance-vs-trade-finance-in-australia.md",
-      "beforeSha256": "8b46e279bdf59a47841d145b5cd69e7ef0d0c3cdaeae745f9e503a3dbb1c29c0",
-      "afterSha256": "4238245cd8fb0a1b7aa6287e4dc867c377d5a82bfbe85e5d11111884d8e4ce5d"
+      "afterSha256": "82c3c4a5aba26b4978befbeae69480d8b6911017889d5a1f4ce28978094c1a23"
     },
     {
       "sourcePath": "src/content/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia.md",
@@ -85,14 +75,9 @@
       "afterSha256": "52ada7ae0f67978eaab96b076a3ffd47c1fa3f77bcfd5538445bbfb68bc444fd"
     },
     {
-      "sourcePath": "src/content/guides/how-to-find-second-mortgage-brokers-australia.md",
-      "beforeSha256": "0a28d1a72ed74010fff470aaa7b43d694b09b2b00f5730826d0fd9f408e9b901",
-      "afterSha256": "96e788251276923720ab521ac4455e678a298095eccc8c0f9bf1442185db6de7"
-    },
-    {
       "sourcePath": "src/content/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow.md",
       "beforeSha256": "af54ea3f05c9a1b09a441ae49ddcc725f92457c8d45dd2515081e54ef947d5dd",
-      "afterSha256": "25984ba283913695798a63ca05c8662e32aab6419ff555fec859e2ae64a3c0b4"
+      "afterSha256": "510112dd0fb4023a6df5b46cd9c7bebc5a209c8c7310d4fc37dd2da9ff183a90"
     },
     {
       "sourcePath": "src/content/guides/medical-fitout-finance-in-australia-funding-clinics-dental-practices-and-specialist-rooms.md",
@@ -100,19 +85,9 @@
       "afterSha256": "400fd6b45c34c74b695093cf8575c506734b5441fc4278e40fc29b82cccbcc19"
     },
     {
-      "sourcePath": "src/content/guides/mezzanine-finance-australia-complete-guide.md",
-      "beforeSha256": "de0b27add3fe1be638688c945244731f31e977a149cba38292ba4b81c0581240",
-      "afterSha256": "5c71a69318b0cbdd149de933dd635a4a8073fd8ce44c2f7b221afff00155a233"
-    },
-    {
-      "sourcePath": "src/content/guides/office-property-loans-financing-commercial-workspace.md",
-      "beforeSha256": "03feab39cd8a9dee5a87159bd4620ce032714e7871d930b5421ac4b1ca09c226",
-      "afterSha256": "aac4ecb59418961773015fd5aa15b6c30073953e4e18947b9614f8d9fcd1b9d2"
-    },
-    {
       "sourcePath": "src/content/guides/open-vs-closed-bridging-loan-complete-comparison.md",
       "beforeSha256": "06e40736e05e0b98f894ca886660f3764997ddc23607710dc43fc14b9a9822cd",
-      "afterSha256": "d673844d652a3176f4b5a56907dbaf8f166c45538ca25f9021c3dfca5a7b5fba"
+      "afterSha256": "332a744fd4c6878c092ea5b436ca361dfb138363d9688da86bdef549a3e0b30b"
     },
     {
       "sourcePath": "src/content/guides/ppsr-security-for-business-loans-what-borrowers-need-to-know.md",
@@ -127,12 +102,7 @@
     {
       "sourcePath": "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md",
       "beforeSha256": "0503398b5b53a8087d5a0916729c5e5e4cfc152703b42bfc56c6207ad430896f",
-      "afterSha256": "4a43afa4eea492e565156f2ef1d34fb5f6a3800d63876b99f2f802a5740c953d"
-    },
-    {
-      "sourcePath": "src/content/guides/private-mortgage-lenders-australia-directory.md",
-      "beforeSha256": "036d3122a2b518d32748f9c6e9a579c2ada2ab5370ed56e8fc718064e63d3944",
-      "afterSha256": "83f899110d98da3d939db457904d95ad5c973602fe8ccf8089180bbee3731409"
+      "afterSha256": "299548022b9c85c5a11422974caabc8c36a8a9e24bf26827beb2cfbe6d0dc427"
     },
     {
       "sourcePath": "src/content/guides/private-mortgage-lending-commercial-borrowers.md",
@@ -145,11 +115,6 @@
       "afterSha256": "468260efad3bb71b9da2e6f0640e9143a06b1a9fbc7e729184fd08429cf17462"
     },
     {
-      "sourcePath": "src/content/guides/property-development-loans-complete-funding-guide.md",
-      "beforeSha256": "c57f9a61eef4b997d886e24fb7987029978a198302169b6a53e12be4ddd8c142",
-      "afterSha256": "5d5cf30fcbe9fe8aec467e6be21782bb66a3597bafdd62e5632bf5ca8921004a"
-    },
-    {
       "sourcePath": "src/content/guides/second-mortgage-application-checklist-australia.md",
       "beforeSha256": "827b71596aa267772eda8b36ce1624e182ff263b648c667006505a88ad31bf57",
       "afterSha256": "dcdc691d52057cd13b06e8c6d6ed3db316e3b23c24977555b4a5a9b874e72377"
@@ -158,11 +123,6 @@
       "sourcePath": "src/content/guides/second-mortgage-business-loan-bank-consent-delay-australia.md",
       "beforeSha256": "56c1ab2e873d480fd91c8f7e25f810a02c1acf2d5012ae1f91bd1c10ea21341e",
       "afterSha256": "01d1623d4f343c63d97e1333538bafe900cf9f49875c06e4b8aa57f67aaf12df"
-    },
-    {
-      "sourcePath": "src/content/guides/second-mortgage-lenders-australia-directory.md",
-      "beforeSha256": "6ba47821839f2e524311a1ed601216d922e7419f51c208d15c45beb3092c931c",
-      "afterSha256": "2faac560452da74a1b6d8cf81a319de5fa4cc9306aafde67f0b92b1a68cc1064"
     },
     {
       "sourcePath": "src/content/guides/trade-finance-for-businesses-with-bad-credit-in-australia.md",
@@ -177,12 +137,47 @@
     {
       "sourcePath": "src/content/guides/what-is-asset-backed-lending-australia.md",
       "beforeSha256": "1c665c43e75ddd9bb382d14418cfa9604df8f8273a5471f133fd7dd60884daa2",
-      "afterSha256": "45ff8f533e34cc284fe363be9f33df37c04ff27429dc7dbe75dab3bb086cccdf"
+      "afterSha256": "b8c672c425c4a7706fcc788761717074eeafac8c302b97d6a6d03d1677ea9716"
     },
     {
       "sourcePath": "src/content/guides/working-capital-finance-government-contracts-australia.md",
       "beforeSha256": "146d9157967ad8ee7a18ac202417b175057759ff4e61a6125328a4eb69000211",
       "afterSha256": "0d6fb024ea1dc8cd8ede1b2b6559937b3f610ad467a222ef73f6ceb4b9ea4dda"
+    },
+    {
+      "sourcePath": "src/content/guides/debtor-finance-vs-trade-finance-in-australia.md",
+      "beforeSha256": "8b46e279bdf59a47841d145b5cd69e7ef0d0c3cdaeae745f9e503a3dbb1c29c0",
+      "afterSha256": "4238245cd8fb0a1b7aa6287e4dc867c377d5a82bfbe85e5d11111884d8e4ce5d"
+    },
+    {
+      "sourcePath": "src/content/guides/how-to-find-second-mortgage-brokers-australia.md",
+      "beforeSha256": "0a28d1a72ed74010fff470aaa7b43d694b09b2b00f5730826d0fd9f408e9b901",
+      "afterSha256": "ab65f57d88ca0bb63ae5235b71c3a548ff15b32cf0ba7bb2f9b46f3c0c9f7156"
+    },
+    {
+      "sourcePath": "src/content/guides/mezzanine-finance-australia-complete-guide.md",
+      "beforeSha256": "de0b27add3fe1be638688c945244731f31e977a149cba38292ba4b81c0581240",
+      "afterSha256": "5c71a69318b0cbdd149de933dd635a4a8073fd8ce44c2f7b221afff00155a233"
+    },
+    {
+      "sourcePath": "src/content/guides/office-property-loans-financing-commercial-workspace.md",
+      "beforeSha256": "03feab39cd8a9dee5a87159bd4620ce032714e7871d930b5421ac4b1ca09c226",
+      "afterSha256": "b6ae8dc2a71a4804576649d19374e9a55b628065c4cdb014231c3b7ba655b4d6"
+    },
+    {
+      "sourcePath": "src/content/guides/private-mortgage-lenders-australia-directory.md",
+      "beforeSha256": "036d3122a2b518d32748f9c6e9a579c2ada2ab5370ed56e8fc718064e63d3944",
+      "afterSha256": "78d1e45f1da103226c3edd7fe650558520e956bba23e2637ba705e1d18418432"
+    },
+    {
+      "sourcePath": "src/content/guides/property-development-loans-complete-funding-guide.md",
+      "beforeSha256": "c57f9a61eef4b997d886e24fb7987029978a198302169b6a53e12be4ddd8c142",
+      "afterSha256": "5d5cf30fcbe9fe8aec467e6be21782bb66a3597bafdd62e5632bf5ca8921004a"
+    },
+    {
+      "sourcePath": "src/content/guides/second-mortgage-lenders-australia-directory.md",
+      "beforeSha256": "6ba47821839f2e524311a1ed601216d922e7419f51c208d15c45beb3092c931c",
+      "afterSha256": "2faac560452da74a1b6d8cf81a319de5fa4cc9306aafde67f0b92b1a68cc1064"
     }
   ],
   "lines": [
@@ -1492,9 +1487,9 @@
       ]
     },
     {
-      "kind": "edited",
+      "kind": "bold-lead-colon",
       "from": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader secured commercial lending landscape.",
-      "to": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader secured commercial lending.",
+      "to": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader secured commercial lending landscape.",
       "sourcePaths": [
         "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md"
       ]
@@ -2045,26 +2040,10 @@
     },
     {
       "kind": "edited",
-      "from": "| When it can help | Funding growth, bridging cash-flow timing, refinancing assets, unlocking invoice value, or supporting a specific commercial transaction. |",
-      "to": "| When it can help | Funding growth, bridging cash-flow timing, refinancing assets, using invoice value, or supporting a specific commercial transaction. |",
-      "sourcePaths": [
-        "src/content/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "A wholesale importer with stock and receivables may compare unsecured working capital with an asset-backed facility. If the business has strong debtors and predictable inventory turnover, asset-backed lending may provide a more tailored structure than a generic unsecured loan.",
       "to": "A wholesale importer with stock and receivables may compare unsecured working capital with an asset-backed facility. If the business has strong debtors and predictable inventory turnover, asset-backed lending may provide a more specific structure than a generic unsecured loan.",
       "sourcePaths": [
         "src/content/guides/asset-backed-lending-vs-unsecured-business-loans.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "A robust exit is specific, evidenced and time-bounded.",
-      "to": "A clear exit is specific, evidenced and time-bounded.",
-      "sourcePaths": [
-        "src/content/guides/bridging-finance-australia-complete-property-guide.md"
       ]
     },
     {
@@ -2087,14 +2066,6 @@
       "kind": "edited",
       "from": "For businesses exploring profit-oriented building projects, understanding [commercial property development finance](/resources/guides/commercial-property-development-finance) provides comprehensive coverage of build-to-sell scenarios and their distinct financing requirements.",
       "to": "For businesses exploring profit-oriented building projects, understanding [commercial property development finance](/resources/guides/commercial-property-development-finance) provides coverage of build-to-sell scenarios and their distinct financing requirements.",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Holdback provisions retain percentages of milestone values until subsequent stages complete, providing leverage for quality compliance and protecting against contractor performance issues that might emerge during construction progression.",
-      "to": "Holdback provisions retain percentages of milestone values until subsequent stages complete, providing a check for quality compliance and protecting against contractor performance issues that might emerge during construction progression.",
       "sourcePaths": [
         "src/content/guides/construction-finance-australia-complete-guide.md"
       ]
@@ -2135,14 +2106,6 @@
       "kind": "edited",
       "from": "Construction finance applications require comprehensive documentation demonstrating project viability, business capacity, and realistic construction planning supporting lender confidence in successful completion and debt servicing.",
       "to": "Construction finance applications require documentation demonstrating project viability, business capacity, and realistic construction planning supporting lender confidence in successful completion and debt servicing.",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Detailed construction budgets itemizing land, building, professional fees, and contingencies provide lenders with comprehensive understanding of total project costs and funding requirements.",
-      "to": "Detailed construction budgets itemizing land, building, professional fees, and contingencies provide lenders with a clear understanding of total project costs and funding requirements.",
       "sourcePaths": [
         "src/content/guides/construction-finance-australia-complete-guide.md"
       ]
@@ -2205,53 +2168,10 @@
     },
     {
       "kind": "edited",
-      "from": "Most construction finance converts to permanent commercial loans upon practical completion, often automatically or through streamlined processes with existing lenders. Businesses should compare conversion terms with market rates, potentially refinancing with alternative lenders for optimal permanent financing. Conversion typically requires occupation certificates, final valuations, and completion verification before permanent rate activation.",
-      "to": "Most construction finance converts to permanent commercial loans upon practical completion, often automatically or through simple processes with existing lenders. Businesses should compare conversion terms with market rates, potentially refinancing with alternative lenders for optimal permanent financing. Conversion typically requires occupation certificates, final valuations, and completion verification before permanent rate activation.",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "**Retention**: Percentage of milestone payments withheld until subsequent stages complete, providing leverage for quality compliance and performance.",
-      "to": "**Retention**: Percentage of milestone payments withheld until subsequent stages complete, providing a check for quality compliance and performance.",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "## Conclusion",
-      "to": "## What next",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md",
-        "src/content/guides/how-to-find-second-mortgage-brokers-australia.md",
-        "src/content/guides/office-property-loans-financing-commercial-workspace.md",
-        "src/content/guides/private-mortgage-lenders-australia-directory.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Application processes emphasizing business financial strength, realistic project planning, and professional documentation enable successful construction finance approval, with comprehensive preparation significantly improving terms and execution outcomes.",
       "to": "Application processes emphasizing business financial strength, realistic project planning, and professional documentation enable successful construction finance approval, with preparation significantly improving terms and execution outcomes.",
       "sourcePaths": [
         "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Risk management through professional builder selection, comprehensive contracts, adequate contingencies, and proactive oversight helps ensure successful project completion within budgets and timeframes supporting business transition planning.",
-      "to": "Risk management through professional builder selection, clear contracts, adequate contingencies, and proactive oversight helps ensure successful project completion within budgets and timeframes supporting business transition planning.",
-      "sourcePaths": [
-        "src/content/guides/construction-finance-australia-complete-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Cross-collateralisation is not automatically better just because it unlocks more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.",
-      "to": "Cross-collateralisation is not automatically better just because it gives more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.",
-      "sourcePaths": [
-        "src/content/guides/cross-collateralised-commercial-property-refinance-australia.md"
       ]
     },
     {
@@ -2385,7 +2305,7 @@
     {
       "kind": "edited",
       "from": "Brokers who submit applications without thoroughly reviewing your circumstances or gathering complete documentation waste everyone's time and risk damaging your credit profile through declined applications. Second mortgage applications require comprehensive information—complete financial statements, tax returns, existing loan documents, property valuations, and often detailed explanations of intended fund usage.",
-      "to": "Brokers who submit applications without thoroughly reviewing your circumstances or gathering complete documentation waste everyone's time and risk damaging your credit profile through declined applications. Second mortgage applications require information: complete financial statements, tax returns, existing loan documents, property valuations, and often detailed explanations of intended fund usage.",
+      "to": "Brokers who submit applications without thoroughly reviewing your circumstances or gathering complete documentation waste everyone's time and risk damaging your credit profile through declined applications. Second mortgage applications require comprehensive information: complete financial statements, tax returns, existing loan documents, property valuations, and often detailed explanations of intended fund usage.",
       "sourcePaths": [
         "src/content/guides/how-to-find-second-mortgage-brokers-australia.md"
       ]
@@ -2409,7 +2329,7 @@
     {
       "kind": "edited",
       "from": "Also consider loan flexibility—prepayment penalties, interest-only options, extension possibilities—which significantly impact overall suitability.",
-      "to": "Also consider loan flexibility, prepayment penalties, interest-only options, extension possibilities, which significantly impact overall suitability.",
+      "to": "Also consider loan flexibility (prepayment penalties, interest-only options, extension possibilities), which significantly impact overall suitability.",
       "sourcePaths": [
         "src/content/guides/how-to-find-second-mortgage-brokers-australia.md"
       ]
@@ -2425,7 +2345,7 @@
     {
       "kind": "edited",
       "from": "Second mortgage applications require comprehensive documentation, and incomplete information creates delays or declines. Provide everything your broker requests promptly—tax returns, financial statements, existing loan documents, property ownership evidence, and explanations of unusual circumstances affecting your application.",
-      "to": "Second mortgage applications require documentation, and incomplete information creates delays or declines. Provide everything your broker requests promptly: tax returns, financial statements, existing loan documents, property ownership evidence, and explanations of unusual circumstances affecting your application.",
+      "to": "Second mortgage applications require comprehensive documentation, and incomplete information creates delays or declines. Provide everything your broker requests promptly: tax returns, financial statements, existing loan documents, property ownership evidence, and explanations of unusual circumstances affecting your application.",
       "sourcePaths": [
         "src/content/guides/how-to-find-second-mortgage-brokers-australia.md"
       ]
@@ -2481,17 +2401,9 @@
     {
       "kind": "edited",
       "from": "Remember that broker selection isn't purely about finding the lowest fees—the cheapest broker might lack the lender relationships or expertise delivering best overall outcomes. Value comprehensive service, transparent communication, and demonstrated second mortgage expertise alongside competitive pricing. The difference between excellent and mediocre brokers often amounts to several percentage points in interest rates or thousands in unnecessary fees over your loan term.",
-      "to": "Remember that broker selection isn't purely about finding the lowest fees. The cheapest broker might lack the lender relationships or expertise delivering best overall outcomes. Value the service, transparent communication, and demonstrated second mortgage expertise alongside competitive pricing. The difference between excellent and mediocre brokers often amounts to several percentage points in interest rates or thousands in unnecessary fees over your loan term.",
+      "to": "Remember that broker selection isn't purely about finding the lowest fees. The cheapest broker might lack the lender relationships or expertise delivering best overall outcomes. Value comprehensive service, transparent communication, and demonstrated second mortgage expertise alongside competitive pricing. The difference between excellent and mediocre brokers often amounts to several percentage points in interest rates or thousands in unnecessary fees over your loan term.",
       "sourcePaths": [
         "src/content/guides/how-to-find-second-mortgage-brokers-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Inventory finance is funding that helps a business pay for stock or unlock working capital tied up in stock before that inventory has been sold and converted into cash.",
-      "to": "Inventory finance is funding that helps a business pay for stock or get working capital tied up in stock before that inventory has been sold and converted into cash.",
-      "sourcePaths": [
-        "src/content/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow.md"
       ]
     },
     {
@@ -2568,16 +2480,8 @@
     },
     {
       "kind": "edited",
-      "from": "Successful office property loan applications require comprehensive documentation demonstrating both property quality and borrower capability. Lenders conduct thorough due diligence on workspace assets, examining factors that might not apply to other commercial property types.",
-      "to": "Successful office property loan applications require documentation demonstrating both property quality and borrower capability. Lenders conduct thorough due diligence on workspace assets, examining factors that might not apply to other commercial property types.",
-      "sourcePaths": [
-        "src/content/guides/office-property-loans-financing-commercial-workspace.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Beyond standard loan application requirements—tax returns, financial statements, identification—office property loan applications demand detailed property-specific information. Lenders require complete rent rolls showing all tenancies, lease agreements, outgoings schedules, and building management statements. For a property with six tenants, you'll need six complete lease documents, tenant trading statements if available, and evidence of rental payment history.",
-      "to": "Beyond standard loan application requirements, tax returns, financial statements, identification, office property loan applications demand detailed property-specific information. Lenders require complete rent rolls showing all tenancies, lease agreements, outgoings schedules, and building management statements. For a property with six tenants, you'll need six complete lease documents, tenant trading statements if available, and evidence of rental payment history.",
+      "to": "Beyond standard loan application requirements (tax returns, financial statements, identification), office property loan applications demand detailed property-specific information. Lenders require complete rent rolls showing all tenancies, lease agreements, outgoings schedules, and building management statements. For a property with six tenants, you'll need six complete lease documents, tenant trading statements if available, and evidence of rental payment history.",
       "sourcePaths": [
         "src/content/guides/office-property-loans-financing-commercial-workspace.md"
       ]
@@ -2633,7 +2537,7 @@
     {
       "kind": "edited",
       "from": "Once you've established a track record with successful office property investments, portfolio lending arrangements can offer improved terms across multiple properties. Lenders provide preferential pricing, streamlined approval processes, and relationship managers when you control significant commercial property debt—typically above $5 million across multiple assets.",
-      "to": "Once you've established a track record with successful office property investments, portfolio lending arrangements can offer improved terms across multiple properties. Lenders provide preferential pricing, simple approval processes, and relationship managers when you control significant commercial property debt: typically above $5 million across multiple assets.",
+      "to": "Once you've established a track record with successful office property investments, portfolio lending arrangements can offer improved terms across multiple properties. Lenders provide preferential pricing, streamlined approval processes, and relationship managers when you control significant commercial property debt: typically above $5 million across multiple assets.",
       "sourcePaths": [
         "src/content/guides/office-property-loans-financing-commercial-workspace.md"
       ]
@@ -2689,7 +2593,7 @@
     {
       "kind": "edited",
       "from": "Success comes from thorough preparation—comprehensive documentation, realistic serviceability assessment, and understanding what different lenders value in office property security. Don't limit yourself to a single lending source; explore both traditional banks and alternative options including private lenders or SMSF structures depending on your circumstances.",
-      "to": "Success comes from thorough preparation: documentation, realistic serviceability assessment, and understanding what different lenders value in office property security. Don't limit yourself to a single lending source; explore both traditional banks and alternative options including private lenders or SMSF structures depending on your circumstances.",
+      "to": "Success comes from thorough preparation: comprehensive documentation, realistic serviceability assessment, and understanding what different lenders value in office property security. Don't limit yourself to a single lending source; explore both traditional banks and alternative options including private lenders or SMSF structures depending on your circumstances.",
       "sourcePaths": [
         "src/content/guides/office-property-loans-financing-commercial-workspace.md"
       ]
@@ -2708,38 +2612,6 @@
       "to": "Discuss their fee structure upfront: brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models.",
       "sourcePaths": [
         "src/content/guides/office-property-loans-financing-commercial-workspace.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A \"closed\" bridge is safer only if the exit really is robust.",
-      "to": "The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A \"closed\" bridge is safer only if the exit really is clear.",
-      "sourcePaths": [
-        "src/content/guides/open-vs-closed-bridging-loan-complete-comparison.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "The best private credit transactions are specific and disciplined. The borrower knows why the money is needed, how long it is needed, what it protects or unlocks, and how it will be repaid.",
-      "to": "The best private credit transactions are specific and disciplined. The borrower knows why the money is needed, how long it is needed, what it protects or gives, and how it will be repaid.",
-      "sourcePaths": [
-        "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "| **Flexibility** | Limited by internal policy | More scope for tailored structures |",
-      "to": "| **Flexibility** | Limited by internal policy | More scope for specific structures |",
-      "sourcePaths": [
-        "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Private credit is sensible when it preserves value, solves a defined timing issue, or unlocks a clear commercial outcome. It is less sensible when it only delays a problem without changing the result.",
-      "to": "Private credit is sensible when it preserves value, solves a defined timing issue, or gives a clear commercial outcome. It is less sensible when it only delays a problem without changing the result.",
-      "sourcePaths": [
-        "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md"
       ]
     },
     {
@@ -2780,14 +2652,6 @@
       "to": "## Illustrative lender search: not a client outcome",
       "sourcePaths": [
         "src/content/guides/second-mortgage-lenders-australia-directory.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Businesses usually use asset-backed lending to unlock capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.",
-      "to": "Businesses usually use asset-backed lending to get capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.",
-      "sourcePaths": [
-        "src/content/guides/what-is-asset-backed-lending-australia.md"
       ]
     }
   ]

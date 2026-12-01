@@ -31,7 +31,7 @@ This guide explains when private credit can replace bank finance, how it differs
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Core concepts behind privately funded commercial lending.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How bank and private lender assessment can differ.
 - **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: Which borrower profiles tend to suit each lending channel.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader secured commercial lending.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader secured commercial lending landscape.
 - **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can support funding outside standard bank policy.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Cash-flow funding options for Australian business owners.
 
@@ -82,7 +82,7 @@ Private credit should not be used simply because it is available. If a bank offe
 
 Private credit may be a poor fit where the borrower has no clear repayment source, no acceptable security, weak records, unresolved legal disputes, or a business model that cannot support debt. It can also be risky where the borrower treats short-term funding as a substitute for operational restructuring.
 
-The best private credit transactions are specific and disciplined. The borrower knows why the money is needed, how long it is needed, what it protects or gives, and how it will be repaid.
+The best private credit transactions are specific and disciplined. The borrower knows why the money is needed, how long it is needed, what it protects or unlocks, and how it will be repaid.
 
 ## How Private Credit Differs From Bank Lending
 
@@ -92,7 +92,7 @@ Private credit and bank lending both involve credit assessment, documentation, s
 |---|---|---|
 | **Assessment style** | Policy-led and serviceability-heavy | Deal-led, security-led, and exit-focused |
 | **Speed** | Often slower for complex files | Can be faster when documents and security are clear |
-| **Flexibility** | Limited by internal policy | More scope for specific structures |
+| **Flexibility** | Limited by internal policy | More scope for tailored structures |
 | **Borrower fit** | Clean financials, stable trading, standard security | Complex, urgent, asset-backed, or transitional situations |
 | **Best use** | Long-term stable finance | Short-term bridge, refinance, complex working capital, or special situations |
 
@@ -164,7 +164,7 @@ The one-page summary matters. It helps convert a complicated story into a lender
 
 ## How To Decide If Private Credit Is Sensible
 
-Private credit is sensible when it preserves value, solves a defined timing issue, or gives a clear commercial outcome. It is less sensible when it only delays a problem without changing the result.
+Private credit is sensible when it preserves value, solves a defined timing issue, or unlocks a clear commercial outcome. It is less sensible when it only delays a problem without changing the result.
 
 Ask five questions:
 

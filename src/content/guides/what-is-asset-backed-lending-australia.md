@@ -67,7 +67,7 @@ If the lender is comfortable, the facility is structured around an advance again
 
 ## Why businesses use asset-backed lending
 
-Businesses usually use asset-backed lending to get capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.
+Businesses usually use asset-backed lending to unlock capital that is already tied up in assets. The funding need may be temporary, strategic, or part of a larger restructure.
 
 Common use cases include:
 

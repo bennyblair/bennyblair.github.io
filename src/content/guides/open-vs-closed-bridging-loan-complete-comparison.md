@@ -115,7 +115,7 @@ Closed bridges are often a strong fit for business owners or investors who have 
 
 ### Closed-bridge drawbacks
 
-The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A "closed" bridge is safer only if the exit really is clear.
+The risk is assuming the exit is more certain than it really is. A sale contract can still wobble. A refinance can still be delayed by valuation, legal, or credit issues. A "closed" bridge is safer only if the exit really is robust.
 
 That is why many experienced borrowers still model the downside. If the supposed closed exit slips, the lender will immediately look at the fallback strategy.
 

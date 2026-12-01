@@ -162,11 +162,11 @@ Some lenders offer construction or development facilities allowing you to purcha
 
 ## Preparing Your Office Property Loan Application
 
-Successful office property loan applications require documentation demonstrating both property quality and borrower capability. Lenders conduct thorough due diligence on workspace assets, examining factors that might not apply to other commercial property types.
+Successful office property loan applications require comprehensive documentation demonstrating both property quality and borrower capability. Lenders conduct thorough due diligence on workspace assets, examining factors that might not apply to other commercial property types.
 
 ### Essential Financial Documentation
 
-Beyond standard loan application requirements, tax returns, financial statements, identification, office property loan applications demand detailed property-specific information. Lenders require complete rent rolls showing all tenancies, lease agreements, outgoings schedules, and building management statements. For a property with six tenants, you'll need six complete lease documents, tenant trading statements if available, and evidence of rental payment history.
+Beyond standard loan application requirements (tax returns, financial statements, identification), office property loan applications demand detailed property-specific information. Lenders require complete rent rolls showing all tenancies, lease agreements, outgoings schedules, and building management statements. For a property with six tenants, you'll need six complete lease documents, tenant trading statements if available, and evidence of rental payment history.
 
 Provide detailed capital expenditure records for the past three to five years, demonstrating appropriate building maintenance and compliance. Buildings requiring imminent major works, lift replacements, façade repairs, or building services upgrades, might face valuation reductions or require you to set aside funds in advance. A building report identifying deferred maintenance can derail applications, so consider commissioning your own pre-purchase building inspection to identify issues before formal application.
 
@@ -224,7 +224,7 @@ For example, an office building originally valued at $2.5 million with a $1.75 m
 
 ### Portfolio Lending Advantages
 
-Once you've established a track record with successful office property investments, portfolio lending arrangements can offer improved terms across multiple properties. Lenders provide preferential pricing, simple approval processes, and relationship managers when you control significant commercial property debt: typically above $5 million across multiple assets.
+Once you've established a track record with successful office property investments, portfolio lending arrangements can offer improved terms across multiple properties. Lenders provide preferential pricing, streamlined approval processes, and relationship managers when you control significant commercial property debt: typically above $5 million across multiple assets.
 
 Portfolio lending allows you to cross-collateralise properties, potentially achieving higher effective LVRs across the portfolio rather than on individual properties. A portfolio including three office buildings valued at $8 million total might support $5.6 million debt at 70% LVR, providing flexibility in how debt is allocated across individual properties. However, cross-collateralisation means lenders hold security across all properties. If one investment underperforms, lenders can demand additional capital or sell any property in the security pool.
 
@@ -254,13 +254,13 @@ Current office property loan interest rates range from 6.5% to 9.5%, influenced 
 
 The decision between fixed and variable rates for office property loans depends on your risk tolerance, cashflow sensitivity, and market outlook. Variable rates currently offer slightly lower starting points and provide flexibility to make additional repayments or refinance without break costs. Fixed rates—typically one to five years—provide certainty for budgeting and protection against rate increases, valuable if you're operating with tight serviceability margins. For office properties with secure long-term leases, fixed rates can align loan costs with rental income certainty. However, fixed-rate break costs can be substantial if you need to refinance early due to property sale or better opportunities elsewhere. Many investors choose split loans—fixing 50% to 60% for certainty whilst maintaining flexibility on the remaining variable portion.
 
-## What next
+## Conclusion
 
 Securing an office property loan requires strategic preparation, understanding how lenders differentiate between CBD and suburban assets, and realistic assessment of your property's strengths and challenges. If you are targeting premium CBD space with corporate tenants or value-add suburban opportunities, matching your investment to appropriate financing structures determines success.
 
 The current market presents both challenges and opportunities for office property investors. Higher vacancy rates in some CBD markets have created pricing opportunities for quality assets, whilst well-located suburban offices near transport infrastructure continue attracting tenant demand. Lenders remain active in this sector but apply rigorous assessment criteria focused on tenant quality, lease terms, and location fundamentals.
 
-Success comes from thorough preparation: documentation, realistic serviceability assessment, and understanding what different lenders value in office property security. Don't limit yourself to a single lending source; explore both traditional banks and alternative options including private lenders or SMSF structures depending on your circumstances.
+Success comes from thorough preparation: comprehensive documentation, realistic serviceability assessment, and understanding what different lenders value in office property security. Don't limit yourself to a single lending source; explore both traditional banks and alternative options including private lenders or SMSF structures depending on your circumstances.
 
 Before proceeding with any office property acquisition, engage professionals including experienced finance brokers who understand commercial property lending, qualified valuers familiar with your target market, and solicitors specialising in commercial property transactions. These experts help you work through complex transactions and optimise your financing structure.
 

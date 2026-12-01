@@ -41,7 +41,7 @@ This guide explains how equipment and receivables can support business finance, 
 | What is it? | Commercial finance supported by business assets such as equipment, receivables, inventory, vehicles, or property. |
 | Who uses it? | Asset-rich businesses, wholesalers, manufacturers, transport operators, contractors, and companies with reliable invoices. |
 | Main lender focus | Asset value, ownership, priority, liquidity, business purpose, trading position, and exit strategy. |
-| When it can help | Funding growth, bridging cash-flow timing, refinancing assets, using invoice value, or supporting a specific commercial transaction. |
+| When it can help | Funding growth, bridging cash-flow timing, refinancing assets, unlocking invoice value, or supporting a specific commercial transaction. |
 | Main limitation | Some assets are hard to value or control, so the lender may still need property security or stronger cash-flow evidence. |
 
 ## Who This Is For

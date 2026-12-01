@@ -206,7 +206,7 @@ Watch for pressure tactics rushing you into applications before you've properly 
 
 ### Inadequate Due Diligence
 
-Brokers who submit applications without thoroughly reviewing your circumstances or gathering complete documentation waste everyone's time and risk damaging your credit profile through declined applications. Second mortgage applications require information: complete financial statements, tax returns, existing loan documents, property valuations, and often detailed explanations of intended fund usage.
+Brokers who submit applications without thoroughly reviewing your circumstances or gathering complete documentation waste everyone's time and risk damaging your credit profile through declined applications. Second mortgage applications require comprehensive information: complete financial statements, tax returns, existing loan documents, property valuations, and often detailed explanations of intended fund usage.
 
 Red flags include brokers who don't request adequate documentation upfront, claim they can "get approval with minimal paperwork," or suggest embellishing information on applications. These approaches rarely work and can expose you to accusations of misrepresentation if applications contain inaccurate information.
 
@@ -238,7 +238,7 @@ Request written loan proposals from each broker outlining their recommended appr
 
 A Perth business owner seeking a $250,000 second mortgage might receive proposals ranging from 9% to 14% interest rates with fees varying from $5,000 to $15,000. Such significant differences warrant careful analysis. Compare total cost of borrowing across proposals, not just interest rates alone. A loan at 10% with $10,000 in fees might cost more over 12 months than an 11% loan with $3,000 fees.
 
-Also consider loan flexibility, prepayment penalties, interest-only options, extension possibilities, which significantly impact overall suitability.
+Also consider loan flexibility (prepayment penalties, interest-only options, extension possibilities), which significantly impact overall suitability.
 
 ### Checking Broker Reputation
 
@@ -254,7 +254,7 @@ Once you've selected a second mortgage broker, establishing productive working r
 
 ### Providing Complete Information
 
-Second mortgage applications require documentation, and incomplete information creates delays or declines. Provide everything your broker requests promptly: tax returns, financial statements, existing loan documents, property ownership evidence, and explanations of unusual circumstances affecting your application.
+Second mortgage applications require comprehensive documentation, and incomplete information creates delays or declines. Provide everything your broker requests promptly: tax returns, financial statements, existing loan documents, property ownership evidence, and explanations of unusual circumstances affecting your application.
 
 Be completely honest about your circumstances, even if certain facts seem potentially problematic. Credit defaults, previous business failures, or complex income situations won't necessarily prevent approval, but discovering them late in the process creates serious problems. Brokers can often address issues proactively with appropriate lenders if informed upfront.
 
@@ -300,13 +300,13 @@ Using experienced second mortgage brokers typically delivers better outcomes tha
 
 [Commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) represent first mortgage facilities for purchasing or refinancing commercial real estate: offices, retail, industrial, or other business-use properties. These loans hold primary security position, meaning they're repaid first if borrowers default. Second mortgages, conversely, represent subordinate lending secured behind existing first mortgages, accepting second position in security priority. Commercial property loans typically offer lower rates (6% to 9%), higher LVRs (60% to 70%), and longer terms (15 to 25 years) due to their superior security position. Second mortgages carry higher rates (8% to 15%), lower LVRs (50% to 65% of available equity), and shorter terms (1 to 5 years) reflecting increased lender risk.
 
-## What next
+## Conclusion
 
 Selecting the right second mortgage brokers significantly impacts your borrowing costs, approval likelihood, and overall transaction experience. The specialist nature of second mortgage lending demands brokers with specific expertise, established lender relationships, and proven track records in this niche market segment. Generic commercial finance brokers lacking second mortgage focus rarely deliver optimal outcomes compared to specialists working regularly with subordinate lending.
 
 Take time to evaluate multiple brokers through initial consultations, comparing their experience, proposed solutions, fee structures, and communication approaches. Ask detailed questions about their lender panels, recent transactions similar to yours, and processes for managing the complexities unique to second mortgage arrangements. Watch for red flags including pressure tactics, unrealistic promises, or reluctance to provide written proposals enabling proper comparison.
 
-Remember that broker selection isn't purely about finding the lowest fees. The cheapest broker might lack the lender relationships or expertise delivering best overall outcomes. Value the service, transparent communication, and demonstrated second mortgage expertise alongside competitive pricing. The difference between excellent and mediocre brokers often amounts to several percentage points in interest rates or thousands in unnecessary fees over your loan term.
+Remember that broker selection isn't purely about finding the lowest fees. The cheapest broker might lack the lender relationships or expertise delivering best overall outcomes. Value comprehensive service, transparent communication, and demonstrated second mortgage expertise alongside competitive pricing. The difference between excellent and mediocre brokers often amounts to several percentage points in interest rates or thousands in unnecessary fees over your loan term.
 
 Once you've selected a broker, work collaboratively by providing complete documentation promptly, maintaining honest communication about your circumstances, and responding quickly to any requests. Second mortgage transactions involve coordination between multiple parties, and your cooperation significantly influences how smoothly the process proceeds from application through settlement.
 

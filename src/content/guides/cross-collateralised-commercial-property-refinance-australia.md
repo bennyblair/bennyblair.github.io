@@ -70,7 +70,7 @@ It can also help where one property has a temporary issue that is expected to im
 
 ## When Not To Use It
 
-Cross-collateralisation is not automatically better just because it gives more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.
+Cross-collateralisation is not automatically better just because it unlocks more borrowing capacity. It can make the debt stack harder to unwind and can expose multiple assets if repayment does not go to plan.
 
 It may be unsuitable where the borrower only needs a small amount of funding, where one clean property can support the refinance alone, or where the borrower wants to preserve flexibility to sell or refinance assets separately. A [single-property commercial refinance](/services/refinancing-solutions) may be cleaner if it achieves the same outcome.
 

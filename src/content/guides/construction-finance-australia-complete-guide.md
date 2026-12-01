@@ -74,7 +74,7 @@ Drawdown structures release funds progressively as construction advances through
 
 Stage inspections by quantity surveyors or building consultants verify milestone completion before drawdown approvals, ensuring funds correspond to actual construction value rather than contractor invoicing alone. This professional oversight protects both borrowers and lenders.
 
-Holdback provisions retain percentages of milestone values until subsequent stages complete, providing a check for quality compliance and protecting against contractor performance issues that might emerge during construction progression.
+Holdback provisions retain percentages of milestone values until subsequent stages complete, providing leverage for quality compliance and protecting against contractor performance issues that might emerge during construction progression.
 
 ### Pre-Construction Requirements
 
@@ -152,7 +152,7 @@ Cash flow projections incorporating construction loan repayments demonstrate bus
 
 ### Project Documentation Requirements
 
-Detailed construction budgets itemizing land, building, professional fees, and contingencies provide lenders with a clear understanding of total project costs and funding requirements.
+Detailed construction budgets itemizing land, building, professional fees, and contingencies provide lenders with comprehensive understanding of total project costs and funding requirements.
 
 Builder quotes from licensed contractors with appropriate experience and financial capacity support cost estimates while demonstrating realistic contractor selection and professional project planning.
 
@@ -356,7 +356,7 @@ No, businesses can construct new premises while operating from existing faciliti
 
 ### How do I transition from construction finance to permanent lending?
 
-Most construction finance converts to permanent commercial loans upon practical completion, often automatically or through simple processes with existing lenders. Businesses should compare conversion terms with market rates, potentially refinancing with alternative lenders for optimal permanent financing. Conversion typically requires occupation certificates, final valuations, and completion verification before permanent rate activation.
+Most construction finance converts to permanent commercial loans upon practical completion, often automatically or through streamlined processes with existing lenders. Businesses should compare conversion terms with market rates, potentially refinancing with alternative lenders for optimal permanent financing. Conversion typically requires occupation certificates, final valuations, and completion verification before permanent rate activation.
 
 ## Glossary
 
@@ -372,11 +372,11 @@ Most construction finance converts to permanent commercial loans upon practical 
 
 **Quantity Surveyor**: Professional building cost consultant verifying construction progress and costs for milestone payment purposes.
 
-**Retention**: Percentage of milestone payments withheld until subsequent stages complete, providing a check for quality compliance and performance.
+**Retention**: Percentage of milestone payments withheld until subsequent stages complete, providing leverage for quality compliance and performance.
 
 **Stage Inspection**: Professional assessment verifying construction milestone completion before lender drawdown approval, ensuring funds align with progress.
 
-## What next
+## Conclusion
 
 Construction finance enables Australian businesses to build purpose-designed commercial premises through specialized funding structures accommodating progressive building processes and long-term owner-occupier objectives. These facilities transform business property strategies from ongoing leasing dependencies to asset ownership with operational customization benefits.
 
@@ -386,7 +386,7 @@ Application processes emphasizing business financial strength, realistic project
 
 Progressive funding mechanisms protect both lenders and borrowers through milestone-based drawdowns verified by professional inspections, ensuring funding aligns with actual construction progress while maintaining project momentum.
 
-Risk management through professional builder selection, clear contracts, adequate contingencies, and proactive oversight helps ensure successful project completion within budgets and timeframes supporting business transition planning.
+Risk management through professional builder selection, comprehensive contracts, adequate contingencies, and proactive oversight helps ensure successful project completion within budgets and timeframes supporting business transition planning.
 
 The Australian construction finance market provides essential infrastructure enabling business premises ownership and operational optimization through custom-designed facilities. Businesses understanding these financing principles and engaging appropriate professional support can successfully execute construction projects delivering long-term operational and financial benefits supporting sustained business growth and prosperity.
 

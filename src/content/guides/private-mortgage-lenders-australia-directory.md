@@ -231,7 +231,7 @@ Not really. The market changes, lender appetite moves, and some lenders operate 
 
 Because private lending is usually used for a defined commercial purpose rather than indefinite debt. The clearer the exit, the easier it is for the lender to assess fit and structure the transaction sensibly.
 
-## What next
+## Conclusion
 
 The Australian market for **private mortgage lenders** is broad, but it becomes easier to work through once you stop treating it as one category.
 

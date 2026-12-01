@@ -233,7 +233,7 @@ You may want to compare:
 ## FAQs
 
 ### What is inventory finance in simple terms?
-Inventory finance is funding that helps a business pay for stock or get working capital tied up in stock before that inventory has been sold and converted into cash.
+Inventory finance is funding that helps a business pay for stock or unlock working capital tied up in stock before that inventory has been sold and converted into cash.
 
 ### Who usually uses inventory finance in Australia?
 Common users include importers, wholesalers, distributors, seasonal businesses, and other commercial borrowers whose cash is tied up in stock for a meaningful part of the trading cycle.
