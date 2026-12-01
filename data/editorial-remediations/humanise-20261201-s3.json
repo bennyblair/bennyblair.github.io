@@ -77,7 +77,7 @@
     {
       "sourcePath": "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md",
       "beforeSha256": "7086cb8faf4c4de2f43ff2bc7273ebdcdc3009f4b4016c3d21f1553807edeeb7",
-      "afterSha256": "acb24ccbdde9e19b5b685b2412266dd06dada7c5c33011644fad3036297fd9ee"
+      "afterSha256": "2a004d7cda443feef069f5e5b46becf4e6251c4b67586bb6e5f35cbc4c8fcefe"
     },
     {
       "sourcePath": "src/content/guides/commercial-property-lvr-explained-maximise-your-borrowing.md",
@@ -2162,14 +2162,6 @@
     },
     {
       "kind": "edited",
-      "from": "Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory landscape, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be navigated with precision.",
-      "to": "Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory landscape, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be worked through with precision.",
-      "sourcePaths": [
-        "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering tailored solutions for expats and new arrivals. This guide provides a comprehensive roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.",
       "to": "Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering tailored solutions for expats and new arrivals. This guide provides a roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.",
       "sourcePaths": [
@@ -2204,14 +2196,6 @@
       "kind": "edited",
       "from": "Investing in Australia brings you into the Australian tax net. Non-residents are generally taxed on Australian-sourced income (like rent) from the first dollar earned—there is no tax-free threshold. You will likely need to file an annual Australian tax return. Additionally, when you sell the property, you may be subject to Capital Gains Tax (CGT). The 50% CGT discount that applies to Australian residents is generally not available to foreign and temporary residents, which can significantly impact the net return on investment.",
       "to": "Investing in Australia brings you into the Australian tax net. Non-residents are generally taxed on Australian-sourced income (like rent) from the first dollar earned. There is no tax-free threshold. You will likely need to file an annual Australian tax return. When you sell the property, you may be subject to Capital Gains Tax (CGT). The 50% CGT discount that applies to Australian residents is generally not available to foreign and temporary residents, which can significantly impact the net return on investment.",
-      "sourcePaths": [
-        "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "By looking beyond the major banks to the diverse world of non-bank and private lenders, foreign borrowers can access the funds they need to build a robust property portfolio Down Under. Whether you are a returning expat or a foreign investor, professional advice is non-negotiable. Partnering with experienced finance brokers who specialise in non-resident lending will ensure you navigate the maze of regulations and secure a loan that aligns with your investment goals.",
-      "to": "By looking beyond the major banks to the diverse world of non-bank and private lenders, foreign borrowers can access the funds they need to build a property portfolio Down Under. Whether you are a returning expat or a foreign investor, professional advice is non-negotiable. Partnering with experienced finance brokers who specialise in non-resident lending will ensure you work through the maze of regulations and secure a loan that aligns with your investment goals.",
       "sourcePaths": [
         "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
       ]
