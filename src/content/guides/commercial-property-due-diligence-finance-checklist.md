@@ -26,12 +26,12 @@ If you are buying, refinancing, or securing funding against commercial property 
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Core guide to how lenders assess commercial property finance.
-- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)** — What borrowers usually need to qualify for commercial property lending.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — How finance timing fits into settlement deadlines.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — What valuation risk means for loan structure and leverage.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — When an existing facility needs to be restructured.
-- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — Short-term property-backed funding where timing is the main issue.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Core guide to how lenders assess commercial property finance.
+- **[Commercial Property Loan Eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: What borrowers usually need to qualify for commercial property lending.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: How finance timing fits into settlement deadlines.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: What valuation risk means for loan structure and leverage.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: When an existing facility needs to be restructured.
+- **[Bridging Finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: Short-term property-backed funding where timing is the main issue.
 
 ## At a Glance
 

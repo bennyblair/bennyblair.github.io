@@ -27,12 +27,12 @@ This guide explains how acquisition finance may work for retiring owner successi
 
 ### Related In-Depth Guides
 
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — the broader guide to funding established business purchases
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — keeping cash flow stable after settlement
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed lending for commercial borrowers
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — accessing equity behind an existing first mortgage
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — flexible lender options for non-standard acquisition structures
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — using equipment, assets, or receivables as part of the funding stack
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: the broader guide to funding established business purchases
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: keeping cash flow stable after settlement
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: property-backed lending for commercial borrowers
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: accessing equity behind an existing first mortgage
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: flexible lender options for non-standard acquisition structures
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: using equipment, assets, or receivables as part of the funding stack
 
 ## At a Glance
 
@@ -140,11 +140,11 @@ The goal is not just getting the purchase funded. The goal is making sure the bu
 
 ## Related Guides
 
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — comparing flexibility, timing, and lender appetite
-- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)** — property-backed business finance considerations
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — funding plant, vehicles, or equipment within the acquisition
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — using receivables to support post-settlement cash flow
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — funding stock and supplier timing for import or wholesale businesses
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing flexibility, timing, and lender appetite
+- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)**: property-backed business finance considerations
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: funding plant, vehicles, or equipment within the acquisition
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: using receivables to support post-settlement cash flow
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: funding stock and supplier timing for import or wholesale businesses
 
 ## Frequently Asked Questions
 

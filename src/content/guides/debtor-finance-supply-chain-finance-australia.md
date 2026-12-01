@@ -117,7 +117,7 @@ Request a worked example based on the actual cycle, covering:
 - recourse for disputes or non-payment; and
 - the cost of a delayed shipment or customer receipt.
 
-Compare the cost with gross margin after returns and operating overhead—not sales value alone.
+Compare the cost with gross margin after returns and operating overhead, not sales value alone.
 
 ## Controls that make a facility workable
 

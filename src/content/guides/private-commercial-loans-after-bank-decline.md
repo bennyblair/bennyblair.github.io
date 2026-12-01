@@ -28,12 +28,12 @@ This guide explains when private commercial lending may fit after a bank decline
 
 ### Related In-Depth Guides
 
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — The core guide to private lending structures, lender focus, and borrower fit.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Compare the practical trade-offs between mainstream and private capital.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)** — How private commercial facilities can support business borrowers.
-- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)** — Funding options when timing is the main pressure point.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — When consolidating business debts may or may not improve the position.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader commercial property lending framework.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: The core guide to private lending structures, lender focus, and borrower fit.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Compare the practical trade-offs between mainstream and private capital.
+- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: How private commercial facilities can support business borrowers.
+- **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: Funding options when timing is the main pressure point.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: When consolidating business debts may or may not improve the position.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial property lending framework.
 
 ## At a Glance
 
@@ -66,7 +66,7 @@ Common decline reasons include incomplete financials, short trading history, tax
 
 Private commercial lending may fit when the underlying transaction still makes commercial sense, but the bank process cannot deliver the outcome in time or under the required structure.
 
-A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, unlock equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.
+A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, use equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.
 
 ## When Not To Use a Private Commercial Loan
 

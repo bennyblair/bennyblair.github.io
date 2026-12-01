@@ -27,12 +27,12 @@ At Emet Capital, we treat LVR as one part of a broader commercial property fundi
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The foundation guide for lender appetite, loan structures, and commercial property funding.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — Important because borrowing capacity is never only about the security value.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Useful for understanding how lenders arrive at the value behind the ratio.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** — Helpful if you are mapping the equity contribution needed for a purchase.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant when leverage needs to work not only at settlement but at refinance too.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Useful when a higher-LVR scenario pushes the file outside mainstream bank appetite.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The foundation guide for lender appetite, loan structures, and commercial property funding.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Important because borrowing capacity is never only about the security value.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Useful for understanding how lenders arrive at the value behind the ratio.
+- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: Helpful if you are mapping the equity contribution needed for a purchase.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when leverage needs to work not only at settlement but at refinance too.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Useful when a higher-LVR scenario pushes the file outside mainstream bank appetite.
 
 ## At a Glance
 
@@ -196,11 +196,11 @@ Borrowers should also look at valuation assumptions, serviceability, lease stren
 
 ## Related Guides
 
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The core guide for understanding commercial property finance structures.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — Essential if borrowing capacity is constrained by income support, not just value.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — Important when leverage assumptions depend on valuation outcomes.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** — Useful for working out the borrower equity side of the structure.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant when the LVR needs to work at refinance, not just settlement.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — A strong comparison if lender appetite is driving the real decision.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The core guide for understanding commercial property finance structures.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Essential if borrowing capacity is constrained by income support, not just value.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Important when leverage assumptions depend on valuation outcomes.
+- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: Useful for working out the borrower equity side of the structure.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when the LVR needs to work at refinance, not just settlement.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A strong comparison if lender appetite is driving the real decision.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

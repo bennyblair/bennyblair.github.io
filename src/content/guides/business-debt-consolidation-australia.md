@@ -26,12 +26,12 @@ For Emet Capital, business debt consolidation sits inside the business finance p
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare consolidation with ordinary cash-flow funding.
-- **[Commercial Property Refinance After A Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — useful when the existing lender will not extend terms.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — relevant if property security is part of the restructure.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — explains how equity can support business-purpose funding without replacing a first mortgage.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — useful where equipment, invoices, stock, or property support the facility.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare lender fit where bank policy is too rigid.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare consolidation with ordinary cash-flow funding.
+- **[Commercial Property Refinance After A Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: useful when the existing lender will not extend terms.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: relevant if property security is part of the restructure.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: explains how equity can support business-purpose funding without replacing a first mortgage.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: useful where equipment, invoices, stock, or property support the facility.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender fit where bank policy is too rigid.
 
 ## At a Glance
 
@@ -154,11 +154,11 @@ A strong file shows why the debt built up, how the business trades now, what the
 
 ## Related Guides
 
-- **[Commercial Property Refinance After A Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — compare options after a lender says no.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — understand cash-flow funding before consolidating.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — relevant for property-backed restructures.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — assess whether equity can support a business-purpose refinance.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — compare security-backed business funding.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — choose lender type based on file complexity.
+- **[Commercial Property Refinance After A Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: compare options after a lender says no.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: understand cash-flow funding before consolidating.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: relevant for property-backed restructures.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: assess whether equity can support a business-purpose refinance.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare security-backed business funding.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: choose lender type based on file complexity.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

@@ -27,12 +27,12 @@ For Australian business owners, property investors, and directors with secured b
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Core reference for property-backed refinance structures.
-- **[Business Debt Consolidation in Australia](/resources/guides/business-debt-consolidation-australia)** — Useful if multiple facilities are the real problem.
-- **[Private Lending vs Bank Lending: Which Is Better?](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Helpful when lender fit matters more than headline rate.
-- **[Refinancing Commercial Property with a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)** — Relevant where lease expiry is affecting refinance appetite.
-- **[Vacant Commercial Property Refinance in Australia: What Lenders Look For](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)** — Useful if the refinance is complicated by vacancy risk.
-- **[What is Private Lending? A Guide for Australian Businesses](/resources/guides/what-is-private-lending-australia)** — Worth reading when mainstream policy is too tight or too slow.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Core reference for property-backed refinance structures.
+- **[Business Debt Consolidation in Australia](/resources/guides/business-debt-consolidation-australia)**: Useful if multiple facilities are the real problem.
+- **[Private Lending vs Bank Lending: Which Is Better?](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Helpful when lender fit matters more than headline rate.
+- **[Refinancing Commercial Property with a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)**: Relevant where lease expiry is affecting refinance appetite.
+- **[Vacant Commercial Property Refinance in Australia: What Lenders Look For](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**: Useful if the refinance is complicated by vacancy risk.
+- **[What is Private Lending? A Guide for Australian Businesses](/resources/guides/what-is-private-lending-australia)**: Worth reading when mainstream policy is too tight or too slow.
 
 ## At a Glance
 

@@ -28,12 +28,12 @@ This guide explains how import GST and customs duty finance works in Australia, 
 
 ### Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — How businesses fund supplier payments, import orders, and cross-border trade cycles.
-- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — Funding stock purchases without draining operating cash.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)** — How pre-sale and supplier-payment funding options differ.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — How receivables can support cash flow after goods are delivered.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Broader working-capital funding options for Australian businesses.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — How private credit can support time-sensitive commercial funding needs.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: How businesses fund supplier payments, import orders, and cross-border trade cycles.
+- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: Funding stock purchases without draining operating cash.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: How pre-sale and supplier-payment funding options differ.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: How receivables can support cash flow after goods are delivered.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Broader working-capital funding options for Australian businesses.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: How private credit can support time-sensitive commercial funding needs.
 
 ## At a Glance
 
@@ -170,11 +170,11 @@ Import GST and customs duty finance is best understood as commercial cash-flow f
 
 ## Related Guides
 
-- **[Trade Finance for Businesses with Bad Credit](/resources/guides/trade-finance-for-businesses-with-bad-credit-in-australia)** — How lenders may assess trade facilities when credit history is imperfect.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets can support commercial funding.
-- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)** — Funding pathways for urgent commercial cash-flow needs.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — When non-bank options may be considered for speed or complexity.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader commercial lending landscape for secured borrowers.
+- **[Trade Finance for Businesses with Bad Credit](/resources/guides/trade-finance-for-businesses-with-bad-credit-in-australia)**: How lenders may assess trade facilities when credit history is imperfect.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can support commercial funding.
+- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: Funding pathways for urgent commercial cash-flow needs.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: When non-bank options may be considered for speed or complexity.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial lending setting for secured borrowers.
 
 ## Frequently Asked Questions
 

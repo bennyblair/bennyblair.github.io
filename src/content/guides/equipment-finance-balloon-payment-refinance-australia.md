@@ -29,12 +29,12 @@ This guide explains what to check before a balloon payment is due, when refinanc
 
 ### Related In-Depth Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — The pillar guide for vehicles, machinery, equipment loans, leases, and chattel mortgage structures.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How lenders think about business assets, equipment, receivables, and other security.
-- **[Business Loan Requirements Australia](/resources/guides/business-loan-requirements-australia-commercial-borrowers)** — Documents and assessment factors that matter across commercial lending applications.
-- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — Plain-English guide to repayment terms, security, covenants, and facility conditions.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Useful if the residual is one part of a broader cash-flow pressure.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant where property-backed refinance is being considered as the exit.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: The pillar guide for vehicles, machinery, equipment loans, leases, and chattel mortgage structures.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How lenders think about business assets, equipment, receivables, and other security.
+- **[Business Loan Requirements Australia](/resources/guides/business-loan-requirements-australia-commercial-borrowers)**: Documents and assessment factors that matter across commercial lending applications.
+- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: Plain-English guide to repayment terms, security, covenants, and facility conditions.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Useful if the residual is one part of a broader cash-flow pressure.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant where property-backed refinance is being considered as the exit.
 
 ## At a Glance
 
@@ -119,11 +119,11 @@ Then check whether the refinance amount is realistic against the asset's current
 
 ## Related Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — Broader asset-finance structures and terminology.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets can support funding.
-- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)** — Useful when comparing refinance offers.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Helpful if the bank path is too slow or too rigid.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Context for property-backed commercial funding.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: Broader asset-finance structures and terminology.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can support funding.
+- **[Business Loan Terms Explained](/resources/guides/business-loan-terms-explained-australia)**: Useful when comparing refinance offers.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Helpful if the bank path is too slow or too rigid.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Context for property-backed commercial funding.
 
 ## FAQs
 

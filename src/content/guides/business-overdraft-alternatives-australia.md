@@ -32,12 +32,12 @@ This guide explains the main business overdraft alternatives in Australia, when 
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — the broad guide to funding short-term business cash-flow gaps.
-- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)** — how revolving facilities work when you need repeat access.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — funding linked to unpaid business invoices.
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — finance for importers managing supplier and shipment timing.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when multiple short-term debts need restructuring.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — using equipment, receivables, or property-backed security.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the broad guide to funding short-term business cash-flow gaps.
+- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)**: how revolving facilities work when you need repeat access.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding linked to unpaid business invoices.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: finance for importers managing supplier and shipment timing.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when multiple short-term debts need restructuring.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: using equipment, receivables, or property-backed security.
 
 ### At a Glance
 
@@ -145,11 +145,11 @@ For businesses with several debts, [business debt consolidation](/resources/guid
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare broader working-capital structures.
-- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)** — understand revolving access and redrawing.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — match funding to unpaid invoices.
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — fund supplier and import timing gaps.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — use business assets or security to support funding.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare broader working-capital structures.
+- **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)**: understand revolving access and redrawing.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: match funding to unpaid invoices.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: fund supplier and import timing gaps.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: use business assets or security to support funding.
 
 ## FAQ
 

@@ -30,12 +30,12 @@ This guide explains how progress claim finance may be assessed when variations a
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader cash-flow funding context for trading businesses
-- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)** — property and project funding structures for construction scenarios
-- **[Construction Retention Finance](/resources/guides/construction-retention-finance-for-builders-australia)** — funding pressure caused by retained contract amounts
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — receivables-backed funding where invoices are issued and debtor quality is clear
-- **[Commercial Property Loan Covenant Breach](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)** — how finance pressure and lender conditions can interact
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — how private credit may assess non-standard commercial scenarios
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader cash-flow funding context for trading businesses
+- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: property and project funding structures for construction scenarios
+- **[Construction Retention Finance](/resources/guides/construction-retention-finance-for-builders-australia)**: funding pressure caused by retained contract amounts
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-backed funding where invoices are issued and debtor quality is clear
+- **[Commercial Property Loan Covenant Breach](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)**: how finance pressure and lender conditions can interact
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: how private credit may assess non-standard commercial scenarios
 
 ## At a Glance
 
@@ -197,10 +197,10 @@ The main risk is that the variation does not convert into cash when expected. If
 
 ## Related Guides
 
-- **Construction Finance Australia** — project funding context for builders and developers
-- **Working Capital Loans for SMEs** — broader cash-flow funding guide
-- **Invoice Finance Australia** — receivables-backed funding comparison
-- **Construction Retention Finance** — delayed retention-payment scenarios
-- **Private Lending in Australia** — private credit assessment for complex commercial files
+- **Construction Finance Australia**: project funding context for builders and developers
+- **Working Capital Loans for SMEs**: broader cash-flow funding guide
+- **Invoice Finance Australia**: receivables-backed funding comparison
+- **Construction Retention Finance**: delayed retention-payment scenarios
+- **Private Lending in Australia**: private credit assessment for complex commercial files
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

@@ -90,7 +90,7 @@ Calculate the new loan’s interest, lender and broker fees, valuation and legal
 
 If the forecast only works by deferring the next BAS, PAYG or super payment, the refinance has not solved the problem.
 
-## Illustrative tax-debt decision — not a client outcome
+## Illustrative tax-debt decision: not a client outcome
 
 A profitable business has a tax debt after a temporary debtor delay. It has since collected the receivable but cannot clear the full balance without exhausting working capital. The comparison might include an affordable ATO plan, a partial payment plus plan, or refinance. The decision turns on current lodgments, future tax cash flow, financing cost, security consequences and whether the business can meet both the new facility and ongoing obligations.
 

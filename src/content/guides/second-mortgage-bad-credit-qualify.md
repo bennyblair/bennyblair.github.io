@@ -32,7 +32,7 @@ sources:
 
 # Second Mortgage With Bad Credit: Can You Still Qualify?
 
-> **Direct answer:** Bad credit does not automatically prevent a commercial second mortgage, but equity alone is not approval. A lender will examine what caused the impairment, whether it is resolved, current repayment conduct, business purpose, cash flow, the first mortgage, combined debt, consent and exit. The question is whether the present transaction is supportable—not whether a score can be ignored.
+> **Direct answer:** Bad credit does not automatically prevent a commercial second mortgage, but equity alone is not approval. A lender will examine what caused the impairment, whether it is resolved, current repayment conduct, business purpose, cash flow, the first mortgage, combined debt, consent and exit. The question is whether the present transaction is supportable, not whether a score can be ignored.
 
 This page owns the impaired-credit decision. For how second mortgages work generally, use the [second mortgages for business guide](/resources/guides/second-mortgages-for-business-guide). For a product comparison, see [second mortgage versus line of credit](/resources/guides/second-mortgage-vs-line-of-credit).
 
@@ -91,7 +91,7 @@ Do not assume that a lender willing to assess the file can bypass title, consent
 
 ## How to compare an offer
 
-Compare the total repayment under the expected exit date and a delayed exit—not only the stated rate. Include:
+Compare the total repayment under the expected exit date and a delayed exit, not only the stated rate. Include:
 
 - interest calculation and payment timing;
 - establishment, valuation, legal and settlement costs;

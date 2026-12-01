@@ -27,12 +27,12 @@ This guide compares the three options from a commercial borrower perspective, in
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — The main guide to short-term business cash-flow funding.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — How receivables-backed funding works for unpaid business invoices.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — When refinancing business debt may help simplify cash flow.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How commercial assets can support business finance.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Why lender type affects flexibility, timing and assessment.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Property-backed funding context for larger or more complex business facilities.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: The main guide to short-term business cash-flow funding.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: How receivables-backed funding works for unpaid business invoices.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: When refinancing business debt may help simplify cash flow.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How commercial assets can support business finance.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Why lender type affects flexibility, timing and assessment.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Property-backed funding context for larger or more complex business facilities.
 
 ## At a Glance
 
@@ -93,7 +93,7 @@ Lenders usually review debtor ageing, invoice validity, customer quality, disput
 | One-off supplier payment before a contract starts | Working capital loan | A defined amount can match a defined event |
 | Business has strong property equity but messy cash flow | Property-backed private lending | Security may help where bank cash-flow tests are difficult |
 | Multiple expensive debts are creating pressure | Debt consolidation review | The issue may be structure, not just liquidity |
-| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more tailored facility |
+| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more specific facility |
 
 ## Where Property Security Fits
 
