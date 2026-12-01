@@ -18,7 +18,7 @@ wordCount: 2013
 primaryKeyword: "swing loan"
 ---
 
-# Swing Loans Explained: Property Transitions
+# Swing Loans Explained: Seamless Property Transitions
 
 A **swing loan** is not the most common phrase in Australian commercial finance, but the idea behind it is familiar. It usually refers to short-term funding that helps you move from one property or finance position to another when timing does not line up neatly.
 
@@ -79,12 +79,12 @@ A strong exit may involve:
 
 - a signed or well-advanced sale
 - a refinance already in motion with another lender
-- a documented project milestone that starts next-stage funding
+- a documented project milestone that unlocks next-stage funding
 - another identifiable event that is commercially credible and reasonably near term
 
 A weak exit usually sounds vague. It depends on an uncertain sale, a hoped-for refinance, or a future event that has not been tested properly. When that happens, a swing loan starts to look less like a bridge and more like open-ended short-term debt, which is a much harder proposition.
 
-For borrowers, this is the most important discipline. Before focusing on speed, ask whether the repayment event is actually clear enough to support the loan.
+For borrowers, this is the most important discipline. Before focusing on speed, ask whether the repayment event is actually robust enough to support the loan.
 
 ## What lenders typically assess in a swing loan
 
@@ -202,7 +202,7 @@ No. It is generally a short-term transition tool designed to solve a timing issu
 
 Potentially, yes, but that depends on the security structure, lender priorities, available equity, and whether the overall transaction still makes commercial sense.
 
-## What follows
+## Conclusion
 
 A **swing loan** is best viewed as a transition tool. It can help you move from one property or finance position to another when timing does not line up, but it only works well when the exit is clear and the short-term debt is solving a real sequencing problem.
 

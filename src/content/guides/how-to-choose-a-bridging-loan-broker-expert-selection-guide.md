@@ -43,7 +43,7 @@ That matters because bridging finance usually shows up when something important 
 
 In those moments, the broker’s role is not simply to forward your enquiry to a lender list. The real job is to help position the deal properly, filter out poor lender fits early, and improve the chances of a clean path to settlement.
 
-This guide describes what a **bridging loan broker** should actually do, how to compare brokers, what questions to ask, and which warning signs usually matter most. It also connects the topic to broader resources on [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide), [commercial bridging finance for auction purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide), and [swing loans](/resources/guides/swing-loans-explained-seamless-property-transitions).
+This guide explains what a **bridging loan broker** should actually do, how to compare brokers, what questions to ask, and which warning signs usually matter most. It also connects the topic to broader resources on [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide), [commercial bridging finance for auction purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide), and [swing loans](/resources/guides/swing-loans-explained-seamless-property-transitions).
 
 ## What a bridging loan broker should actually do
 
@@ -235,7 +235,7 @@ No. Some have stronger experience in commercial and short-term property-backed s
 
 The biggest mistake is often choosing on headline speed claims alone instead of broker fit, lender judgment, and process quality.
 
-## What follows
+## Conclusion
 
 Choosing a **bridging loan broker** is really about choosing a process. The right broker can help define the deal properly, filter lenders more intelligently, and reduce avoidable delay when timing is already tight.
 

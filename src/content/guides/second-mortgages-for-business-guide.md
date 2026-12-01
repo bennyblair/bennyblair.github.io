@@ -121,7 +121,7 @@ Conduct sensitivity analysis examining outcomes under various scenarios. Model b
 
 ## Key Decision Factors
 
-Several factors strengthen or weaken the business case for second mortgages beyond simple cost-benefit analysis. Systematically evaluating these criteria provides a clear assessment of suitability for your circumstances.
+Several factors strengthen or weaken the business case for second mortgages beyond simple cost-benefit analysis. Systematically evaluating these criteria provides comprehensive assessment of suitability for your circumstances.
 
 ### Existing First Mortgage Considerations
 
@@ -223,7 +223,7 @@ Second mortgage approval typically requires 2 to 4 weeks from initial applicatio
 ### Can second mortgages be used for working capital?
 Yes, businesses use second mortgages for working capital, though this application requires careful consideration. Working capital needs are often ongoing, whilst second mortgages are transitional funding with 2 to 5-year terms and premium pricing (a lender-specific range annually). Sustainable businesses should access working capital through cheaper ongoing facilities: bank overdrafts, lines of credit, or invoice finance at a lender-specific range. Second mortgages suit one-off working capital injections solving temporary problems (seasonal shortfalls, unexpected expenses) or bridging to sustainable working capital facilities. Permanent working capital deficits require operational improvements rather than expensive debt solutions.
 
-## What follows
+## Conclusion
 
 Determining whether a second mortgage suits your business requires systematic analysis extending beyond simple cost comparison to examine alternatives, calculate ROI including all fees, and assess risk factors specific to your circumstances. Second mortgages deliver genuine value in specific scenarios: preserving favourable first mortgage terms whilst accessing equity, enabling time-sensitive opportunities where approval speed justifies premium pricing, or providing transitional funding whilst building track record for better traditional lending. However, the a lender-specific range interest premium over first mortgages, combined debt service impacts on cash flow, and property risk from subordinate security make second mortgages unsuitable for many situations where alternatives prove more appropriate.
 

@@ -16,9 +16,9 @@ featuredImage: "/images/uploads/commercial-loans-immigrants-expats.jpg"
 keywords: ["commercial property loans for immigrants", "expat commercial loans Australia", "non-resident property finance", "FIRB commercial property"]
 ---
 
-Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory setting, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be worked through with precision.
+Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory landscape, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be worked through with precision.
 
-Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering specific solutions for expats and new arrivals. This guide provides a roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.
+Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering tailored solutions for expats and new arrivals. This guide provides a roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.
 
 ---
 
@@ -61,7 +61,7 @@ Income verification is another hurdle. Lenders will assess your foreign income, 
 
 ## Bank vs. Private Lending Options for Non-Residents
 
-The lending setting for foreign borrowers is bifurcated. **Major Australian Banks** have largely retreated from non-resident lending in recent years due to compliance costs and risk appetite. They may still lend to Australian citizens living abroad (Expats) with strong incomes, but for foreign nationals, the door is often closed unless the borrower is a high-net-worth private banking client with significant assets under management with the bank.
+The lending landscape for foreign borrowers is bifurcated. **Major Australian Banks** have largely retreated from non-resident lending in recent years due to compliance costs and risk appetite. They may still lend to Australian citizens living abroad (Expats) with strong incomes, but for foreign nationals, the door is often closed unless the borrower is a high-net-worth private banking client with significant assets under management with the bank.
 
 This has created a thriving market for **Non-Bank and Private Lenders**. These lenders are far more flexible. They focus on the quality of the Australian asset rather than the residency of the borrower. If the commercial property is in a good location and has a strong tenant, a private lender will often fund the deal regardless of where the borrower lives. They are less concerned with foreign income verification, often relying on the rental income of the property itself (lease-doc loans) to service the debt.
 
@@ -103,7 +103,7 @@ Fees are tiered based on the value of the property. For a commercial property wo
 ### Can I refinance once I get Permanent Residency?
 Absolutely. Once you become a Permanent Resident, you are treated as a local borrower. You can refinance to a major bank at standard rates and access higher LVRs, releasing equity.
 
-## What follows
+## Conclusion
 
 Securing a commercial property loan as an immigrant or expat in Australia is a challenging but rewarding endeavour. While the regulatory environment is strict and the costs are higher, the underlying strength of the Australian commercial property market makes it a compelling destination for global capital. The key to success is preparation: understanding the FIRB rules, budgeting for the higher deposit and surcharges, and choosing the right finance partner.
 

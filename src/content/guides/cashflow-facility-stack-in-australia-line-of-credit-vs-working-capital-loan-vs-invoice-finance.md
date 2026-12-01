@@ -93,7 +93,7 @@ Lenders usually review debtor ageing, invoice validity, customer quality, disput
 | One-off supplier payment before a contract starts | Working capital loan | A defined amount can match a defined event |
 | Business has strong property equity but messy cash flow | Property-backed private lending | Security may help where bank cash-flow tests are difficult |
 | Multiple expensive debts are creating pressure | Debt consolidation review | The issue may be structure, not just liquidity |
-| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more specific facility |
+| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more tailored facility |
 
 ## Where Property Security Fits
 

@@ -50,7 +50,7 @@ A practical comparison should answer five questions before you sign: does the le
 
 Private lenders can be useful where a commercial borrower has a defined purpose, suitable security, and a deadline or structure that does not fit a mainstream lender. The comparison should start with deal fit, security, term, documents, fees, and exit risk rather than a simple lender-name list.
 
-The challenge extends beyond simply finding lowest interest rates. Reputable private lenders deliver transparent pricing, responsive service, reasonable terms, and professional conduct: factors that matter enormously when urgent funding needs arise. Understanding how to evaluate [what is private lending](/resources/guides/what-is-private-lending-australia) options carefully, examining total costs, lender reputations, term flexibility, and service quality alongside base interest rates, helps businesses secure funding that genuinely solves problems rather than creating new ones.
+The challenge extends beyond simply finding lowest interest rates. Reputable private lenders deliver transparent pricing, responsive service, reasonable terms, and professional conduct: factors that matter enormously when urgent funding needs arise. Understanding how to evaluate [what is private lending](/resources/guides/what-is-private-lending-australia) options comprehensively, examining total costs, lender reputations, term flexibility, and service quality alongside base interest rates, helps businesses secure funding that genuinely solves problems rather than creating new ones.
 
 This guide provides a practical method for finding, evaluating, and comparing private lenders across key decision factors. Whether seeking secured property lending, equipment finance, working capital facilities, or acquisition funding, these comparison approaches help you make informed decisions securing competitive private financing whilst avoiding costly mistakes. Emet Capital provides [private lending solutions](/services/private-lending) for businesses seeking flexible, business-purpose finance options.
 
@@ -77,7 +77,7 @@ Discovering appropriate private lenders matching your specific circumstances and
 
 Online lending marketplaces and aggregator platforms can help borrowers discover lender options, but the quality of the result depends on whether the platform understands the security, purpose, timeline, and exit. Treat marketplace output as a shortlist input, not a complete credit assessment.
 
-However, marketplace limitations require recognition. Platforms typically contract with selected lender panels rather than representing entire market: you're seeing curated options rather than specific choices. Some marketplaces receive higher commissions from specific lenders, potentially biasing which options receive prominent placement. Submitting applications generates credit enquiries visible on business credit files.
+However, marketplace limitations require recognition. Platforms typically contract with selected lender panels rather than representing entire market: you're seeing curated options rather than comprehensive choices. Some marketplaces receive higher commissions from specific lenders, potentially biasing which options receive prominent placement. Submitting applications generates credit enquiries visible on business credit files.
 
 ### Finance Brokers and Intermediaries
 
@@ -111,7 +111,7 @@ Systematically evaluating private lenders loans across multiple factors beyond j
 
 ### Total Cost Analysis
 
-Interest rates represent only one component of total borrowing costs. Clear comparison requires calculating all fees, charges, and costs over your expected loan duration. A Perth retailer comparing two $200,000 private lenders loans might find: Lender A at 12% with 3% establishment fee costs $31,000 over 12 months ($24,000 interest + $6,000 establishment + $1,000 misc), whilst Lender B at 14% with 1% establishment fee costs $30,000 ($28,000 interest + $2,000 establishment).
+Interest rates represent only one component of total borrowing costs. Comprehensive comparison requires calculating all fees, charges, and costs over your expected loan duration. A Perth retailer comparing two $200,000 private lenders loans might find: Lender A at 12% with 3% establishment fee costs $31,000 over 12 months ($24,000 interest + $6,000 establishment + $1,000 misc), whilst Lender B at 14% with 1% establishment fee costs $30,000 ($28,000 interest + $2,000 establishment).
 
 Consider establishment fees (typically 1% to 4% of loan amount), monthly account-keeping fees ($50 to $300), annual review fees ($300 to $1,000), legal documentation costs ($1,500 to $5,000), valuation expenses ($800 to $3,000), and any other charges. Early repayment terms dramatically impact total costs if you plan to refinance quickly. Some private lenders charge 3 to 6 months' minimum interest regardless of actual loan duration.
 
@@ -139,7 +139,7 @@ Industry memberships with organisations like MFAA or CAFBA indicate some commitm
 
 ### Online Reviews and References
 
-Search carefully for online reviews, testimonials, and complaints about potential lenders. Check Google reviews, ProductReview.com.au, Trustpilot, and industry forums. Look for patterns in feedback rather than isolated complaints. Multiple reviews mentioning similar issues (poor communication, hidden fees, aggressive collection practices) warrant serious concern.
+Search comprehensively for online reviews, testimonials, and complaints about potential lenders. Check Google reviews, ProductReview.com.au, Trustpilot, and industry forums. Look for patterns in feedback rather than isolated complaints. Multiple reviews mentioning similar issues (poor communication, hidden fees, aggressive collection practices) warrant serious concern.
 
 Request references from lenders: previous clients they've funded in similar situations. Ask references specific questions: How did actual terms compare to initial quotes? Were there any surprise fees? How responsive was the lender when issues arose?
 
@@ -205,7 +205,7 @@ Once you've identified preferred lenders through systematic comparison, strategi
 
 ### Leveraging Multiple Quotes
 
-Having competing quotes helps with negotiation. If Lender A quotes 14% whilst Lender B offers 12%, you might secure 13% from Lender A by demonstrating competitive pressure. However, negotiate honestly: fabricating quotes damages credibility if lenders verify claims.
+Having competing quotes provides negotiation leverage. If Lender A quotes 14% whilst Lender B offers 12%, you might secure 13% from Lender A by demonstrating competitive pressure. However, negotiate honestly: fabricating quotes damages credibility if lenders verify claims.
 
 Focus negotiations on total cost rather than individual components. A lender might resist rate reductions but agree to waive establishment fees or reduce early repayment penalties, achieving equivalent savings through different mechanisms.
 
@@ -239,7 +239,7 @@ Beyond interest rates, expect establishment fees (1% to 4% of loan amount), mont
 Verify private lenders through ASIC's Professional Registers confirming licensing status. Search online reviews across multiple platforms looking for patterns in feedback. Request references from previous clients and ask specific questions about their experiences. Assess professionalism during initial interactions. Legitimate lenders provide clear written proposals, respond promptly, and explain terms transparently. Be wary of excessive upfront fees, clearer assessment promises, or pressure tactics rushing decisions.
 
 **Can I negotiate better terms with private lenders?**
-Yes, private lenders loans are negotiable, particularly when you have competing quotes. Focus negotiations on total cost rather than individual components: lenders might reduce establishment fees or waive early repayment penalties rather than cutting interest rates. Demonstrating borrower strength through additional documentation highlighting positive factors can justify better terms. Indicating interest in ongoing relationships if initial transactions succeed might secure improved terms as lenders invest in relationship development.
+Yes, private lenders loans are negotiable, particularly when you have competing quotes providing leverage. Focus negotiations on total cost rather than individual components: lenders might reduce establishment fees or waive early repayment penalties rather than cutting interest rates. Demonstrating borrower strength through additional documentation highlighting positive factors can justify better terms. Indicating interest in ongoing relationships if initial transactions succeed might secure improved terms as lenders invest in relationship development.
 
 ## Related Guides
 

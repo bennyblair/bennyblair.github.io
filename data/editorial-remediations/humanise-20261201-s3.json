@@ -37,7 +37,7 @@
     {
       "sourcePath": "src/content/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance.md",
       "beforeSha256": "002959a9d0ec1017d89916f39d0b1901b96a5a951fe086d98d8458706552b23d",
-      "afterSha256": "e36bdc3c7768ade784ac4681c0e68435cf61c84e9ada007cdf0701215c1d5d85"
+      "afterSha256": "191959ebb56c1a456de973518386b9582a0722673c6adb27a03cf510bb736657"
     },
     {
       "sourcePath": "src/content/guides/childcare-centre-acquisition-finance-australia.md",
@@ -77,7 +77,7 @@
     {
       "sourcePath": "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md",
       "beforeSha256": "7086cb8faf4c4de2f43ff2bc7273ebdcdc3009f4b4016c3d21f1553807edeeb7",
-      "afterSha256": "36ab7d11e68c115f22f83b8e893e70ba93b6cd60dae628001cb38a276750eabe"
+      "afterSha256": "acb24ccbdde9e19b5b685b2412266dd06dada7c5c33011644fad3036297fd9ee"
     },
     {
       "sourcePath": "src/content/guides/commercial-property-lvr-explained-maximise-your-borrowing.md",
@@ -117,7 +117,7 @@
     {
       "sourcePath": "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md",
       "beforeSha256": "982dae81eab55c3d245afdbda2a64c9cb8c9951f38a32d3cb42b6a82f4692172",
-      "afterSha256": "db0cda9ad3167aab0a8cfbdc1e20342850cd809635f4d55cda615e7b0349b86e"
+      "afterSha256": "3fc641da57e7764f8409e7b016fb9b55ee3375154b2b4fc7252fe270467c695f"
     },
     {
       "sourcePath": "src/content/guides/franchise-fit-out-finance-australia.md",
@@ -125,19 +125,14 @@
       "afterSha256": "df94f7cf6e60e790c8e65e768893f9817cb37f9edcef0b353994dab105064407"
     },
     {
-      "sourcePath": "src/content/guides/how-to-choose-a-bridging-loan-broker-expert-selection-guide.md",
-      "beforeSha256": "d3cc44032d0c68aeae8c37864c69034d43e719d32ef3df443b904ba51c770749",
-      "afterSha256": "add3bca32ebaaafae53ff49fb066a5a1abb90bf1ad947751255f144cd3e32701"
-    },
-    {
       "sourcePath": "src/content/guides/import-gst-and-customs-duty-finance-for-australian-businesses.md",
       "beforeSha256": "d624b993f9f267f1e4577ce717c005081a8450b56e3f79dc6f39396ae83f6d5e",
-      "afterSha256": "980b1a1cb608b293a6b9c4609042f80a08637a2d5dddb39b2715c451c68eb47a"
+      "afterSha256": "8681f1f25f085969df92af745936ca5a92032dc1614caf7f8f29389e43c5c371"
     },
     {
       "sourcePath": "src/content/guides/private-commercial-loans-after-bank-decline.md",
       "beforeSha256": "a2d5f98207fbaae8d014978ddd982fd53597796958bab65e3107abfdb98a7b1a",
-      "afterSha256": "b0ce7e79c202eee615d30420145ca4117158bf46c0f5fb2e064b5c95894331ba"
+      "afterSha256": "3c689695f7d5409ea670df63adc315a3e4f4dd4cc840b47c02884163840aae96"
     },
     {
       "sourcePath": "src/content/guides/private-lending-bank-decline-case-study.md",
@@ -172,17 +167,12 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-interest-rates-current-market-analysis.md",
       "beforeSha256": "bb42162b0d83aac02726d9ef2b3d7fd9d7d7de6b9acf8376208dca30575b02f2",
-      "afterSha256": "ac70669ea900ed73883f9fb4b153d238d5ec6493aab79ff88d1e05e6f82fb4bd"
+      "afterSha256": "0b0e90297ecc8edc115a6db3c4adbe5eedecdd614107db8532eef08f1c1b6a04"
     },
     {
       "sourcePath": "src/content/guides/second-mortgages-for-business-guide.md",
       "beforeSha256": "bf2bb87294f30231fae2bc4da242899863f474f01c4cd8d33beb1465560d7c0c",
-      "afterSha256": "af44ac265f1c0e0bf0958b014dc093ce1dfd85766a70f0ff6ceb0c59afb90789"
-    },
-    {
-      "sourcePath": "src/content/guides/swing-loans-explained-seamless-property-transitions.md",
-      "beforeSha256": "ee5e1104c9d300c0fb18c32af19b87125d188181ed39774293d5f5978daf0878",
-      "afterSha256": "19cf15234712cbc7ca6ccc7061e441e4ea09c424c5e27a6e46a52167c1d1b546"
+      "afterSha256": "7099f4c3e460cfd423beba0c77646b06e7cc75632643f169e0956b0212d1615a"
     }
   ],
   "lines": [
@@ -1643,9 +1633,9 @@
       ]
     },
     {
-      "kind": "edited",
+      "kind": "bold-lead-colon",
       "from": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The broader commercial lending landscape for secured borrowers.",
-      "to": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial lending setting for secured borrowers.",
+      "to": "- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial lending landscape for secured borrowers.",
       "sourcePaths": [
         "src/content/guides/import-gst-and-customs-duty-finance-for-australian-businesses.md"
       ]
@@ -2011,9 +2001,9 @@
       ]
     },
     {
-      "kind": "edited",
+      "kind": "bold-lead-colon",
       "from": "- **[Second Mortgage Lenders Australia Directory](/resources/guides/second-mortgage-lenders-australia-directory)** — Useful for understanding the active lender landscape.",
-      "to": "- **[Second Mortgage Lenders Australia Directory](/resources/guides/second-mortgage-lenders-australia-directory)**: Useful for understanding the active lender setting.",
+      "to": "- **[Second Mortgage Lenders Australia Directory](/resources/guides/second-mortgage-lenders-australia-directory)**: Useful for understanding the active lender landscape.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-interest-rates-current-market-analysis.md"
       ]
@@ -2164,14 +2154,6 @@
     },
     {
       "kind": "edited",
-      "from": "| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more tailored facility |",
-      "to": "| Equipment or vehicles are the strongest assets | Asset-backed lending | The asset base may support a more specific facility |",
-      "sourcePaths": [
-        "src/content/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "> **Direct answer:** Auction bridging finance may fit when a commercial buyer must settle an unconditional purchase before a documented sale or refinance completes. The pre-bid decision should be based on written lender fit, verified funds to complete, property and borrower evidence, legal review and a credible exit—not an assumption that approval or settlement will be available after the hammer falls.",
       "to": "> **Direct answer:** Auction bridging finance may fit when a commercial buyer must settle an unconditional purchase before a documented sale or refinance completes. The pre-bid decision should be based on written lender fit, verified funds to complete, property and borrower evidence, legal review and a credible exit, not an assumption that approval or settlement will be available after the hammer falls.",
       "sourcePaths": [
@@ -2181,7 +2163,7 @@
     {
       "kind": "edited",
       "from": "Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory landscape, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be navigated with precision.",
-      "to": "Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory setting, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be worked through with precision.",
+      "to": "Australia’s commercial property market is a global magnet for investment, offering stability, transparency, and strong long-term returns. For immigrants, expatriates, and non-residents, acquiring commercial real estate can be a strategic move to build wealth or establish a business foothold in a thriving economy. However, securing finance as a non-resident or temporary visa holder is significantly more complex than for an Australian citizen. The regulatory landscape, led by the Foreign Investment Review Board (FIRB), combined with the risk-averse nature of Australian banks, creates a series of hurdles that must be worked through with precision.",
       "sourcePaths": [
         "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
       ]
@@ -2189,7 +2171,7 @@
     {
       "kind": "edited",
       "from": "Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering tailored solutions for expats and new arrivals. This guide provides a comprehensive roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.",
-      "to": "Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering specific solutions for expats and new arrivals. This guide provides a roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.",
+      "to": "Despite these challenges, financing is available. The key lies in understanding the specific lending criteria that apply to your visa status and knowing which lenders have an appetite for foreign borrower risk. While major banks have tightened their policies, a vibrant sector of non-bank and private lenders has emerged to fill the void, offering tailored solutions for expats and new arrivals. This guide provides a roadmap for immigrants and expats looking to secure [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) in Australia, covering everything from FIRB approval and loan structuring to finding the right lender for your investment journey.",
       "sourcePaths": [
         "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
       ]
@@ -2220,29 +2202,10 @@
     },
     {
       "kind": "edited",
-      "from": "The lending landscape for foreign borrowers is bifurcated. **Major Australian Banks** have largely retreated from non-resident lending in recent years due to compliance costs and risk appetite. They may still lend to Australian citizens living abroad (Expats) with strong incomes, but for foreign nationals, the door is often closed unless the borrower is a high-net-worth private banking client with significant assets under management with the bank.",
-      "to": "The lending setting for foreign borrowers is bifurcated. **Major Australian Banks** have largely retreated from non-resident lending in recent years due to compliance costs and risk appetite. They may still lend to Australian citizens living abroad (Expats) with strong incomes, but for foreign nationals, the door is often closed unless the borrower is a high-net-worth private banking client with significant assets under management with the bank.",
-      "sourcePaths": [
-        "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Investing in Australia brings you into the Australian tax net. Non-residents are generally taxed on Australian-sourced income (like rent) from the first dollar earned—there is no tax-free threshold. You will likely need to file an annual Australian tax return. Additionally, when you sell the property, you may be subject to Capital Gains Tax (CGT). The 50% CGT discount that applies to Australian residents is generally not available to foreign and temporary residents, which can significantly impact the net return on investment.",
       "to": "Investing in Australia brings you into the Australian tax net. Non-residents are generally taxed on Australian-sourced income (like rent) from the first dollar earned. There is no tax-free threshold. You will likely need to file an annual Australian tax return. When you sell the property, you may be subject to Capital Gains Tax (CGT). The 50% CGT discount that applies to Australian residents is generally not available to foreign and temporary residents, which can significantly impact the net return on investment.",
       "sourcePaths": [
         "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "## Conclusion",
-      "to": "## What follows",
-      "sourcePaths": [
-        "src/content/guides/commercial-property-loans-for-immigrants-expats-australia.md",
-        "src/content/guides/how-to-choose-a-bridging-loan-broker-expert-selection-guide.md",
-        "src/content/guides/second-mortgages-for-business-guide.md",
-        "src/content/guides/swing-loans-explained-seamless-property-transitions.md"
       ]
     },
     {
@@ -2272,7 +2235,7 @@
     {
       "kind": "edited",
       "from": "The challenge extends beyond simply finding lowest interest rates. Reputable private lenders deliver transparent pricing, responsive service, reasonable terms, and professional conduct—factors that matter enormously when urgent funding needs arise. Understanding how to evaluate [what is private lending](/resources/guides/what-is-private-lending-australia) options comprehensively—examining total costs, lender reputations, term flexibility, and service quality alongside base interest rates—helps businesses secure funding that genuinely solves problems rather than creating new ones.",
-      "to": "The challenge extends beyond simply finding lowest interest rates. Reputable private lenders deliver transparent pricing, responsive service, reasonable terms, and professional conduct: factors that matter enormously when urgent funding needs arise. Understanding how to evaluate [what is private lending](/resources/guides/what-is-private-lending-australia) options carefully, examining total costs, lender reputations, term flexibility, and service quality alongside base interest rates, helps businesses secure funding that genuinely solves problems rather than creating new ones.",
+      "to": "The challenge extends beyond simply finding lowest interest rates. Reputable private lenders deliver transparent pricing, responsive service, reasonable terms, and professional conduct: factors that matter enormously when urgent funding needs arise. Understanding how to evaluate [what is private lending](/resources/guides/what-is-private-lending-australia) options comprehensively, examining total costs, lender reputations, term flexibility, and service quality alongside base interest rates, helps businesses secure funding that genuinely solves problems rather than creating new ones.",
       "sourcePaths": [
         "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
       ]
@@ -2280,7 +2243,7 @@
     {
       "kind": "edited",
       "from": "However, marketplace limitations require recognition. Platforms typically contract with selected lender panels rather than representing entire market—you're seeing curated options rather than comprehensive choices. Some marketplaces receive higher commissions from specific lenders, potentially biasing which options receive prominent placement. Additionally, submitting applications generates credit enquiries visible on business credit files.",
-      "to": "However, marketplace limitations require recognition. Platforms typically contract with selected lender panels rather than representing entire market: you're seeing curated options rather than specific choices. Some marketplaces receive higher commissions from specific lenders, potentially biasing which options receive prominent placement. Submitting applications generates credit enquiries visible on business credit files.",
+      "to": "However, marketplace limitations require recognition. Platforms typically contract with selected lender panels rather than representing entire market: you're seeing curated options rather than comprehensive choices. Some marketplaces receive higher commissions from specific lenders, potentially biasing which options receive prominent placement. Submitting applications generates credit enquiries visible on business credit files.",
       "sourcePaths": [
         "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
       ]
@@ -2311,14 +2274,6 @@
     },
     {
       "kind": "edited",
-      "from": "Interest rates represent only one component of total borrowing costs. Comprehensive comparison requires calculating all fees, charges, and costs over your expected loan duration. A Perth retailer comparing two $200,000 private lenders loans might find: Lender A at 12% with 3% establishment fee costs $31,000 over 12 months ($24,000 interest + $6,000 establishment + $1,000 misc), whilst Lender B at 14% with 1% establishment fee costs $30,000 ($28,000 interest + $2,000 establishment).",
-      "to": "Interest rates represent only one component of total borrowing costs. Clear comparison requires calculating all fees, charges, and costs over your expected loan duration. A Perth retailer comparing two $200,000 private lenders loans might find: Lender A at 12% with 3% establishment fee costs $31,000 over 12 months ($24,000 interest + $6,000 establishment + $1,000 misc), whilst Lender B at 14% with 1% establishment fee costs $30,000 ($28,000 interest + $2,000 establishment).",
-      "sourcePaths": [
-        "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Standard loan terms from private lenders typically span 12 to 36 months, though some extend to 5 years for secured property lending. Shorter terms suit transitional scenarios—bridging to bank refinancing, funding specific projects, or covering defined cash flow gaps. Ensure offered terms align with your realistic needs and exit strategy timelines.",
       "to": "Standard loan terms from private lenders typically span 12 to 36 months, though some extend to 5 years for secured property lending. Shorter terms suit transitional scenarios: bridging to bank refinancing, funding specific projects, or covering defined cash flow gaps. Ensure offered terms align with your realistic needs and exit strategy timelines.",
       "sourcePaths": [
@@ -2336,7 +2291,7 @@
     {
       "kind": "edited",
       "from": "Search comprehensively for online reviews, testimonials, and complaints about potential lenders. Check Google reviews, ProductReview.com.au, Trustpilot, and industry forums. Look for patterns in feedback rather than isolated complaints. Multiple reviews mentioning similar issues—poor communication, hidden fees, aggressive collection practices—warrant serious concern.",
-      "to": "Search carefully for online reviews, testimonials, and complaints about potential lenders. Check Google reviews, ProductReview.com.au, Trustpilot, and industry forums. Look for patterns in feedback rather than isolated complaints. Multiple reviews mentioning similar issues (poor communication, hidden fees, aggressive collection practices) warrant serious concern.",
+      "to": "Search comprehensively for online reviews, testimonials, and complaints about potential lenders. Check Google reviews, ProductReview.com.au, Trustpilot, and industry forums. Look for patterns in feedback rather than isolated complaints. Multiple reviews mentioning similar issues (poor communication, hidden fees, aggressive collection practices) warrant serious concern.",
       "sourcePaths": [
         "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
       ]
@@ -2400,7 +2355,7 @@
     {
       "kind": "edited",
       "from": "Having competing quotes provides negotiation leverage. If Lender A quotes 14% whilst Lender B offers 12%, you might secure 13% from Lender A by demonstrating competitive pressure. However, negotiate honestly—fabricating quotes damages credibility if lenders verify claims.",
-      "to": "Having competing quotes helps with negotiation. If Lender A quotes 14% whilst Lender B offers 12%, you might secure 13% from Lender A by demonstrating competitive pressure. However, negotiate honestly: fabricating quotes damages credibility if lenders verify claims.",
+      "to": "Having competing quotes provides negotiation leverage. If Lender A quotes 14% whilst Lender B offers 12%, you might secure 13% from Lender A by demonstrating competitive pressure. However, negotiate honestly: fabricating quotes damages credibility if lenders verify claims.",
       "sourcePaths": [
         "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
       ]
@@ -2456,25 +2411,9 @@
     {
       "kind": "edited",
       "from": "Yes, private lenders loans are negotiable, particularly when you have competing quotes providing leverage. Focus negotiations on total cost rather than individual components—lenders might reduce establishment fees or waive early repayment penalties rather than cutting interest rates. Demonstrating borrower strength through additional documentation highlighting positive factors can justify better terms. Indicating interest in ongoing relationships if initial transactions succeed might secure improved terms as lenders invest in relationship development.",
-      "to": "Yes, private lenders loans are negotiable, particularly when you have competing quotes. Focus negotiations on total cost rather than individual components: lenders might reduce establishment fees or waive early repayment penalties rather than cutting interest rates. Demonstrating borrower strength through additional documentation highlighting positive factors can justify better terms. Indicating interest in ongoing relationships if initial transactions succeed might secure improved terms as lenders invest in relationship development.",
+      "to": "Yes, private lenders loans are negotiable, particularly when you have competing quotes providing leverage. Focus negotiations on total cost rather than individual components: lenders might reduce establishment fees or waive early repayment penalties rather than cutting interest rates. Demonstrating borrower strength through additional documentation highlighting positive factors can justify better terms. Indicating interest in ongoing relationships if initial transactions succeed might secure improved terms as lenders invest in relationship development.",
       "sourcePaths": [
         "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "This guide explains what a **bridging loan broker** should actually do, how to compare brokers, what questions to ask, and which warning signs usually matter most. It also connects the topic to broader resources on [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide), [commercial bridging finance for auction purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide), and [swing loans](/resources/guides/swing-loans-explained-seamless-property-transitions).",
-      "to": "This guide describes what a **bridging loan broker** should actually do, how to compare brokers, what questions to ask, and which warning signs usually matter most. It also connects the topic to broader resources on [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide), [commercial bridging finance for auction purchases](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide), and [swing loans](/resources/guides/swing-loans-explained-seamless-property-transitions).",
-      "sourcePaths": [
-        "src/content/guides/how-to-choose-a-bridging-loan-broker-expert-selection-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, unlock equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.",
-      "to": "A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, use equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.",
-      "sourcePaths": [
-        "src/content/guides/private-commercial-loans-after-bank-decline.md"
       ]
     },
     {
@@ -2615,14 +2554,6 @@
     },
     {
       "kind": "edited",
-      "from": "If the borrower has a favourable first mortgage already in place, a second mortgage may unlock capital without refinancing the whole stack.",
-      "to": "If the borrower has a favourable first mortgage already in place, a second mortgage may get capital without refinancing the whole stack.",
-      "sourcePaths": [
-        "src/content/guides/second-mortgage-interest-rates-current-market-analysis.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": " Second mortgages preserve favourable first mortgage arrangements—if your existing loan sits at a lender-specific percentage fixed for another four years, avoiding refinancing to a new a lender-specific percentage rate saves substantial interest that partially offsets second mortgage premiums. They can sometimes be assessed on a more focused basis than a full refinance, enable accessing equity when banks won't increase first mortgages, and maintain flexibility through typically shorter terms allowing refinancing once circumstances improve. However, the subordinate security position means second mortgage lenders price and structure the facility to reflect the subordinate risk, combined debt obligations can create cash-flow pressure, and defaulting on either mortgage can put business property at risk.",
       "to": " Second mortgages preserve favourable first mortgage arrangements. If your existing loan sits at a lender-specific percentage fixed for another four years, avoiding refinancing to a new a lender-specific percentage rate saves substantial interest that partially offsets second mortgage premiums. They can sometimes be assessed on a more focused basis than a full refinance, enable accessing equity when banks won't increase first mortgages, and maintain flexibility through typically shorter terms allowing refinancing once circumstances improve. However, the subordinate security position means second mortgage lenders price and structure the facility to reflect the subordinate risk, combined debt obligations can create cash-flow pressure, and defaulting on either mortgage can put business property at risk.",
       "sourcePaths": [
@@ -2697,14 +2628,6 @@
       "kind": "edited",
       "from": "Calculate break-even points determining minimum performance required to justify second mortgage costs. If expansion costs an indicative amount generating an indicative amount annual financing costs, break-even requires an indicative amount additional annual profit—any less and the expansion destroys value despite revenue growth. Understanding this threshold helps assess whether projected returns provide adequate buffer against underperformance risks.",
       "to": "Calculate break-even points determining minimum performance required to justify second mortgage costs. If expansion costs an indicative amount generating an indicative amount annual financing costs, break-even requires an indicative amount additional annual profit: any less and the expansion destroys value despite revenue growth. Understanding this threshold helps assess whether projected returns provide adequate buffer against underperformance risks.",
-      "sourcePaths": [
-        "src/content/guides/second-mortgages-for-business-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Several factors strengthen or weaken the business case for second mortgages beyond simple cost-benefit analysis. Systematically evaluating these criteria provides comprehensive assessment of suitability for your circumstances.",
-      "to": "Several factors strengthen or weaken the business case for second mortgages beyond simple cost-benefit analysis. Systematically evaluating these criteria provides a clear assessment of suitability for your circumstances.",
       "sourcePaths": [
         "src/content/guides/second-mortgages-for-business-guide.md"
       ]
@@ -2859,30 +2782,6 @@
       "to": "Strategic structuring maximises second mortgage benefits: borrowing minimum amounts achieving objectives plus modest contingency buffers, selecting terms aligning with realistic refinancing timelines, choosing interest-only repayments preserving working capital, and comparing multiple lenders for optimal pricing and terms. Professional guidance from experienced finance brokers helps work through lender options, structure applications optimally, and negotiate competitive terms whilst ensuring you understand all costs and obligations before committing.",
       "sourcePaths": [
         "src/content/guides/second-mortgages-for-business-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "# Swing Loans Explained: Seamless Property Transitions",
-      "to": "# Swing Loans Explained: Property Transitions",
-      "sourcePaths": [
-        "src/content/guides/swing-loans-explained-seamless-property-transitions.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "- a documented project milestone that unlocks next-stage funding",
-      "to": "- a documented project milestone that starts next-stage funding",
-      "sourcePaths": [
-        "src/content/guides/swing-loans-explained-seamless-property-transitions.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "For borrowers, this is the most important discipline. Before focusing on speed, ask whether the repayment event is actually robust enough to support the loan.",
-      "to": "For borrowers, this is the most important discipline. Before focusing on speed, ask whether the repayment event is actually clear enough to support the loan.",
-      "sourcePaths": [
-        "src/content/guides/swing-loans-explained-seamless-property-transitions.md"
       ]
     }
   ]

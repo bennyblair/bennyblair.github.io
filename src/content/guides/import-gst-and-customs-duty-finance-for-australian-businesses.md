@@ -174,7 +174,7 @@ Import GST and customs duty finance is best understood as commercial cash-flow f
 - **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets can support commercial funding.
 - **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: Funding pathways for urgent commercial cash-flow needs.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: When non-bank options may be considered for speed or complexity.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial lending setting for secured borrowers.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The broader commercial lending landscape for secured borrowers.
 
 ## Frequently Asked Questions
 

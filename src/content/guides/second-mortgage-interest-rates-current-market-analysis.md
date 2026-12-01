@@ -41,7 +41,7 @@ For business owners, investors, and developers, that means the right question is
 
 ### Related In-Depth Guides
 
-- **[Second Mortgage Lenders Australia Directory](/resources/guides/second-mortgage-lenders-australia-directory)**: Useful for understanding the active lender setting.
+- **[Second Mortgage Lenders Australia Directory](/resources/guides/second-mortgage-lenders-australia-directory)**: Useful for understanding the active lender landscape.
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: Practical overview of how second mortgages work for commercial borrowers.
 - **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Core framework for understanding mortgage positions.
 - **[Intercreditor Agreements: Second Mortgage Complexity](/resources/guides/intercreditor-agreements-second-mortgage-complexity)**: Important where lender rights and priorities matter.
@@ -173,7 +173,7 @@ Some lenders are stronger in urgent business-purpose liquidity, some in equity r
 
 ### Equity access without disturbing the first mortgage
 
-If the borrower has a favourable first mortgage already in place, a second mortgage may get capital without refinancing the whole stack.
+If the borrower has a favourable first mortgage already in place, a second mortgage may unlock capital without refinancing the whole stack.
 
 ### Short-term business liquidity
 

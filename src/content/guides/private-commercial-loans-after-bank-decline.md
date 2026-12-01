@@ -66,7 +66,7 @@ Common decline reasons include incomplete financials, short trading history, tax
 
 Private commercial lending may fit when the underlying transaction still makes commercial sense, but the bank process cannot deliver the outcome in time or under the required structure.
 
-A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, use equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.
+A borrower might use a private commercial loan to complete a settlement while a bank refinance continues, unlock equity for a business opportunity, consolidate pressure from short-term creditors, or bridge a documentation gap while updated financials are prepared. In these cases, the private facility should be treated as a controlled transition, not a permanent substitute for better long-term funding.
 
 ## When Not To Use a Private Commercial Loan
 
