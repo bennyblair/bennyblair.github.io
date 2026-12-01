@@ -270,25 +270,6 @@ test("content articles do not link to their own canonical route", () => {
 
 test("illustrative scenarios pending transaction evidence are explicitly noindex", () => {
   const expectedReasons = new Map([
-    ["/resources/case-studies/adelaide-cbd-asset-backed-lending", "pending-transaction-evidence"],
-    ["/resources/case-studies/adelaide-cbd-office-complex", "pending-transaction-evidence"],
-    ["/resources/case-studies/melbourne-richmond-asset-finance", "pending-transaction-evidence"],
-    ["/resources/case-studies/newcastle-merewether-equipment-finance", "pending-transaction-evidence"],
-    ["/resources/case-studies/newcastle-wickham-business-acquisition", "pending-transaction-evidence"],
-    ["/resources/case-studies/perth-business-group-debt-consolidation", "pending-transaction-evidence"],
-    ["/resources/case-studies/perth-fremantle-first-mortgage", "pending-transaction-evidence"],
-    ["/resources/case-studies/rose-bay-property-development-bridging-loan", "pending-transaction-evidence"],
-    ["/resources/case-studies/south-yarra-apartment-development", "pending-transaction-evidence"],
-    ["/resources/case-studies/case-study-bridging-loan-won-the-property-auction", "pending-transaction-evidence"],
-    ["/resources/case-studies/case-study-second-mortgage-saved-this-business-50k", "pending-transaction-evidence"],
-    ["/resources/case-studies/fortitude-valley-hotel-project", "pending-transaction-evidence"],
-    ["/resources/case-studies/gold-coast-surfers-second-mortgage", "pending-transaction-evidence"],
-    ["/resources/case-studies/melbourne-collingwood-refinancing", "pending-transaction-evidence"],
-    ["/resources/case-studies/newcastle-junction-smsf-lending", "pending-transaction-evidence"],
-    ["/resources/case-studies/parramatta-mixed-use-development", "pending-transaction-evidence"],
-    ["/resources/case-studies/second-mortgage-working-capital-case-study", "pending-transaction-evidence"],
-    ["/resources/case-studies/surry-hills-commercial-acquisition", "pending-transaction-evidence"],
-
     ["/resources/guides/case-study-developers-first-project-funding-success", "pending-transaction-evidence"],
     ["/resources/guides/caveat-loan-prevented-business-closure-tax-debt-case-study", "pending-transaction-evidence"],
     ["/resources/guides/merchant-cash-advance-alternatives-australia", "pruned-low-value-20261124"],
@@ -335,7 +316,7 @@ test("illustrative scenarios pending transaction evidence are explicitly noindex
   const index = buildContentIndex(repoRoot);
   const actualNoindex = Object.values(index)
     .flat()
-    .filter((article) => article.noindex);
+    .filter((article) => article.noindex && !isRedirectSource(article.route));
 
   assert.deepEqual(new Set(actualNoindex.map((article) => article.route)), new Set(expectedReasons.keys()));
   for (const article of actualNoindex) {
@@ -344,6 +325,46 @@ test("illustrative scenarios pending transaction evidence are explicitly noindex
       expectedReasons.get(article.route),
       `${article.route} must keep its expected indexingReason`,
     );
+  }
+});
+
+test("retired illustrative case studies permanently redirect in one hop to their designated service pages", () => {
+  const expected = new Map<string, string>([
+    ["adelaide-cbd-asset-backed-lending", "/services/asset-backed-lending"],
+    ["adelaide-cbd-office-complex", "/services/commercial-property-finance"],
+    ["melbourne-richmond-asset-finance", "/services/asset-finance"],
+    ["newcastle-merewether-equipment-finance", "/services/equipment-finance"],
+    ["newcastle-wickham-business-acquisition", "/services/business-acquisition"],
+    ["perth-business-group-debt-consolidation", "/services/debt-consolidation"],
+    ["perth-fremantle-first-mortgage", "/services/first-second-mortgages"],
+    ["rose-bay-property-development-bridging-loan", "/services/commercial-property-development"],
+    ["south-yarra-apartment-development", "/services/commercial-property-development"],
+    ["case-study-bridging-loan-won-the-property-auction", "/services/bridging-finance"],
+    ["case-study-second-mortgage-saved-this-business-50k", "/services/debt-consolidation"],
+    ["fortitude-valley-hotel-project", "/services/commercial-property-development"],
+    ["gold-coast-surfers-second-mortgage", "/services/first-second-mortgages"],
+    ["melbourne-collingwood-refinancing", "/services/refinancing-solutions"],
+    ["newcastle-junction-smsf-lending", "/services/smsf-lending"],
+    ["parramatta-mixed-use-development", "/services/bridging-finance"],
+    ["second-mortgage-working-capital-case-study", "/services/first-second-mortgages"],
+    ["surry-hills-commercial-acquisition", "/services/first-second-mortgages"],
+  ]);
+  const redirects = new Map(redirectRules.map((rule) => [rule.from, rule]));
+  const canonicalRoutes = new Set(siteRoutes.map((route) => route.path));
+  const indexableServicePaths = new Set(
+    siteRoutes.filter((route) => route.pageType === "service" && route.indexable && !route.noindex).map((route) => route.path),
+  );
+
+  assert.equal(expected.size, 18);
+  for (const [slug, target] of expected) {
+    const sources = [`/resources/case-studies/${slug}`, `/case-studies/${slug}`];
+    for (const source of sources) {
+      assert.deepEqual(redirects.get(source), { from: source, to: target, status: 301 });
+      assert.equal(isRedirectSource(source), true, `${source} must be a redirect source`);
+      assert.equal(isRedirectSource(target), false, `${source} must not redirect through ${target}`);
+      assert.equal(canonicalRoutes.has(target), true, `${target} must exist before redirecting ${source}`);
+      assert.equal(indexableServicePaths.has(target), true, `${target} must be an indexable service page`);
+    }
   }
 });
 

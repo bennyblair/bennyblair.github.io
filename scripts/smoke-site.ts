@@ -5,6 +5,7 @@ import { spawn, type ChildProcess } from "node:child_process";
 import AxeBuilder from "@axe-core/playwright";
 import { chromium } from "playwright";
 import { buildContentIndex } from "./lib/content-index.mjs";
+import { isRedirectSource } from "../src/config/site-route-manifest";
 
 const repoRoot = process.cwd();
 const port = Number(process.env.SMOKE_PORT || 43174);
@@ -45,7 +46,9 @@ async function waitForServer(process: ChildProcess) {
 }
 
 const content = buildContentIndex(repoRoot);
-const representativeGuide = content.guides?.[0]?.route;
+const liveGuides = (content.guides ?? []).filter((article) => !isRedirectSource(article.route));
+const liveCaseStudies = (content["case-studies"] ?? []).filter((article) => !isRedirectSource(article.route));
+const representativeGuide = liveGuides[0]?.route;
 if (!representativeGuide) throw new Error("No guide route is available for smoke testing.");
 
 const routes = [
@@ -53,8 +56,8 @@ const routes = [
   "/services/commercial-property-finance",
   "/services/bridging-finance",
   representativeGuide,
-  ...content.guides.slice(1, 2).map((article) => article.route),
-  ...content["case-studies"].slice(0, 2).map((article) => article.route),
+  ...liveGuides.slice(1, 2).map((article) => article.route),
+  ...liveCaseStudies.slice(0, 2).map((article) => article.route),
   "/resources",
   "/resources/guides",
   "/resources/case-studies",
