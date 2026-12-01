@@ -223,7 +223,7 @@ In commercial lending, that is often not the case.
 
 ### Waiting until legal documents arrive to think about the guarantee
 
-By that point, work in the negotiation may already be weaker.
+By that point, leverage in the negotiation may already be weaker.
 
 ### Not comparing guarantee settings across lenders
 

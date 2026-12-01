@@ -83,7 +83,7 @@ Trust receipt facilities enable importers to take possession of goods while bank
 
 Import documentary credit facilities combine letters of credit with funding arrangements, providing both supplier payment guarantees and working capital to manage cash flow requirements. For broader supply chain funding, [debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia) provides solutions for managing international trade receivables.
 
-Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can use inventory alongside other business assets for working capital solutions.
+Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can leverage inventory alongside other business assets for working capital solutions.
 
 ### Specialized Import Applications
 
@@ -295,13 +295,13 @@ Government export credit agencies provide guarantee programs, insurance products
 
 **Trust Receipt**: Arrangement enabling importers to take possession of goods while banks retain title as security, commonly used in import finance facilities.
 
-## What follows
+## Conclusion
 
 Trade finance provides essential infrastructure supporting Australian businesses' participation in international markets through sophisticated risk management, payment security, and working capital solutions. The diversity of available instruments enables specific solutions for different business circumstances and transaction requirements.
 
 Understanding when different trade finance instruments provide optimal solutions helps businesses access international opportunities while managing commercial, political, and operational risks effectively. Professional guidance ensures appropriate instrument selection and optimal structuring for specific trading scenarios.
 
-The application process requires documentation and professional presentation, though established trading relationships and proven track records often enable quick processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.
+The application process requires documentation and professional presentation, though established trading relationships and proven track records often enable streamlined processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.
 
 Cost management requires evaluation of total transaction expenses including finance charges, insurance premiums, and hedging costs against commercial benefits and risk mitigation value. Trade finance often proves cost-effective compared to alternative funding sources when total value propositions are considered.
 

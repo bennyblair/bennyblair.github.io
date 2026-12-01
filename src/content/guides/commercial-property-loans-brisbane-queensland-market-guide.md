@@ -138,7 +138,7 @@ Sometimes. If the property is good but a mainstream lender cannot complete in ti
 
 ### What is the main mistake Brisbane borrowers make?
 
-They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating work. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.
+They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating leverage. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.
 
 ### Can commercial property loans help with refinancing an existing Brisbane asset?
 

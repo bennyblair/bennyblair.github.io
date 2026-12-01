@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "packageId": "humanise-20261201",
   "batchId": "s1",
-  "baseSha": "a4a3c22f947d050483c837f8053bb762c2efae6a",
+  "baseSha": "7d6387cbd70c884b80ac0049584e4cdf900b7b5a",
   "files": [
     {
       "sourcePath": "src/content/guides/asset-backed-lending-and-asset-finance.md",
       "beforeSha256": "537186623f92f8d58eb5a6b8ed91b714fd1eb162e28df12fcad56a673b2da471",
-      "afterSha256": "ccf28c451baa7aa98b8c24683025da1399f188a28efb2eb8577273ad92abf49f"
+      "afterSha256": "70bda484bdf5cb70b64088f9b2ae2f4c8998264372cca84756ced150d47ccf4b"
     },
     {
       "sourcePath": "src/content/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved.md",
@@ -57,7 +57,7 @@
     {
       "sourcePath": "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md",
       "beforeSha256": "55344db2974eca93cc27cd6b2c7602f32eacc31f603e99bed5b0e6e47c099cff",
-      "afterSha256": "e2a5d1c1352dfeb44532cd1c9a34f1dba4914a308eb8071df65a5e8b1eec8b29"
+      "afterSha256": "230540566c0670e5224f859ee1ec9df811f6a1fcb1e9f131c2e81256f9bfd737"
     },
     {
       "sourcePath": "src/content/guides/construction-retention-finance-for-builders-australia.md",
@@ -72,37 +72,22 @@
     {
       "sourcePath": "src/content/guides/first-mortgage-loans-primary-property-finance.md",
       "beforeSha256": "7d50473944453d4b264410640b2d4cb73d3935f2c9a17695bfe6a7c335676a9f",
-      "afterSha256": "18c8f2e4046564a578a1eebc79d4fe3d2e88559193e64620fee8f6bf1c5c8d00"
+      "afterSha256": "491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10"
     },
     {
       "sourcePath": "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md",
       "beforeSha256": "1862ebd0ecff196820b1a9f2a51005884bfa76a442d25f2c8bdc17a913620f3c",
-      "afterSha256": "30d2cf5e2ee55fe141b647c9a9b568b31f841b4047711f5425b8e3f91119e33b"
+      "afterSha256": "74180ae6d4395b2a8432696aaf6638260960f26f129a4b364ac9884e84b67f89"
     },
     {
       "sourcePath": "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md",
       "beforeSha256": "81fd41b103d789f3bdfd28300b563fd10d5d468e6bd2c66151ea417ef4674487",
-      "afterSha256": "2ea0a3a523a8e7a3340c1c3f8471ed875f6b4a259bf2851905f600baf5a52a10"
-    },
-    {
-      "sourcePath": "src/content/guides/guarantor-requirements-for-commercial-property-loans.md",
-      "beforeSha256": "209075d5364b64503f381096a15c20d24ee911c51c4450814288e86aad13dd63",
-      "afterSha256": "fb34e5c4089f89de96dc9ef13c7ca8c0ebc9cd80e0f0bb61928d235615862a55"
-    },
-    {
-      "sourcePath": "src/content/guides/hospitality-property-finance-restaurants-hotels-venues.md",
-      "beforeSha256": "4e186a87d4039ac41f5d9ea6cb7e31760dff439dfdd1efb932b17285de5bc3f7",
-      "afterSha256": "8160e911bde6e27a861822bce0c54b9bd38961d54cb8c813279106e6ab77ca9f"
+      "afterSha256": "62e00a1c4cc6fce7ca8d413b7a43d6c7c1dedca2f3e83f6ea881749a460e2b68"
     },
     {
       "sourcePath": "src/content/guides/how-to-get-a-business-loan-australia.md",
       "beforeSha256": "3559d6c1f58605c4ea570fabab7092a2ffd3f855c7052d6244efe076eec75acb",
       "afterSha256": "fbbb4b490e2c1fb137cb6e7374be7db11ca4481351b0e8a7b7dcb5ff2b6718de"
-    },
-    {
-      "sourcePath": "src/content/guides/industrial-property-finance-warehouses-manufacturing.md",
-      "beforeSha256": "a4330e3a2fa2bfc9651dd6cd62286709d9d07c3f88d6f418b616beb634ab6971",
-      "afterSha256": "2a18e2c56629c06bc52c3eb7f41c05b0d4fb19901908e528f0d0bc65aa26271e"
     },
     {
       "sourcePath": "src/content/guides/low-doc-business-finance.md",
@@ -140,11 +125,6 @@
       "afterSha256": "2e952aa6145a57d8d5620f4e28e9a8c95ddfcace0672e36b2506beffcd87ac58"
     },
     {
-      "sourcePath": "src/content/guides/private-lenders-for-land-loans-alternative-financing.md",
-      "beforeSha256": "30c69d0fc8b69a857798c7d7d7aeadaec0e1ebfcde4abbfd8076c55193c419d8",
-      "afterSha256": "9801c73177bed092a34651b59a6255fdd8f86e37b433f739e5a744a1e6e289cb"
-    },
-    {
       "sourcePath": "src/content/guides/private-lending-mortgage.md",
       "beforeSha256": "3e99c3146d1109125d7d382702c11ed984dd3d4a70ff59f7d91bb0d8cda28671",
       "afterSha256": "34df5f1bdbdc5b89584dd77258b9e69ef1db554913569d514f530ef89be5f572"
@@ -157,7 +137,7 @@
     {
       "sourcePath": "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md",
       "beforeSha256": "36a9e7fb9aafbcc682d9d39a169a52024e37dd2c29f085b0cbe4c0cb1b0b3b6c",
-      "afterSha256": "8e48ab420181c138fa0ec27aa51841ecaa865db43f5ff829a0db3ccf2b918399"
+      "afterSha256": "067424feb5024b2f92cc87ec89fb2f9b96f07bb429bbba2f65c6a820a7343f92"
     },
     {
       "sourcePath": "src/content/guides/residual-stock-loans-in-australia-how-developers-can-unlock-capital-from-unsold-stock.md",
@@ -182,7 +162,7 @@
     {
       "sourcePath": "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md",
       "beforeSha256": "ad68c5357a7710ec8e7edea2d503e71c1a74475ee0739c90b7d1e8555d4514b6",
-      "afterSha256": "fe6be3f70487761624524aedec7df02570c6560ce51a4e6e53160529db9db9b2"
+      "afterSha256": "8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354"
     },
     {
       "sourcePath": "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md",
@@ -197,12 +177,12 @@
     {
       "sourcePath": "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md",
       "beforeSha256": "7bf4465ce06de97419758bd53988df4978793b3518c82f19265e56f677fdf3cb",
-      "afterSha256": "6bc4be2073020e3b45f49a4301581ac1f78668b03cb09a893b67da326dbc5b66"
+      "afterSha256": "e905dd0ba89b0d0a4ba54a912c049e16dc9548a980cfce6ff5157aa6a67a2c8c"
     },
     {
       "sourcePath": "src/content/guides/understanding-secondary-mortgage-markets-australia.md",
       "beforeSha256": "57b74161d480c4648ec05ac08f6a74034b5ce217336b1549286d35be140416b5",
-      "afterSha256": "3ee029901a795b2f2e7a9f3e86fc4c1118054b51b7c87a8cdabee0436e8577de"
+      "afterSha256": "70221d9f53f43a1fa498cefb24313bbbf1e1c1850ba9b3dbbd6f0bfe2424bff6"
     },
     {
       "sourcePath": "src/content/guides/unsecured-business-loans-australia.md",
@@ -2082,14 +2062,6 @@
     },
     {
       "kind": "edited",
-      "from": "Australian businesses increasingly utilise asset-backed lending to unlock capital trapped in inventory, accounts receivable, equipment, and other productive assets. This financing method enables access to structured funding supported by business assets while preserving unsecured borrowing capacity for future needs and maintaining operational flexibility.",
-      "to": "Australian businesses increasingly utilise asset-backed lending to use capital trapped in inventory, accounts receivable, equipment, and other productive assets. This financing method enables access to structured funding supported by business assets while preserving unsecured borrowing capacity for future needs and maintaining operational flexibility.",
-      "sourcePaths": [
-        "src/content/guides/asset-backed-lending-and-asset-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Asset-backed lending encompasses various structures including inventory financing, receivables funding, plant and equipment loans, and comprehensive asset-based facilities that combine multiple asset categories. Pricing and structure vary by lender, asset type, security quality, business profile, facility term, and exit or repayment pathway.",
       "to": "Asset-backed lending encompasses various structures including inventory financing, receivables funding, plant and equipment loans, and asset-based facilities that combine multiple asset categories. Pricing and structure vary by lender, asset type, security quality, business profile, facility term, and exit or repayment pathway.",
       "sourcePaths": [
@@ -2202,29 +2174,8 @@
     },
     {
       "kind": "edited",
-      "from": "## Conclusion",
-      "to": "## What follows",
-      "sourcePaths": [
-        "src/content/guides/asset-backed-lending-and-asset-finance.md",
-        "src/content/guides/hospitality-property-finance-restaurants-hotels-venues.md",
-        "src/content/guides/industrial-property-finance-warehouses-manufacturing.md",
-        "src/content/guides/private-lenders-for-land-loans-alternative-financing.md",
-        "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md",
-        "src/content/guides/understanding-secondary-mortgage-markets-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Asset-backed lending provides sophisticated financing solutions enabling Australian businesses to unlock capital trapped in productive assets while accessing competitive terms and substantial borrowing capacity. This approach particularly suits businesses with strong asset bases seeking growth capital, working capital solutions, or strategic financing arrangements.",
-      "to": "Asset-backed lending provides sophisticated financing solutions enabling Australian businesses to use capital trapped in productive assets while accessing competitive terms and substantial borrowing capacity. This approach particularly suits businesses with strong asset bases seeking growth capital, working capital solutions, or strategic financing arrangements.",
-      "sourcePaths": [
-        "src/content/guides/asset-backed-lending-and-asset-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "Understanding the various asset-backed lending structures, from inventory and receivables financing to comprehensive multi-asset facilities, helps businesses select optimal arrangements for their specific asset profiles and funding requirements. Professional asset management and robust operational systems enhance facility performance and often enable improved terms.",
-      "to": "Understanding the various asset-backed lending structures, from inventory and receivables financing to multi-asset facilities, helps businesses select optimal arrangements for their specific asset profiles and funding requirements. Professional asset management and clear operational systems enhance facility performance and often enable improved terms.",
+      "to": "Understanding the various asset-backed lending structures, from inventory and receivables financing to multi-asset facilities, helps businesses select optimal arrangements for their specific asset profiles and funding requirements. Professional asset management and robust operational systems enhance facility performance and often enable improved terms.",
       "sourcePaths": [
         "src/content/guides/asset-backed-lending-and-asset-finance.md"
       ]
@@ -2279,14 +2230,6 @@
     },
     {
       "kind": "edited",
-      "from": "They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating leverage. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.",
-      "to": "They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating work. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.",
-      "sourcePaths": [
-        "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "The finance decision can still be valid when an asset does not produce revenue directly—for example, safety or compliance equipment—but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.",
       "to": "The finance decision can still be valid when an asset does not produce revenue directly, for example, safety or compliance equipment, but the commercial purpose and funding capacity should be explicit. Do not justify a purchase only by a tax deduction or an optimistic resale value.",
       "sourcePaths": [
@@ -2312,7 +2255,7 @@
     {
       "kind": "edited",
       "from": "Documentation and approval processes also differ. First mortgage applications typically involve comprehensive financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.",
-      "to": "Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for quick processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.",
+      "to": "Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.",
       "sourcePaths": [
         "src/content/guides/first-mortgage-loans-primary-property-finance.md"
       ]
@@ -2321,14 +2264,6 @@
       "kind": "edited",
       "from": "Loan-to-value ratios for first mortgages typically max out at 65-70% for most commercial properties. Premium assets in high-demand locations—like retail spaces in established Melbourne shopping districts—might qualify for 75% LVR. Industrial properties, specialised assets, or properties in regional areas often face stricter limits around 60-65% LVR. Your deposit or equity requirement will be 30-40% of the property's value.",
       "to": "Loan-to-value ratios for first mortgages typically max out at 65-70% for most commercial properties. Premium assets in high-demand locations, like retail spaces in established Melbourne shopping districts, might qualify for 75% LVR. Industrial properties, specialised assets, or properties in regional areas often face stricter limits around 60-65% LVR. Your deposit or equity requirement will be 30-40% of the property's value.",
-      "sourcePaths": [
-        "src/content/guides/first-mortgage-loans-primary-property-finance.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "Approval timeframes for commercial first mortgages typically run 4-8 weeks from complete application to settlement, though complex scenarios can extend longer. Straightforward applications with strong financials and standard properties might receive conditional approval within 2-3 weeks. Working with experienced finance brokers can streamline the process by ensuring applications are properly structured and documented from the outset.",
-      "to": "Approval timeframes for commercial first mortgages typically run 4-8 weeks from complete application to settlement, though complex scenarios can extend longer. Straightforward applications with strong financials and standard properties might receive conditional approval within 2-3 weeks. Working with experienced finance brokers can make the process quick by ensuring applications are properly structured and documented from the outset.",
       "sourcePaths": [
         "src/content/guides/first-mortgage-loans-primary-property-finance.md"
       ]
@@ -2368,7 +2303,7 @@
     {
       "kind": "edited",
       "from": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare comprehensive applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.",
-      "to": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can make this process quick while ensuring you access appropriate lender options for your specific property and business situation.",
+      "to": "Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.",
       "sourcePaths": [
         "src/content/guides/first-mortgage-loans-primary-property-finance.md"
       ]
@@ -2376,7 +2311,7 @@
     {
       "kind": "edited",
       "from": "> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage — also called a 2nd mortgage — usually ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.",
-      "to": "> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage, also called a 2nd mortgage usually, ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.",
+      "to": "> **Direct answer:** A first mortgage has the senior registered claim over the property. A second mortgage, also called a 2nd mortgage , usually ranks behind it and is generally repaid from enforcement or sale proceeds only after the first lender’s secured claim and relevant costs. That ranking can be varied by a registered priority agreement or amendment. Refinance or take a new first when the senior facility itself should change. Add a 2nd mortgage when the existing first should stay, the need is defined, usable equity and cash flow support the extra debt, and there is a dated exit.",
       "sourcePaths": [
         "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md"
       ]
@@ -2407,22 +2342,6 @@
     },
     {
       "kind": "edited",
-      "from": "If the only issue is GST at settlement, a narrower facility may be enough. If the deal has multiple timing pressures, a more comprehensive structure may be cleaner.",
-      "to": "If the only issue is GST at settlement, a narrower facility may be enough. If the deal has multiple timing pressures, a more specific structure may be cleaner.",
-      "sourcePaths": [
-        "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "By that point, leverage in the negotiation may already be weaker.",
-      "to": "By that point, work in the negotiation may already be weaker.",
-      "sourcePaths": [
-        "src/content/guides/guarantor-requirements-for-commercial-property-loans.md"
-      ]
-    },
-    {
-      "kind": "edited",
       "from": "## Illustrative evidence pathway — not a client outcome",
       "to": "## Illustrative evidence pathway: not a client outcome",
       "sourcePaths": [
@@ -2443,14 +2362,6 @@
       "to": "> **Direct answer:** Neither private nor bank lending is universally better. Bank debt often suits stable, well-evidenced, longer-term needs that fit policy; private lending may suit a defined commercial transition where structure or timing matters. Compare total cost, conditions, certainty, security, term and exit: not the lender label alone.",
       "sourcePaths": [
         "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "For some borrowers, the right answer is to slow down and prepare a bank refinance. For others, a short-term private mortgage may protect a settlement, unlock equity, or bridge a documented gap while a longer-term outcome is arranged.",
-      "to": "For some borrowers, the right answer is to slow down and prepare a bank refinance. For others, a short-term private mortgage may protect a settlement, get equity, or bridge a documented gap while a longer-term outcome is arranged.",
-      "sourcePaths": [
-        "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md"
       ]
     },
     {
@@ -2483,14 +2394,6 @@
       "to": "## Illustrative decision example: not a client outcome",
       "sourcePaths": [
         "src/content/guides/secured-vs-unsecured-business-loans-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "This path depends on negotiation leverage. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.",
-      "to": "This path depends on negotiation work. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.",
-      "sourcePaths": [
-        "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md"
       ]
     },
     {
@@ -2528,7 +2431,7 @@
     {
       "kind": "edited",
       "from": "Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can leverage inventory alongside other business assets for comprehensive working capital solutions.",
-      "to": "Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can use inventory alongside other business assets for working capital solutions.",
+      "to": "Inventory finance against imported goods provides working capital based on stock values, enabling businesses to maintain adequate inventory levels while managing seasonal variations or growth requirements. [Asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) facilities can leverage inventory alongside other business assets for working capital solutions.",
       "sourcePaths": [
         "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
       ]
@@ -2592,7 +2495,7 @@
     {
       "kind": "edited",
       "from": "The application process requires comprehensive documentation and professional presentation, though established trading relationships and proven track records often enable streamlined processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.",
-      "to": "The application process requires documentation and professional presentation, though established trading relationships and proven track records often enable quick processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.",
+      "to": "The application process requires documentation and professional presentation, though established trading relationships and proven track records often enable streamlined processing and improved terms. Investment in proper documentation and professional advice typically generates returns through improved access and pricing.",
       "sourcePaths": [
         "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md"
       ]
@@ -2625,14 +2528,6 @@
       "kind": "edited",
       "from": "However, this reliance on capital markets means non-banks are more exposed to global volatility. If global bond yields rise or investor sentiment sours (as happened during the GFC and the early days of COVID-19), funding costs for non-banks can spike, forcing them to raise rates or tighten lending criteria. Thus, the liquidity of the secondary market is a direct barometer of the health and competitiveness of the Australian lending landscape.",
       "to": "However, this reliance on capital markets means non-banks are more exposed to global volatility. If global bond yields rise or investor sentiment sours (as happened during the GFC and the early days of COVID-19), funding costs for non-banks can spike, forcing them to raise rates or tighten lending criteria. Thus, the liquidity of the secondary market is a direct barometer of the health and competitiveness of Australian lending.",
-      "sourcePaths": [
-        "src/content/guides/understanding-secondary-mortgage-markets-australia.md"
-      ]
-    },
-    {
-      "kind": "edited",
-      "from": "For business owners and investors, understanding this market provides context to the lending landscape. It explains why non-bank credit can expand or tighten with wholesale conditions, and why green finance and private credit trading attract attention. As technology and ESG demands evolve, the secondary market will remain a driver of liquidity in Australia's financial system.",
-      "to": "For business owners and investors, understanding this market provides context to how lending works. It explains why non-bank credit can expand or tighten with wholesale conditions, and why green finance and private credit trading attract attention. As technology and ESG demands evolve, the secondary market will remain a driver of liquidity in Australia's financial system.",
       "sourcePaths": [
         "src/content/guides/understanding-secondary-mortgage-markets-australia.md"
       ]

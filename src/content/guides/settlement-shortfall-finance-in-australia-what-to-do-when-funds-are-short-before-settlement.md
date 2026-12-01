@@ -94,7 +94,7 @@ A shortfall is easier to solve when the reason is clear. For example, a valuatio
 
 The cleanest solution is sometimes not a loan. If the vendor, counterparty or existing lender will agree to more time, a reduced deposit requirement or amended settlement terms, that may reduce pressure and avoid short-term funding costs.
 
-This path depends on negotiation work. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.
+This path depends on negotiation leverage. Some sellers will not move. Some settlements carry penalties or legal consequences. Before assuming finance is the only answer, ask your solicitor what can be negotiated and what happens if settlement is missed.
 
 ## Option 2: Commercial Property Refinance
 

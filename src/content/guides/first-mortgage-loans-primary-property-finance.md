@@ -144,7 +144,7 @@ Loan-to-value ratios also differ substantially. First mortgage lenders might adv
 
 A Brisbane business might secure a $1.8 million first mortgage on a $3 million property at 7.5% interest. If they need additional capital, they could add a $450,000 [second mortgage](/resources/guides/second-mortgage-loan-equity-access-strategies) at 12% interest, bringing the total lending to $2.25 million (75% LVR). The second mortgage lender accepts higher risk because they're only protected by the remaining $750,000 equity buffer.
 
-Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for quick processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.
+Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.
 
 ## Typical First Mortgage Loan Terms and Rates
 
@@ -180,7 +180,7 @@ Serviceability assessment examines whether your business generates sufficient in
 
 Security documentation includes the property title search, building inspections, environmental assessments, and insurance requirements. Lenders want confidence that the property is legally sound, structurally adequate, and appropriately insured. They'll also examine any encumbrances, easements, or restrictions that might affect the property's value or their security position.
 
-Approval timeframes for commercial first mortgages typically run 4-8 weeks from complete application to settlement, though complex scenarios can extend longer. Straightforward applications with strong financials and standard properties might receive conditional approval within 2-3 weeks. Working with experienced finance brokers can make the process quick by ensuring applications are properly structured and documented from the outset.
+Approval timeframes for commercial first mortgages typically run 4-8 weeks from complete application to settlement, though complex scenarios can extend longer. Straightforward applications with strong financials and standard properties might receive conditional approval within 2-3 weeks. Working with experienced finance brokers can streamline the process by ensuring applications are properly structured and documented from the outset.
 
 ## Key Considerations Before Committing
 
@@ -226,7 +226,7 @@ First mortgage loans represent the cornerstone of commercial property finance in
 
 The key advantages of first mortgages stem from their priority security position. Lower interest rates, higher borrowing capacity, and longer repayment terms all flow from the lender's first claim on the property. For most businesses purchasing commercial property, a first mortgage will provide 65-70% of the funding requirement, with your equity or other financing sources covering the remaining 30-35%.
 
-Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can make this process quick while ensuring you access appropriate lender options for your specific property and business situation.
+Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.
 
 Before committing to a commercial first mortgage, carefully review the loan terms, prepayment restrictions, and interest rate structure. Consider your exit strategy, factor in potential vacancy periods if the property generates rental income, and seek professional advice on the tax and legal implications of your property ownership structure. These considerations help you avoid costly mistakes and structure your first mortgage for long-term success.
 

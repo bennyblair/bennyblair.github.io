@@ -136,10 +136,10 @@ Direct investment in RMBS is usually limited to institutional investors. Some re
 - **[Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)**: comparing secured equity release with revolving credit.
 - **[Intercreditor Agreements](/resources/guides/intercreditor-agreements-second-mortgage-complexity)**: the legal coordination layer when multiple lenders are involved.
 
-## What follows
+## Conclusion
 
 The secondary mortgage market is the invisible backbone of Australian property finance. It connects the local borrower in Sydney or Melbourne with the global capital markets of New York and London. By transforming individual loans into tradable securities, it helps money keep flowing, supports competition, and gives borrowers options beyond the major banks.
 
-For business owners and investors, understanding this market provides context to how lending works. It explains why non-bank credit can expand or tighten with wholesale conditions, and why green finance and private credit trading attract attention. As technology and ESG demands evolve, the secondary market will remain a driver of liquidity in Australia's financial system.
+For business owners and investors, understanding this market provides context to the lending landscape. It explains why non-bank credit can expand or tighten with wholesale conditions, and why green finance and private credit trading attract attention. As technology and ESG demands evolve, the secondary market will remain a driver of liquidity in Australia's financial system.
 
 *This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker that arranges finance for eligible business borrowers and is not the lender. It's a good idea to compare loan products from multiple lenders before applying. See [business.gov.au guidance on applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan). Please consult a licensed financial adviser before making any financial decisions.*

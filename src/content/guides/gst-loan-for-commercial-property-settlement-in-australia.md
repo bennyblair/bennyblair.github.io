@@ -168,7 +168,7 @@ A broader [bridging finance](/resources/guides/bridging-finance-australia-comple
 
 ### The right structure depends on what is actually broken
 
-If the only issue is GST at settlement, a narrower facility may be enough. If the deal has multiple timing pressures, a more specific structure may be cleaner.
+If the only issue is GST at settlement, a narrower facility may be enough. If the deal has multiple timing pressures, a more comprehensive structure may be cleaner.
 
 ## Example scenarios
 

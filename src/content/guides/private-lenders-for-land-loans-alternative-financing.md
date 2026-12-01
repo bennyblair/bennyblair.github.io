@@ -203,7 +203,7 @@ Banks often treat vacant land conservatively, with heavier documentation and a s
 
 No. Private lenders commonly assess purchases before a development approval is issued, if the planning pathway is evidenced. A current approval for the intended use usually supports a more confident view. Land that needs rezoning or unusual concessions is harder. Lenders want a realistic path, not a hope that consent will appear.
 
-## What follows
+## Conclusion
 
 Private lenders assess land loans as a security, purpose and exit problem. Vacant, rural and development sites can be funded for a business purpose when the equity, planning story and repayment event are clear. They are a poor fit when the only plan is to hold land indefinitely.
 

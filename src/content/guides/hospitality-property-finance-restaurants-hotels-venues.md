@@ -190,7 +190,7 @@ There is no standard approval or settlement timetable. Timing depends on documen
 
 Often for goodwill and liquor licence components that a property lender will not fund. It can reduce cash at settlement if the seller will leave money in. It also creates a second security interest that usually needs to rank behind the property mortgage. This page does not quote vendor rates.
 
-## What follows
+## Conclusion
 
 Hospitality property finance is an assessment of freehold or leasehold property, trading and licence together. Hotels, motels, pubs, restaurants and venues fail standard templates when the lender cannot see how the building, the operator and the permissions support repayment.
 
