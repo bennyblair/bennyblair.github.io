@@ -31,12 +31,12 @@ This guide explains the main finance options Australian business owners may comp
 
 ### Related In-Depth Guides
 
-- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — the broader tax debt finance guide.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — compare ATO arrangements with external funding.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — how short-term property-backed funding works.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — cash-flow facilities for Australian SMEs.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when combining debts may help, and when it may not.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare bank and private lender approaches.
+- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: the broader tax debt finance guide.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare ATO arrangements with external funding.
+- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: how short-term property-backed funding works.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow facilities for Australian SMEs.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when combining debts may help, and when it may not.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare bank and private lender approaches.
 
 ### At a Glance
 
@@ -157,11 +157,11 @@ For borrowers weighing private and bank lender options, the [private lending vs 
 
 ## Related Guides
 
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — start here for the broader tax debt finance framework.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — compare internal ATO arrangements with external funding.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding explained.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — business cash-flow facilities and alternatives.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — when combining obligations may help or hurt.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: start here for the broader tax debt finance framework.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare internal ATO arrangements with external funding.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding explained.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business cash-flow facilities and alternatives.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when combining obligations may help or hurt.
 
 ## Frequently Asked Questions
 

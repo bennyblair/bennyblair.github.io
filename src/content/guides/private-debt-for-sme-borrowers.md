@@ -27,12 +27,12 @@ For Emet Capital, private debt is not a shortcut around weak fundamentals. It is
 
 ### Related In-Depth Guides
 
-- **[Private Debt Australia](/resources/guides/private-debt-australia)** — broader market context for commercial private debt.
-- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — how private lending works across common borrower scenarios.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — practical differences between private and bank assessment.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — mainstream and alternative working-capital options.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — when refinancing multiple obligations may help.
-- **[Commercial Property Refinancing](/services/refinancing-solutions)** — longer-term refinance pathways for property-backed SMEs.
+- **[Private Debt Australia](/resources/guides/private-debt-australia)**: broader market context for commercial private debt.
+- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: how private lending works across common borrower scenarios.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: practical differences between private and bank assessment.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: mainstream and alternative working-capital options.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: when refinancing multiple obligations may help.
+- **[Commercial Property Refinancing](/services/refinancing-solutions)**: longer-term refinance pathways for property-backed SMEs.
 
 ## At a Glance
 

@@ -44,12 +44,12 @@ The practical test is where the cash gap starts and where repayment comes from. 
 
 ### Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — A broader guide to supplier payments, imports, and trade-cycle funding.
-- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — Useful when the pressure continues after goods arrive and cash gets trapped in stock.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Best compared when the funding gap starts after you issue invoices.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — A broader working-capital option when the issue is not limited to one trade cycle.
-- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — Helpful for comparing receivables-led funding against procurement-led funding.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Useful if bank-style trade facilities are not the only option on the table.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: A broader guide to supplier payments, imports, and trade-cycle funding.
+- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: Useful when the pressure continues after goods arrive and cash gets trapped in stock.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Best compared when the funding gap starts after you issue invoices.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: A broader working-capital option when the issue is not limited to one trade cycle.
+- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: Helpful for comparing receivables-led funding against procurement-led funding.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Useful if bank-style trade facilities are not the only option on the table.
 
 ---
 
@@ -292,11 +292,11 @@ That is usually where the right funding structure starts.
 
 ## Related Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — Start here if you want the broader import and supplier-payment view.
-- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)** — Best if goods are landing but cash is still trapped in stock.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Compare this when the gap starts after invoicing.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — Useful when the funding issue is wider than one procurement cycle.
-- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)** — A good comparison if you want a broader supply-chain funding lens.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: Start here if you want the broader import and supplier-payment view.
+- **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: Best if goods are landing but cash is still trapped in stock.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Compare this when the gap starts after invoicing.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Useful when the funding issue is wider than one procurement cycle.
+- **[Debtor Finance & Supply Chain Finance](/resources/guides/debtor-finance-supply-chain-finance-australia)**: A good comparison if you want a broader supply-chain funding lens.
 
 ---
 

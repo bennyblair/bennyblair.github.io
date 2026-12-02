@@ -27,12 +27,12 @@ This guide explains how personal guarantees work in Australian business lending,
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — how short-term business funding is assessed and structured
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — flexible non-bank funding for commercial borrowers
-- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)** — what changes when business debt is supported by property equity
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — using equity behind an existing first mortgage
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed finance for urgent business purposes
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — consolidating commercial obligations without hiding the underlying issue
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: how short-term business funding is assessed and structured
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: flexible non-bank funding for commercial borrowers
+- **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)**: what changes when business debt is supported by property equity
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: using equity behind an existing first mortgage
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed finance for urgent business purposes
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consolidating commercial obligations without hiding the underlying issue
 
 ## At a Glance
 
@@ -142,11 +142,11 @@ We also encourage borrowers to involve their lawyer and accountant early. A brok
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial property finance structures and assessment factors
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — using receivables rather than property as the core funding support
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — funding supported by equipment, vehicles, or business assets
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — guarantees in acquisition and succession funding structures
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — comparing mainstream and non-bank commercial lending appetite
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property finance structures and assessment factors
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: using receivables rather than property as the core funding support
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: funding supported by equipment, vehicles, or business assets
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: guarantees in acquisition and succession funding structures
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing mainstream and non-bank commercial lending appetite
 
 ## Frequently Asked Questions
 

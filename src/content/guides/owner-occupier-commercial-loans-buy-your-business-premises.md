@@ -26,12 +26,12 @@ Read this guide alongside the [commercial property loans Australia complete guid
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — the broader framework for buying and refinancing commercial property.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — explains how lenders test rent, cash flow, and repayment capacity.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** — useful for planning contribution, costs, and retained cash.
-- **[How to Buy Commercial Property Step by Step](/resources/guides/how-to-buy-commercial-property-step-by-step-guide)** — maps the acquisition and settlement sequence.
-- **[First Commercial Property Loan for Startup Business Owners](/resources/guides/commercial-property-loans-for-startups-first-time-buyers)** — relevant where the business is newer or buying premises for the first time.
-- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)** — compare lender appetite and flexibility.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: the broader framework for buying and refinancing commercial property.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: explains how lenders test rent, cash flow, and repayment capacity.
+- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: useful for planning contribution, costs, and retained cash.
+- **[How to Buy Commercial Property Step by Step](/resources/guides/how-to-buy-commercial-property-step-by-step-guide)**: maps the acquisition and settlement sequence.
+- **[First Commercial Property Loan for Startup Business Owners](/resources/guides/commercial-property-loans-for-startups-first-time-buyers)**: relevant where the business is newer or buying premises for the first time.
+- **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: compare lender appetite and flexibility.
 
 ## First Checks Before Buying Your Business Premises
 
@@ -150,11 +150,11 @@ It may be considered where timing is tight, the file is complex, or bank policy 
 
 ## Related Guides
 
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — understand the main commercial property finance framework.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** — prepare the income side of the file.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** — plan contribution and costs.
-- **[How to Buy Commercial Property Step by Step](/resources/guides/how-to-buy-commercial-property-step-by-step-guide)** — map purchase and settlement stages.
-- **[First Commercial Property Loan for Startup Business Owners](/resources/guides/commercial-property-loans-for-startups-first-time-buyers)** — prepare a first-time buyer file.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — keep the operating business funded after settlement.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand the main commercial property finance framework.
+- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: prepare the income side of the file.
+- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: plan contribution and costs.
+- **[How to Buy Commercial Property Step by Step](/resources/guides/how-to-buy-commercial-property-step-by-step-guide)**: map purchase and settlement stages.
+- **[First Commercial Property Loan for Startup Business Owners](/resources/guides/commercial-property-loans-for-startups-first-time-buyers)**: prepare a first-time buyer file.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: keep the operating business funded after settlement.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

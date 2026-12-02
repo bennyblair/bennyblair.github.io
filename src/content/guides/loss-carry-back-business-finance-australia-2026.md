@@ -26,12 +26,12 @@ This guide explains how to think about that gap from a commercial finance perspe
 
 ### Related In-Depth Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — The main business cash-flow funding guide for short-term operational pressure.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — Useful when tax, supplier, and lender obligations are stacking up.
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — Explains funding options when tax debt is already part of the pressure.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — Relevant when unpaid invoices are the cleanest repayment source.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — Covers funding supported by equipment, receivables, or other business assets.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — A broader property-backed finance hub for business borrowers with usable security.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: The main business cash-flow funding guide for short-term operational pressure.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: Useful when tax, supplier, and lender obligations are stacking up.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: Explains funding options when tax debt is already part of the pressure.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Relevant when unpaid invoices are the cleanest repayment source.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: Covers funding supported by equipment, receivables, or other business assets.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: A broader property-backed finance hub for business borrowers with usable security.
 
 ### At a Glance
 
@@ -125,7 +125,7 @@ We would usually start with three questions: what is the urgent need, what suppo
 
 If the business has strong receivables, the conversation may move toward invoice finance. If it owns usable equipment or stock, asset-backed lending may be relevant. If the business owns property and the deadline is compressed, a second mortgage, bridging finance, or short-term private lending structure may be considered. If the issue is several debts maturing at once, [business debt consolidation](/resources/guides/business-debt-consolidation-australia) may be part of the discussion.
 
-The tax benefit can help explain the story, but it should not be the only pillar. A more robust file usually has multiple repayment supports: trading cash flow, invoice collections, asset sale, refinance, confirmed contract receipts, or a documented tax event.
+The tax benefit can help explain the story, but it should not be the only pillar. A more useful file usually has multiple repayment supports: trading cash flow, invoice collections, asset sale, refinance, confirmed contract receipts, or a documented tax event.
 
 ## Common Mistakes to Avoid
 
@@ -165,10 +165,10 @@ No. Emet Capital does not provide tax or financial advice. We help eligible comm
 
 ## Related Guides
 
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — Compare tax-payment timing with external funding options.
-- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)** — Useful where a payment arrangement is no longer available.
-- **[Commercial Property Refinance After Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — For property-backed borrowers seeking a new path after a mainstream decline.
-- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)** — Explains when private credit replaces bank finance for business borrowers.
-- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)** — Relevant when equipment or receivables support the funding request.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: Compare tax-payment timing with external funding options.
+- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)**: Useful where a payment arrangement is no longer available.
+- **[Commercial Property Refinance After Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: For property-backed borrowers seeking a new path after a mainstream decline.
+- **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: Explains when private credit replaces bank finance for business borrowers.
+- **[Asset-Backed Business Loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia)**: Relevant when equipment or receivables support the funding request.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

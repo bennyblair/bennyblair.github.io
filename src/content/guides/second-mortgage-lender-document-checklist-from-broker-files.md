@@ -25,12 +25,12 @@ For Australian business borrowers, the checklist matters because a second mortga
 
 ### Related In-Depth Guides
 
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — the main pillar guide for Australian business second mortgages.
-- **[Second Mortgage Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)** — compare common equity-release use cases.
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)** — useful when the goal is to preserve the first mortgage.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — educational comparison of caveat security and registered second mortgages.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial-property finance context.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare assessment style and timing across lender types.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: the main pillar guide for Australian business second mortgages.
+- **[Second Mortgage Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)**: compare common equity-release use cases.
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: useful when the goal is to preserve the first mortgage.
+- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial-property finance context.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare assessment style and timing across lender types.
 
 ## At a Glance
 
@@ -172,11 +172,11 @@ Before seeking lender terms, confirm you can answer these questions:
 
 ## Related Guides
 
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — main second-mortgage pillar guide.
-- **[Second Mortgage Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)** — use cases for releasing property equity.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — compare refinance exits and alternatives.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — for files involving multiple payout letters.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — for cash-flow-driven requests.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: main second-mortgage pillar guide.
+- **[Second Mortgage Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)**: use cases for releasing property equity.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare refinance exits and alternatives.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: for files involving multiple payout letters.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: for cash-flow-driven requests.
 
 ## Frequently Asked Questions
 

@@ -32,12 +32,12 @@ This guide explains how used equipment finance works in Australia, what lenders 
 
 ### Related In-Depth Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — the main guide to funding business equipment and asset purchases.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — how business assets can support commercial lending.
-- **[Equipment Sale and Leaseback Finance](/resources/guides/equipment-sale-and-leaseback-finance-australia)** — using owned equipment to release working capital.
-- **[Equipment Finance Balloon Payment Refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia)** — options when an existing asset finance balloon is due.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — broader cash-flow funding for business borrowers.
-- **[Business Overdraft Alternatives Australia](/resources/guides/business-overdraft-alternatives-australia)** — compare lines of credit, invoice finance, and secured working capital.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: the main guide to funding business equipment and asset purchases.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: how business assets can support commercial lending.
+- **[Equipment Sale and Leaseback Finance](/resources/guides/equipment-sale-and-leaseback-finance-australia)**: using owned equipment to release working capital.
+- **[Equipment Finance Balloon Payment Refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia)**: options when an existing asset finance balloon is due.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader cash-flow funding for business borrowers.
+- **[Business Overdraft Alternatives Australia](/resources/guides/business-overdraft-alternatives-australia)**: compare lines of credit, invoice finance, and secured working capital.
 
 ### At a Glance
 
@@ -158,11 +158,11 @@ If the business is comparing bank and non-bank options, [private lending versus 
 
 ## Related Guides
 
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — understand the broader equipment finance landscape.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — compare equipment, receivables, and property-backed security.
-- **[Equipment Sale and Leaseback Finance](/resources/guides/equipment-sale-and-leaseback-finance-australia)** — release capital from already-owned assets.
-- **[Equipment Finance Balloon Payment Refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia)** — manage an upcoming asset finance balloon.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — fund broader short-term business cash-flow needs.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: understand the broader equipment finance landscape.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare equipment, receivables, and property-backed security.
+- **[Equipment Sale and Leaseback Finance](/resources/guides/equipment-sale-and-leaseback-finance-australia)**: release capital from already-owned assets.
+- **[Equipment Finance Balloon Payment Refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia)**: manage an upcoming asset finance balloon.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: fund broader short-term business cash-flow needs.
 
 ## FAQ
 

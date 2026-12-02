@@ -29,12 +29,12 @@ This guide explains when supplier deposit finance may fit, when it should be avo
 
 ### Related In-Depth Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — relevant when the supplier deposit relates to imports or inventory purchases.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare broader cash-flow facilities before using short-term funding.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — useful when confirmed invoices are the repayment source.
-- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand non-bank assessment for time-sensitive commercial funding.
-- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)** — compare funding logic for larger strategic transactions.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — relevant where property security supports a short-term business facility.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: relevant when the supplier deposit relates to imports or inventory purchases.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare broader cash-flow facilities before using short-term funding.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: useful when confirmed invoices are the repayment source.
+- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand non-bank assessment for time-sensitive commercial funding.
+- **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: compare funding logic for larger strategic transactions.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: relevant where property security supports a short-term business facility.
 
 ### At a Glance
 
@@ -139,11 +139,11 @@ Invoice finance may help repay or reduce supplier deposit finance once goods are
 
 ## Related Guides
 
-- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)** — a natural adjacent guide for import and supplier payment timing.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — useful once goods are delivered and invoices are issued.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare broader cash-flow funding options.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare speed, flexibility, and cost trade-offs.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — relevant if property security supports the facility.
+- **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: a natural adjacent guide for import and supplier payment timing.
+- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: useful once goods are delivered and invoices are issued.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare broader cash-flow funding options.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare speed, flexibility, and cost trade-offs.
+- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: relevant if property security supports the facility.
 
 ## Bottom Line
 

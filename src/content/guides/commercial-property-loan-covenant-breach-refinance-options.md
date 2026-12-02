@@ -29,13 +29,13 @@ This guide explains refinance options after a commercial property loan covenant 
 
 ### Related In-Depth Guides
 
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — The main guide to refinancing secured commercial property debt.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — A broad guide to how commercial property lending is assessed.
-- **[Commercial Property Loan Covenants](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)** — What covenants are and what can happen after a breach.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — How bank and private lender assessment can differ.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — How private lending works for eligible commercial borrowers.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — How second-ranking security may support business funding.
-- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — Options when a refinance request is declined or not renewed.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: The main guide to refinancing secured commercial property debt.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: A broad guide to how commercial property lending is assessed.
+- **[Commercial Property Loan Covenants](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)**: What covenants are and what can happen after a breach.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How bank and private lender assessment can differ.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: How private lending works for eligible commercial borrowers.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: How second-ranking security may support business funding.
+- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)**: Options when a refinance request is declined or not renewed.
 
 ## At a Glance
 
@@ -209,11 +209,11 @@ Borrowers with limited financial documentation may also need to understand how a
 
 ## Related Guides
 
-- **[Commercial Mortgage Rates in Australia](/resources/guides/commercial-mortgage-rates-australia-complete-guide)** — Why pricing varies by risk, security, term, and lender type.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How business assets may support funding structures.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — When broader business cash flow is part of the pressure.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Short-term secured funding context for eligible commercial borrowers.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — A comparison of lender assessment styles.
+- **[Commercial Mortgage Rates in Australia](/resources/guides/commercial-mortgage-rates-australia-complete-guide)**: Why pricing varies by risk, security, term, and lender type.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets may support funding structures.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: When broader business cash flow is part of the pressure.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Short-term secured funding context for eligible commercial borrowers.
+- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A comparison of lender assessment styles.
 
 ## FAQ
 

@@ -29,12 +29,12 @@ Emet Capital helps eligible business borrowers compare structures such as [ATO t
 
 ### Related In-Depth Guides
 
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — start here if the main issue is an unpaid tax balance.
-- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)** — compare options when a payment arrangement is declined or no longer workable.
-- **[ATO Garnishee Notice Finance](/resources/guides/ato-garnishee-notice-finance-for-australian-businesses)** — useful where enforcement pressure has already escalated.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — relevant when tax debt is one part of a wider commercial debt stack.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare tax-debt funding with ordinary cash-flow support.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — understand property-backed options for time-sensitive business-purpose funding.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: start here if the main issue is an unpaid tax balance.
+- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)**: compare options when a payment arrangement is declined or no longer workable.
+- **[ATO Garnishee Notice Finance](/resources/guides/ato-garnishee-notice-finance-for-australian-businesses)**: useful where enforcement pressure has already escalated.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: relevant when tax debt is one part of a wider commercial debt stack.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare tax-debt funding with ordinary cash-flow support.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: understand property-backed options for time-sensitive business-purpose funding.
 
 ## At a Glance
 
@@ -171,11 +171,11 @@ Yes. Tax debt can involve accounting, cash-flow, compliance, and director-risk i
 
 ## Related Guides
 
-- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — understand the broader tax-debt funding framework.
-- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)** — compare next steps after a payment-plan issue.
-- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)** — useful when tax debt is one of several commercial obligations.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare tax pressure with ordinary cash-flow finance.
-- **[Commercial Property Refinancing](/services/refinancing-solutions)** — relevant where property equity can support a longer-term structure.
-- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — compare flexible business-purpose property-backed lending.
+- **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: understand the broader tax-debt funding framework.
+- **[ATO Payment Plan Refused](/resources/guides/ato-payment-plan-refused-business-finance-options-australia)**: compare next steps after a payment-plan issue.
+- **[Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)**: useful when tax debt is one of several commercial obligations.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare tax pressure with ordinary cash-flow finance.
+- **[Commercial Property Refinancing](/services/refinancing-solutions)**: relevant where property equity can support a longer-term structure.
+- **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: compare flexible business-purpose property-backed lending.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

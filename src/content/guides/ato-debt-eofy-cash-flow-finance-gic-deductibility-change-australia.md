@@ -27,12 +27,12 @@ The practical point is simple: if a business owes the ATO, the funding question 
 
 ### Related In-Depth Guides
 
-- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — compare funding options when ATO debt is already creating pressure.
-- **[BAS Debt Finance for Australian Businesses](/resources/guides/bas-debt-finance-for-australian-businesses)** — understand BAS arrears, lodgement status, and lender evidence.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)** — compare payment plans with commercial funding structures.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — review broader short-term cash-flow finance options.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — see when multiple liabilities may need one restructure.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand private lender roles where timing or documents are complex.
+- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: compare funding options when ATO debt is already creating pressure.
+- **[BAS Debt Finance for Australian Businesses](/resources/guides/bas-debt-finance-for-australian-businesses)**: understand BAS arrears, lodgement status, and lender evidence.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare payment plans with commercial funding structures.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: review broader short-term cash-flow finance options.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: see when multiple liabilities may need one restructure.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand private lender roles where timing or documents are complex.
 
 ## At a Glance
 
@@ -162,10 +162,10 @@ Useful documents include tax portal evidence, current ATO balance, lodgement sta
 
 ## Related Guides
 
-- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — detailed guide to tax-debt funding scenarios.
-- **[BAS Debt Finance for Australian Businesses](/resources/guides/bas-debt-finance-for-australian-businesses)** — BAS arrears and lodgement evidence explained.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare short-term business cash-flow options.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)** — review wider liability restructures.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand private lending in complex timing scenarios.
+- **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: detailed guide to tax-debt funding scenarios.
+- **[BAS Debt Finance for Australian Businesses](/resources/guides/bas-debt-finance-for-australian-businesses)**: BAS arrears and lodgement evidence explained.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare short-term business cash-flow options.
+- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: review wider liability restructures.
+- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: understand private lending in complex timing scenarios.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

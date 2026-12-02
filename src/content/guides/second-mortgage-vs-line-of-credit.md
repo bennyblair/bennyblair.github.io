@@ -29,7 +29,7 @@ pillar: 1st & 2nd Mortgages for Business
 
 # Second Mortgage vs Line of Credit: Which to Choose?
 
-Business owners seeking additional capital often face a choice between second mortgages and lines of credit. Both leverage property equity. Both provide access to funds without disturbing existing first mortgage arrangements. But they work differently and suit different scenarios.
+Business owners seeking additional capital often face a choice between second mortgages and lines of credit. Both use property equity. Both provide access to funds without disturbing existing first mortgage arrangements. But they work differently and suit different scenarios.
 
 This guide explains how second mortgages and lines of credit compare, when each makes sense, and what factors should drive your decision. For businesses considering [first and second mortgage structures](/services/first-second-mortgages), this comparison provides essential context for informed financing decisions.
 
@@ -41,14 +41,14 @@ This guide explains how second mortgages and lines of credit compare, when each 
 - **Lines of credit** offer revolving access to approved limits with flexible drawdown and repayment within set parameters
 - Second mortgages suit one-time capital needs with clear repayment pathways
 - Lines of credit work better for ongoing working capital needs and fluctuating cash flow requirements
-- Cost structures differ significantly—second mortgages charge interest on the full amount, lines of credit only on drawn balances
+- Cost structures differ significantly. Second mortgages charge interest on the full amount, lines of credit only on drawn balances
 - Your choice should match funding purpose, cash flow pattern, and repayment certainty
 
 ## Who This Is For
 
 This comparison is for business owners, property investors, and companies seeking additional capital beyond existing first mortgage facilities. You may need funds for business expansion, equipment purchases, debt consolidation, property acquisitions, or working capital requirements.
 
-This is commercial and business-purpose lending only—no consumer credit or residential home loans. Borrowers require appropriate business structures (company, trust, or SMSF) and own property equity available for additional borrowing.
+This is commercial and business-purpose lending only. No consumer credit or residential home loans. Borrowers require appropriate business structures (company, trust, or SMSF) and own property equity available for additional borrowing.
 
 ## What is a Second Mortgage?
 
@@ -74,7 +74,7 @@ This flexibility makes lines of credit popular for businesses with variable cash
 
 **Key characteristics:**
 - Approved credit limit with flexible drawdown
-- Revolving facility—repayments restore available credit
+- Revolving facility: repayments restore available credit
 - Interest charged only on drawn balance, not full limit
 - May include minimum monthly payment requirements
 - Typically secured as second mortgage behind existing first mortgage
@@ -96,7 +96,7 @@ Business owners with multiple high-interest debts may consolidate into a single 
 Investors acquiring additional property may use a second mortgage against existing holdings to fund the deposit or full purchase. This is a one-time capital requirement with repayment linked to rental income or eventual property sale.
 
 **Time-sensitive opportunities:**
-When a business opportunity requires immediate capital—such as stock purchases, contract deposits, or acquisition opportunities—a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.
+When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.
 
 **Key advantages:**
 - Predictable repayment structure
@@ -163,7 +163,7 @@ In this scenario, the line of credit costs significantly less because you're onl
 
 ## Cash Flow and Repayment Flexibility
 
-Second mortgages typically require structured monthly payments—either interest-only or principal and interest. This creates predictable obligations but limited flexibility. If business cash flow improves and you want to reduce debt, you may face early repayment penalties or break costs.
+Second mortgages typically require structured monthly payments: either interest-only or principal and interest. This creates predictable obligations but limited flexibility. If business cash flow improves and you want to reduce debt, you may face early repayment penalties or break costs.
 
 Lines of credit offer more flexibility. Minimum monthly payments (usually interest on drawn balance) are required, but you can make additional repayments anytime to reduce the drawn balance and restore available credit. This suits businesses with variable income or those who want flexibility to reduce borrowing costs when cash flow permits.
 
@@ -233,7 +233,7 @@ This combination provides both lump sum funding for the specific renovation and 
 
 Both second mortgages and lines of credit may offer tax deductibility of interest when funds are used for business purposes. This depends on your business structure, how funds are deployed, and current tax regulations.
 
-Second mortgages create straightforward accounting—interest expense is consistent and predictable based on the loan balance.
+Second mortgages create straightforward accounting. Interest expense is consistent and predictable based on the loan balance.
 
 Lines of credit require more active tracking since interest expense fluctuates with the drawn balance. Your accounting system needs to accommodate variable interest charges and track drawdowns against specific business purposes for tax substantiation.
 
@@ -295,7 +295,7 @@ A business owner has accumulated $250,000 across multiple credit cards, short-te
 
 - Second mortgages provide lump sum funding with structured repayments, best for specific one-time capital needs
 - Lines of credit offer revolving access with interest charged only on drawn balances, ideal for fluctuating capital requirements
-- Cost efficiency depends on usage pattern—lines of credit can be cheaper if you don't use full capacity, but more expensive if fully drawn
+- Cost efficiency depends on usage pattern. Lines of credit can be cheaper if you don't use full capacity, but more expensive if fully drawn
 - Both structures sit in second position behind first mortgages and are secured against property equity
 - Your choice should align with funding purpose, cash flow patterns, and whether you value predictability or flexibility
 - Consider tax implications, first mortgage lender restrictions, and switching costs before committing to either structure
@@ -320,7 +320,7 @@ Both structures are secured against property. Failure to meet repayment obligati
 
 ### Can I convert a second mortgage to a line of credit later?
 
-Yes, but it requires refinancing—discharging the existing second mortgage and establishing a new line of credit facility. This involves new application, valuation, legal documentation, and associated costs. Choose carefully upfront to avoid expensive restructuring later.
+Yes, but it requires refinancing: discharging the existing second mortgage and establishing a new line of credit facility. This involves new application, valuation, legal documentation, and associated costs. Choose carefully upfront to avoid expensive restructuring later.
 
 ### Do I pay interest on a line of credit if I don't use it?
 
@@ -328,7 +328,7 @@ Generally no interest on undrawn amounts, though some lenders charge line fees (
 
 ### Which option gives me more control over repayment?
 
-Lines of credit provide more flexibility—you can make additional repayments anytime to reduce drawn balance and interest costs without penalties. Second mortgages often have fixed repayment schedules and may charge early repayment fees or break costs if you repay ahead of schedule.
+Lines of credit provide more flexibility. You can make additional repayments anytime to reduce drawn balance and interest costs without penalties. Second mortgages often have fixed repayment schedules and may charge early repayment fees or break costs if you repay ahead of schedule.
 
 ## How a Property-Backed Line of Credit Behaves in Practice
 
@@ -345,11 +345,11 @@ A line of credit should also be compared with an overdraft. Both can support var
 
 ## Related Guides
 
-- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — Comprehensive guide to second mortgage structures, applications, and scenarios
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — How to leverage business assets for funding
-- **[Commercial Real Estate Lenders Australia Directory](/resources/guides/commercial-property-lenders-in-australia-complete-directory)** — Complete directory of commercial lenders
-- **[What is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Understanding private lending structures and use cases
-- **[Case Studies: Business Finance](/resources/case-studies)** — Real examples of business lending scenarios we've supported
+- **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: A guide to second mortgage structures, applications, and scenarios
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How to use business assets for funding
+- **[Commercial Real Estate Lenders Australia Directory](/resources/guides/commercial-property-lenders-in-australia-complete-directory)**: Complete directory of commercial lenders
+- **[What is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Understanding private lending structures and use cases
+- **[Case Studies: Business Finance](/resources/case-studies)**: Real examples of business lending scenarios we've supported
 
 ---
 

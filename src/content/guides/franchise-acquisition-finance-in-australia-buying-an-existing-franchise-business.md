@@ -30,12 +30,12 @@ This guide explains how lenders look at franchise purchases, when bank or privat
 
 ### Related In-Depth Guides
 
-- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)** — the main guide to funding business purchases and acquisition structures.
-- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — how private lenders assess speed, security, and exit strategy.
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — context where commercial property security supports a transaction.
-- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)** — funding principles for equipment, vehicles, and other business assets.
-- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)** — useful where the franchise includes equipment or fitout funding needs.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — options for cash-flow pressure after settlement.
+- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)**: the main guide to funding business purchases and acquisition structures.
+- **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: how private lenders assess speed, security, and exit strategy.
+- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: context where commercial property security supports a transaction.
+- **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: funding principles for equipment, vehicles, and other business assets.
+- **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: useful where the franchise includes equipment or fitout funding needs.
+- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: options for cash-flow pressure after settlement.
 
 ## At a Glance
 
@@ -166,10 +166,10 @@ The required working capital depends on the business model, wages, rent, supplie
 
 ## Related Guides
 
-- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)** — broader acquisition finance structures for business buyers.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — options where refinance is part of the acquisition exit.
-- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)** — funding context for businesses with receivables or timing gaps.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding context for urgent commercial transactions.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — property-backed business funding where existing security remains in place.
+- **[Business Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)**: broader acquisition finance structures for business buyers.
+- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: options where refinance is part of the acquisition exit.
+- **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding context for businesses with receivables or timing gaps.
+- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding context for urgent commercial transactions.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: property-backed business funding where existing security remains in place.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.
