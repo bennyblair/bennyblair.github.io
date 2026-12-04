@@ -17,6 +17,8 @@ export const EM_DASH_ENCODING_RE = /(?:\u2014|\u2015|&mdash;?|&#0*8212(?![0-9]);
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const HUMANISE_DATA_DIR = path.join(repoRoot, "data", "editorial-remediations");
+export const CONTENT_REPAIR_DIR = path.join(repoRoot, "data", "seo-repairs");
+export const CONTENT_REPAIR_FILENAME_RE = /^repair_[a-z0-9-]+\.json$/;
 
 const HUMANISE_TELL_RES = [
   /leverage/i,
@@ -214,10 +216,82 @@ function hex40(value) {
   return typeof value === "string" && /^[a-fA-F0-9]{40}$/.test(value);
 }
 
-export function classifyHumaniseFileBytes(contents, file = {}) {
+export function loadContentRepairPages(directory = CONTENT_REPAIR_DIR) {
+  const pages = [];
+  if (!fs.existsSync(directory)) return pages;
+  for (const name of fs.readdirSync(directory).sort()) {
+    if (!CONTENT_REPAIR_FILENAME_RE.test(name)) continue;
+    let parsed;
+    try {
+      parsed = JSON.parse(fs.readFileSync(path.join(directory, name), "utf8"));
+    } catch {
+      continue;
+    }
+    if (!Array.isArray(parsed?.pages)) continue;
+    for (const page of parsed.pages) {
+      if (!page || typeof page !== "object" || Array.isArray(page)) continue;
+      const sourcePath = normalizeRepoPath(page.sourcePath);
+      if (!HUMANISE_SOURCE_PATH_RE.test(sourcePath)) continue;
+      if (!hex64(page.beforeSha256) || !hex64(page.afterSha256)) continue;
+      pages.push({
+        sourcePath,
+        beforeSha256: page.beforeSha256,
+        afterSha256: page.afterSha256,
+        repairId: typeof parsed.repairId === "string" ? parsed.repairId : name,
+      });
+    }
+  }
+  return pages;
+}
+
+export function resolveContentRepairPages(options = {}) {
+  if (Object.prototype.hasOwnProperty.call(options, "contentRepairs")) {
+    return Array.isArray(options.contentRepairs) ? options.contentRepairs : [];
+  }
+  return loadContentRepairPages(options.repairDir);
+}
+
+export function isCurrentHashOnContentRepairChain(currentHash, startHash, edges) {
+  if (!hex64(currentHash) || !hex64(startHash) || currentHash === startHash) return false;
+  const byBefore = new Map();
+  for (const edge of edges || []) {
+    if (!hex64(edge?.beforeSha256) || !hex64(edge?.afterSha256)) continue;
+    if (!byBefore.has(edge.beforeSha256)) byBefore.set(edge.beforeSha256, []);
+    byBefore.get(edge.beforeSha256).push(edge.afterSha256);
+  }
+  const seen = new Set([startHash]);
+  const queue = [startHash];
+  while (queue.length) {
+    const hash = queue.shift();
+    for (const next of byBefore.get(hash) || []) {
+      if (next === currentHash) return true;
+      if (seen.has(next)) continue;
+      seen.add(next);
+      queue.push(next);
+    }
+  }
+  return false;
+}
+
+export function isHumaniseFileSupersededByContentRepair(currentHash, file = {}, repairs = []) {
+  const sourcePath = normalizeRepoPath(file.sourcePath);
+  const startHash = file.afterSha256;
+  if (!sourcePath || !hex64(startHash) || !hex64(currentHash) || currentHash === startHash) return false;
+  const edges = [];
+  for (const page of repairs || []) {
+    if (normalizeRepoPath(page.sourcePath) !== sourcePath) continue;
+    if (!hex64(page.beforeSha256) || !hex64(page.afterSha256)) continue;
+    edges.push({ beforeSha256: page.beforeSha256, afterSha256: page.afterSha256 });
+  }
+  return isCurrentHashOnContentRepairChain(currentHash, startHash, edges);
+}
+
+export function classifyHumaniseFileBytes(contents, file = {}, options = {}) {
   const hash = sha256Utf8(contents);
   if (hex64(file.afterSha256) && hash === file.afterSha256) return "applied";
   if (hex64(file.beforeSha256) && hash === file.beforeSha256) return "pending";
+  const repairs = resolveContentRepairPages(options);
+  if (isHumaniseFileSupersededByContentRepair(hash, file, repairs)) return "superseded";
   if (hex64(file.afterSha256) || hex64(file.beforeSha256)) return "drift";
   return "unknown";
 }
@@ -589,11 +663,13 @@ export function validateHumaniseRemediation(data, options = {}) {
   if (typeof readFile === "function") {
     const fileContents = new Map();
     const fileStates = new Map();
+    const contentRepairs = resolveContentRepairPages(options);
+    const classifyOptions = { contentRepairs };
     for (const sourcePath of sourcePaths) {
       try {
         const contents = readFile(sourcePath);
         fileContents.set(sourcePath, contents);
-        const state = classifyHumaniseFileBytes(contents, filesByPath.get(sourcePath));
+        const state = classifyHumaniseFileBytes(contents, filesByPath.get(sourcePath), classifyOptions);
         fileStates.set(sourcePath, state);
         if (state === "drift") {
           errors.push(`${sourcePath}: bytes drifted from beforeSha256 and afterSha256`);
@@ -611,7 +687,10 @@ export function validateHumaniseRemediation(data, options = {}) {
           errors.push(`from occurs in frontmatter of ${sourcePath}: ${quote(pair.from)}`);
         }
         const state = fileStates.get(sourcePath);
-        const requireFromPresent = options.requireFromPresent !== false && state !== "applied" && state !== "drift";
+        const requireFromPresent = options.requireFromPresent !== false
+          && state !== "applied"
+          && state !== "drift"
+          && state !== "superseded";
         if (requireFromPresent) {
           const unprotected = findUnprotectedFromLines(contents, [pair.from]);
           if (!unprotected.length) {
@@ -649,7 +728,12 @@ export function loadHumaniseRemediations(directory = HUMANISE_DATA_DIR, options 
     } catch {
       continue;
     }
-    const errors = validateHumaniseRemediation(parsed, { readFile, knownFrom, requireFromPresent: false });
+    const errors = validateHumaniseRemediation(parsed, {
+      ...options,
+      readFile,
+      knownFrom,
+      requireFromPresent: false,
+    });
     if (errors.length) continue;
     const next = pairsByPathFromHumaniseData(parsed);
     for (const [sourcePath, pairs] of next) {
