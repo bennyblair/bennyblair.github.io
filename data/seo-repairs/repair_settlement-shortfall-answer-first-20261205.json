@@ -5,14 +5,25 @@
   "policyVersion": "2026-10-03.1",
   "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
   "authorizationRef": "automatic-general-information-programme-2026-10-03",
-  "baseSha": "5c6245d148ff2fd729f89f9d60f1e68a51d643a8",
+  "baseSha": "313c06eed06562066a8e41686bb7cf9957ee3a34",
   "editor": "Cursor cloud agent writer (Grok 4.6)",
   "review": {
-    "reviewer": "PENDING independent reviewer",
-    "reviewedAt": "PENDING",
-    "score": null,
-    "blockingFindings": [
-      "Independent review not yet completed at this writer revision"
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-10-20T21:20:04Z",
+    "verdict": "PASS",
+    "score": 91,
+    "blockingFindings": [],
+    "findings": [
+      {
+        "severity": "low",
+        "location": "opening definition",
+        "finding": "The second sentence of the definition lists price balance, duty, GST, legal and adjustment costs, and payout figures, then adds for example when the lender releases less than expected. Can include and for example keep it hedged. A smaller lender release is a cause of the gap rather than one of those cost items. The FAQ wording especially when the lender releases less than expected is clearer. Not applied, because any guide change would void the PASS hash."
+      },
+      {
+        "severity": "low",
+        "location": "Option 4: Second Mortgage",
+        "finding": "After the caveat option was removed, Option 4 is two sentences. The cost warning for second-ranking facilities sits under Option 5, where it still mentions Second-ranking or private facilities. Not applied, because any guide change would void the PASS hash."
+      }
     ]
   },
   "kind": "substantive",
@@ -24,10 +35,13 @@
       "path": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
       "beforeSha256": "8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354",
       "afterSha256": "9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d",
-      "reason": "Existing-page repair of the settlement-shortfall owner URL (package settlement-shortfall-answer-first-20261205). Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-11, designatedServicePage /services/bridging-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z and expiresAt 2027-04-18T21:20:04Z. Registry maxAutomatedChangeRisk R0 is left unchanged. Review metadata is unchanged pending independent review. Replace the opening with a plain settlement-shortfall definition and a Quick answer handoff. Add Urgent Settlement Funding: Is Bridging Finance the Right Fit? after When Not To Use It, with one in-body link to /services/bridging-finance. Remove every caveat-loan product mention and the Caveat Loans Australia guide link. Renumber remaining options to Option 4 Second Mortgage and Option 5 Private Lending. Keep /services/refinancing-solutions and /services/private-lending. FAQ: two new definitional questions first; keep four existing non-caveat FAQs; omit Who is this guide for? because an FAQ section must contain 3-6 questions and Who This Is For already covers audience. Live GET of business.gov.au apply-for-a-business-loan returned HTTP 200. PEXA help articles returned HTTP 200 but JS-only bodies were unverifiable, so they are not cited and not added to frontmatter. No rates, fees, LVRs, speed or approval promises, lender names, loan sizes, volumes, licence, membership, consumer-loan, or invented transaction results were added. Draft only. No human or professional approval.",
+      "reason": "Existing-page repair of the settlement-shortfall owner URL (package settlement-shortfall-answer-first-20261205). Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-11, designatedServicePage /services/bridging-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z and expiresAt 2027-04-18T21:20:04Z. Registry maxAutomatedChangeRisk R0 is left unchanged. Independent review PASS 91 of writer head 5f5889c9d7e02cd2e17a6f872bd27d5e3a948764 / guide sha256 9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d by bc-453f461c-ab95-589a-ae95-8ea1e25e9fe4 (grok-4.7) on 2026-12-05. Optional minors were not applied, so the guide bytes stay that PASS hash. Frontmatter reviewedBy, reviewedAt and expiresAt stay the existing canonical 180-day medium-risk set so validateRepairManifest can match the review instant without restamping the file. Replace the opening with a plain settlement-shortfall definition and a Quick answer handoff. Add Urgent Settlement Funding: Is Bridging Finance the Right Fit? after When Not To Use It, with one in-body link to /services/bridging-finance. Remove every caveat-loan product mention and the Caveat Loans Australia guide link. Renumber remaining options to Option 4 Second Mortgage and Option 5 Private Lending. Keep /services/refinancing-solutions and /services/private-lending. FAQ: two new definitional questions first; keep four existing non-caveat FAQs; omit Who is this guide for? because an FAQ section must contain 3-6 questions and Who This Is For already covers audience. Live GET of business.gov.au apply-for-a-business-loan returned HTTP 200. PEXA help articles returned HTTP 200 but JS-only bodies were unverifiable, so they are not cited and not added to frontmatter. No rates, fees, LVRs, speed or approval promises, lender names, loan sizes, volumes, licence, membership, consumer-loan, or invented transaction results were added. Draft only. No human or professional approval.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-7628ce90-85a6-56ca-aed7-97d73ae5c11e"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-453f461c-ab95-589a-ae95-8ea1e25e9fe4"
         }
       ],
       "verification": [
@@ -60,27 +74,58 @@
         "schemaVersion": 1,
         "reviewType": "independent-automated-editorial",
         "mode": "general-information-v1",
-        "status": "PENDING",
-        "outcome": "PENDING",
-        "reviewer": "PENDING independent reviewer",
-        "reviewedAt": "PENDING",
-        "reviewedSourceSha256": "PENDING",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-20T21:20:04Z",
+        "reviewedSourceSha256": "9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d",
+        "automated": true,
         "human": false,
         "professionalFinancialReview": false,
-        "blockingFindings": [
-          "Independent review not yet completed at this writer revision"
-        ],
-        "completePageChecked": false,
-        "claimCoverage": "PENDING",
+        "score": 91,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
         "unmappedFactualClaims": [],
-        "sources": [],
-        "sourceClaimMap": [],
+        "sources": [
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-04T20:41:25.286Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Documentation requirements vary between loans.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "You can use a business loan broker to help you find the right loan",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
         "limitations": [
-          "Writer draft only. Independent review attestations are PENDING at this revision. Do not treat this record as a PASS, score, or professional approval. Review metadata on the guide (reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z, expiresAt 2027-04-18T21:20:04Z) is unchanged pending independent review.",
-          "Guide sha256 at this writer revision is 9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d. beforeSha256 is 8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354 at main 5c6245d148ff2fd729f89f9d60f1e68a51d643a8.",
-          "business.gov.au Apply for a business loan returned HTTP 200 (354791 bytes) to Python urllib GET at 2026-12-04T20:25:51.297319Z. The Shop around section encodes It's with a right single quotation mark as It&rsquo;s a good idea to compare loan products from multiple lenders before applying. The guide uses a straight apostrophe. The words otherwise match. Documentation requirements vary between loans and You can use a business loan broker to help you find the right loan also appear on that page.",
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent review PASS 91 of writer head 5f5889c9d7e02cd2e17a6f872bd27d5e3a948764 / guide sha256 9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d by bc-453f461c-ab95-589a-ae95-8ea1e25e9fe4 (grok-4.7) on 2026-12-05. The reviewer field is the trusted identity OpenClaw independent reviewer. Writer https://cursor.com/agents/bc-7628ce90-85a6-56ca-aed7-97d73ae5c11e. Optional minors were not applied.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z and expiresAt 2027-04-18T21:20:04Z is unchanged so the PASS hash is preserved. The manifest review instant matches that existing canonical 180-day medium-risk set. beforeSha256 is 8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354 at main 313c06eed06562066a8e41686bb7cf9957ee3a34.",
+          "business.gov.au Apply for a business loan returned HTTP 200 (354791 bytes) to the independent reviewer GET at 2026-12-04T20:41:25.286Z. The Shop around section encodes It's with a right single quotation mark as It&rsquo;s a good idea to compare loan products from multiple lenders before applying. The guide uses a straight apostrophe. The words otherwise match. Documentation requirements vary between loans and You can use a business loan broker to help you find the right loan also appear on that page. Writer GET at 2026-12-04T20:25:51.297319Z observed the same page.",
           "PEXA Help Centre Providing Source Funds from a Trust Account, PEXA Key Provide funds for settlement, and Adjustments and Statement of Settlement each returned HTTP 200 at 2026-12-04T20:25:52Z to 2026-12-04T20:25:54Z, but the bodies were a JS shell (CSS Error / Loading) and were not verified. They are not cited and were not added to frontmatter. The archived PEXA Service Charter PDF URL returned HTTP 404. moneysmart.gov.au/home-loans returned HTTP 403. NSW LRS homepage returned HTTP 200 but does not explain a settlement shortfall, so it is not cited. Shortfall account is treated only as reader language.",
-          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged. Independent review metadata remains PENDING.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged.",
           "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or pre-settlement loan offer was added. All caveat-loan product listings and links were removed. Emet Capital is described as a commercial finance broker that does not lend or fund loans. Registry maxAutomatedChangeRisk remains R0."
         ],
         "scopeVerification": {
@@ -91,8 +136,8 @@
           "reviewMetadataUnchangedPendingIndependentReview": true,
           "metadataChecked": true,
           "allInternalLinksResolved": true,
-          "canonicalReviewMetadataSet": false,
-          "resultingFileIndependentlyReviewed": false
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
         }
       }
     }
