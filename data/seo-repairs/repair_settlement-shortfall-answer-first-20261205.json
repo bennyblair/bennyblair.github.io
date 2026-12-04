@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_settlement-shortfall-answer-first-20261205",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "5c6245d148ff2fd729f89f9d60f1e68a51d643a8",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "PENDING independent reviewer",
+    "reviewedAt": "PENDING",
+    "score": null,
+    "blockingFindings": [
+      "Independent review not yet completed at this writer revision"
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md",
+      "pageId": "pg_1f58e540204c4107bcb2d73bb0f01ae5",
+      "path": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
+      "beforeSha256": "8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354",
+      "afterSha256": "9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d",
+      "reason": "Existing-page repair of the settlement-shortfall owner URL (package settlement-shortfall-answer-first-20261205). Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-11, designatedServicePage /services/bridging-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z and expiresAt 2027-04-18T21:20:04Z. Registry maxAutomatedChangeRisk R0 is left unchanged. Review metadata is unchanged pending independent review. Replace the opening with a plain settlement-shortfall definition and a Quick answer handoff. Add Urgent Settlement Funding: Is Bridging Finance the Right Fit? after When Not To Use It, with one in-body link to /services/bridging-finance. Remove every caveat-loan product mention and the Caveat Loans Australia guide link. Renumber remaining options to Option 4 Second Mortgage and Option 5 Private Lending. Keep /services/refinancing-solutions and /services/private-lending. FAQ: two new definitional questions first; keep four existing non-caveat FAQs; omit Who is this guide for? because an FAQ section must contain 3-6 questions and Who This Is For already covers audience. Live GET of business.gov.au apply-for-a-business-loan returned HTTP 200. PEXA help articles returned HTTP 200 but JS-only bodies were unverifiable, so they are not cited and not added to frontmatter. No rates, fees, LVRs, speed or approval promises, lender names, loan sizes, volumes, licence, membership, consumer-loan, or invented transaction results were added. Draft only. No human or professional approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-7628ce90-85a6-56ca-aed7-97d73ae5c11e"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "A settlement shortfall is the gap between the money needed to complete settlement and the funds actually available on the day."
+        },
+        {
+          "kind": "text-added",
+          "value": "Urgent Settlement Funding: Is Bridging Finance the Right Fit?"
+        },
+        {
+          "kind": "text-added",
+          "value": "What are shortfall funds or a shortfall account?"
+        },
+        {
+          "kind": "text-removed",
+          "value": "Option 4: Caveat Loan"
+        },
+        {
+          "kind": "text-removed",
+          "value": "caveat loans"
+        },
+        {
+          "kind": "link-removed",
+          "value": "/resources/guides/caveat-loans-australia-complete-guide"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING independent reviewer",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "PENDING",
+        "human": false,
+        "professionalFinancialReview": false,
+        "blockingFindings": [
+          "Independent review not yet completed at this writer revision"
+        ],
+        "completePageChecked": false,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [],
+        "sourceClaimMap": [],
+        "limitations": [
+          "Writer draft only. Independent review attestations are PENDING at this revision. Do not treat this record as a PASS, score, or professional approval. Review metadata on the guide (reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T21:20:04Z, expiresAt 2027-04-18T21:20:04Z) is unchanged pending independent review.",
+          "Guide sha256 at this writer revision is 9b27f18d044b8c12dace07e8b10282af08875cf3c2ff52d8555bb607772c769d. beforeSha256 is 8e5e800a68bd3ca951d57b23a966c82a8ec46f797fd5c3f84725d95fdd310354 at main 5c6245d148ff2fd729f89f9d60f1e68a51d643a8.",
+          "business.gov.au Apply for a business loan returned HTTP 200 (354791 bytes) to Python urllib GET at 2026-12-04T20:25:51.297319Z. The Shop around section encodes It's with a right single quotation mark as It&rsquo;s a good idea to compare loan products from multiple lenders before applying. The guide uses a straight apostrophe. The words otherwise match. Documentation requirements vary between loans and You can use a business loan broker to help you find the right loan also appear on that page.",
+          "PEXA Help Centre Providing Source Funds from a Trust Account, PEXA Key Provide funds for settlement, and Adjustments and Statement of Settlement each returned HTTP 200 at 2026-12-04T20:25:52Z to 2026-12-04T20:25:54Z, but the bodies were a JS shell (CSS Error / Loading) and were not verified. They are not cited and were not added to frontmatter. The archived PEXA Service Charter PDF URL returned HTTP 404. moneysmart.gov.au/home-loans returned HTTP 403. NSW LRS homepage returned HTTP 200 but does not explain a settlement shortfall, so it is not cited. Shortfall account is treated only as reader language.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged. Independent review metadata remains PENDING.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or pre-settlement loan offer was added. All caveat-loan product listings and links were removed. Emet Capital is described as a commercial finance broker that does not lend or fund loans. Registry maxAutomatedChangeRisk remains R0."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}
