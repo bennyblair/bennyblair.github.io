@@ -16,6 +16,7 @@ import {
   HUMANISE_PACKAGE_ID,
   classifyHumaniseFileBytes,
   listHumaniseDataFiles,
+  loadContentRepairPages,
   loadHumaniseRemediations,
   pairsByPathFromHumaniseData,
   sha256Utf8,
@@ -1130,10 +1131,11 @@ test("classifyHumaniseFileBytes returns applied, pending, or drift from recorded
   const before = sourceWith(APPLIED_FROM);
   const after = sourceWith(APPLIED_TO);
   const file = hashedFile(GUIDE, before, after);
-  assert.equal(classifyHumaniseFileBytes(after, file), "applied");
-  assert.equal(classifyHumaniseFileBytes(before, file), "pending");
-  assert.equal(classifyHumaniseFileBytes(`${after}x`, file), "drift");
-  assert.equal(classifyHumaniseFileBytes(after, { sourcePath: GUIDE }), "unknown");
+  const isolated = { contentRepairs: [] };
+  assert.equal(classifyHumaniseFileBytes(after, file, isolated), "applied");
+  assert.equal(classifyHumaniseFileBytes(before, file, isolated), "pending");
+  assert.equal(classifyHumaniseFileBytes(`${after}x`, file, isolated), "drift");
+  assert.equal(classifyHumaniseFileBytes(after, { sourcePath: GUIDE }, isolated), "unknown");
 });
 
 test("validateHumaniseRemediation accepts an already-applied file whose bytes hash to afterSha256", () => {
@@ -1152,7 +1154,7 @@ test("validateHumaniseRemediation fails closed on one-byte drift after apply", (
   const single = batch([pair("edited", APPLIED_FROM, APPLIED_TO)], {
     files: [data.files[0]],
   });
-  const errors = validateHumaniseRemediation(single, { readFile: () => `${after}x` }).join("\n");
+  const errors = validateHumaniseRemediation(single, { readFile: () => `${after}x`, contentRepairs: [] }).join("\n");
   assert.match(errors, /drifted from beforeSha256 and afterSha256/);
 });
 
@@ -1176,6 +1178,7 @@ test("validateHumaniseRemediation rejects mixed files when one listed file has d
   ]);
   const errors = validateHumaniseRemediation(data, {
     readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+    contentRepairs: [],
   }).join("\n");
   assert.match(errors, /drifted from beforeSha256 and afterSha256/);
 });
@@ -1220,6 +1223,7 @@ test("application check passes applied state, fails one-byte drift, and allows m
       readBase: (sourcePath: string) => appliedContents.get(sourcePath) as string,
       baseLabel: "origin/main",
       pairsByPath,
+      contentRepairs: [],
     }),
     [],
   );
@@ -1233,6 +1237,7 @@ test("application check passes applied state, fails one-byte drift, and allows m
     readBase: (sourcePath: string) => appliedContents.get(sourcePath) as string,
     baseLabel: "origin/main",
     pairsByPath,
+    contentRepairs: [],
   }).join("\n");
   assert.match(drift, /drifted from beforeSha256 and afterSha256/);
 
@@ -1246,6 +1251,7 @@ test("application check passes applied state, fails one-byte drift, and allows m
       readBase: (sourcePath: string) => mixedExact.get(sourcePath) as string,
       baseLabel: "origin/main",
       pairsByPath,
+      contentRepairs: [],
     }),
     [],
   );
@@ -1259,6 +1265,7 @@ test("application check passes applied state, fails one-byte drift, and allows m
     readBase: (sourcePath: string) => new Map([[GUIDE, after], [OTHER, otherBefore]]).get(sourcePath) as string,
     baseLabel: "origin/main",
     pairsByPath,
+    contentRepairs: [],
   }).join("\n");
   assert.match(mixedFail, /drifted from beforeSha256 and afterSha256/);
 
@@ -1267,6 +1274,159 @@ test("application check passes applied state, fails one-byte drift, and allows m
     readBase: (sourcePath: string) => new Map([[GUIDE, before], [OTHER, otherBefore]]).get(sourcePath) as string,
     baseLabel: "origin/main",
     pairsByPath,
+    contentRepairs: [],
   });
   assert.deepEqual(sweep, []);
+});
+
+function isolatedCheck(data: ReturnType<typeof appliedFixture>["data"], disk: Map<string, string>, base: Map<string, string>, contentRepairs: unknown[], pairsByPath: Map<string, Map<string, string>>) {
+  return collectHumaniseApplicationCheckFailures(data, {
+    readDisk: (sourcePath: string) => disk.get(sourcePath) as string,
+    readBase: (sourcePath: string) => base.get(sourcePath) as string,
+    baseLabel: "origin/main",
+    pairsByPath,
+    contentRepairs,
+  });
+}
+
+test("unchanged humanised guide still passes the application check", () => {
+  const { data, after, otherAfter, pairsByPath } = appliedFixture();
+  const contents = new Map([
+    [GUIDE, after],
+    [OTHER, otherAfter],
+  ]);
+  assert.equal(classifyHumaniseFileBytes(after, data.files[0], { contentRepairs: [] }), "applied");
+  assert.deepEqual(
+    validateHumaniseRemediation(data, { readFile: (sourcePath: string) => contents.get(sourcePath) as string, contentRepairs: [] }),
+    [],
+  );
+  assert.deepEqual(isolatedCheck(data, contents, contents, [], pairsByPath), []);
+});
+
+test("guide superseded by a matching content-repair manifest passes the application check", () => {
+  const { data, after, otherAfter, pairsByPath } = appliedFixture();
+  const repaired = `${after}\nLater reviewed repair copy.\n`;
+  const contents = new Map([
+    [GUIDE, repaired],
+    [OTHER, otherAfter],
+  ]);
+  const matchingRepair = {
+    sourcePath: GUIDE,
+    beforeSha256: sha256Utf8(after),
+    afterSha256: sha256Utf8(repaired),
+  };
+  const chainedMid = `${after}\nFirst reviewed repair copy.\n`;
+  const chainedHead = `${after}\nSecond reviewed repair copy.\n`;
+  const chainRepairs = [
+    { sourcePath: GUIDE, beforeSha256: sha256Utf8(after), afterSha256: sha256Utf8(chainedMid) },
+    { sourcePath: GUIDE, beforeSha256: sha256Utf8(chainedMid), afterSha256: sha256Utf8(chainedHead) },
+  ];
+
+  assert.equal(classifyHumaniseFileBytes(repaired, data.files[0], { contentRepairs: [matchingRepair] }), "superseded");
+  assert.deepEqual(
+    validateHumaniseRemediation(data, {
+      readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+      contentRepairs: [matchingRepair],
+    }),
+    [],
+  );
+  assert.deepEqual(isolatedCheck(data, contents, contents, [matchingRepair], pairsByPath), []);
+  assert.deepEqual(
+    isolatedCheck(
+      data,
+      new Map([[GUIDE, repaired], [OTHER, otherAfter]]),
+      new Map([[GUIDE, after], [OTHER, otherAfter]]),
+      [matchingRepair],
+      pairsByPath,
+    ),
+    [],
+  );
+
+  const chainedContents = new Map([
+    [GUIDE, chainedHead],
+    [OTHER, otherAfter],
+  ]);
+  assert.equal(classifyHumaniseFileBytes(chainedHead, data.files[0], { contentRepairs: chainRepairs }), "superseded");
+  assert.deepEqual(
+    validateHumaniseRemediation(data, {
+      readFile: (sourcePath: string) => chainedContents.get(sourcePath) as string,
+      contentRepairs: chainRepairs,
+    }),
+    [],
+  );
+  assert.deepEqual(isolatedCheck(data, chainedContents, chainedContents, chainRepairs, pairsByPath), []);
+});
+
+test("unmanifested drift of a humanised guide still fails the application check", () => {
+  const { data, after, otherAfter, pairsByPath } = appliedFixture();
+  const drifted = `${after}\nUnreviewed extra copy.\n`;
+  const contents = new Map([
+    [GUIDE, drifted],
+    [OTHER, otherAfter],
+  ]);
+  const wrongPath = {
+    sourcePath: OTHER,
+    beforeSha256: sha256Utf8(after),
+    afterSha256: sha256Utf8(drifted),
+  };
+  const wrongBefore = {
+    sourcePath: GUIDE,
+    beforeSha256: sha256Utf8("not the humanise after hash contents"),
+    afterSha256: sha256Utf8(drifted),
+  };
+  const staleAfter = {
+    sourcePath: GUIDE,
+    beforeSha256: sha256Utf8(after),
+    afterSha256: sha256Utf8(`${after}\nA different reviewed repair.\n`),
+  };
+
+  assert.equal(classifyHumaniseFileBytes(drifted, data.files[0], { contentRepairs: [] }), "drift");
+  assert.match(
+    validateHumaniseRemediation(data, {
+      readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+      contentRepairs: [],
+    }).join("\n"),
+    /drifted from beforeSha256 and afterSha256/,
+  );
+  assert.match(isolatedCheck(data, contents, contents, [], pairsByPath).join("\n"), /drifted from beforeSha256 and afterSha256/);
+  assert.match(
+    isolatedCheck(data, contents, contents, [wrongPath], pairsByPath).join("\n"),
+    /drifted from beforeSha256 and afterSha256/,
+  );
+  assert.match(
+    isolatedCheck(data, contents, contents, [wrongBefore], pairsByPath).join("\n"),
+    /drifted from beforeSha256 and afterSha256/,
+  );
+  assert.match(
+    isolatedCheck(data, contents, contents, [staleAfter], pairsByPath).join("\n"),
+    /drifted from beforeSha256 and afterSha256/,
+  );
+});
+
+test("content-repair loader reads repair_ JSON pages and ignores other files", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "humanise-repairs-"));
+  const before = sourceWith(APPLIED_FROM);
+  const after = sourceWith(APPLIED_TO);
+  const repaired = `${after}\nLoaded from disk.\n`;
+  fs.writeFileSync(path.join(dir, "README.md"), "# not a repair\n");
+  fs.writeFileSync(path.join(dir, "notes.json"), `${JSON.stringify({ pages: [{ sourcePath: GUIDE }] })}\n`);
+  fs.writeFileSync(
+    path.join(dir, "repair_fixture-guide.json"),
+    `${JSON.stringify({
+      repairId: "repair_fixture-guide",
+      pages: [{
+        sourcePath: GUIDE,
+        beforeSha256: sha256Utf8(after),
+        afterSha256: sha256Utf8(repaired),
+      }],
+    }, null, 2)}\n`,
+  );
+  const pages = loadContentRepairPages(dir);
+  assert.equal(pages.length, 1);
+  assert.equal(pages[0].sourcePath, GUIDE);
+  assert.equal(pages[0].beforeSha256, sha256Utf8(after));
+  const file = hashedFile(GUIDE, before, after);
+  assert.equal(classifyHumaniseFileBytes(repaired, file, { repairDir: dir }), "superseded");
+  assert.equal(classifyHumaniseFileBytes(`${repaired}x`, file, { repairDir: dir }), "drift");
+  assert.equal(classifyHumaniseFileBytes(after, file, { repairDir: dir }), "applied");
 });

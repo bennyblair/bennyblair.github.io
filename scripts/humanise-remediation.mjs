@@ -15,6 +15,7 @@ import {
   normalizeRepoPath,
   pairsByPathFromHumaniseData,
   pairsFromHumaniseData,
+  resolveContentRepairPages,
   sha256Utf8,
   validateHumaniseRemediation,
 } from "./lib/humanise-line-remediation.mjs";
@@ -257,6 +258,7 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
   const readBase = options.readBase;
   const baseLabel = options.baseLabel || "base";
   const byPath = options.pairsByPath instanceof Map ? options.pairsByPath : pairsByPathFromHumaniseData(data);
+  const classifyOptions = { contentRepairs: resolveContentRepairPages(options) };
   const listed = new Set((Array.isArray(data?.files) ? data.files : []).map((file) => normalizeRepoPath(file.sourcePath)));
   const filesByPath = new Map();
   for (const file of Array.isArray(data?.files) ? data.files : []) {
@@ -269,7 +271,7 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
   for (const sourcePath of listed) {
     const meta = filesByPath.get(sourcePath);
     const contents = readDisk(sourcePath);
-    const diskState = classifyHumaniseFileBytes(contents, meta);
+    const diskState = classifyHumaniseFileBytes(contents, meta, classifyOptions);
     if (diskState === "drift") {
       failures.push(`${sourcePath}: on-disk bytes drifted from beforeSha256 and afterSha256`);
     }
@@ -282,16 +284,16 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
       continue;
     }
     baseContentsByPath.set(sourcePath, previous);
-    const baseState = classifyHumaniseFileBytes(previous, meta);
+    const baseState = classifyHumaniseFileBytes(previous, meta, classifyOptions);
     baseStateByPath.set(sourcePath, baseState);
     if (baseState === "drift") {
       failures.push(`${sourcePath}: ${baseLabel} bytes drifted from beforeSha256 and afterSha256`);
     }
-    if (baseState === "applied" && diskState !== "applied") {
+    if (baseState === "applied" && diskState !== "applied" && diskState !== "superseded") {
       failures.push(`${sourcePath}: applied file must match afterSha256 exactly`);
     }
 
-    if (diskState === "pending") continue;
+    if (diskState === "pending" || diskState === "superseded") continue;
 
     const pathFroms = new Set((byPath.get(sourcePath) || new Map()).keys());
     const remaining = findUnprotectedFromLines(contents, pathFroms);
@@ -301,7 +303,7 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
     if (remediatePublicEditorialLanguage(contents, { sourcePath, pairsByPath: byPath }) !== contents) {
       failures.push(`${sourcePath}: not idempotent under remediatePublicEditorialLanguage`);
     }
-    if (baseState !== "applied") {
+    if (baseState !== "applied" && baseState !== "superseded") {
       if (!isExactPublicEditorialRemediation(previous, contents, { sourcePath, pairsByPath: byPath })) {
         failures.push(`${sourcePath}: isExactPublicEditorialRemediation(${baseLabel}, HEAD) is false`);
       }
@@ -322,7 +324,12 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
       }
       const previous = baseContentsByPath.get(sourcePath);
       if (previous == null) continue;
-      const needle = baseStateByPath.get(sourcePath) === "applied" ? line.to : line.from;
+      const state = baseStateByPath.get(sourcePath);
+      if (state === "superseded") {
+        used = true;
+        continue;
+      }
+      const needle = state === "applied" ? line.to : line.from;
       if (findUnprotectedFromLines(previous, [needle]).length) used = true;
     }
     if (!used) failures.push(`lines[${index}]: unused pair (from not in a listed unprotected body)`);
