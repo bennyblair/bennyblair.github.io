@@ -36,6 +36,8 @@ A private lending mortgage is commercial finance secured by real property and fu
 
 A private lending mortgage is not automatically better than a bank loan. It can be useful when the borrower has strong security and a clear commercial exit, but it can also be more expensive and less forgiving if the repayment plan is weak. Emet Capital helps borrowers compare private lending mortgages with [bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better), commercial property loans, second mortgages, and refinance options.
 
+Emet Capital is a commercial finance broker, not a lender. It collects the transaction facts, the security and the exit, compares suitable lenders, and presents terms so the borrower can decide; it does not lend or fund.
+
 ## Related In-Depth Guides
 
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: the core private lending explainer for commercial borrowers.
@@ -64,7 +66,7 @@ It is not personal mortgage advice. Emet Capital works in commercial lending, no
 
 ## How a Private Lending Mortgage Works
 
-A private lending mortgage is usually documented as a loan secured by a registered mortgage, caveat, or other property security depending on the structure and jurisdiction. In a straightforward first mortgage structure, the private lender takes first-ranking security over the property. In a second mortgage, the private lender sits behind an existing first mortgage, usually subject to consent and legal requirements.
+A private lending mortgage is usually documented as a loan secured by a registered first or second mortgage over property. In a straightforward first mortgage structure, the private lender takes first-ranking security over the property. In a second mortgage, the private lender sits behind an existing first mortgage, usually subject to consent and legal requirements.
 
 The lender is mainly asking: is the property acceptable, is there enough equity, is the borrower’s purpose commercial, and how will the loan be repaid? That assessment is narrower than a full bank credit process, but it is not casual. Private lenders still need enough information to understand risk.
 
@@ -88,17 +90,17 @@ They also assess the borrower entity. Company structure, trust documents, direct
 
 The third issue is exit. A private lending mortgage is easier to support where repayment comes from a sale, refinance, contracted receivable, completed project, or another identifiable commercial event. Without that, the lender may be funding uncertainty rather than a defined transaction.
 
-## First Mortgage, Second Mortgage, or Caveat Structure
+## First Mortgage or Second Mortgage: Which Structure Fits?
 
 The structure depends on the security position and timing. A first mortgage gives the lender the strongest property security and may suit a refinance or standalone facility. A second mortgage can sit behind an existing first mortgage where the first mortgagee allows it and the equity position supports the risk.
 
-A caveat loan can be faster in some urgent commercial scenarios, but it does not provide the same security position as a registered mortgage. Borrowers comparing these options should read the [second mortgage guide](/resources/guides/second-mortgages-for-business-guide) and the [caveat loans complete guide](/resources/guides/caveat-loans-australia-complete-guide) before assuming one structure is best.
+Some borrowers ask for the lightest possible security because the deadline is tight. A registered first or second mortgage is the structure Emet arranges. The second mortgage route depends on the first lender's consent and the equity position. A broker can test which structure the file supports, including [a first or second mortgage arranged through a broker](/services/first-second-mortgages). Borrowers comparing ranking and consent should still read the [second mortgage guide](/resources/guides/second-mortgages-for-business-guide) before assuming one structure is best.
 
 ## Documents That Make Assessment Easier
 
 A strong private lending mortgage file usually includes title details, current mortgage statements, rates notices, valuation evidence if available, borrower entity documents, identification, bank statements where relevant, a clear loan-purpose summary, and exit evidence. For commercial property, leases and rent schedules may also matter.
 
-The goal is to remove ambiguity. Private lenders can often move quickly, but they cannot assess what they cannot see. Missing title details, unclear ownership, outdated mortgage balances, or vague exits can slow a file more than the borrower expects.
+The goal is to remove ambiguity. Lenders can only assess what they can see. Missing title details, unclear ownership, outdated mortgage balances, or vague exits can slow a file more than the borrower expects.
 
 ## Cost, Risk, and Exit Discipline
 
@@ -116,9 +118,17 @@ When a commercial private lending mortgage may fit, the practical next step is [
 
 ## Practical Summary
 
-A private lending mortgage is commercial property-secured finance funded by a private or specialist non-bank lender. It is commonly considered when timing or transaction complexity does not fit a bank process, subject to security, purpose, documents and a credible exit.
+A private lending mortgage is commercial property-secured finance funded by a private or specialist non-bank lender, usually as a registered first or second mortgage. It is commonly considered when timing or transaction complexity does not fit a bank process, subject to security, purpose, documents and a credible exit.
 
 ## FAQs
+
+### Does Emet Capital arrange private lending mortgages?
+
+Emet Capital is a commercial finance broker, not a lender. It arranges and compares private and specialist lender options for business borrowers who have property security and a commercial purpose. An enquiry starts a discussion about options. It is not an approval, a rate, or a promised outcome.
+
+### Is a private lending mortgage the same as a first or second mortgage?
+
+A first mortgage and a second mortgage describe the security position on the property. A private lending mortgage describes who funds it: a private or specialist non-bank lender rather than a mainstream bank. Either position can be privately funded when the file, consent and exit support it.
 
 ### What is a private lending mortgage?
 
@@ -126,19 +136,11 @@ A private lending mortgage is a commercial loan secured by real property and fun
 
 ### Is a private lending mortgage the same as a private mortgage loan?
 
-The terms are often used loosely in the market. In commercial finance, both usually refer to property-secured private lending, but the exact legal structure may be a first mortgage, second mortgage, caveat, or another security arrangement depending on the transaction.
-
-### Who uses private lending mortgages in Australia?
-
-Private lending mortgages are commonly considered by business owners, property investors, and developers who need commercial funding for settlement, refinance, creditor pressure, acquisition timing, development delays, or other short-term business purposes.
+The terms are often used loosely in the market. In commercial finance, both usually refer to property-secured private lending, but the exact legal structure may be a first mortgage, second mortgage or another registered security arrangement depending on the transaction.
 
 ### Are private lending mortgages more expensive than bank loans?
 
 They are often more expensive than clean mainstream bank loans because the lender is pricing for speed, flexibility, complexity, or risk. Borrowers should compare total cost, fees, term, security exposure, and exit risk before proceeding.
-
-### What is the most important part of a private lending mortgage application?
-
-The most important parts are usable property security and a credible repayment exit. Lenders also assess title position, existing debt, borrower structure, loan purpose, documents, and valuation confidence.
 
 ### Can Emet Capital promise an approval or a rate?
 
@@ -146,7 +148,7 @@ No. An approval is not promised. Interest rates, lender appetite, and settlement
 
 ## Related Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: educational guide to how caveat lending works in the Australian market.
+- **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: ranking, consent and when a first or second mortgage may fit a commercial file.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: compare short-term finance linked to sale or refinance events.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consider whether the real issue is multiple debts rather than a new facility.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand mainstream commercial property loan assessment.
