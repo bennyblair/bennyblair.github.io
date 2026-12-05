@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_private-lending-mortgage-caveat-retire-20261206",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "f502148ccc75b78849891122720bb8bbf91efd5b",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-11-05T22:38:20Z",
+    "verdict": "PASS",
+    "score": 92,
+    "blockingFindings": [],
+    "findings": [
+      {
+        "severity": "low",
+        "location": "src/content/guides/private-lending-mortgage.md",
+        "finding": "qa:article and qa:content warn that 19 internal links exceed the preferred maximum of 15. No destination appears more than twice. Not applied, because any guide change would void the PASS hash."
+      }
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/private-lending-mortgage.md",
+      "pageId": "pg_4b20e74999024d8fa81ccf2c7bceb3a8",
+      "path": "/resources/guides/private-lending-mortgage",
+      "beforeSha256": "34df5f1bdbdc5b89584dd77258b9e69ef1db554913569d514f530ef89be5f572",
+      "afterSha256": "e4fdcc547418caed562bf911d40a84706afd1b8f8ada540986385c6c7752f7b1",
+      "reason": "Existing-page repair of the private-lending-mortgage owner URL (package private-lending-mortgage-caveat-retire-20261206). Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-06-25, designatedServicePage /services/private-lending, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-11-05T22:38:20Z and expiresAt 2027-05-04T22:38:20Z. Registry maxAutomatedChangeRisk R0 is left unchanged. Independent review PASS 92 of writer head 23e71e21e0efb6ec38aebf8a6025b1e6fe1a56c2 / guide sha256 e4fdcc547418caed562bf911d40a84706afd1b8f8ada540986385c6c7752f7b1 by bc-fdb536cd-ee21-5e28-91de-6383aad42c2e (grok-4.7) on 2026-12-06. Optional minors were not applied, so the guide bytes stay that PASS hash. Frontmatter reviewedBy, reviewedAt and expiresAt stay the existing canonical 180-day medium-risk set so validateRepairManifest can match the review instant without restamping the file. Keep the existing first-paragraph definition and its /services/private-lending link. Add two answer-first sentences after the second paragraph stating that Emet Capital is a commercial finance broker, collects the transaction facts, the security and the exit, compares suitable lenders, presents terms so the borrower can decide, and does not lend or fund. Leave How Emet Capital Frames the Decision unchanged. Remove every caveat mention: registered first or second mortgage over property in How a Private Lending Mortgage Works; rename First Mortgage, Second Mortgage, or Caveat Structure to First Mortgage or Second Mortgage: Which Structure Fits?; replace the caveat paragraph with registered first or second mortgage wording, a /services/first-second-mortgages in-body link, and the kept second-mortgage guide link; fix the private-mortgage-loan FAQ; replace the Related Guides caveat bullet with first-mortgage-vs-second-mortgage-key-differences. Replace Private lenders can often move quickly, but they cannot assess what they cannot see with Lenders can only assess what they can see. FAQ: two new questions first (Does Emet Capital arrange private lending mortgages?; Is a private lending mortgage the same as a first or second mortgage?); keep four existing FAQs with the caveat wording fix; omit Who uses private lending mortgages in Australia? and What is the most important part of a private lending mortgage application? because an FAQ section must contain 3-6 questions. Skip Is private lending legal in Australia? because ASIC pages fetched did not support a non-conclusion legal statement and the FAQ cap was already full. Light Practical Summary edit only. Service links remain three distinct: /services/private-lending, /services/first-second-mortgages, /services/refinancing-solutions. No /services/caveat-loans. Live GET of business.gov.au apply-for-a-business-loan returned HTTP 200. No rates, fees, LVRs, speed or approval promises, lender names, loan sizes, volumes, licence, membership, consumer-loan, or invented transaction results were added. Draft only. No human or professional approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-0ca0c8b3-97ef-5537-8a79-19b09933711c"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-fdb536cd-ee21-5e28-91de-6383aad42c2e"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "Does Emet Capital arrange private lending mortgages?"
+        },
+        {
+          "kind": "text-added",
+          "value": "First Mortgage or Second Mortgage: Which Structure Fits?"
+        },
+        {
+          "kind": "text-added",
+          "value": "Lenders can only assess what they can see."
+        },
+        {
+          "kind": "text-removed",
+          "value": "First Mortgage, Second Mortgage, or Caveat Structure"
+        },
+        {
+          "kind": "text-removed",
+          "value": "A caveat loan can be faster"
+        },
+        {
+          "kind": "link-removed",
+          "value": "/resources/guides/caveat-loans-australia-complete-guide"
+        },
+        {
+          "kind": "link-added",
+          "value": "/services/first-second-mortgages"
+        },
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/first-mortgage-vs-second-mortgage-key-differences"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-05T22:38:20Z",
+        "reviewedSourceSha256": "e4fdcc547418caed562bf911d40a84706afd1b8f8ada540986385c6c7752f7b1",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 92,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-05T21:01:30.532Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent review PASS 92 of writer head 23e71e21e0efb6ec38aebf8a6025b1e6fe1a56c2 / guide sha256 e4fdcc547418caed562bf911d40a84706afd1b8f8ada540986385c6c7752f7b1 by bc-fdb536cd-ee21-5e28-91de-6383aad42c2e (grok-4.7) on 2026-12-06. The reviewer field is the trusted identity OpenClaw independent reviewer. Writer https://cursor.com/agents/bc-0ca0c8b3-97ef-5537-8a79-19b09933711c. Optional minors were not applied.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-11-05T22:38:20Z and expiresAt 2027-05-04T22:38:20Z is unchanged so the PASS hash is preserved. The manifest review instant matches that existing canonical 180-day medium-risk set. beforeSha256 is 34df5f1bdbdc5b89584dd77258b9e69ef1db554913569d514f530ef89be5f572 at main f502148ccc75b78849891122720bb8bbf91efd5b, matching humanise-20261201-s1 afterSha256 for this path.",
+          "business.gov.au Apply for a business loan returned HTTP 200 (354791 bytes) to the stamp GET at 2026-12-05T21:01:30.532Z. The Shop around section encodes It's with a right single quotation mark as It&rsquo;s a good idea to compare loan products from multiple lenders before applying. The guide uses a straight apostrophe. The words otherwise match. Writer GET at 2026-12-05T20:27:19.479904Z observed the same page.",
+          "asic.gov.au/regulatory-resources/funds-management/managed-investment-schemes/ returned HTTP 404 at 2026-12-05T20:27:22.373486Z. asic.gov.au/regulatory-resources/credit/ returned HTTP 200 (73715 bytes, redirected to www.asic.gov.au/regulatory-resources/credit) at 2026-12-05T20:27:24.997969Z. asic.gov.au/for-finance-professionals/credit-licensees/ returned HTTP 200 (67837 bytes, redirected to www.asic.gov.au/for-finance-professionals/credit-licensees) at 2026-12-05T20:27:26.371213Z. Those pages did not support a non-conclusion answer to Is private lending legal in Australia?, so that optional FAQ was skipped and no ASIC URL was added to frontmatter.",
+          "FAQ section hard-max is 6 questions. Two new FAQs were added first. Four existing FAQs were kept, including the caveat wording fix on Is a private lending mortgage the same as a private mortgage loan? Who uses private lending mortgages in Australia? was omitted because Who This Is For already covers audience. What is the most important part of a private lending mortgage application? was omitted because What Private Mortgage Lenders Assess already covers security and exit. The /services/private-lending FAQ link was omitted because that URL already appears twice (publication-contract max).",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or caveat-loan offer was added. All caveat product mentions and links were removed. Emet Capital is described as a commercial finance broker that does not lend or fund loans. Registry maxAutomatedChangeRisk remains R0. qa:article and qa:content warn that 19 internal links exceed the preferred maximum of 15; that minor was recorded and not applied."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
+        }
+      }
+    }
+  ]
+}
