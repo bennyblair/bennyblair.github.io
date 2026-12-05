@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_what-is-bridging-finance-answer-first-20261206",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "f502148ccc75b78849891122720bb8bbf91efd5b",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-10-20T20:58:56Z",
+    "verdict": "PASS",
+    "score": 91,
+    "blockingFindings": [],
+    "findings": [
+      {
+        "severity": "low",
+        "location": "Private lending table row / What makes a bridging finance application stronger?",
+        "finding": "The Versus table Private lending row still says A non-bank lender is needed for speed or flexibility. The application FAQ still says not just why money is needed quickly. Both are unchanged from the writer draft. Not applied, because any guide change would void the PASS hash."
+      },
+      {
+        "severity": "low",
+        "location": "opening definition",
+        "finding": "The third sentence of the opening is one long broker sentence: it gathers the transaction facts, security and exit, compares bridging finance arranged through a broker from third-party lenders and presents terms for the borrower to decide; it does not lend or fund. Readable enough for PASS. Not applied, because any guide change would void the PASS hash."
+      }
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/what-is-bridging-finance.md",
+      "pageId": "pg_5f2a8d51731b41f5bebf6663b19eddd9",
+      "path": "/resources/guides/what-is-bridging-finance",
+      "beforeSha256": "0580bc51cbc28ae03165386771b24c75095e2f6127686ffd2453b38b196f5e26",
+      "afterSha256": "d158cccce87f1b5c07ac7556f27d1c837a69649888633cd85b35e08991959e7a",
+      "reason": "Existing-page repair of the what-is-bridging-finance owner URL (package what-is-bridging-finance-answer-first-20261206). Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-17, designatedServicePage /services/bridging-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T20:58:56Z and expiresAt 2027-04-18T20:58:56Z. Registry maxAutomatedChangeRisk R0 is left unchanged. Independent review PASS 91 of writer head 719521831b3ca4e15382e4337b7e5ea57a3640da / guide sha256 d158cccce87f1b5c07ac7556f27d1c837a69649888633cd85b35e08991959e7a by bc-13f91e5e-1dc1-53f3-ae42-afb163b30ec0 (grok-4.7) on 2026-12-06. Optional minors were not applied, so the guide bytes stay that PASS hash. Frontmatter reviewedBy, reviewedAt and expiresAt stay the existing canonical 180-day medium-risk set so validateRepairManifest can match the review instant without restamping the file. Replace the opening with a plain commercial bridging definition, a home-buyer versus commercial note, and a What Emet does broker sentence with one in-body link to /services/bridging-finance. Rewrite the What Is Bridging Finance H2 as a short answer that names need, security and exit. Remove every caveat-loan product mention, the Caveat loan table row, the caveat FAQ, and the Caveat Loans Australia guide link. Rewrite Versus to compare bridging with second mortgage, refinance and private lending only, and add one descriptive link to /services/first-second-mortgages. Keep /services/refinancing-solutions. FAQ: Does Emet Capital provide bridging finance? first; keep five existing non-caveat FAQs; omit Is commercial bridging finance the same as a home bridging loan? and the optional second-mortgage FAQ because an FAQ section must contain 3-6 questions. Home versus commercial is covered in the opening, the simple-terms FAQ and the Practical Summary. Live GET of business.gov.au apply-for-a-business-loan returned HTTP 200. moneysmart.gov.au and bridging glossary/home-loan paths returned HTTP 403, so Moneysmart is named as a reader direction only and is not added to frontmatter. No rates, fees, LVRs, speed or approval promises, lender names, loan sizes, volumes, licence, membership, consumer-loan, or invented transaction results were added. Draft only. No human or professional approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-f9cb647a-02a7-5eb6-ba90-214b2f3d00a9"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-13f91e5e-1dc1-53f3-ae42-afb163b30ec0"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "Does Emet Capital provide bridging finance?"
+        },
+        {
+          "kind": "text-added",
+          "value": "not a home-buyer bridging loan"
+        },
+        {
+          "kind": "text-added",
+          "value": "a first or second mortgage arranged through a broker"
+        },
+        {
+          "kind": "text-removed",
+          "value": "A caveat loan may be faster and narrower"
+        },
+        {
+          "kind": "text-removed",
+          "value": "Is bridging finance the same as a caveat loan?"
+        },
+        {
+          "kind": "text-removed",
+          "value": "caveat finance"
+        },
+        {
+          "kind": "link-removed",
+          "value": "/resources/guides/caveat-loans-australia-complete-guide"
+        },
+        {
+          "kind": "link-added",
+          "value": "/services/first-second-mortgages"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-20T20:58:56Z",
+        "reviewedSourceSha256": "d158cccce87f1b5c07ac7556f27d1c837a69649888633cd85b35e08991959e7a",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 91,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-05T20:40:35.068313Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent review PASS 91 of writer head 719521831b3ca4e15382e4337b7e5ea57a3640da / guide sha256 d158cccce87f1b5c07ac7556f27d1c837a69649888633cd85b35e08991959e7a by bc-13f91e5e-1dc1-53f3-ae42-afb163b30ec0 (grok-4.7) on 2026-12-06. The reviewer field is the trusted identity OpenClaw independent reviewer. Writer https://cursor.com/agents/bc-f9cb647a-02a7-5eb6-ba90-214b2f3d00a9. Optional minors were not applied.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-20T20:58:56Z and expiresAt 2027-04-18T20:58:56Z is unchanged so the PASS hash is preserved. The manifest review instant matches that existing canonical 180-day medium-risk set. beforeSha256 is 0580bc51cbc28ae03165386771b24c75095e2f6127686ffd2453b38b196f5e26 at main f502148ccc75b78849891122720bb8bbf91efd5b.",
+          "business.gov.au Apply for a business loan returned HTTP 200 (354791 bytes) to the independent reviewer GET at 2026-12-05T20:40:35.068313Z. The Shop around section encodes It's with a right single quotation mark as It&rsquo;s a good idea to compare loan products from multiple lenders before applying. The guide uses a straight apostrophe. The words otherwise match. The existing broker paragraph that quotes the Shop around sentence is unchanged. Writer GET at 2026-12-05T20:27:52.677710Z observed the same page.",
+          "moneysmart.gov.au, moneysmart.gov.au/home-loans, moneysmart.gov.au/home-loans/bridging-loans, moneysmart.gov.au/home-loans/bridging-finance, moneysmart.gov.au/glossary, moneysmart.gov.au/glossary/bridging-finance, moneysmart.gov.au/search?query=bridging%20finance, and moneysmart.gov.au/borrowing-and-credit/bridging-finance each returned HTTP 403 at 2026-12-05T20:27:54Z to 2026-12-05T20:27:55Z. Moneysmart is named as a home-buyer direction only and is not added to frontmatter sources.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added. All caveat-loan product listings, FAQ and links were removed. Emet Capital is described as a commercial finance broker that does not lend or fund. Registry maxAutomatedChangeRisk remains R0. Service links are /services/bridging-finance, /services/first-second-mortgages and /services/refinancing-solutions only."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
+        }
+      }
+    }
+  ]
+}

@@ -32,17 +32,17 @@ sources:
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Bridging finance is short-term funding used to cover a timing gap between a purchase, refinance, sale, settlement, or other confirmed funding event. In Australia, business owners, property investors, and developers commonly use bridging finance when they need to complete a commercial property transaction before longer-term funds are available. If you have a live timing gap, our [bridging finance service](/services/bridging-finance) explains what lenders will ask for.
+Bridging finance is short-term funding that covers a gap between money needed now and a repayment event later, such as a sale, refinance or settlement. This guide covers commercial, business-purpose bridging secured by property, not a home-buyer bridging loan; home buyers should speak to their own lender or read Moneysmart. Emet Capital is a commercial finance broker: it gathers the transaction facts, security and exit, compares [bridging finance arranged through a broker](/services/bridging-finance) from third-party lenders and presents terms for the borrower to decide; it does not lend or fund.
 
-The core idea is simple: a borrower has a real transaction that needs money now, and a credible exit that should repay the loan later. That exit might be a property sale, refinance, incoming settlement proceeds, staged project funding, or another commercial cash event. For borrowers comparing options, our broader [bridging finance Australia guide](/resources/guides/bridging-finance-australia-complete-property-guide) explains the full category in more detail.
+The loan still needs a real transaction now and a credible exit later, such as incoming settlement proceeds or staged project funding. For a fuller map of the category, see the [bridging finance Australia guide](/resources/guides/bridging-finance-australia-complete-property-guide).
 
 This article defines bridging finance, explains when it fits, shows when it does not fit, and sets out what lenders usually need before they will consider a bridging loan. It is written for commercial and investment scenarios only, not personal or retail borrowing.
 
 ## Related In-Depth Guides
 
-- **[Settlement Shortfall Finance in Australia](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement)** — What to consider when funds are short before a business or investment settlement.
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — How commercial property lending is assessed more broadly.
-- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — How private lenders assess fast, asset-backed commercial funding.
+- **[Settlement Shortfall Finance in Australia](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement)**: What to consider when funds are short before a business or investment settlement.
+- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: How commercial property lending is assessed more broadly.
+- **[What Is Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: How private lenders assess time-sensitive, asset-backed commercial funding.
 
 ## At a Glance
 
@@ -57,7 +57,9 @@ This article defines bridging finance, explains when it fits, shows when it does
 
 ## What Is Bridging Finance?
 
-Bridging finance is short-term commercial funding used to bridge a timing gap between an immediate funding need and a planned repayment event, such as a property sale, refinance, settlement, or business cash event. In Australia, business borrowers and property investors use bridging finance when a transaction deadline arrives before longer-term funds are ready. Lenders usually assess the property security, available equity, loan purpose, settlement timing, documents, and exit strategy. Bridging finance can be useful for urgent commercial property purchases, settlement shortfalls, refinance delays, and development timing gaps, but it is not designed to cover ongoing losses or indefinite working capital needs. This is general information only and not financial advice.
+In commercial property, a bridge is a short-term facility that sits between a dated funding need and a later repayment event. The need might be completing a purchase, covering a settlement gap, or holding through a refinance. The security is usually the commercial or investment property that supports the loan. The exit is the event meant to repay it, often a sale or refinance, and sometimes incoming settlement proceeds or another documented commercial cash event.
+
+Those three parts have to line up. If the need is real, the security is acceptable, and the exit can be checked, a bridge can be a fit. If any of those is missing, another structure is usually more honest. This is general information only and not financial advice.
 
 ## Who This Is For
 
@@ -91,7 +93,7 @@ Borrowers should be cautious if the transaction only works under optimistic assu
 
 ## What Lenders Assess
 
-Bridging lenders assess the transaction quickly, but they still need a coherent file. The strongest applications explain what is being funded, why the timing gap exists, what security supports the loan, and exactly how the loan will be repaid.
+Bridging lenders still need a coherent file. The strongest applications explain what is being funded, why the timing gap exists, what security supports the loan, and exactly how the loan will be repaid.
 
 Key assessment factors include property value, existing debt, equity position, borrower entity, commercial purpose, title details, contracts, refinance status, sale evidence, and settlement deadlines. For commercial property transactions, lenders may also look at asset type, location, tenancy profile, valuation risk, and marketability.
 
@@ -99,17 +101,18 @@ A clear exit strategy is often the difference between a workable bridge and a we
 
 ## Bridging Finance Versus Similar Options
 
-Bridging finance overlaps with other short-term lending products, but the purpose is different. A caveat loan may be faster and narrower, a second mortgage may preserve the first mortgage, and a refinance may provide a cleaner long-term solution if time allows.
+Bridging finance overlaps with other short-term commercial options, but the purpose is different. A second mortgage may preserve the first mortgage, and a refinance may provide a cleaner long-term solution if time allows. Private lending is a funding source rather than a purpose.
 
 | Option | Best used when | Main caution |
 |---|---|---|
 | **Bridging finance** | There is a specific timing gap and a defined exit event. | Exit delay can increase pressure. |
-| **Caveat loan** | Funding is urgent and secured by property equity. | Usually very short-term and exit-dependent. |
 | **Second mortgage** | Equity is available and the first mortgage should remain in place. | Consent, priority, and combined debt need care. |
 | **Commercial refinance** | The borrower has time to restructure into a longer-term facility. | Slower process and more documentation. |
 | **Private lending** | A non-bank lender is needed for speed or flexibility. | Terms vary widely by lender and security. |
 
-The right comparison depends on the deadline, property security, existing loan structure, and the repayment plan. For many borrowers, the practical choice is not simply "bridge or no bridge". It is bridge versus [private lending](/resources/guides/private-lending-vs-bank-lending-which-is-better), second mortgage, caveat finance, or commercial refinance.
+When the first mortgage must stay in place, [a first or second mortgage arranged through a broker](/services/first-second-mortgages) may be the better route, and that pathway can be compared with a bridge.
+
+The right comparison depends on the deadline, property security, existing loan structure, and the repayment plan. For many borrowers, the practical choice is not simply "bridge or no bridge". It is bridge versus [private lending](/resources/guides/private-lending-vs-bank-lending-which-is-better), second mortgage, or commercial refinance.
 
 ## Documents To Prepare
 
@@ -131,21 +134,21 @@ When a commercial purchase, refinance or similar property-backed obligation has 
 
 ## Practical Summary
 
-A direct answer to "what is bridging finance" is that it is short-term commercial funding used to cover a timing gap until a defined repayment event occurs. The opening section states this clearly, and the FAQ answers below are written so they can stand alone if quoted outside the page.
+Bridging finance is short-term commercial funding that covers a dated gap until a defined repayment event, such as a sale, refinance or settlement. It is a business-purpose, property-secured facility, not a home-buyer loan. Emet Capital is a commercial finance broker: it compares third-party lenders and presents terms, and it does not lend or fund.
 
 ## Frequently Asked Questions
 
+### Does Emet Capital provide bridging finance?
+
+No. Emet Capital is a commercial finance broker, not a lender. It arranges and compares bridging finance from third-party lenders for business borrowers. An enquiry starts a discussion about options, not an approval or a promised outcome.
+
 ### What is bridging finance in simple terms?
 
-Bridging finance is a short-term commercial loan that covers a timing gap between money needed now and money expected later. It is commonly used when a borrower must settle, refinance, or complete a transaction before sale proceeds or longer-term funding are available.
+Bridging finance is a short-term commercial loan that covers a timing gap between money needed now and money expected later. It is commonly used when a borrower must settle, refinance, or complete a transaction before sale proceeds or longer-term funding are available. That is the business-purpose meaning; it is not a home-buyer bridging loan.
 
 ### Who uses bridging finance in Australia?
 
 Business owners, commercial property investors, and developers use bridging finance when timing matters. Common examples include buying before selling, covering a settlement shortfall, waiting for refinance approval, or funding a development milestone before incoming proceeds arrive.
-
-### Is bridging finance the same as a caveat loan?
-
-No. Bridging finance describes the purpose of the funding, which is bridging a timing gap. A caveat loan describes one possible security method. Some urgent bridging scenarios may use caveat-style security, but not all bridging finance is a caveat loan.
 
 ### What makes a bridging finance application stronger?
 
@@ -164,7 +167,6 @@ Yes. Bridging finance is often used for commercial property purchases, refinance
 - **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Detailed bridging finance structures and lender assessment factors.
 - **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Broader commercial property finance context.
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — Alternative structure when preserving an existing first mortgage matters.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — Urgent property-backed funding where caveat security may be relevant.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Long-term exit options after the bridge.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker: it does not lend or fund loans, and it helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
