@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, MapPin, Clock, DollarSign, TrendingUp, CheckCircle, Building2, FileText, ArrowRight } from 'lucide-react';
+import { ArrowLeft, MapPin, Clock, TrendingUp, CheckCircle, Building2, FileText, ArrowRight } from 'lucide-react';
 import SEO from '@/components/SEO';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { Button } from '@/components/ui/button';
@@ -36,6 +36,8 @@ type Props = {
   canonical: string;
   title: string;
   description: string;
+  h1?: string;
+  badge?: string;
   localIntro: string;
   localFocus: string;
   marketOverview: string;
@@ -50,8 +52,8 @@ type Props = {
 const stats = [
   { label: 'Assessment basis', value: 'Security + exit', icon: Clock },
   { label: 'Typical leverage', value: 'Case-by-case', icon: TrendingUp },
-  { label: 'Common term', value: '3-24 months', icon: CheckCircle },
-  { label: 'Facility size', value: '$100K-$20M+', icon: DollarSign }
+  { label: "Emet's role", value: 'Broker, not lender', icon: FileText },
+  { label: 'Loan purpose', value: 'Business only', icon: CheckCircle }
 ];
 
 const processSteps = [
@@ -63,15 +65,26 @@ const processSteps = [
 
 const disclaimer = 'This page is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker. We are not a lender and do not provide credit; we help eligible business borrowers compare lenders. Please consult a licensed financial adviser before making any financial decisions.';
 
-export default function PrivateLendingCityPage({ city, canonical, title, description, localIntro, localFocus, marketOverview, timingPressures, suburbCoverage, localUseCases, scenarios, relatedLinks, faqs }: Props) {
+const PRIVATE_LENDING_CITY_PAGES = [
+  { city: 'Sydney', slug: 'sydney' },
+  { city: 'Melbourne', slug: 'melbourne' },
+  { city: 'Brisbane', slug: 'brisbane' },
+  { city: 'Perth', slug: 'perth' },
+  { city: 'Adelaide', slug: 'adelaide' },
+  { city: 'Gold Coast', slug: 'gold-coast' }
+] as const;
+
+export default function PrivateLendingCityPage({ city, canonical, title, description, h1, badge, localIntro, localFocus, marketOverview, timingPressures, suburbCoverage, localUseCases, scenarios, relatedLinks, faqs }: Props) {
+  const otherCityPages = PRIVATE_LENDING_CITY_PAGES.filter((item) => item.city !== city);
+
   return (
     <div className="location-page min-h-screen bg-background text-foreground">
       <SEO
         title={title}
         description={description}
         canonical={canonical}
-        keywords={`private lending ${city}, private lender ${city}, commercial private lender ${city}, non-bank lender ${city}`}
-        schemas={[generateServiceSchema(`Private Lending ${city}`, description, `https://emetcapital.com.au${canonical}`)]}
+        keywords={`private lenders ${city}, private lender ${city}, private lending ${city}, commercial private lenders ${city}`}
+        schemas={[generateServiceSchema(`Private lender comparison in ${city}`, description, `https://emetcapital.com.au${canonical}`)]}
       />
 
       <div className="container mx-auto px-4 py-8">
@@ -85,11 +98,14 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
         />
 
         <section className="page-header location-header max-w-5xl mx-auto text-center pt-4 pb-12">
-          <Badge className="mb-4 bg-primary/10 text-primary border border-border">{city} Private Credit Market</Badge>
+          <Badge className="mb-4 bg-primary/10 text-primary border border-border">{badge ?? `${city} private lender comparison`}</Badge>
           <div className="location-title-row flex items-center justify-center gap-3 mb-4">
             <MapPin className="h-8 w-8 text-primary" />
-            <h1 className="text-4xl lg:text-5xl font-bold text-foreground">Private Lending {city}</h1>
+            <h1 className="text-4xl lg:text-5xl font-bold text-foreground">{h1 ?? `Private Lending ${city}`}</h1>
           </div>
+          <p className="text-base text-foreground max-w-4xl mx-auto mb-6 leading-relaxed">
+            Emet Capital is a commercial finance broker, not a lender. We compare and arrange third-party private lenders for business-purpose loans secured by property in {city}. We do not lend or fund.
+          </p>
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto mb-6">{localIntro}</p>
           <p className="text-muted-foreground max-w-4xl mx-auto mb-8 leading-relaxed">{marketOverview}</p>
           <div className="location-facts grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto mb-8">
@@ -148,7 +164,7 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
         </section>
 
         <section className="max-w-5xl mx-auto mb-12">
-          <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Common {city} private lending use cases</h2>
+          <h2 className="text-3xl font-bold text-foreground mb-8 text-center">When {city} businesses use private lenders</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {localUseCases.map((item) => (
               <div key={item.title} className="bg-card border border-border rounded-xl p-6">
@@ -209,6 +225,27 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
         </section>
 
         <section className="max-w-5xl mx-auto mb-12">
+          <h2 className="text-2xl font-bold text-foreground mb-6 text-center">Private lenders in other cities</h2>
+          <div className="flex flex-wrap justify-center gap-3">
+            {otherCityPages.map((item) => (
+              <Link
+                key={item.slug}
+                to={`/services/private-lending/cities/${item.slug}`}
+                className="inline-flex items-center px-4 py-2 rounded-lg border border-border bg-card text-foreground hover:bg-muted transition-colors"
+              >
+                Private lenders {item.city}
+              </Link>
+            ))}
+            <Link
+              to="/services/private-lending"
+              className="inline-flex items-center px-4 py-2 rounded-lg border border-border bg-card text-foreground hover:bg-muted transition-colors"
+            >
+              Private lending service overview
+            </Link>
+          </div>
+        </section>
+
+        <section className="max-w-5xl mx-auto mb-12">
           <div className="bg-card border border-border rounded-xl p-8">
             <h2 className="text-3xl font-bold text-foreground mb-8 text-center">Related guides and service pages</h2>
             <div className="grid md:grid-cols-3 gap-4">
@@ -244,9 +281,9 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
 
         <section className="max-w-4xl mx-auto text-center pb-12">
           <div className="bg-card border border-border rounded-xl p-8 mb-6">
-            <h2 className="text-3xl font-bold text-foreground mb-4">Need a {city} private lending solution?</h2>
+            <h2 className="text-3xl font-bold text-foreground mb-4">Compare private lenders in {city}</h2>
             <p className="text-muted-foreground mb-6 max-w-2xl mx-auto leading-relaxed">
-              If the transaction is commercial, the timing is real, and the structure needs to fit the asset rather than a generic policy box, private lending may be worth exploring. We can help assess lender fit, execution risk, and likely pathways.
+              If the transaction is commercial and the structure needs to fit the asset rather than a generic policy box, we can compare third-party private lenders. We assess lender fit, security and a defined exit. We do not lend or fund.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" asChild className="bg-primary hover:bg-primary/90 text-primary-foreground">
