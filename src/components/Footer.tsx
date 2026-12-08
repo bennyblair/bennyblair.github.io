@@ -51,6 +51,7 @@ const Footer = () => {
             <h3 className="font-semibold mb-4 text-foreground">Private lenders by city</h3>
             <p className="text-xs text-muted-foreground mb-4">We compare and arrange third-party lenders. We do not lend.</p>
             <ul className="space-y-2 text-sm">
+              <li><Link to="/resources/guides/private-lenders-australia" className="text-muted-foreground hover:text-accent">Private lenders Australia</Link></li>
               <li><Link to="/services/private-lending/cities/sydney" className="text-muted-foreground hover:text-accent">Private lenders Sydney</Link></li>
               <li><Link to="/services/private-lending/cities/melbourne" className="text-muted-foreground hover:text-accent">Private lenders Melbourne</Link></li>
               <li><Link to="/services/private-lending/cities/brisbane" className="text-muted-foreground hover:text-accent">Private lenders Brisbane</Link></li>
