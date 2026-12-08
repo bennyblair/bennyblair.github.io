@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_private-lenders-hub-inlinks-20261208",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "35cafdcff7623b5ab3c237bd6ed988312484e96c",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "PENDING",
+    "reviewedAt": "PENDING",
+    "verdict": "PENDING",
+    "score": "PENDING",
+    "blockingFindings": [],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/private-debt-australia.md",
+      "pageId": "pg_f1b8d3840a6f4d45b8c872771d09db52",
+      "path": "/resources/guides/private-debt-australia",
+      "beforeSha256": "805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01",
+      "afterSha256": "893362fc3452a5573afdd39b5390438e4f26b74391d8e56f440d21bee75ae795",
+      "classification": "mechanical",
+      "transform": "internal-link-destinations-v1",
+      "reason": "Package private-lenders-hub-inlinks-20261208. Classified mechanical (internal-link-destinations-v1): wrap the existing words suitable private lenders in the How Emet Capital Helps Compare Private Debt Options broker paragraph as a markdown link to /resources/guides/private-lenders-australia. No other words, title, H1, meta, FAQ or frontmatter changed. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path (superseded-by-repair rule). The hub is indexable at main and is not a redirect or caveat URL. Emet Capital remains a commercial finance broker that does not lend or fund. Draft only. Independent grok-4.7 review is PENDING and must not be treated as a PASS, score, or professional financial approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-5031b474-ec74-5918-8068-f8340a17201b"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/private-lenders-australia"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "893362fc3452a5573afdd39b5390438e4f26b74391d8e56f440d21bee75ae795",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": "PENDING",
+        "blockingFindings": [],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-08T20:21:08.850Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations are PENDING and must not be treated as a PASS, score, or professional financial approval.",
+          "Mechanical-class wrap of existing words only. Manifest kind is substantive because this batch also contains a high-risk sentence addition and the repair gate allows only one added manifest; wrapping a new anchor is not isInternalLinkOnlyChange.",
+          "Guide frontmatter is unchanged. Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt stay.",
+          "beforeSha256 805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01 matches humanise-20261201-s1 afterSha256.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    },
+    {
+      "sourcePath": "src/content/guides/private-debt-vs-private-lending-australia.md",
+      "pageId": "pg_95eb419357b741709ea8104313c23ad9",
+      "path": "/resources/guides/private-debt-vs-private-lending-australia",
+      "beforeSha256": "2e952aa6145a57d8d5620f4e28e9a8c95ddfcace0672e36b2506beffcd87ac58",
+      "afterSha256": "f46d78f47b26983a746ea1645a4de0f242e006e7f966a7957c4caf900d269173",
+      "classification": "mechanical",
+      "transform": "internal-link-destinations-v1",
+      "reason": "Package private-lenders-hub-inlinks-20261208. Classified mechanical (internal-link-destinations-v1): wrap the existing words private lenders in Most private lenders and private debt providers assess as a markdown link to /resources/guides/private-lenders-australia. No other words, title, H1, meta, FAQ or frontmatter changed. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path. The hub is indexable at main and is not a redirect or caveat URL. Draft only. Independent grok-4.7 review is PENDING.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-5031b474-ec74-5918-8068-f8340a17201b"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/private-lenders-australia"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "f46d78f47b26983a746ea1645a4de0f242e006e7f966a7957c4caf900d269173",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": "PENDING",
+        "blockingFindings": [],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [],
+        "sourceClaimMap": [],
+        "limitations": [
+          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations are PENDING and must not be treated as a PASS, score, or professional financial approval.",
+          "Mechanical-class wrap of existing words only. No frontmatter was added. This guide has no declared sources in frontmatter; none were invented.",
+          "Author Daniel, author_* fields including the existing 10 years bio wording, slug, title and date 2026-05-19 stay. The Daniel byline was not edited.",
+          "beforeSha256 2e952aa6145a57d8d5620f4e28e9a8c95ddfcace0672e36b2506beffcd87ac58 matches humanise-20261201-s1 afterSha256.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    },
+    {
+      "sourcePath": "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md",
+      "pageId": "pg_14b5560990464a7a9611f3623909605f",
+      "path": "/resources/guides/short-term-private-lenders-fast-business-finance-solutions",
+      "beforeSha256": "b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00",
+      "afterSha256": "2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac",
+      "classification": "substantive",
+      "reason": "Package private-lenders-hub-inlinks-20261208. Classified substantive: add one sentence at the end of the paragraph that first explains comparing lenders (the Lender-Assessment Checklist lead-in). The sentence is: For a wider view of the market, see how business borrowers compare private lenders in Australia and, for Sydney deals, private lenders in Sydney. Links: /resources/guides/private-lenders-australia and /services/private-lending/cities/sydney. Distinct /services/* destinations after the edit are /services/private-lending and /services/private-lending/cities/sydney (2, within 3). Title, H1, meta, FAQ and frontmatter unchanged. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path. Both link targets exist, are indexable, and are not caveat URLs or 301 candidates. Emet Capital remains a finance broker, not a lender. Registry contentRisk high. Draft only. Independent grok-4.7 review is PENDING.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-5031b474-ec74-5918-8068-f8340a17201b"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "For a wider view of the market, see how business borrowers compare private lenders in Australia and, for Sydney deals, private lenders in Sydney."
+        },
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/private-lenders-australia"
+        },
+        {
+          "kind": "link-added",
+          "value": "/services/private-lending/cities/sydney"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": "PENDING",
+        "blockingFindings": [],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
+            "checkedAt": "2026-12-08T20:21:08.850Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+            "checkedAt": "2026-12-08T20:21:08.850Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.asic.gov.au/regulatory-resources/credit",
+            "checkedAt": "2026-12-08T20:21:08.850Z",
+            "status": 200
+          },
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-08T20:21:08.850Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "The law provides the lowest level of protection to commercial loans, including loans to small businesses",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          }
+        ],
+        "limitations": [
+          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations are PENDING and must not be treated as a PASS, score, or professional financial approval.",
+          "One new sentence with two hub/city links. No title, H1, meta, FAQ or frontmatter change. humanReviewRequired true in existing frontmatter was not edited.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk high, reviewedBy, reviewedAt and expiresAt stay.",
+          "beforeSha256 b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00 matches humanise-20261201-s1 afterSha256.",
+          "Writer GET of business.gov.au apply-for-a-business-loan, ASIC INFO 207, ASIC Credit, and ASIC professional registers search each returned HTTP 200 at 2026-12-08T20:21:08.850Z. Live GET of the hub and Sydney city page also returned HTTP 200.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added. Distinct /services/* link destinations remain 2 (within 3)."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}

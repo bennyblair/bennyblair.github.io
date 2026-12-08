@@ -91,7 +91,7 @@ The distinction matters less for straightforward short-term business funding. If
 
 ## How Lenders Assess Private Debt and Private Lending Files
 
-Most private lenders and private debt providers assess the same fundamentals: purpose, security, borrower profile, documents, risk controls, and exit strategy. The weighting changes by lender, but the core questions are consistent.
+Most [private lenders](/resources/guides/private-lenders-australia) and private debt providers assess the same fundamentals: purpose, security, borrower profile, documents, risk controls, and exit strategy. The weighting changes by lender, but the core questions are consistent.
 
 Security may include commercial property, residential investment property used for a business-purpose loan, equipment, receivables, stock, business assets, or contractual income. Property-backed files often turn on valuation, title, existing debt, priority, and marketability.
 

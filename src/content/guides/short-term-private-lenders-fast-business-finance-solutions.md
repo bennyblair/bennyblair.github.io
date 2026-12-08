@@ -45,7 +45,7 @@ Emet Capital is a finance broker, not a lender. If you want help packaging a com
 
 ## Lender-Assessment Checklist
 
-Work through these points in writing before you accept a term sheet. The same list is the basis for comparing two or more short-term private lenders.
+Work through these points in writing before you accept a term sheet. The same list is the basis for comparing two or more short-term private lenders. For a wider view of the market, see how business borrowers compare [private lenders in Australia](/resources/guides/private-lenders-australia) and, for Sydney deals, [private lenders in Sydney](/services/private-lending/cities/sydney).
 
 | Check | What “ready” looks like | Risk if it is missing |
 |---|---|---|
