@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_private-lenders-hub-inlink-private-debt-20261209",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "35cafdcff7623b5ab3c237bd6ed988312484e96c",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "PENDING",
+    "reviewedAt": "PENDING",
+    "verdict": "PENDING",
+    "score": "PENDING",
+    "blockingFindings": [],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/private-debt-australia.md",
+      "pageId": "pg_f1b8d3840a6f4d45b8c872771d09db52",
+      "path": "/resources/guides/private-debt-australia",
+      "beforeSha256": "805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01",
+      "afterSha256": "893362fc3452a5573afdd39b5390438e4f26b74391d8e56f440d21bee75ae795",
+      "reason": "Replacement for part of PR #314 (private-lenders-hub-inlinks-20261208). One-page substantive repair: wrap the existing words suitable private lenders in the How Emet Capital Helps Compare Private Debt Options broker paragraph as a markdown link to /resources/guides/private-lenders-australia. No other words, title, H1, meta, FAQ or frontmatter changed. Manifest kind is substantive with exactly 1 URL. This wrap is not labelled internal-link-destinations-v1. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path (superseded-by-repair rule). The hub is indexable at main, live GET HTTP 200, self-canonical, index follow, and is not a redirect or caveat URL. Emet Capital remains a commercial finance broker that does not lend or fund. Draft only. Independent grok-4.7 review is PENDING and must not be treated as a PASS, score, or professional financial approval. Independent review of this head must repeat the page's existing reviewedAt 2026-10-21T20:54:13.744Z with reviewer OpenClaw independent reviewer. Policy forbids altering the protected reviewedAt in frontmatter.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-f3b02578-1306-5c40-ac84-7ab5fa31825b"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/private-lenders-australia"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "893362fc3452a5573afdd39b5390438e4f26b74391d8e56f440d21bee75ae795",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": "PENDING",
+        "blockingFindings": [],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-08T21:36:10.344Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations are PENDING and must not be treated as a PASS, score, or professional financial approval.",
+          "This PR replaces the private-debt-australia portion of PR #314. It does not touch private-debt-vs-private-lending-australia.md or short-term-private-lenders-fast-business-finance-solutions.md.",
+          "One-page substantive wrap of existing words. Manifest kind is substantive with exactly 1 URL. The edit is not labelled internal-link-destinations-v1.",
+          "Guide frontmatter is unchanged. Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt stay.",
+          "Independent review of this head must repeat the page's existing reviewedAt 2026-10-21T20:54:13.744Z with reviewer OpenClaw independent reviewer. Policy forbids altering the protected reviewedAt in frontmatter. expiresAt stays 2027-04-19T20:54:13.744Z (existing 180-day medium-risk cadence).",
+          "beforeSha256 805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01 matches humanise-20261201-s1 afterSha256. afterSha256 893362fc3452a5573afdd39b5390438e4f26b74391d8e56f440d21bee75ae795 matches the same wrap as PR #314.",
+          "Writer GET of https://emetcapital.com.au/resources/guides/private-lenders-australia returned HTTP 200 at 2026-12-08T21:36:10.344Z, self-canonical, robots index follow, one H1. Writer GET of https://business.gov.au/finance/funding/apply-for-a-business-loan returned HTTP 200.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}
