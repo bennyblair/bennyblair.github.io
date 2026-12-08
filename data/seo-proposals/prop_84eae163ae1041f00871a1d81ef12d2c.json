@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "prop_84eae163ae1041f00871a1d81ef12d2c",
+  "pageId": "pg_975d608bc05a4d1ca6b718ee1ea3e1a7",
+  "path": "/resources/guides/private-lenders-australia",
+  "sourcePath": "src/content/guides/private-lenders-australia.md",
+  "status": "approved",
+  "risk": "R2",
+  "problem": "A business owner, investor or developer searching private lenders australia needs a neutral owner page for who those lenders are and how to compare them. Ranking results are mostly single-lender sales pages. Existing Emet guides own definition, private debt, short-term, mortgage-product and directory queries, not this hub query. General information only; Emet is a broker and does not lend or fund.",
+  "targeting": {
+    "primaryQuery": "private lenders australia",
+    "intent": "commercial-investigation",
+    "audience": "Australian business-purpose borrowers comparing third-party private lenders against property-secured files",
+    "country": "AU"
+  },
+  "uniqueValue": [
+    "Broker-written explainer of private-lender types, assessment, comparison, risks and city context, without naming lenders, quoting figures, or retargeting the owned definition, private-debt, short-term, mortgage or directory queries."
+  ],
+  "evidence": [
+    {
+      "type": "openseo-keyword-metrics",
+      "summary": "Paid AU keyword metrics 8 Dec 2026: private lenders australia 720/mo, KD 2; parent term private lenders 1000/mo. Exact owner query is a distinct commercial-investigation gap.",
+      "checkedAt": "2026-12-08T09:45:00.000Z",
+      "reference": "OpenSEO AU keyword metrics 8 Dec 2026, project f8f8b5cd-f435-4bd0-9bd4-5b9b08a8bc34"
+    },
+    {
+      "type": "gsc-gap",
+      "summary": "AU GSC 5 Sep to 5 Dec 2026: private lenders australia had 83 impressions, 0 clicks, average position 55.8. Emet is not on page one for the owner query.",
+      "checkedAt": "2026-12-08T09:45:00.000Z",
+      "reference": "gsc performance 2026-09-05 to 2026-12-05"
+    },
+    {
+      "type": "current-search-results",
+      "summary": "Live AU SERP for private lenders australia is dominated by single-lender sales pages. Emet has no competing URL on page one. This page owns the broker comparison explainer and does not copy competitor lender lists, rates or LVRs.",
+      "checkedAt": "2026-12-08T09:45:00.000Z",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+    },
+    {
+      "type": "cannibalisation_distinct_owner",
+      "summary": "Does not take primary queries from what-is-private-lending-australia (what is private lending), private-debt-australia (private debt australia), short-term-private-lenders-fast-business-finance-solutions (short term private lenders), private-lending-mortgage (private lending mortgage), private-mortgage-lenders-australia-directory (private mortgage lenders australia / list of private lenders), or finding-comparing-private-lenders-loans-2025-guide (compare private lenders Australia). Those pages remain the owners of those queries.",
+      "checkedAt": "2026-12-08T09:45:00.000Z"
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+      "summary": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, to read each loan's terms and conditions carefully, that documentation requirements vary between loans, to search the name or ABN on the ASIC register, that real lenders do not contact you about a loan you have not applied for, and that a good broker will understand your business needs, recommend some loan options and handle most of the paperwork."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/regulatory-resources/credit",
+      "summary": "ASIC is the national regulator for consumer credit and consumer leases under the national credit legislation. People who engage in those credit activities generally need a credit licence or an authorisation from a licensee."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+      "summary": "ASIC records that protections differ by loan purpose; the highest applies to household and domestic borrowing, including loans to buy residential properties, and the lowest to commercial loans, including loans to small businesses. Commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of AFCA. ASIC says to contact the broker or lender first and that it is unlikely to take on most individual commercial-lending disputes."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
+      "summary": "ASIC's professional registers search lets you search several registers at once for a person or organisation registered or licensed with ASIC to provide a service, including AFS licensees, credit licensees and registered managed investment schemes, by name, licence number, ACN or ABN."
+    }
+  ],
+  "internalLinks": {
+    "from": [],
+    "to": [
+      "/services/private-lending",
+      "/services/first-second-mortgages",
+      "/services/private-lending/cities/sydney",
+      "/services/private-lending/cities/melbourne",
+      "/services/private-lending/cities/brisbane",
+      "/services/private-lending/cities/gold-coast",
+      "/services/private-lending/cities/perth",
+      "/services/private-lending/cities/adelaide",
+      "/resources/guides/short-term-private-lenders-fast-business-finance-solutions",
+      "/resources/guides/private-lending-vs-bank-lending-which-is-better",
+      "/resources/guides/finding-comparing-private-lenders-loans-2025-guide",
+      "/resources/guides/what-is-private-lending-australia",
+      "/resources/guides/private-debt-australia",
+      "/resources/guides/private-debt-vs-private-lending-australia",
+      "/resources/guides/private-mortgage-lenders-australia-directory",
+      "/resources/guides/first-mortgage-vs-second-mortgage-key-differences"
+    ]
+  },
+  "measurement": {
+    "primaryOutcome": "Relevant Australian organic visits to this guide that continue to /services/private-lending and a business-purpose enquiry where attribution is available.",
+    "successRule": "Review at 28, 56 and 90 days: inspect GSC impressions and position for private lenders australia, service-page transitions and available qualified opportunities. Missing lead data stays unavailable.",
+    "exitRule": "Investigate consolidation only if actual query or intent overlap with an existing owner is demonstrated; low traffic alone is not a removal rule.",
+    "reviewDays": [
+      28,
+      56,
+      90
+    ],
+    "firstReviewAt": "2027-01-05T00:00:00.000Z"
+  },
+  "score": {
+    "components": {
+      "commercialFit": 24,
+      "demonstratedDemand": 16,
+      "top20Probability": 10,
+      "conversionPotential": 14,
+      "evidenceAuthority": 8,
+      "differentiation": 9,
+      "internalLinkFit": 5
+    },
+    "penalties": {
+      "cannibalisation": 0,
+      "templatedLocation": 0,
+      "unsupportedClaim": 0,
+      "noBusinessPath": 0
+    },
+    "total": 86,
+    "reviewer": "Grok 4.6 writer editorial review",
+    "reviewedAt": "2026-12-08T09:45:00.000Z",
+    "rationale": {
+      "commercialFit": "Core commercial private-lending enquiry with an existing designated service owner at /services/private-lending.",
+      "demonstratedDemand": "OpenSEO AU 720/mo for private lenders australia (KD 2). Emet GSC shows 83 impressions and 0 clicks at average position 55.8, so demand is shown without a current owner URL.",
+      "top20Probability": "Editorial judgement only. The live SERP is lender sales pages with keyword difficulty 2; this is not a rank forecast.",
+      "conversionPotential": "A comparison file can continue to the private-lending service enquiry; no conversion forecast.",
+      "evidenceAuthority": "Four live primary sources (business.gov.au apply-for-a-business-loan, ASIC credit, ASIC disputes about commercial loans, ASIC professional registers search) support the claims actually made. The AFCA media release returned HTTP 403 and is not cited.",
+      "differentiation": "Neutral broker explainer of lender types and comparison, not a lender sales page and not a restatement of the definition, private-debt, short-term, mortgage or directory owners.",
+      "internalLinkFit": "Existing private-lending and first-second-mortgage service pages, six indexable city pages, and distinct supporting guides can receive contextual links without changing query ownership."
+    },
+    "sourceSha256": "bf74985532d4012b6c134913402978fa93659659c6cbe4b3923b9b4d06d1566c"
+  },
+  "approval": {
+    "automated": true,
+    "approvedBy": "seo-policy-bot",
+    "approvedAt": "2026-12-08T09:45:00.000Z",
+    "policyId": "daily-content-automerge",
+    "policyVersion": "2026-09-27.1",
+    "policyChecksum": "bba5ac5994c7a69c6ee7d1e058ade10f0857f3f08b6ed034abbb454f0c77c644",
+    "basis": "Due reviewed low-risk R2 package with eligibility review, article quality review of at least 85, and live primary-source revalidation under the current single-publisher policy. Operator confirmed the 26 Nov city-page compliance edit does not block this work. Independent grok-4.7 page review remains PENDING."
+  },
+  "eligibilityReview": {
+    "commercialFit": true,
+    "intentOwnerChecked": true,
+    "permissionChecked": true,
+    "evidenceReady": true,
+    "professionalReviewRequired": false,
+    "checkedAt": "2026-12-08T09:45:00.000Z",
+    "blockingFindings": []
+  },
+  "qualityReview": {
+    "promptVersion": "article-quality-v1",
+    "evaluatorModel": "grok-4.6",
+    "reviewedAt": "2026-12-08T09:45:00.000Z",
+    "dimensions": {
+      "intentCoverage": 92,
+      "informationGain": 88,
+      "specificity": 90,
+      "evidence": 88,
+      "readability": 90,
+      "repetition": 86,
+      "compliance": 94,
+      "aiAnswerUsefulness": 90
+    },
+    "overallScore": 89.8,
+    "blockingFindings": [],
+    "sourceClaimMap": [
+      {
+        "claim": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct shop-around wording. The article does not quote amounts, rates or a recommended lender.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
+      },
+      {
+        "claim": "business.gov.au notes that documentation requirements vary between loans.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct support for the document-pack paragraph. No pack is treated as an approval.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
+      },
+      {
+        "claim": "business.gov.au says to search the name or ABN on the ASIC register, and that real lenders do not contact you about a loan you have not applied for.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct support for the lender-check and unsolicited-contact warning. No named firm is accused.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
+      },
+      {
+        "claim": "business.gov.au notes that a good broker will understand your business needs, recommend some loan options and handle most of the paperwork, and that you should still compare products and read the terms.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Supports the broker-fit section. Emet is not described as a lender.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
+      },
+      {
+        "claim": "ASIC is the national regulator for consumer credit and consumer leases under the national credit legislation, including the National Credit Code and the National Credit Act. People who engage in those credit activities generally need a credit licence or an authorisation from a licensee.",
+        "sourceUrl": "https://www.asic.gov.au/regulatory-resources/credit",
+        "assessment": "Direct ASIC credit-page wording. The article does not conclude that a named private lender is licensed or unlicensed.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC credit page"
+      },
+      {
+        "claim": "ASIC's page on disputes about commercial loans records that commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business, such as supplies, machinery or premises.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 wording used as a purpose test, not as a product name.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
+      },
+      {
+        "claim": "ASIC records that the laws, and the protections they provide, differ depending on the purpose of the loan. The highest protection applies to household and domestic borrowing, including loans to buy residential properties. The lowest applies to commercial loans, including loans to small businesses. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of AFCA. ASIC is unlikely to take on most individual commercial-lending disputes.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 framework. No legal conclusion is drawn about a named contract or lender.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
+      },
+      {
+        "claim": "ASIC also records that borrowing to buy a residential property as an investment is treated in a similar way to a consumer loan. That purpose is outside the scope of this guide.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "INFO 207 supports the similar-treatment wording. The outside-scope sentence is this guide's coverage, not a quote from ASIC.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
+      },
+      {
+        "claim": "ASIC's professional registers search lets you search several registers at once for a person or organisation registered or licensed with ASIC to provide a service, including AFS licensees, credit licensees and registered managed investment schemes, by name, licence number, ACN or ABN.",
+        "sourceUrl": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
+        "assessment": "Direct registers-page wording. A register listing is not treated as an approval.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC professional registers search page"
+      }
+    ],
+    "reviewer": "Grok 4.6 writer editorial review",
+    "automated": true,
+    "isHumanFinancialReview": false,
+    "sourceSha256": "bf74985532d4012b6c134913402978fa93659659c6cbe4b3923b9b4d06d1566c"
+  }
+}
