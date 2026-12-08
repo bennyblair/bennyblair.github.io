@@ -7,16 +7,17 @@ export default function PrivateLendingMelbourne() {
       city="Melbourne"
       state="VIC"
       canonical="/services/private-lending/cities/melbourne"
-      title="Private Lending Melbourne | Commercial Private Credit | Emet Capital"
-      description="Private lending in Melbourne for commercial acquisitions, refinance transitions, industrial and mixed-use property deals, and business-purpose transactions where lender flexibility matters as much as raw speed."
-      localIntro="Private lending for Melbourne borrowers who need commercial property-backed capital when the file is viable but too complex, too urgent, or too bespoke for a straightforward bank pathway."
-      localFocus="Melbourne private lending often revolves around city-fringe mixed-use stock, southeast and western industrial property, premium owner-investor assets, and transitional commercial situations where the borrower has a plan but mainstream credit timing does not align with the deal."
-      marketOverview="Melbourne's commercial market spans CBD and fringe office stock, active industrial corridors, and dense mixed-use precincts where lender appetite can vary sharply by asset type and suburb. That creates room for private credit when a transaction needs nuance or compressed execution."
-      timingPressures="Private lending in Melbourne commonly surfaces when a maturing lender needs repayment before takeout debt is ready, when an industrial acquisition cannot wait for a full bank process, or when a restructure needs interim liquidity against property-backed security."
+      title="Private Lenders Melbourne | Business Loans via a Broker | Emet Capital"
+      h1="Private Lenders Melbourne: Compared and Arranged by a Broker"
+      description="Compare private lenders in Melbourne for business loans secured by commercial or investment property. Emet Capital is a broker and does not lend."
+      localIntro="Private lenders in Melbourne are non-bank funds, private credit managers and private investors who lend against property. They typically take commercial or investment property as registered first or second mortgage security, and the borrower's purpose must be business."
+      localFocus="Melbourne private lender files often revolve around city-fringe mixed-use stock, southeast and western industrial property, premium owner-investor assets, and transitional commercial situations where the borrower has a plan but the bank timetable does not fit the deal."
+      marketOverview="Melbourne's commercial market spans CBD and fringe office stock, industrial corridors, and mixed-use precincts where lender appetite can vary by asset type and suburb. Private lenders can be compared when a transaction needs a structure that fits the asset rather than a generic bank policy box."
+      timingPressures="Private lenders in Melbourne commonly come up when a maturing lender needs repayment before takeout debt is ready, when an industrial acquisition sits ahead of a full bank process, or when a restructure needs interim liquidity against property-backed security."
       suburbCoverage={[
         {
           title: 'CBD, city fringe, and inner north',
-          text: 'Melbourne CBD, Southbank, Docklands, Collingwood, Brunswick, Richmond, and Carlton regularly produce private lending files tied to offices, mixed-use assets, hospitality sites, and repositioning plays.'
+          text: 'Melbourne CBD, Southbank, Docklands, Collingwood, Brunswick, Richmond, and Carlton regularly produce private lender files tied to offices, mixed-use assets, hospitality sites, and repositioning plays.'
         },
         {
           title: 'Inner east and Bayside premium markets',
@@ -24,17 +25,17 @@ export default function PrivateLendingMelbourne() {
         },
         {
           title: 'Western, northern, and southeast industrial corridors',
-          text: 'Laverton North, Truganina, Sunshine, Epping, Thomastown, Moorabbin, and Dandenong South are active warehouse and logistics precincts where fast lender execution can be decisive.'
+          text: 'Laverton North, Truganina, Sunshine, Epping, Thomastown, Moorabbin, and Dandenong South are active warehouse and logistics precincts where the bank timetable may not fit the contract date.'
         }
       ]}
       localUseCases={[
         {
           title: 'Industrial acquisitions under time pressure',
-          text: 'Private debt may help Melbourne buyers settle on industrial or trade property before a slower long-term lender is ready.'
+          text: 'Private lenders may help Melbourne buyers settle on industrial or trade property when the long-term lender timetable does not fit the settlement date.'
         },
         {
           title: 'Refinance transition between lender types',
-          text: 'A borrower may use private lending to bridge the gap between an expiring facility and a better-structured refinance that simply needs more time.'
+          text: 'A borrower may use private lenders to bridge the gap between an expiring facility and a better-structured refinance that simply needs more time.'
         },
         {
           title: 'Mixed-use and policy-edge transactions',
@@ -42,7 +43,7 @@ export default function PrivateLendingMelbourne() {
         },
         {
           title: 'Property-backed restructuring liquidity',
-          text: 'Private lending can support business restructures, partner exits, or urgent corporate transactions where a commercial property offers sufficient security.'
+          text: 'Private lenders can support business restructures, partner exits, or time-sensitive corporate transactions where a commercial property offers sufficient security.'
         }
       ]}
       scenarios={[
@@ -51,8 +52,8 @@ export default function PrivateLendingMelbourne() {
           scenario: 'A manufacturing business owned a Dandenong South warehouse and faced lender maturity before the replacement refinance cleared final credit and legal conditions.',
           solution: 'A private first mortgage created breathing room to complete the takeout refinance without a distressed rollover.',
           outcomes: [
-            { label: 'Indicative leverage', value: '61% LVR' },
-            { label: 'Expected exit', value: 'Refinance within 3 months' }
+            { label: 'Leverage', value: 'Assessed case by case' },
+            { label: 'Expected exit', value: 'Takeout refinance' }
           ]
         },
         {
@@ -70,7 +71,7 @@ export default function PrivateLendingMelbourne() {
           solution: 'A private property-backed loan created controlled liquidity so the restructure could complete before the borrower moved to a more conventional facility.',
           outcomes: [
             { label: 'Commercial purpose', value: 'Shareholder separation' },
-            { label: 'Planned term', value: 'Up to 6 months' }
+            { label: 'Planned term', value: 'Short term, set by the exit' }
           ]
         }
       ]}
@@ -89,16 +90,25 @@ export default function PrivateLendingMelbourne() {
           title: 'What Is Private Lending in Australia?',
           href: '/resources/guides/what-is-private-lending-australia',
           description: 'Background guide to how private credit differs from mainstream debt.'
+        },
+        {
+          title: 'First and second mortgages through a broker',
+          href: '/services/first-second-mortgages',
+          description: 'Registered first and second mortgage security compared and arranged for business-purpose borrowing.'
         }
       ]}
       faqs={[
         {
-          question: 'When might a Melbourne borrower use private lending?',
+          question: 'Does Emet Capital lend money in Melbourne?',
+          answer: 'No. Emet Capital is a commercial finance broker. We compare and arrange loans from third-party private and non-bank lenders for business-purpose borrowers in Melbourne, and the lender makes its own credit decision. We do not lend, fund or guarantee approval.'
+        },
+        {
+          question: 'When do Melbourne borrowers use private lenders?',
           answer: 'Often when the transaction is commercially sensible but the timeline, property type, or structure does not fit standard bank credit. Common triggers include refinance maturities, industrial acquisitions, mixed-use property, and business-purpose liquidity events.'
         },
         {
           question: 'Can private lending work for industrial property in Melbourne?',
-          answer: 'Potentially, yes. Melbourne industrial corridors are active and can suit private credit when the asset is strong, leverage is controlled, and the exit is defined.'
+          answer: 'Potentially, yes. Melbourne industrial corridors are active and can suit private lenders when the asset is strong, leverage is controlled, and the exit is defined.'
         },
         {
           question: 'Does private lending replace a long-term commercial mortgage?',
@@ -110,7 +120,7 @@ export default function PrivateLendingMelbourne() {
         },
         {
           question: 'Is private lending only for distressed situations?',
-          answer: 'No. Many borrowers use it because they need flexibility or speed, not because the asset is distressed. The stronger the asset and the cleaner the exit, the more workable private debt can be.'
+          answer: 'No. Many borrowers use private lenders because they need flexibility when the bank timetable does not fit the contract date, not because the asset is distressed. The stronger the asset and the cleaner the exit, the more workable private debt can be.'
         }
       ]}
     />
