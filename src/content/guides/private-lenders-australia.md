@@ -69,7 +69,7 @@ Documents let the credit team see those facts. Typical items include identity an
 
 ## How to compare private lenders
 
-[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms carefully. For a private lender, that comparison is wider than a headline interest figure.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide) covers lender fit, security, timing and exit.
 
 Total cost is interest, establishment charges, legal and valuation costs, ongoing charges, and what the documents say happens on default or late payment. Ask for those items in writing.
 
@@ -83,7 +83,7 @@ ASIC's [professional registers search](https://www.asic.gov.au/online-services/s
 
 Business-purpose private lending is not the same as consumer credit. ASIC is the national regulator for consumer credit and consumer leases under the national credit legislation, including the National Credit Code and the National Credit Act. People who engage in those credit activities generally need a credit licence or an authorisation from a licensee.
 
-ASIC's page on disputes about commercial loans records that the laws, and the protections they provide, differ depending on the purpose of the loan. The highest protection applies to household and domestic borrowing, including loans to buy residential properties. ASIC also records that borrowing to buy a residential property as an investment is treated in a similar way to a consumer loan, so it sits outside business-purpose lending. The lowest applies to commercial loans, including loans to small businesses. ASIC says that lower protection limits its ability to act against lenders on commercial loans, and that lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of the Australian Financial Complaints Authority.
+ASIC's page on disputes about commercial loans records that the laws, and the protections they provide, differ depending on the purpose of the loan. The highest protection applies to household and domestic borrowing, including loans to buy residential properties. ASIC also records that borrowing to buy a residential property as an investment is treated in a similar way to a consumer loan. That purpose is outside the scope of this guide. The lowest applies to commercial loans, including loans to small businesses. ASIC says that lower protection limits its ability to act against lenders on commercial loans, and that lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of the Australian Financial Complaints Authority.
 
 ASIC says to contact the broker or lender first if a dispute arises. Some small-business complaints may go to AFCA where the firm is a member. If the lender only provides commercial credit, ASIC says to check whether they joined AFCA voluntarily. ASIC also says it is unlikely to take on most individual commercial-lending disputes.
 
@@ -97,7 +97,7 @@ Private lenders assess Australian files by security, purpose and exit, not by a 
 
 In New South Wales, a Sydney file is a title recorded with NSW Land Registry Services. The lender still needs the lot, the ranking, and who must consent. See [Private lenders Sydney](/services/private-lending/cities/sydney).
 
-In Victoria, a Melbourne file is a title recorded with Land Use Victoria. Existing debt and ranking on that Victorian title have to be shown. See [Private lenders Melbourne](/services/private-lending/cities/melbourne).
+In Victoria, a Melbourne file is a title recorded with Land Services Victoria. Existing debt and ranking on that Victorian title have to be shown. See [Private lenders Melbourne](/services/private-lending/cities/melbourne).
 
 In Queensland, a Brisbane file is a title recorded with Titles Queensland. Use of the property and a repayment event that can be dated still have to be written down. See [Private lenders Brisbane](/services/private-lending/cities/brisbane).
 
@@ -113,7 +113,7 @@ Other states and regional areas are assessed case by case through the same priva
 
 A broker collects the facts, the security position and the exit, then approaches suitable third-party private lenders and presents terms. The borrower decides whether to proceed. The lender makes the credit decision. Emet Capital does not lend, fund, approve or quote a rate.
 
-business.gov.au notes that a business loan broker can help you find options and handle most of the paperwork, and that you should still compare products and read the terms. A broker comparison does not replace that reading, or your solicitor on the security documents.
+business.gov.au notes that a good broker will understand your business needs, recommend some loan options and handle most of the paperwork, and that you should still compare products and read the terms. A broker comparison does not replace that reading, or your solicitor on the security documents.
 
 If the constraint is ranking, existing debt, or using another property without disturbing a first mortgage, treat that as a [first and second mortgages](/services/first-second-mortgages) discussion rather than a hunt for a different product label.
 
