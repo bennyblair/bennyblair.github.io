@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://emetcapital.com.au",
-  "generatedAt": "2026-11-24T08:20:00.000Z",
+  "generatedAt": "2026-12-08T09:54:29.508Z",
   "bootstrap": {
     "capturedAt": "2026-08-06T00:00:00.000Z",
     "baselineCommit": "2cd594074c5495220c77f1c016569852fe527bd3",
@@ -12836,6 +12836,49 @@
       "programIds": []
     },
     {
+      "pageId": "pg_975d608bc05a4d1ca6b718ee1ea3e1a7",
+      "path": "/resources/guides/private-lenders-australia",
+      "sourcePath": "src/content/guides/private-lenders-australia.md",
+      "pageType": "guide",
+      "indexability": "indexable",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "targeting": {
+        "primaryQuery": "private lenders australia",
+        "intent": "commercial-investigation",
+        "designatedServicePagePath": "/services/private-lending",
+        "designatedServicePageId": "pg_2fae09425aeb436a998243dcccca43df",
+        "serviceOwnershipException": null,
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R1",
+        "contentOwner": "seo-content",
+        "reviewOwner": "seo-content-review",
+        "sourceRequired": false,
+        "sourceCount": 4,
+        "reviewEveryDays": 365,
+        "reviewedBy": "PENDING",
+        "reviewedAt": "2026-12-08T09:45:00.000Z",
+        "expiresAt": "2027-03-08T09:45:00.000Z"
+      },
+      "lifecycle": {
+        "state": "observing",
+        "decision": "none",
+        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "nonbrand_click_and_service_assist",
+        "successRuleId": "sr_supporting_demand_v1",
+        "exitRuleId": "er_low_value_overlap_v1"
+      },
+      "programIds": []
+    },
+    {
       "pageId": "pg_6e242117cdf54110bb6f5936bc33ca71",
       "path": "/resources/guides/private-lenders-for-land-loans-alternative-financing",
       "sourcePath": "src/content/guides/private-lenders-for-land-loans-alternative-financing.md",
@@ -23253,5 +23296,5 @@
       "programIds": []
     }
   ],
-  "checksum": "28a9718211602f6cbfc364676ad07b338dd02653b3e60bcacee18d61b200945a"
+  "checksum": "e703dcfb7eb4ab5a2993fa08663143369ecc826f421550eea7fada270f3212f3"
 }
