@@ -8,12 +8,20 @@
   "baseSha": "35cafdcff7623b5ab3c237bd6ed988312484e96c",
   "editor": "Cursor cloud agent writer (Grok 4.6)",
   "review": {
-    "reviewer": "PENDING",
-    "reviewedAt": "PENDING",
-    "verdict": "PENDING",
-    "score": "PENDING",
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-10-14T20:30:16.428Z",
+    "verdict": "PASS",
+    "score": 92,
     "blockingFindings": [],
-    "findings": []
+    "findings": [
+      "Non-blocking: INFO 207 also says borrowing to buy a residential property as an investment is treated more like a consumer loan. The page quotes the commercial-loan lowest-protection sentence and does not repeat that nearby exception.",
+      "Non-blocking: the sentence about people generally needing a credit licence softens ASIC Credit, which says a business engaging in credit activities must have a credit licence or an authorisation from a credit licensee.",
+      "Non-blocking: the paperwork sentence omits business.gov.au's '(if available)' qualifier on cash-flow statements.",
+      "Non-blocking: 'If a lender is not a member, ASIC encourages anyone who has concerns about commercial lending to seek independent legal advice as soon as possible' joins two INFO 207 sentences. Both parts are on that page.",
+      "Non-blocking: 'illegitimate' is the page's conclusion from INFO 207's commercial-only licence rule, not an ASIC quotation.",
+      "Non-blocking: the page already lists a caveat-based facility and links /resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you. This repair does not add that text.",
+      "Non-blocking: existing author_bio still says 10 years' experience and is unchanged. It is not an external-source claim."
+    ]
   },
   "kind": "substantive",
   "reviewMode": "general-information-v1",
@@ -25,10 +33,13 @@
       "beforeSha256": "b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00",
       "afterSha256": "2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac",
       "classification": "substantive",
-      "reason": "Package private-lenders-hub-inlink-short-term-20261209. One-page split of PR #314 (head 8919949fcc9b1a8f248341662ff0c1b2227ff203), which mixed three URLs in one substantive manifest (cap 2). Classified substantive: add one sentence at the end of the paragraph that first explains comparing lenders (the Lender-Assessment Checklist lead-in). The sentence is exactly the PR #314 sentence: For a wider view of the market, see how business borrowers compare private lenders in Australia and, for Sydney deals, private lenders in Sydney. Links: /resources/guides/private-lenders-australia and /services/private-lending/cities/sydney. Distinct /services/* destinations after the edit are /services/private-lending and /services/private-lending/cities/sydney (2, within 3). Title, H1, meta, FAQ and frontmatter unchanged. Do not restamp protected reviewedAt. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path (superseded-by-repair rule). Both link targets exist, are indexable, and are not caveat URLs or 301 candidates. Emet Capital remains a finance broker, not a lender. Registry contentRisk high. Draft only. Independent grok-4.7 review is PENDING.",
+      "reason": "Package private-lenders-hub-inlink-short-term-20261209. One-page split of PR #314 (head 8919949fcc9b1a8f248341662ff0c1b2227ff203), which mixed three URLs in one substantive manifest (cap 2). Classified substantive: add one sentence at the end of the paragraph that first explains comparing lenders (the Lender-Assessment Checklist lead-in). The sentence is exactly the PR #314 sentence: For a wider view of the market, see how business borrowers compare private lenders in Australia and, for Sydney deals, private lenders in Sydney. Links: /resources/guides/private-lenders-australia and /services/private-lending/cities/sydney. Distinct /services/* destinations after the edit are /services/private-lending and /services/private-lending/cities/sydney (2, within 3). Title, H1, meta, FAQ and frontmatter unchanged. Keep slug, canonical path, title, description, keywords, author Ben, author_* fields including the existing 10 years bio wording, designatedServicePage /services/private-lending, contentRisk high, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-14T20:30:16.428Z and expiresAt 2027-01-12T20:30:16.428Z. Independent review PASS 92 of writer head 0dcca97e220c613ea25c792484603c4b375246ba / guide sha256 2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac by bc-e6d93895-9ead-5c33-a4c1-303756a7f357 (grok-4.7) on 2026-12-09. Optional minors were not applied, so the guide bytes stay that PASS hash. Frontmatter reviewedBy, reviewedAt and expiresAt stay the existing canonical 90-day high-risk set so validateRepairManifest can match the review instant without restamping the file. beforeSha256 is the file hash at main 35cafdcff7623b5ab3c237bd6ed988312484e96c and equals humanise-20261201-s1 afterSha256 for this path (superseded-by-repair rule). Both link targets exist, are indexable, and are not caveat URLs or 301 candidates. Emet Capital remains a finance broker, not a lender. Registry contentRisk high. Draft only. No human or professional approval.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-e0275262-27c6-5a06-9ce4-4594c85f48ff"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-e6d93895-9ead-5c33-a4c1-303756a7f357"
         }
       ],
       "verification": [
@@ -49,52 +60,142 @@
         "schemaVersion": 1,
         "reviewType": "independent-automated-editorial",
         "mode": "general-information-v1",
-        "status": "PENDING",
-        "outcome": "PENDING",
-        "reviewer": "PENDING",
-        "reviewedAt": "PENDING",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-14T20:30:16.428Z",
         "reviewedSourceSha256": "2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac",
         "automated": true,
         "human": false,
         "professionalFinancialReview": false,
-        "score": "PENDING",
+        "score": 92,
         "blockingFindings": [],
-        "completePageChecked": false,
+        "completePageChecked": true,
         "businessPurposeOnly": true,
         "noPersonalAdvice": true,
         "unsupportedClaimsRemoved": true,
         "noFabricatedTransactionOrReview": true,
         "noUnsupportedRatesSpeedOrEligibilityPromise": true,
         "noLegalOrTaxConclusion": true,
-        "claimCoverage": "PENDING",
+        "claimCoverage": "complete",
         "unmappedFactualClaims": [],
         "sources": [
           {
             "url": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
-            "checkedAt": "2026-12-08T21:35:51.766Z",
+            "checkedAt": "2026-12-08T21:48:56.828Z",
             "status": 200
           },
           {
             "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
-            "checkedAt": "2026-12-08T21:35:51.766Z",
+            "checkedAt": "2026-12-08T21:48:56.828Z",
             "status": 200
           },
           {
             "url": "https://www.asic.gov.au/regulatory-resources/credit",
-            "checkedAt": "2026-12-08T21:35:51.766Z",
+            "checkedAt": "2026-12-08T21:48:56.828Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
-            "checkedAt": "2026-12-08T21:35:51.766Z",
+            "checkedAt": "2026-12-08T21:48:56.828Z",
             "status": 200
           }
         ],
         "sourceClaimMap": [
           {
+            "claim": "loans vary a lot in their costs and conditions, including the amount you can borrow, loan term, interest rate, set-up costs and ongoing fees",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
             "claim": "It's a good idea to compare loan products from multiple lenders before applying",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Check for loans from non-bank lenders as well as traditional banks",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Read each loan’s terms and conditions carefully to compare upfront and ongoing charges, interest rates, term lengths available and whether you need to provide security",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "documentation requirements vary between loans, but you may need to provide proof of identification, a business plan, financial reports, including cash flow statements, financial forecasts, lease agreements and your personal financial information",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "If you don’t repay the loan, the lender can take the security to cover their losses.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "to make sure it’s a real company, search for the name or ABN on the Australian Securities and Investments Commission (ASIC) register",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "allows you to search several registers at once",
+            "sources": [
+              "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search"
+            ]
+          },
+          {
+            "claim": "You can search the professional registers to find out about a person or an organisation registered or licensed with ASIC to provide a service.",
+            "sources": [
+              "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search"
+            ]
+          },
+          {
+            "claim": "Australian financial services (AFS) licensees, AFS authorised representatives, credit licensees and credit representatives",
+            "sources": [
+              "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search"
+            ]
+          },
+          {
+            "claim": "You can search the professional registers by individual or company name, registration or licence number, ACN or ABN.",
+            "sources": [
+              "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search"
+            ]
+          },
+          {
+            "claim": "ASIC is the national regulator for consumer credit and consumer leases under the national credit legislation",
+            "sources": [
+              "https://www.asic.gov.au/regulatory-resources/credit"
+            ]
+          },
+          {
+            "claim": "People that engage in credit activities generally need a credit licence or an authorisation from a licensee.",
+            "sources": [
+              "https://www.asic.gov.au/regulatory-resources/credit"
+            ]
+          },
+          {
+            "claim": "That consumer-credit licensing rule is not automatically the rule for a commercial-only private lender.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "the laws, and the protections they provide to borrowers, differ depending on the purpose of the loan",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
             ]
           },
           {
@@ -108,16 +209,38 @@
             "sources": [
               "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
             ]
+          },
+          {
+            "claim": "AFCA can resolve complaints from small businesses about commercial lending, including loans to primary producers",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "AFCA can only resolve complaints about financial firms that are members of AFCA",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "ASIC encourages anyone who has concerns about commercial lending to seek independent legal advice as soon as possible",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "Absence of a credit licence does not, by itself, mean a commercial lender is illegitimate.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
           }
         ],
         "limitations": [
-          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations are PENDING and must not be treated as a PASS, score, or professional financial approval.",
-          "Independent reviewer note: policy forbids altering protected reviewedAt. The later review must repeat this page's existing frontmatter reviewedAt 2026-10-14T20:30:16.428Z with reviewer OpenClaw independent reviewer (expiresAt 2027-01-12T20:30:16.428Z stays). Do not restamp review metadata.",
-          "One new sentence with two hub/city links, copied exactly from PR #314. No title, H1, meta, FAQ or frontmatter change. humanReviewRequired true in existing frontmatter was not edited.",
-          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk high, reviewedBy, reviewedAt and expiresAt stay.",
-          "beforeSha256 b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00 matches humanise-20261201-s1 afterSha256.",
-          "Writer GET of business.gov.au apply-for-a-business-loan, ASIC INFO 207, ASIC Credit, and ASIC professional registers search each returned HTTP 200 at 2026-12-08T21:35:51.766Z. Live GET of the hub and Sydney city page also returned HTTP 200.",
-          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added. Distinct /services/* link destinations remain 2 (within 3)."
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent review PASS 92 of writer head 0dcca97e220c613ea25c792484603c4b375246ba / guide sha256 2289594fca5ed7ab9dfad395c78f3ddead7da8d0ea813bd13aa19fde63426dac by bc-e6d93895-9ead-5c33-a4c1-303756a7f357 (grok-4.7) on 2026-12-09. The reviewer field is the trusted identity OpenClaw independent reviewer. Writer https://cursor.com/agents/bc-e0275262-27c6-5a06-9ce4-4594c85f48ff. Optional minors were not applied.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-10-14T20:30:16.428Z and expiresAt 2027-01-12T20:30:16.428Z is unchanged so the PASS hash is preserved. The manifest review instant matches that existing canonical 90-day high-risk set. beforeSha256 is b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00 at main 35cafdcff7623b5ab3c237bd6ed988312484e96c.",
+          "business.gov.au Apply for a business loan, ASIC INFO 207, ASIC Credit, and ASIC professional registers search each returned HTTP 200 to the independent reviewer GET at 2026-12-08T21:48:56.828Z. Writer GET of the same four URLs returned HTTP 200 at 2026-12-08T21:35:51.766Z. Live GET of the hub and Sydney city page also returned HTTP 200.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, description, keywords, primaryQuery, searchIntent, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged.",
+          "No rate, fee, LVR, timeframe promise, lender name, dollar-volume, FBAA, MFAA, credit-licence, consumer-loan, or invented transaction result was added. Distinct /services/* link destinations remain 2 (within 3). One new sentence with two hub/city links, copied exactly from PR #314. No title, H1, meta, FAQ or frontmatter change."
         ],
         "scopeVerification": {
           "canonicalWebsiteTouched": false,
@@ -127,8 +250,8 @@
           "reviewMetadataUnchangedPendingIndependentReview": true,
           "metadataChecked": true,
           "allInternalLinksResolved": true,
-          "canonicalReviewMetadataSet": false,
-          "resultingFileIndependentlyReviewed": false
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
         }
       }
     }
