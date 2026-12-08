@@ -43,7 +43,7 @@
     {
       "type": "primary_source_claim",
       "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
-      "summary": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, to read each loan's terms, that documentation requirements vary between loans, to search the name or ABN on the ASIC register, that real lenders do not contact you about a loan you have not applied for, and that a business loan broker can help you find options and handle much of the paperwork."
+      "summary": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, to read each loan's terms, that documentation requirements vary between loans, to search the name or ABN on the ASIC register, that real lenders do not contact you about a loan you have not applied for, and that a business loan broker can help you find options and handle most of the paperwork."
     },
     {
       "type": "primary_source_claim",
@@ -120,7 +120,7 @@
       "differentiation": "Neutral broker explainer of lender types and comparison, not a lender sales page and not a restatement of the definition, private-debt, short-term, mortgage or directory owners.",
       "internalLinkFit": "Existing private-lending and first-second-mortgage service pages, six indexable city pages, and distinct supporting guides can receive contextual links without changing query ownership."
     },
-    "sourceSha256": "57bebd04911ac4dd132ae3176aa95f111833e095d0c250da3b099af65b40e54e"
+    "sourceSha256": "fa54af7e6ef7d561fde75c29532f2907386a062f910abed2538b11f7420811ef"
   },
   "approval": {
     "automated": true,
@@ -182,7 +182,7 @@
         "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
       },
       {
-        "claim": "business.gov.au notes that a business loan broker can help you find options and handle much of the paperwork, and that you should still compare products and read the terms.",
+        "claim": "business.gov.au notes that a business loan broker can help you find options and handle most of the paperwork, and that you should still compare products and read the terms.",
         "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
         "assessment": "Supports the broker-fit section. Emet is not described as a lender.",
         "sourceType": "primary",
@@ -214,6 +214,14 @@
         "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
       },
       {
+        "claim": "ASIC also records that borrowing to buy a residential property as an investment is treated in a similar way to a consumer loan, so it sits outside business-purpose lending.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 exception for residential investment property. The article does not give consumer-credit advice.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-08T09:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
+      },
+      {
         "claim": "ASIC's professional registers search lets you search several registers at once for a person or organisation registered or licensed with ASIC to provide a service, including AFS licensees, credit licensees and registered managed investment schemes, by name, licence number, ACN or ABN.",
         "sourceUrl": "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search",
         "assessment": "Direct registers-page wording. A register listing is not treated as an approval.",
@@ -225,6 +233,6 @@
     "reviewer": "Grok 4.6 writer editorial review",
     "automated": true,
     "isHumanFinancialReview": false,
-    "sourceSha256": "57bebd04911ac4dd132ae3176aa95f111833e095d0c250da3b099af65b40e54e"
+    "sourceSha256": "fa54af7e6ef7d561fde75c29532f2907386a062f910abed2538b11f7420811ef"
   }
 }

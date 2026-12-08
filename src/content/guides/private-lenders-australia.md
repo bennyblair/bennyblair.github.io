@@ -39,19 +39,19 @@ sources:
     url: "https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search"
 ---
 
-Private lenders in Australia are non-bank lenders, private credit funds and private investors that lend outside the major banks, usually against property. They are business-purpose loans secured by registered first or second mortgages over commercial or investment property.
+Private lenders in Australia are non-bank lenders, private credit funds and private investors that lend outside the major banks, usually against property. Those firms and funds provide business-purpose loans secured by registered first or second mortgages over commercial or investment property.
 
 Emet Capital is a commercial finance broker. We compare and arrange loans from third-party private lenders and do not lend or fund. If you want a broker to compare options on a live file, start with the [private lending service](/services/private-lending).
 
 ## Types of private lenders in Australia
 
-"Private lender" is a practical label, not a single licence class. The same search can surface several funding sources outside a major-bank credit pathway.
+"Private lender" is a practical label, not a single licence class.
 
-Private credit and debt funds lend from pooled investor capital under a mandate that sets security, term and purpose. A credit committee or appointed manager usually decides. The source of funds is the investor pool, not a bank deposit book.
+Private credit and debt funds lend from pooled investor capital under a mandate that sets security, term and purpose. The source of funds is the investor pool, not a bank deposit book.
 
-Mortgage funds also pool investor money and lend it against property. Some pooled vehicles appear on [ASIC professional registers](https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search) as registered managed investment schemes, alongside AFS licensees and credit licensees.
+Mortgage funds also pool investor money and lend it against property. ASIC's [professional registers search](https://www.asic.gov.au/online-services/search-asic-registers/professional-registers-search) lets you search AFS licensees, credit licensees and registered managed investment schemes.
 
-Private individuals and syndicates lend their own capital, or capital gathered from a small group. The decision-maker is often closer to the file, but capacity and process still vary.
+Private individuals and syndicates lend their own capital, or capital gathered from a small group.
 
 Specialist non-bank lenders are finance companies that are not authorised deposit-taking banks. They may fund loans from their own balance sheet, warehouse lines or investors.
 
@@ -65,13 +65,13 @@ They then test the business purpose. ASIC's page on disputes about commercial lo
 
 The exit is the planned repayment: sale, refinance, or another documented business receipt. Lenders ask what still has to happen before that event. An exit that is only a hope that a bank will later say yes is not a plan.
 
-Documents let the credit team see those facts. Typical items include identity and entity papers, title and debt details, valuation material the lender will accept, evidence of purpose, and a written repayment path. [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) notes that documentation requirements vary between loans. Borrower structure still has to be clear: who is borrowing, who owns the security, and who is asked to support the loan. Trusts, companies and personal owners can all appear on the same file.
+Documents let the credit team see those facts. Typical items include identity and entity papers, title and debt details, valuation material the lender will accept, evidence of purpose, and a written repayment path. [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) notes that documentation requirements vary between loans. Borrower structure still has to be clear: who is borrowing, who owns the security, and who is asked to support the loan.
 
 ## How to compare private lenders
 
 [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms carefully. For a private lender, that comparison is wider than a headline interest figure.
 
-Total cost is interest, establishment charges, legal and valuation costs, ongoing charges, and what the documents say happens on default or late payment. Ask for those items in writing. This page does not quote amounts.
+Total cost is interest, establishment charges, legal and valuation costs, ongoing charges, and what the documents say happens on default or late payment. Ask for those items in writing.
 
 Term and exit must fit. A short facility only helps if the stated repayment event can occur inside the term. If the need is a short, property-secured business facility, use the [short-term private lenders checklist](/resources/guides/short-term-private-lenders-fast-business-finance-solutions). If the question is bank process versus private process, use [private lending versus bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better).
 
@@ -83,27 +83,29 @@ ASIC's [professional registers search](https://www.asic.gov.au/online-services/s
 
 Business-purpose private lending is not the same as consumer credit. ASIC is the national regulator for consumer credit and consumer leases under the national credit legislation, including the National Credit Code and the National Credit Act. People who engage in those credit activities generally need a credit licence or an authorisation from a licensee.
 
-ASIC's page on disputes about commercial loans records that the laws, and the protections they provide, differ depending on the purpose of the loan. The highest protection applies to household and domestic borrowing, including loans to buy residential properties. The lowest applies to commercial loans, including loans to small businesses. ASIC says that lower protection limits its ability to act against lenders on commercial loans, and that lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of the Australian Financial Complaints Authority. That is ASIC's description of the framework, not a finding about a named lender or your contract.
+ASIC's page on disputes about commercial loans records that the laws, and the protections they provide, differ depending on the purpose of the loan. The highest protection applies to household and domestic borrowing, including loans to buy residential properties. ASIC also records that borrowing to buy a residential property as an investment is treated in a similar way to a consumer loan, so it sits outside business-purpose lending. The lowest applies to commercial loans, including loans to small businesses. ASIC says that lower protection limits its ability to act against lenders on commercial loans, and that lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be members of the Australian Financial Complaints Authority.
 
 ASIC says to contact the broker or lender first if a dispute arises. Some small-business complaints may go to AFCA where the firm is a member. If the lender only provides commercial credit, ASIC says to check whether they joined AFCA voluntarily. ASIC also says it is unlikely to take on most individual commercial-lending disputes.
 
 Warning signs include fees demanded before any written offer exists, pressure to sign unread documents, and default terms nobody can explain in plain words. Read the offer with your solicitor.
 
-For the borrower, business purpose means the funds are for running a business or for goods, services or premises used in that business, in the sense ASIC describes. If the true purpose is a home loan or other household borrowing, Emet Capital will not arrange it. Speak with a solicitor about how the purpose of your own borrowing is treated.
+For the borrower, business purpose means the funds are for running a business or for goods, services or premises used in that business, in the sense ASIC describes. If the true purpose is a home loan or other household borrowing, Emet Capital will not arrange it.
 
 ## Private lenders by state and city
 
 Private lenders assess Australian files by security, purpose and exit, not by a branded local office.
 
-In New South Wales, Sydney commercial or investment security is still compared on title, ranking and exit. See [Private lenders Sydney](/services/private-lending/cities/sydney).
+In New South Wales, a Sydney file is a title recorded with NSW Land Registry Services. The lender still needs the lot, the ranking, and who must consent. See [Private lenders Sydney](/services/private-lending/cities/sydney).
 
-In Victoria, Melbourne titles use the same private-lender tests: purpose, existing debt, ranking and repayment event. See [Private lenders Melbourne](/services/private-lending/cities/melbourne).
+In Victoria, a Melbourne file is a title recorded with Land Use Victoria. Existing debt and ranking on that Victorian title have to be shown. See [Private lenders Melbourne](/services/private-lending/cities/melbourne).
 
-In Queensland, Brisbane and Gold Coast properties are assessed on the same documents and exit. See [Private lenders Brisbane](/services/private-lending/cities/brisbane) and [Private lenders Gold Coast](/services/private-lending/cities/gold-coast).
+In Queensland, a Brisbane file is a title recorded with Titles Queensland. Use of the property and a repayment event that can be dated still have to be written down. See [Private lenders Brisbane](/services/private-lending/cities/brisbane).
 
-In Western Australia, Perth security is reviewed for use, ranking and a repayment path that can be explained. See [Private lenders Perth](/services/private-lending/cities/perth).
+A Gold Coast file is also a Queensland title, not a separate product class. Mixed-use or tourism buildings still have to show a business purpose and an exit. See [Private lenders Gold Coast](/services/private-lending/cities/gold-coast).
 
-In South Australia, Adelaide titles follow the same file facts. See [Private lenders Adelaide](/services/private-lending/cities/adelaide).
+In Western Australia, a Perth file is a title recorded with Landgate. Use, ranking, and a repayment path that can be explained still have to be on the file. See [Private lenders Perth](/services/private-lending/cities/perth).
+
+In South Australia, an Adelaide file is a title recorded with Land Services SA. CBD or inner-suburban commercial lots are still compared on purpose, ranking and exit. See [Private lenders Adelaide](/services/private-lending/cities/adelaide).
 
 Other states and regional areas are assessed case by case through the same private lending service.
 
@@ -111,17 +113,9 @@ Other states and regional areas are assessed case by case through the same priva
 
 A broker collects the facts, the security position and the exit, then approaches suitable third-party private lenders and presents terms. The borrower decides whether to proceed. The lender makes the credit decision. Emet Capital does not lend, fund, approve or quote a rate.
 
-business.gov.au notes that a business loan broker can help you find options and handle much of the paperwork, and that you should still compare products and read the terms. A broker comparison does not replace that reading, or your solicitor on the security documents.
+business.gov.au notes that a business loan broker can help you find options and handle most of the paperwork, and that you should still compare products and read the terms. A broker comparison does not replace that reading, or your solicitor on the security documents.
 
 If the constraint is ranking, existing debt, or using another property without disturbing a first mortgage, treat that as a [first and second mortgages](/services/first-second-mortgages) discussion rather than a hunt for a different product label.
-
-## Related Guides
-
-- [What is private lending in Australia](/resources/guides/what-is-private-lending-australia): the product definition this hub does not own.
-- [Private debt Australia](/resources/guides/private-debt-australia): the broader private-debt label.
-- [Private debt vs private lending](/resources/guides/private-debt-vs-private-lending-australia): when the two terms overlap.
-- [Private mortgage lender market map](/resources/guides/private-mortgage-lenders-australia-directory): lender categories, not a copied list.
-- [First mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences): ranking and when each position may fit.
 
 ## Frequently Asked Questions
 
@@ -139,10 +133,18 @@ It depends on the purpose of the loan. ASIC's credit resources describe consumer
 
 ### Do private lenders lend for home loans?
 
-Emet Capital only arranges business-purpose finance and does not arrange consumer, personal or home loans. ASIC records that household and domestic borrowing, including loans to buy residential properties, sits in a different protection category from commercial loans. This page does not advise on consumer credit.
+Emet Capital only arranges business-purpose finance and does not arrange consumer, personal or home loans. ASIC records that household and domestic borrowing, including loans to buy residential properties, sits in a different protection category from commercial loans. Emet Capital does not advise on consumer credit.
 
 ### How do I check a private lender?
 
 Search ASIC professional registers by name, licence number, ACN or ABN, and read the written terms before you sign. business.gov.au also says to confirm the lender on the ASIC register and to treat contact about a loan you did not apply for as a warning. Ask a solicitor to review the offer and the security documents.
+
+## Related Guides
+
+- [What is private lending in Australia](/resources/guides/what-is-private-lending-australia): the product definition, a separate owner query.
+- [Private debt Australia](/resources/guides/private-debt-australia): the broader private-debt label.
+- [Private debt vs private lending](/resources/guides/private-debt-vs-private-lending-australia): when the two terms overlap.
+- [Private mortgage lender market map](/resources/guides/private-mortgage-lenders-australia-directory): lender categories, not a copied list.
+- [First mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences): ranking and when each position may fit.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
