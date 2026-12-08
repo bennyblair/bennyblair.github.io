@@ -123,7 +123,7 @@ img{max-width:100%}button,input,textarea,select{font:inherit}button,a{touch-acti
 .location-page .grid>div{min-width:0;overflow-wrap:anywhere}
 @media(min-width:560px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){.footer-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(min-width:1250px){.footer-grid{grid-template-columns:1.15fr .8fr 1fr 1fr 1.05fr}}
+@media(min-width:1250px){.footer-grid{grid-template-columns:1.15fr .8fr 1fr 1fr 1fr 1.05fr}}
 @media(max-width:1000px){.nav-inner{min-height:72px;flex-wrap:nowrap;padding-block:14px}.desktop-nav{display:none}}
 .mobile-menu:not([open]) .mobile-navigation{display:none}.site-shell .site-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}.site-shell input:not([type=hidden]):not([type=range]):not([type=checkbox]):not([type=radio]),.site-shell select{min-width:0;max-width:100%;min-height:2.8em;height:auto;line-height:1.5}.site-shell textarea{max-width:100%;min-width:0;line-height:1.5}
 
