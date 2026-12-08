@@ -7,12 +7,13 @@ export default function PrivateLendingGoldCoast() {
       city="Gold Coast"
       state="QLD"
       canonical="/services/private-lending/cities/gold-coast"
-      title="Private Lending Gold Coast | Commercial Private Credit | Emet Capital"
-      description="Private lending on the Gold Coast for commercial acquisitions, mixed-use property deals, refinance pressure, and business-purpose real estate transactions where timing and asset-specific lender appetite are critical."
-      localIntro="Private lending for Gold Coast borrowers who need commercial property-backed capital when the transaction is real but mainstream credit timing or policy fit is too restrictive."
-      localFocus="Gold Coast private lending often involves mixed-use assets, hospitality-linked commercial property, trade and industrial premises, and time-sensitive investment or business-property transactions where the lender needs to understand both local market depth and exit realism."
-      marketOverview="The Gold Coast market can move quickly across mixed-use, commercial, and investor-owned assets, particularly where local demand, redevelopment potential, or business use creates competition. That makes private lending relevant when a transaction needs flexibility and speed rather than a one-size-fits-all credit box."
-      timingPressures="Private lending on the Gold Coast commonly shows up when an acquisition deadline is short, an existing lender wants repayment before the replacement facility is ready, or a borrower needs temporary liquidity against a commercial property during a restructure or transition."
+      title="Private Lenders Gold Coast | Business Loans via a Broker | Emet Capital"
+      h1="Private Lenders Gold Coast: Compared and Arranged by a Broker"
+      description="Compare private lenders on the Gold Coast for business loans secured by commercial or investment property. Emet Capital is a broker and does not lend."
+      localIntro="Private lenders on the Gold Coast are non-bank funds, private credit managers and private investors who lend against property. They usually take commercial or investment property as registered first or second mortgage security, and the borrower's purpose must be business."
+      localFocus="Gold Coast private lender files often involve mixed-use assets, hospitality-linked commercial property, trade and industrial premises, and investment or business-property transactions where local use and a believable exit matter more than a generic policy box."
+      marketOverview="Gold Coast private lenders are compared for mixed-use, commercial, and investor-owned assets. Lender appetite varies by asset type and suburb, and files come up when a bank timetable does not fit the contract date."
+      timingPressures="Private lenders on the Gold Coast commonly come up when an acquisition deadline sits ahead of a bank timetable, when an existing lender wants repayment before the replacement facility is ready, or when a borrower needs temporary liquidity against a commercial property during a restructure or transition."
       suburbCoverage={[
         {
           title: 'Southport, Surfers Paradise, and central mixed-use markets',
@@ -30,7 +31,7 @@ export default function PrivateLendingGoldCoast() {
       localUseCases={[
         {
           title: 'Short-settlement acquisitions',
-          text: 'Private lending may help secure a Gold Coast commercial or mixed-use asset when bank turnaround time does not match the contract window.'
+          text: 'Private lenders may help secure a Gold Coast commercial or mixed-use asset when the bank timetable does not fit the contract date.'
         },
         {
           title: 'Refinance pressure on commercial property',
@@ -42,7 +43,7 @@ export default function PrivateLendingGoldCoast() {
         },
         {
           title: 'Property-backed business events',
-          text: 'Borrowers may use private debt against commercial property for restructures, acquisitions, partner exits, or other urgent business-purpose needs.'
+          text: 'Borrowers may use private lenders against commercial property for restructures, acquisitions, partner exits, or other time-sensitive business-purpose needs.'
         }
       ]}
       scenarios={[
@@ -51,8 +52,8 @@ export default function PrivateLendingGoldCoast() {
           scenario: 'An investor owned a Southport mixed-use asset and needed to repay a maturing lender before the replacement refinance had completed tenancy and legal review.',
           solution: 'A private first mortgage created enough runway for the refinance to complete without forced pressure on the asset.',
           outcomes: [
-            { label: 'Indicative leverage', value: '59% LVR' },
-            { label: 'Expected exit', value: 'Refinance within 4 months' }
+            { label: 'Leverage', value: 'Assessed case by case' },
+            { label: 'Expected exit', value: 'Takeout refinance' }
           ]
         },
         {
@@ -70,7 +71,7 @@ export default function PrivateLendingGoldCoast() {
           solution: 'A private facility created the required liquidity and gave the borrower time to move into a cleaner long-term facility afterward.',
           outcomes: [
             { label: 'Commercial purpose', value: 'Shareholder restructure' },
-            { label: 'Planned term', value: 'Up to 6 months' }
+            { label: 'Planned term', value: 'Short term, set by the exit' }
           ]
         }
       ]}
@@ -89,20 +90,29 @@ export default function PrivateLendingGoldCoast() {
           title: 'Bridging Finance in Australia',
           href: '/resources/guides/bridging-finance-australia-complete-property-guide',
           description: 'Useful when the Gold Coast scenario is mainly a short-term timing issue.'
+        },
+        {
+          title: 'First and second mortgages through a broker',
+          href: '/services/first-second-mortgages',
+          description: 'Registered first and second mortgage security compared and arranged for business-purpose borrowing.'
         }
       ]}
       faqs={[
         {
-          question: 'When might private lending be used on the Gold Coast?',
-          answer: 'Usually when a borrower has a genuine timing, policy-fit, or structure problem around a commercial or mixed-use property transaction. Common triggers include short settlements, refinance pressure, and urgent business-purpose liquidity needs.'
+          question: 'Does Emet Capital lend money on the Gold Coast?',
+          answer: 'No. Emet Capital is a commercial finance broker. We compare and arrange loans from third-party private and non-bank lenders for business-purpose borrowers on the Gold Coast, and the lender makes its own credit decision. We do not lend, fund or guarantee approval.'
+        },
+        {
+          question: 'When do Gold Coast borrowers use private lenders?',
+          answer: 'Usually when a borrower has a genuine timing, policy-fit, or structure problem around a commercial or mixed-use property transaction. Common triggers include short settlements, refinance pressure, and business-purpose liquidity needs.'
         },
         {
           question: 'Can private lending work for mixed-use property on the Gold Coast?',
-          answer: 'Potentially, yes. Mixed-use assets can suit private credit where the security, local resale depth, leverage, and exit strategy are all strong enough.'
+          answer: 'Potentially, yes. Mixed-use assets can suit private lenders where the security, local resale depth, leverage, and exit strategy are all strong enough.'
         },
         {
           question: 'Is private lending only for distressed situations?',
-          answer: 'No. It is often used by capable borrowers who simply need a faster decision or a lender more comfortable with the exact asset and timeline.'
+          answer: 'No. It is often used by capable borrowers who need a lender more comfortable with the exact asset and timeline, or whose bank timetable does not fit the contract date.'
         },
         {
           question: 'What matters most to a Gold Coast private lender?',

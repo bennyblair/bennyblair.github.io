@@ -7,16 +7,17 @@ export default function PrivateLendingAdelaide() {
       city="Adelaide"
       state="SA"
       canonical="/services/private-lending/cities/adelaide"
-      title="Private Lending Adelaide | Commercial Private Credit | Emet Capital"
-      description="Private lending in Adelaide for commercial acquisitions, refinance pressure, owner-occupied business property, and bespoke property-backed funding where lender fit and execution speed can shape the outcome."
-      localIntro="Private lending for Adelaide borrowers who need commercial property-backed capital when the file is viable but the timeline or structure does not suit a conventional lender."
-      localFocus="Adelaide private lending files often involve owner-occupied commercial assets, warehousing and trade property, mixed-use holdings, and business restructures where a clear exit exists but a standard loan process is not moving fast enough."
-      marketOverview="Adelaide's commercial market can reward borrowers who move decisively, particularly in owner-occupied and industrial segments. Private lending becomes relevant where the asset is sound but the transaction needs flexibility, speed, or a more tailored approach to credit."
-      timingPressures="In Adelaide, private lending commonly appears when a settlement date is fixed, an existing lender wants repayment before a refinance is complete, or a business owner needs temporary liquidity against commercial property to finish a broader strategic move."
+      title="Private Lenders Adelaide | Business Loans via a Broker | Emet Capital"
+      h1="Private Lenders Adelaide: Compared and Arranged by a Broker"
+      description="Compare private lenders in Adelaide and SA for business loans secured by commercial or investment property. Emet Capital is a broker and does not lend."
+      localIntro="Private lenders in Adelaide are non-bank funds, private credit managers and private investors who lend against property. They typically take commercial or investment property as registered first or second mortgage security, and the borrower's purpose must be business."
+      localFocus="Adelaide private lender files often involve owner-occupied commercial assets, warehousing and trade property, mixed-use holdings, and business restructures where the borrower has a plan but the bank timetable does not fit the deal."
+      marketOverview="Adelaide private lenders are compared for owner-occupied commercial premises, industrial and trade property, and mixed-use holdings where the asset is sound but the structure needs to fit the file rather than a generic bank policy box."
+      timingPressures="In Adelaide, private lenders commonly come up when a settlement date sits ahead of a bank timetable, when an existing lender wants repayment before a refinance is complete, or when a business owner needs temporary liquidity against commercial property to finish a broader strategic move."
       suburbCoverage={[
         {
           title: 'CBD and inner commercial ring',
-          text: 'Adelaide CBD, North Adelaide, Kent Town, Norwood, and Mile End can produce office, mixed-use, and business-premises transactions where execution quality matters.'
+          text: 'Adelaide CBD, North Adelaide, Kent Town, Norwood, and Mile End can produce office, mixed-use, and business-premises transactions where the lender needs to understand the asset and the exit.'
         },
         {
           title: 'Western and northern industrial precincts',
@@ -30,7 +31,7 @@ export default function PrivateLendingAdelaide() {
       localUseCases={[
         {
           title: 'Owner-occupied business property funding',
-          text: 'Private lending may help Adelaide business owners secure or refinance premises when timing matters more than a fully standardised process.'
+          text: 'Private lenders may help Adelaide business owners secure or refinance premises when the bank timetable does not fit the contract date.'
         },
         {
           title: 'Refinance gap solutions',
@@ -42,7 +43,7 @@ export default function PrivateLendingAdelaide() {
         },
         {
           title: 'Property-backed liquidity events',
-          text: 'Borrowers may use private lending during shareholder exits, restructures, or urgent business events supported by commercial property security.'
+          text: 'Borrowers may use private lenders during shareholder exits, restructures, or other time-sensitive business events supported by commercial property security.'
         }
       ]}
       scenarios={[
@@ -51,8 +52,8 @@ export default function PrivateLendingAdelaide() {
           scenario: 'A logistics operator owned a Wingfield warehouse and needed to repay a maturing facility before its incoming refinance could finish due diligence.',
           solution: 'A private first mortgage stabilised the position and gave the borrower time to complete the longer-term refinance properly.',
           outcomes: [
-            { label: 'Indicative leverage', value: '59% LVR' },
-            { label: 'Expected exit', value: 'Refinance within 4 months' }
+            { label: 'Leverage', value: 'Assessed case by case' },
+            { label: 'Expected exit', value: 'Takeout refinance' }
           ]
         },
         {
@@ -70,7 +71,7 @@ export default function PrivateLendingAdelaide() {
           solution: 'A private facility created time to complete the restructure before moving into a cleaner long-term debt arrangement.',
           outcomes: [
             { label: 'Commercial purpose', value: 'Partner separation' },
-            { label: 'Planned term', value: '3 to 6 months' }
+            { label: 'Planned term', value: 'Short term, set by the exit' }
           ]
         }
       ]}
@@ -89,20 +90,29 @@ export default function PrivateLendingAdelaide() {
           title: 'Commercial Property Refinancing Solutions',
           href: '/services/refinancing-solutions',
           description: 'Useful if the Adelaide scenario centres on refinance timing.'
+        },
+        {
+          title: 'First and second mortgages through a broker',
+          href: '/services/first-second-mortgages',
+          description: 'Registered first and second mortgage security compared and arranged for business-purpose borrowing.'
         }
       ]}
       faqs={[
         {
-          question: 'When might a borrower use private lending in Adelaide?',
-          answer: 'Usually when there is a commercial timing or structure issue such as a short settlement, refinance maturity, mixed-use complexity, or urgent property-backed liquidity need.'
+          question: 'Does Emet Capital lend money in Adelaide?',
+          answer: 'No. Emet Capital is a commercial finance broker. We compare and arrange loans from third-party private and non-bank lenders for business-purpose borrowers in Adelaide, and the lender makes its own credit decision. We do not lend, fund or guarantee approval.'
+        },
+        {
+          question: 'When do Adelaide borrowers use private lenders?',
+          answer: 'Usually when there is a commercial timing or structure issue such as a short settlement, refinance maturity, mixed-use complexity, or a property-backed liquidity need for a business purpose.'
         },
         {
           question: 'Can private lending suit owner-occupied commercial property in Adelaide?',
-          answer: 'Potentially, yes. Owner-occupied commercial premises can suit private lending when the security is sound and the borrower has a clear repayment pathway.'
+          answer: 'Potentially, yes. Owner-occupied commercial premises can suit private lenders when the security is sound and the borrower has a clear repayment pathway.'
         },
         {
           question: 'Is private lending only relevant for distressed files?',
-          answer: 'No. Many files are viable commercial transactions that simply need a faster or more flexible lender than the mainstream market can provide at that moment.'
+          answer: 'No. Many files are viable commercial transactions that simply need a lender whose process fits the timetable and structure, rather than a generic bank policy box.'
         },
         {
           question: 'What will an Adelaide private lender usually care about most?',

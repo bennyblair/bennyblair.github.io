@@ -7,70 +7,71 @@ export default function PrivateLendingBrisbane() {
       city="Brisbane"
       state="QLD"
       canonical="/services/private-lending/cities/brisbane"
-      title="Private Lending Brisbane | Commercial Private Credit | Emet Capital"
-      description="Private lending in Brisbane for commercial acquisitions, refinance timing gaps, development transitions, and business-purpose property-backed transactions where growth-market timing can outrun mainstream credit."
-      localIntro="Private lending for Brisbane borrowers who need commercial capital quickly and cleanly when bank policy or turnaround time does not fit the transaction."
-      localFocus="Brisbane private lending commonly appears around mixed-use and owner-occupied commercial assets, warehouse and trade property, growth-corridor acquisitions, and transition funding where the borrower has a visible exit but needs capital before the next event lands."
-      marketOverview="Brisbane's growth, infrastructure pipeline, and active industrial market create real opportunity, but they also compress decision windows. That makes lender fit particularly important when a borrower is trying to secure a site, refinance a maturing loan, or hold momentum through a commercial transition."
-      timingPressures="In Brisbane, private lending usually comes up when a vendor deadline is tight, a refinance is close but not ready, or a business owner needs short-term property-backed liquidity while a broader restructure, sale, or refinance is still progressing."
+      title="Private Lenders Brisbane | Business Loans via a Broker | Emet Capital"
+      h1="Private Lenders Brisbane: Compared and Arranged by a Broker"
+      description="Compare private lenders in Brisbane and Queensland for business loans secured by commercial or investment property. Emet Capital is a broker and does not lend."
+      localIntro="Private lenders in Brisbane include private credit managers, non-bank funds, and private investors who lend on property. They usually take a registered first or second mortgage over commercial or investment security, and the purpose must be business."
+      localFocus="Brisbane private lender files often involve South East Queensland industrial warehouses, inner-ring mixed-use buildings, and owner-occupied trade premises. Assessment usually looks at the title recorded with Titles Queensland, first or second mortgage ranking, and a defined repayment path."
+      marketOverview="Comparisons in Brisbane often cover southside warehouses, inner mixed-use buildings, and owner-occupied commercial sites across South East Queensland. Those files concern industrial and mixed-use security, not a consumer home loan."
+      timingPressures="In Brisbane, private lenders often appear when a sale contract is due before bank credit is complete, when an outgoing facility must be repaid before takeout documents are done, or when a business needs property-backed funds during a restructure."
       suburbCoverage={[
         {
           title: 'CBD and inner-ring mixed-use precincts',
-          text: 'Brisbane CBD, South Brisbane, Fortitude Valley, Newstead, Teneriffe, and Woolloongabba often produce office, hospitality, and mixed-use files where flexibility matters.'
+          text: 'Brisbane CBD, South Brisbane, Fortitude Valley, Newstead, Teneriffe, and Woolloongabba often produce office, hospitality, and mixed-use files. Those deals usually turn on tenancy, title, and whether a first or second mortgage over the mixed-use security is workable.'
         },
         {
           title: 'Southside and western trade corridors',
-          text: 'Rocklea, Acacia Ridge, Coopers Plains, Darra, Richlands, and Wacol regularly generate warehouse and owner-occupied commercial transactions needing faster execution.'
+          text: 'Rocklea, Acacia Ridge, Coopers Plains, Darra, Richlands, and Wacol are southside and western warehouse precincts. Industrial security there is often the main underwriting focus.'
         },
         {
           title: 'Northern and outer growth markets',
-          text: 'North Lakes, Chermside, Eagle Farm, Pinkenba, Logan, and airport-linked precincts can produce acquisition and refinance files where growth conditions create urgency.'
+          text: 'North Lakes, Chermside, Eagle Farm, Pinkenba, Logan, and airport-linked precincts can produce acquisition and refinance files. Vendor dates and outgoing-loan maturities are the usual pressure points.'
         }
       ]}
       localUseCases={[
         {
           title: 'Acquisition funding in active growth markets',
-          text: 'Private lending may help secure a strategic Brisbane commercial asset when the transaction window is shorter than a standard credit process.'
+          text: 'A Brisbane buyer with industrial or mixed-use security may use a private lender to complete a purchase while a longer-term commercial loan is still being documented.'
         },
         {
           title: 'Refinance gap funding',
-          text: 'Where an outgoing lender needs repayment before the incoming facility is ready, a short-term private solution may stabilise the transition.'
+          text: 'If a Queensland facility is due for repayment before the replacement loan can draw, a short private mortgage can sit on the same commercial or industrial title until takeout is ready.'
         },
         {
           title: 'Development and repositioning transitions',
-          text: 'Developers and active investors may use private capital while planning, valuation, lease-up, or takeout milestones are still catching up.'
+          text: 'Developers and investors may use a private lender while planning, valuation, lease-up, or takeout work is unfinished on a South East Queensland site.'
         },
         {
           title: 'Business liquidity against property',
-          text: 'Some Brisbane borrowers use private lending for commercial restructuring, shareholder events, or urgent working-capital needs supported by real property security.'
+          text: 'Some Brisbane operators raise business funds against a warehouse or mixed-use building to complete a restructure or shareholder change.'
         }
       ]}
       scenarios={[
         {
           title: 'Rocklea warehouse refinance bridge',
           scenario: 'A transport operator owned a Rocklea warehouse and needed to repay an outgoing lender before the replacement refinance completed contract and legal review.',
-          solution: 'A private first mortgage bought enough time to complete the refinance properly without losing control of the asset.',
+          solution: 'The outgoing Rocklea debt was repaid with a private first mortgage, then the transport operator completed takeout legal work on the same industrial title.',
           outcomes: [
-            { label: 'Indicative leverage', value: '59% LVR' },
-            { label: 'Expected exit', value: 'Refinance within 4 months' }
+            { label: 'Leverage', value: 'Assessed case by case' },
+            { label: 'Expected exit', value: 'Takeout refinance' }
           ]
         },
         {
           title: 'South Brisbane mixed-use acquisition',
           scenario: 'An investor exchanged on a South Brisbane mixed-use property with a short settlement while their long-term lender was still completing due diligence.',
-          solution: 'A private facility allowed settlement first and refinance later once the permanent facility was ready to draw.',
+          solution: 'Private acquisition funding let the South Brisbane mixed-use purchase settle, then the borrower refinanced once the long-term lender finished due diligence.',
           outcomes: [
-            { label: 'Settlement issue', value: 'Vendor timeline pressure' },
+            { label: 'Contract pressure', value: 'Short settlement window' },
             { label: 'Expected exit', value: 'Takeout refinance' }
           ]
         },
         {
           title: 'North Lakes business expansion event',
           scenario: 'A business owner needed short-term capital against a North Lakes commercial property to complete an expansion and equity reshuffle before bank debt could be reset.',
-          solution: 'A private property-backed facility created the required liquidity and kept the expansion timetable on track.',
+          solution: 'The North Lakes title supported a private facility so the owner could finish the expansion and equity reshuffle, then move the debt onto a longer-term loan.',
           outcomes: [
             { label: 'Commercial purpose', value: 'Expansion and equity reshuffle' },
-            { label: 'Planned term', value: '3 to 6 months' }
+            { label: 'Planned term', value: 'Short term, set by the exit' }
           ]
         }
       ]}
@@ -89,28 +90,42 @@ export default function PrivateLendingBrisbane() {
           title: 'What Is Private Lending in Australia?',
           href: '/resources/guides/what-is-private-lending-australia',
           description: 'Foundational guide to how private debt works in the Australian market.'
+        },
+        {
+          title: 'First and second mortgages through a broker',
+          href: '/services/first-second-mortgages',
+          description: 'First and second mortgage security over business-purpose property, compared and arranged through a broker.'
+        },
+        {
+          title: 'Commercial property loans in Brisbane and Queensland',
+          href: '/resources/guides/commercial-property-loans-brisbane-queensland-market-guide',
+          description: 'Background on commercial property loans for Brisbane and Queensland business-purpose borrowers.'
         }
       ]}
       faqs={[
         {
-          question: 'When might private lending be used in Brisbane?',
-          answer: 'Usually when a Brisbane borrower has a real commercial timing problem such as a short settlement, expiring facility, development-stage transition, or urgent property-backed liquidity need.'
+          question: 'Does Emet Capital lend money in Brisbane?',
+          answer: 'No. Emet Capital is a commercial finance broker. We compare and arrange loans from third-party private and non-bank lenders for business-purpose borrowers in Brisbane, and the lender makes its own credit decision. We do not lend, fund or guarantee approval.'
+        },
+        {
+          question: 'When do Brisbane borrowers use private lenders?',
+          answer: 'Borrowers look at private lenders when a Brisbane warehouse, mixed-use building, or owner-occupied commercial site can support the debt, but settlement or an outgoing facility will not wait for a standard bank credit process. Industrial purchases, inner-ring mixed-use contracts, and business-purpose draws against Queensland title are the usual prompts.'
         },
         {
           question: 'Can private lending work for Brisbane warehouse or mixed-use property?',
-          answer: 'Potentially, yes. Warehouses, offices, mixed-use assets, and some owner-occupied commercial properties may suit private credit if the leverage and exit are sensible.'
+          answer: 'Potentially, yes. South East Queensland warehouses, mixed-use buildings, and some owner-occupied commercial sites can support a first or second mortgage if the title is clear and repayment is defined.'
         },
         {
           question: 'Why do Brisbane borrowers use private lenders if banks are available?',
-          answer: 'Because the issue is not always bank availability. Sometimes the bank process is simply too slow or too rigid for the actual transaction timeline.'
+          answer: 'Banks remain available for many commercial files. Private lenders are compared when the bank timetable does not fit the contract date, or when mixed-use or industrial security needs a specialist reading of the Queensland title.'
         },
         {
           question: 'Does private lending require a clear exit?',
-          answer: 'Yes, in most cases. The lender will usually want to see how the facility is expected to be repaid, whether by sale, refinance, project milestone, or another defined event.'
+          answer: 'Yes, in most cases. Private lenders usually want a believable repayment path, such as a takeout loan, a sale of the security, or another defined commercial event.'
         },
         {
-          question: 'Is private lending only for distressed borrowers?',
-          answer: 'No. Strong borrowers also use private lending where they need a bespoke structure or a faster decision than conventional credit can provide.'
+          question: 'Is private lending in Brisbane only for distressed borrowers?',
+          answer: 'No. A workable Brisbane file can still have strong industrial or mixed-use security. Borrowers use private lenders when the structure or the settlement date does not match a standard bank process, not because the asset is distressed.'
         }
       ]}
     />
