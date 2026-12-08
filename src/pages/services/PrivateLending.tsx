@@ -609,7 +609,8 @@ const PrivateLending = () => {
                   ["Brisbane", "/services/private-lending/cities/brisbane"],
                   ["Perth", "/services/private-lending/cities/perth"],
                   ["Adelaide", "/services/private-lending/cities/adelaide"],
-                  ["Gold Coast", "/services/private-lending/cities/gold-coast"]
+                  ["Gold Coast", "/services/private-lending/cities/gold-coast"],
+                  ["All of Australia", "/resources/guides/private-lenders-australia"]
                 ].map(([label, to]) => (
                   <Link key={to} to={to} className="inline-flex items-center px-4 py-2 bg-accent/10 hover:bg-accent/20 text-accent rounded-lg transition-colors">
                     {label} <ArrowRight className="ml-2 h-4 w-4" />

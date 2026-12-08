@@ -227,6 +227,12 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
         <section className="max-w-5xl mx-auto mb-12">
           <h2 className="text-2xl font-bold text-foreground mb-6 text-center">Private lenders in other cities</h2>
           <div className="flex flex-wrap justify-center gap-3">
+            <Link
+              to="/resources/guides/private-lenders-australia"
+              className="inline-flex items-center px-4 py-2 rounded-lg border border-border bg-card text-foreground hover:bg-muted transition-colors"
+            >
+              Private lenders across Australia
+            </Link>
             {otherCityPages.map((item) => (
               <Link
                 key={item.slug}
