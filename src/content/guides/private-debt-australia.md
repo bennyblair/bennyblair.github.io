@@ -165,7 +165,7 @@ The broker role is not to make the debt risk-free. It is to make the scenario cl
 
 A well-prepared private debt enquiry usually includes borrower structure, property details, current debt, purpose, deadline, supporting documents, and exit evidence. That gives lenders a fair chance to respond quickly and accurately.
 
-When a commercial deal may fit private debt, Emet Capital can help compare [private lending for Australian businesses](/services/private-lending). Working with a broker on a private-debt file means Emet Capital gathers the transaction facts, the security and the exit plan, compares suitable private lenders, and presents terms for the borrower to decide. Emet Capital is a commercial finance broker, not a lender, and it does not fund loans or approve credit. It's a good idea to compare loan products from multiple lenders before applying; an enquiry starts a discussion about options, not an approval or a promised outcome.
+When a commercial deal may fit private debt, Emet Capital can help compare [private lending for Australian businesses](/services/private-lending). Working with a broker on a private-debt file means Emet Capital gathers the transaction facts, the security and the exit plan, compares [suitable private lenders](/resources/guides/private-lenders-australia), and presents terms for the borrower to decide. Emet Capital is a commercial finance broker, not a lender, and it does not fund loans or approve credit. It's a good idea to compare loan products from multiple lenders before applying; an enquiry starts a discussion about options, not an approval or a promised outcome.
 
 ## Related Guides
 
