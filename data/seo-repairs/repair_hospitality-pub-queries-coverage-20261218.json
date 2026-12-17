@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_hospitality-pub-queries-coverage-20261218",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "14cb68cf1c3f9a08322256069f25a3712c7506a6",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "PENDING independent reviewer",
+    "reviewedAt": "PENDING",
+    "score": null,
+    "blockingFindings": [
+      "Independent review not yet completed at this writer revision"
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/hospitality-property-finance-restaurants-hotels-venues.md",
+      "pageId": "pg_0984783549274a91a76ba0c5c9242cab",
+      "path": "/resources/guides/hospitality-property-finance-restaurants-hotels-venues",
+      "beforeSha256": "4e186a87d4039ac41f5d9ea6cb7e31760dff439dfdd1efb932b17285de5bc3f7",
+      "afterSha256": "9a4b1c2f2f536e7ad19bab897928f021da980e82a436fd38c03627055e7e7e82",
+      "reason": "Existing-page improvement of the hospitality property finance owner URL (package hospitality-pub-queries-coverage-20261218). Keep slug, canonical path, title, H1 owner, metaTitle, metaDescription, author Ben, author_* fields including the existing 10 years bio wording, publication date 2025-10-29T10:00:00Z, designatedServicePage /services/commercial-property-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-11-18T20:34:51.635Z and expiresAt 2027-05-17T20:34:51.635Z. Registry designatedServicePagePath /services/business-finance, contentRisk medium, maxAutomatedChangeRisk R0, and reviewedBy null are left unchanged. Keep the answer-first opening and the #278 sourced ASIC INFO 207 and business.gov.au statements. Add a short Pub Property and Pub Business Finance subsection under Licensed Venue and Entertainment Financing that uses pub mortgage, pub loans, pub finance and mortgage for a pub in plain language, and explains that a pub purchase can be freehold property, a business and licence on leasehold, or both, with lenders assessing property, trading and licence together. Add one FAQ: What does Emet Capital do for a pub mortgage or pub loan? Answer states Emet Capital is a commercial finance broker, not a lender; it helps eligible business borrowers compare lender options for business-purpose pub property or pub business finance and prepares the file; it does not lend, fund, approve or quote rates. Link /services/commercial-property-finance once in that answer (second body occurrence; publication-contract max is 2). Keep /services/private-lending. Drop the What hospitality experience do lenders look for? FAQ so the FAQ section stays at six questions (publication contract 3-6); operator-experience copy remains in Operational Expertise Assessment. Independent review is PENDING at this writer revision. No rates, LVRs, deposits, fees, timeframes, lender names, volumes, deal counts, membership, consumer-loan, caveat-loan pitch, equipment-finance product promise, or invented transaction results were added. Draft only. No human or professional approval. baseSha is current origin/main 14cb68cf1c3f9a08322256069f25a3712c7506a6.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-36dbd30c-6683-5d96-a335-162a7bc9a15e"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "A pub mortgage is the property-secured facility against the freehold."
+        },
+        {
+          "kind": "text-added",
+          "value": "Pub loans and pub finance more often describe funding"
+        },
+        {
+          "kind": "text-added",
+          "value": "A mortgage for a pub is assessed on property, trading and licence together"
+        },
+        {
+          "kind": "text-added",
+          "value": "What does Emet Capital do for a pub mortgage or pub loan?"
+        },
+        {
+          "kind": "text-added",
+          "value": "It does not lend, fund, approve or quote rates."
+        },
+        {
+          "kind": "text-removed",
+          "value": "What hospitality experience do lenders look for?"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "PENDING",
+        "outcome": "PENDING",
+        "reviewer": "PENDING independent reviewer",
+        "reviewedAt": "PENDING",
+        "reviewedSourceSha256": "PENDING",
+        "human": false,
+        "professionalFinancialReview": false,
+        "blockingFindings": [
+          "Independent review not yet completed at this writer revision"
+        ],
+        "completePageChecked": false,
+        "claimCoverage": "PENDING",
+        "unmappedFactualClaims": [],
+        "sources": [],
+        "sourceClaimMap": [],
+        "limitations": [
+          "Writer draft only. Independent review attestations are PENDING at this revision. Do not treat this record as a PASS, score, or professional approval.",
+          "Guide sha256 at this writer revision is 9a4b1c2f2f536e7ad19bab897928f021da980e82a436fd38c03627055e7e7e82. beforeSha256 is 4e186a87d4039ac41f5d9ea6cb7e31760dff439dfdd1efb932b17285de5bc3f7 at main 14cb68cf1c3f9a08322256069f25a3712c7506a6.",
+          "Declared sources were live-checked by the writer with HTTP GET on 2026-12-17T20:32:24Z: ASIC INFO 207 disputes-about-commercial-loans HTTP 200 (75976 bytes); business.gov.au apply-for-a-business-loan HTTP 200 (354285 bytes); business.gov.au register-licences-and-permits HTTP 200 (339121 bytes); business.gov.au accommodation-and-food-services-industry HTTP 200 (364597 bytes). Existing sourced sentences were kept. No new source was added.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, title, metaTitle, metaDescription, designatedServicePage, contentRisk, reviewedBy, reviewedAt and expiresAt are unchanged. Independent review metadata remains PENDING.",
+          "No rate, fee, LVR, timeframe, lender name, dollar-volume, FBAA, MFAA, credit-licence, or consumer-loan offer was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Registry maxAutomatedChangeRisk remains R0. Registry designatedServicePagePath remains /services/business-finance."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}
