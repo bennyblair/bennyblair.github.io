@@ -150,6 +150,10 @@ Hotel and motel property combines rooms, food and beverage, and often a liquor l
 
 Pubs, hotels with a strong bar, nightclubs, live music rooms and event spaces are often treated as higher risk than a food-led restaurant. Revenue can be more volatile, and late-night trading can attract extra regulatory attention. An extended-hours licence can be valuable in a sale and still be excluded from security. Sound, lighting and staging are often funded with vendor terms, equity or a private facility that looks at the whole going concern.
 
+### Pub Property and Pub Business Finance
+
+A pub purchase can be a freehold pub property purchase, a business and licence purchase on leasehold, or both. A pub mortgage is the property-secured facility against the freehold. Pub loans and pub finance more often describe funding for the trading business, the liquor licence, or a combined going-concern package. A mortgage for a pub is assessed on property, trading and licence together, not as a standard shop or office with a tenant in place.
+
 ## Managing Hospitality Lending Costs
 
 Hospitality property finance usually costs more than a plain commercial mortgage because of trading risk, licence uncertainty and split structures. Cost is set file by file. This page does not quote interest rates or fees.
@@ -166,6 +170,10 @@ If the project is a new build rather than buying or refinancing an existing venu
 
 ## Frequently Asked Questions
 
+### What does Emet Capital do for a pub mortgage or pub loan?
+
+Emet Capital is a commercial finance broker, not a lender. It helps eligible business borrowers compare lender options for business-purpose pub property or pub business finance and prepares the file. It does not lend, fund, approve or quote rates. If the need is a property-backed pub purchase or refinance, see [commercial property finance](/services/commercial-property-finance).
+
 ### How do lenders set leverage for hospitality property?
 
 They look at the property, the trading business, any licence, the operator and the rest of the borrower's position, not at a single hospitality percentage. There is no published loan-to-value ratio that applies to every restaurant, hotel, motel or pub.
@@ -177,10 +185,6 @@ Many lenders exclude the licence from the security calculation even when it is a
 ### Can restaurant fit-outs and equipment be financed?
 
 Often as a separate discussion from the property mortgage. Identifiable kitchen plant may suit equipment finance. Custom fit-out is harder. Emet Capital arranges commercial property-backed finance and does not promise an equipment-finance product. Amounts and terms are set by the equipment lender, not by this guide.
-
-### What hospitality experience do lenders look for?
-
-Previous venue ownership, hotel or motel management, or senior hospitality roles usually help. First-time operators can still present a file if the plan, equity and operating team are strong, but the security view is often more conservative.
 
 ### How long does hospitality property finance take?
 
