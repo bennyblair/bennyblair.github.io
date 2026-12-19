@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_first-mortgage-business-loan-upgrade-20261219",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "e2261010993b155fcb12eaccccb16561e5232344",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-12-19T22:15:00.000Z",
+    "verdict": "PASS",
+    "score": 91,
+    "blockingFindings": [],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/first-mortgage-loans-primary-property-finance.md",
+      "pageId": "pg_d6452f525b1c41dfb59b9142660cebda",
+      "path": "/resources/guides/first-mortgage-loans-primary-property-finance",
+      "beforeSha256": "491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10",
+      "afterSha256": "4c74bf200fc55634159339b00cc663ec2d7b1b2d2fbe7247ab30334df323cce4",
+      "reason": "Existing-page repair of the first-mortgage owner URL (package first-mortgage-business-loan-upgrade-20261219 / W1-C5). Keep slug and canonical path /resources/guides/first-mortgage-loans-primary-property-finance, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2025-11-02. Registry designatedServicePagePath /services/first-second-mortgages, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. Retitle to First Mortgage Business Loans in Australia: Commercial Property Finance Guide. Replace lender phrasing (Emet Capital offers first and second mortgage solutions) with broker-only wording. Remove the emoji Series Context line, unsourced rate/fee/LVR ranges, and every dollar worked example. Add an answer-first definition of a first mortgage business loan, a Bank vs Non-Bank vs Private comparison table with no unsourced figures, labelled illustrative scenarios with zero dollar figures, a borrower readiness checklist, and a first-vs-second distinction linking /services/first-second-mortgages and live guides (never retired caveat guides). Backfill canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-19T22:15:00.000Z, expiresAt 2027-06-17T22:15:00.000Z (180-day cadence). Remove reviewed_date. Draft only. No human or professional approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-bfb5fa09-da50-5b36-8a51-98c281402719"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "A first mortgage business loan in Australia is a business-purpose facility secured by a first-ranking registered mortgage over property."
+        },
+        {
+          "kind": "text-added",
+          "value": "Bank vs Non-Bank vs Private First Mortgage Business Loans"
+        },
+        {
+          "kind": "text-added",
+          "value": "Borrower Readiness Checklist"
+        },
+        {
+          "kind": "text-added",
+          "value": "The following scenarios are labelled illustrations."
+        },
+        {
+          "kind": "text-removed",
+          "value": "Emet Capital offers first and second mortgage solutions"
+        },
+        {
+          "kind": "text-removed",
+          "value": "Series Context"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-19T22:15:00.000Z",
+        "reviewedSourceSha256": "4c74bf200fc55634159339b00cc663ec2d7b1b2d2fbe7247ab30334df323cce4",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 91,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+            "checkedAt": "2026-12-19T22:22:17.168Z",
+            "status": 200
+          },
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-19T22:22:17.168Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "The laws, and the protections they provide to borrowers, differ depending on the purpose of the loan.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "The law provides the lowest level of protection to commercial loans, including loans to small businesses.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "Commercial loans are loans provided to companies and business owners.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "Information Sheet 207 (INFO 207)",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+            ]
+          },
+          {
+            "claim": "It's a good idea to compare loan products from multiple lenders before applying.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "You can use a business loan broker to help you find the right loan.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Some brokers charge for their services, while others are free and get a commission from the lender.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Documentation requirements vary between loans, but",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "Check for loans from non-bank lenders as well as traditional banks.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "A secured loan is backed up by collateral or security",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "If you don't repay the loan, the lender can take the security to cover their losses.",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Writer https://cursor.com/agents/bc-bfb5fa09-da50-5b36-8a51-98c281402719. Guide sha256 4c74bf200fc55634159339b00cc663ec2d7b1b2d2fbe7247ab30334df323cce4.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-19T22:15:00.000Z and expiresAt 2027-06-17T22:15:00.000Z is the canonical 180-day medium-risk set. beforeSha256 is 491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10 at main e2261010993b155fcb12eaccccb16561e5232344. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
+          "Declared sources were live-checked HTTP 200 at 2026-12-19T22:22:17.168Z: ASIC INFO 207 disputes-about-commercial-loans (75976 bytes) and business.gov.au apply-for-a-business-loan (355887 bytes). The Shop around section encodes It's with a right single quotation mark; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an em dash in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug and publication date 2025-11-02 are unchanged. Title, H1 owner, description, keywords, metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage and sources were added or updated for the publication contract and the first mortgage business loan query.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. Registry maxAutomatedChangeRisk remains R0. No retired caveat-guide links."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
+        }
+      }
+    }
+  ]
+}
