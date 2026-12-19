@@ -12,7 +12,7 @@
     {
       "sourcePath": "src/content/guides/ato-tax-debt-finance-for-australian-business-owners.md",
       "beforeSha256": "3eb24a87b4f691ec8abf15098d60e30b32b389ece8ea47d3acf3c10e7c79612a",
-      "afterSha256": "93d3938887a21c7f09d729fda22696f4303601cf2057d23a79bfd1407a46567f"
+      "afterSha256": "9ce17560f6d7cf5d83da21dc3751ced488113c25a384dd2371a1101e8f18ca32"
     },
     {
       "sourcePath": "src/content/guides/business-acquisition-finance-retiring-owner-succession.md",
@@ -22,12 +22,12 @@
     {
       "sourcePath": "src/content/guides/business-debt-consolidation-australia.md",
       "beforeSha256": "9f3697a713b0fde19c04f6fa6521bc4bb21fd326ba841f926f38d0eecc0871af",
-      "afterSha256": "26769684a9bf9288efc4a0f4473654405963f969a5ff6531386ea4945c05a2a5"
+      "afterSha256": "cb4d58cf56ff0e772af57552d78a21533eb0b9e3d452f1a0f0ffafec39fd9cf3"
     },
     {
       "sourcePath": "src/content/guides/business-lenders-australia-comparison-broker-commentary.md",
       "beforeSha256": "dd69571bcfe4a856fd121b05d239b41feb253588a6aab1730771edf6562b41a6",
-      "afterSha256": "3968494f25bf9ddf3b122549aa924a0c1e143c930bc3e369b3f9385a0271dcbf"
+      "afterSha256": "cbcaef6ca5af4def89a9de1b07019ad85bf724955d3a5bcb53349e1e0ff0b322"
     },
     {
       "sourcePath": "src/content/guides/business-overdraft-alternatives-australia.md",
@@ -62,7 +62,7 @@
     {
       "sourcePath": "src/content/guides/commercial-property-due-diligence-finance-checklist.md",
       "beforeSha256": "34300e4e30971f9c1e597a4380f544fa676be5064c57e1861beb40e7c1a237f5",
-      "afterSha256": "0bff54192ee7fe359c04eae495754e4628242b9a42a9f59b5b94cefaa14ca90c"
+      "afterSha256": "c26a8bfe3a12bb460e3e3ea97a1edd1a2b4df8d9ecabddcec8f57410d1cef75f"
     },
     {
       "sourcePath": "src/content/guides/commercial-property-equity-release-when-leases-have-expired-australia.md",
@@ -122,7 +122,7 @@
     {
       "sourcePath": "src/content/guides/franchise-fit-out-finance-australia.md",
       "beforeSha256": "e15e26652f41b2cc7f799378667774156d24b1f4b10368a751cd59692391f241",
-      "afterSha256": "df94f7cf6e60e790c8e65e768893f9817cb37f9edcef0b353994dab105064407"
+      "afterSha256": "07142971977f64c98ff708434a077d0386bbc2b7e6951bb714cd12a2b419d4cb"
     },
     {
       "sourcePath": "src/content/guides/import-gst-and-customs-duty-finance-for-australian-businesses.md",
@@ -137,7 +137,7 @@
     {
       "sourcePath": "src/content/guides/private-lending-bank-decline-case-study.md",
       "beforeSha256": "81bd27c609b63a4a809ac64a36b2684518f90025ea9e9067d6a1b505b48fcdcd",
-      "afterSha256": "6d85000f12b015bcba8328c5eee577fbeaef414522a6257e5c7ed3fc1e19cb39"
+      "afterSha256": "09d60bf34a64aa19267485e8e5717e88cf85139c9a0276a01c464b91f4b9a94b"
     },
     {
       "sourcePath": "src/content/guides/private-real-estate-investment-lenders-guide.md",
@@ -162,7 +162,7 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-for-divorce-settlement-property-division.md",
       "beforeSha256": "f3665feb1242bde363597ae13c7e675569c3c947a3aad2fce495052d1f81b459",
-      "afterSha256": "7a30c121d954521b46873018d9db988241043aa9da734cc2ce02622e8c9ed9f1"
+      "afterSha256": "112537665d2501b14d4b8b487f62faf97c503eb3a018c8e33ac7b40affae867b"
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-interest-rates-current-market-analysis.md",
@@ -172,7 +172,7 @@
     {
       "sourcePath": "src/content/guides/second-mortgages-for-business-guide.md",
       "beforeSha256": "bf2bb87294f30231fae2bc4da242899863f474f01c4cd8d33beb1465560d7c0c",
-      "afterSha256": "7099f4c3e460cfd423beba0c77646b06e7cc75632643f169e0956b0212d1615a"
+      "afterSha256": "1e8fe88a63299bbfaa47a243cdac8a25be92da99c3fbe0b9d08dfb8817e0ac72"
     }
   ],
   "lines": [
@@ -1770,8 +1770,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — short-term property-backed funding under urgency.",
-      "to": "- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)**: short-term property-backed funding under urgency.",
+      "from": "- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)** — short-term property-backed funding under urgency.",
+      "to": "- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)**: short-term property-backed funding under urgency.",
       "sourcePaths": [
         "src/content/guides/private-lending-bank-decline-case-study.md"
       ]
@@ -1970,8 +1970,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — Useful if the settlement timeline is unusually tight",
-      "to": "- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: Useful if the settlement timeline is unusually tight",
+      "from": "- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)** — Useful if the settlement timeline is unusually tight",
+      "to": "- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)**: Useful if the settlement timeline is unusually tight",
       "sourcePaths": [
         "src/content/guides/second-mortgage-for-divorce-settlement-property-division.md"
       ]
@@ -2082,16 +2082,16 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — understand how urgent secured funding differs from a planned second mortgage.",
-      "to": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: understand how urgent secured funding differs from a planned second mortgage.",
+      "from": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — understand how urgent secured funding differs from a planned second mortgage.",
+      "to": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: understand how urgent secured funding differs from a planned second mortgage.",
       "sourcePaths": [
         "src/content/guides/second-mortgages-for-business-guide.md"
       ]
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — plan repayment before taking short-term secured debt.",
-      "to": "- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)**: plan repayment before taking short-term secured debt.",
+      "from": "- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — plan repayment before taking short-term secured debt.",
+      "to": "- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)**: plan repayment before taking short-term secured debt.",
       "sourcePaths": [
         "src/content/guides/second-mortgages-for-business-guide.md"
       ]
@@ -2114,8 +2114,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — educational comparison of caveat security and registered second mortgages.",
-      "to": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.",
+      "from": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — educational comparison of caveat security and registered second mortgages.",
+      "to": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.",
       "sourcePaths": [
         "src/content/guides/second-mortgages-for-business-guide.md"
       ]

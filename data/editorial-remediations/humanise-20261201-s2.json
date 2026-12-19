@@ -27,7 +27,7 @@
     {
       "sourcePath": "src/content/guides/business-lenders-australia-urgent-settlement.md",
       "beforeSha256": "3eb7e41664746563e2d028efca4c21a70d8a0ba6aa6e7b0e354afafe806b9fad",
-      "afterSha256": "05cc06cdaa97f0f6bac93889cfb7c300f41592c47cabdd025eb471528a891b86"
+      "afterSha256": "6a6768604e22f96adf05722ae43f265e4590554e4ae1968d26d0a465e8078240"
     },
     {
       "sourcePath": "src/content/guides/commercial-bridging-loan-rates-2025-update.md",
@@ -62,12 +62,12 @@
     {
       "sourcePath": "src/content/guides/cross-collateralised-commercial-property-refinance-australia.md",
       "beforeSha256": "eaf5a33808d4d3da96095cf5d76a4dc95dd3d8852769795955e26a7aa7da0d45",
-      "afterSha256": "82c3c4a5aba26b4978befbeae69480d8b6911017889d5a1f4ce28978094c1a23"
+      "afterSha256": "352b6d3cd33ac9adb3c85662c2b84609c9e6c16e3ec8e0dce0fd6634d565a8ae"
     },
     {
       "sourcePath": "src/content/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia.md",
       "beforeSha256": "4b7cfebfce501405bd0669e66e95031543f02000cd7387abf89ebb84eafc5d5e",
-      "afterSha256": "ae7c07f097134da7d04f582622173924da503dfb3e4f9a18fe480dd70b0cc0ec"
+      "afterSha256": "c94a0c2a788c17309160cdb9629a1c462eef653603d1aa280ce6be01f207a8fd"
     },
     {
       "sourcePath": "src/content/guides/hospitality-fitout-finance-in-australia-funding-cafes-restaurants-and-venues.md",
@@ -87,7 +87,7 @@
     {
       "sourcePath": "src/content/guides/open-vs-closed-bridging-loan-complete-comparison.md",
       "beforeSha256": "06e40736e05e0b98f894ca886660f3764997ddc23607710dc43fc14b9a9822cd",
-      "afterSha256": "332a744fd4c6878c092ea5b436ca361dfb138363d9688da86bdef549a3e0b30b"
+      "afterSha256": "88a11b27a419faf501d432836162505c40e4b3cd4df876b94c6f518d78320f88"
     },
     {
       "sourcePath": "src/content/guides/ppsr-security-for-business-loans-what-borrowers-need-to-know.md",
@@ -102,12 +102,12 @@
     {
       "sourcePath": "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md",
       "beforeSha256": "0503398b5b53a8087d5a0916729c5e5e4cfc152703b42bfc56c6207ad430896f",
-      "afterSha256": "299548022b9c85c5a11422974caabc8c36a8a9e24bf26827beb2cfbe6d0dc427"
+      "afterSha256": "6bb90027de26f5359d6a4c7cda1a9e660d3e8dd75e8d67bc15f18f1e7171f61d"
     },
     {
       "sourcePath": "src/content/guides/private-mortgage-lending-commercial-borrowers.md",
       "beforeSha256": "458c5e588bcf44f5c16f2f12fcaa2f895b6a9cf382f4c1a81aa0e71076841790",
-      "afterSha256": "4b12524ea7ad063b7f562054838dfffaf330e258b481844ac6e572b224f2d04a"
+      "afterSha256": "aaabd0a9dbd5f26addb87770b635af29ed4d202c7441b00952311730398e846c"
     },
     {
       "sourcePath": "src/content/guides/progress-claim-finance-for-stalled-fitouts-and-construction-projects-in-australia.md",
@@ -117,12 +117,12 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-application-checklist-australia.md",
       "beforeSha256": "827b71596aa267772eda8b36ce1624e182ff263b648c667006505a88ad31bf57",
-      "afterSha256": "dcdc691d52057cd13b06e8c6d6ed3db316e3b23c24977555b4a5a9b874e72377"
+      "afterSha256": "def44dab270c4bc3feeae8f3dd50ace314bdcda6047e4d0f3c5a8c56e1873f52"
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-business-loan-bank-consent-delay-australia.md",
       "beforeSha256": "56c1ab2e873d480fd91c8f7e25f810a02c1acf2d5012ae1f91bd1c10ea21341e",
-      "afterSha256": "01d1623d4f343c63d97e1333538bafe900cf9f49875c06e4b8aa57f67aaf12df"
+      "afterSha256": "6a02f0c225e6de051709eaa1d2aba2d09b4941a3072678a1f4ff09ab0a266a17"
     },
     {
       "sourcePath": "src/content/guides/trade-finance-for-businesses-with-bad-credit-in-australia.md",
@@ -536,8 +536,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding where a caveat structure may be relevant.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding where a caveat structure may be relevant.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term property-backed funding where a caveat structure may be relevant.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding where a caveat structure may be relevant.",
       "sourcePaths": [
         "src/content/guides/business-lenders-australia-urgent-settlement.md"
       ]
@@ -1032,8 +1032,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Fast property-backed finance for commercial scenarios.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Fast property-backed finance for commercial scenarios.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — Fast property-backed finance for commercial scenarios.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: Fast property-backed finance for commercial scenarios.",
       "sourcePaths": [
         "src/content/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia.md"
       ]
@@ -1672,8 +1672,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — educational comparison of caveat security and registered second mortgages.",
-      "to": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.",
+      "from": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — educational comparison of caveat security and registered second mortgages.",
+      "to": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-application-checklist-australia.md"
       ]
@@ -1808,8 +1808,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — caveat finance fundamentals and legal risk points.",
-      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: caveat finance fundamentals and legal risk points.",
+      "from": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — caveat finance fundamentals and legal risk points.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: caveat finance fundamentals and legal risk points.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-business-loan-bank-consent-delay-australia.md"
       ]

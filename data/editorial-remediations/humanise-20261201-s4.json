@@ -7,17 +7,17 @@
     {
       "sourcePath": "src/content/guides/ato-debt-eofy-cash-flow-finance-gic-deductibility-change-australia.md",
       "beforeSha256": "0446e2ab483957887a817f61daf1547718440c249fd1acacbec5aa9f13689ed1",
-      "afterSha256": "39d1ffca074a420d2177e7d0d065ca4e7a68cf2e650b1cda2074602d59ee3dd0"
+      "afterSha256": "d2855a6d041c7bdc20d5653a4d3790ac0969eab85910871441aa296e398dd2e8"
     },
     {
       "sourcePath": "src/content/guides/ato-payment-plan-refused-business-finance-options-australia.md",
       "beforeSha256": "0cc4840fd47c25aaceb238be160c5dd7401905065c0a63ad5be63bf7fe18ebda",
-      "afterSha256": "02bc2d3ddf587b344e63e113d6d78c3b1adf934004eb6c87bcd4e7b8014b346b"
+      "afterSha256": "4ccc588808a94ebe04db01227d970d134e42e0bbe05d3eb6ab636d0e5cb63f87"
     },
     {
       "sourcePath": "src/content/guides/ato-tax-debt-disclosure-credit-reporting-finance-australia.md",
       "beforeSha256": "cc71c32a693caed83793b3e9f081a35a948e93749d0ad580d8482b68c8228b62",
-      "afterSha256": "3123ca86d759633970f3e42a9cb004313597b62fe5405e063ba57f16a00e3997"
+      "afterSha256": "8c91de6e241d19b056b6a4469c64390b4bdfdbe90cf81bd227da37f1458026a9"
     },
     {
       "sourcePath": "src/content/guides/bridging-finance-subdivision-registration-delay-australia.md",
@@ -32,7 +32,7 @@
     {
       "sourcePath": "src/content/guides/bridging-loan-exit-strategy-broker-take.md",
       "beforeSha256": "7692b22f0624d20f73d8f9f0fb298afafde1b8a078cb460a136265e415159612",
-      "afterSha256": "0bbfdaa58d5a6aebf58ee4bd9058c35d773b881c633c1b1034a05ff0a2e900df"
+      "afterSha256": "ab77ca345d516b1cd6a56ba28415c8b850ec138f793ab6057ca154af96c92668"
     },
     {
       "sourcePath": "src/content/guides/business-loans-for-startups-australia.md",
@@ -47,12 +47,12 @@
     {
       "sourcePath": "src/content/guides/commercial-property-loan-covenant-breach-refinance-options.md",
       "beforeSha256": "154b5625e29d57e2a189eefdf046e5f146146686fc5500603243ea73a0bbfb1f",
-      "afterSha256": "b8fb98328053a911b9675ec7182d8e3120ef632d9b181fcebe94581f88584939"
+      "afterSha256": "e4fbf89637b64dfa6407875ddbfc6f8832c8044aeac9529b37214da1a7026a13"
     },
     {
       "sourcePath": "src/content/guides/commercial-strata-special-levy-finance-australia.md",
       "beforeSha256": "9b16268851f213ce50ffdbf0ba790dfae82d840406373bffa94a12fa6c7175c3",
-      "afterSha256": "02e054c355b3e00855af5f40c3d33da83845c892956e5f3c818df886d2e83af9"
+      "afterSha256": "6f46ee167db4ccad00455ec41f9ba794a70f333fa0ecdc0d72a713dfc1e49c68"
     },
     {
       "sourcePath": "src/content/guides/construction-cost-overrun-finance-property-developers-australia.md",
@@ -67,7 +67,7 @@
     {
       "sourcePath": "src/content/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business.md",
       "beforeSha256": "48aeb4b1d9669060cc72147e1472dafee2c7e1ce47da169f75acaa72f5a27ce7",
-      "afterSha256": "008ddf25cfcdf8a1536f09ddd3cce311462b4ab8c950f2765578c7bd61952dd2"
+      "afterSha256": "ab8d399d48db64f3cf7f9c05e146638796475336cec89c02633acc67c0a251fd"
     },
     {
       "sourcePath": "src/content/guides/how-to-buy-commercial-property-step-by-step-guide.md",
@@ -82,7 +82,7 @@
     {
       "sourcePath": "src/content/guides/loss-carry-back-business-finance-australia-2026.md",
       "beforeSha256": "b1381a97baa08292a337d5ffbaba8313a2be80f7de0fef44fc0006bb1ff25cde",
-      "afterSha256": "9e7835eed9d92c692e80914ff2701ede0d9a211c93c972812a530f592c27a8e0"
+      "afterSha256": "cea2d24fc3e1257ba695be8b75f8f420c070325a98de5a049a4ca848cc1f958f"
     },
     {
       "sourcePath": "src/content/guides/owner-occupier-commercial-loans-buy-your-business-premises.md",
@@ -97,12 +97,12 @@
     {
       "sourcePath": "src/content/guides/personal-guarantee-business-loan-australia.md",
       "beforeSha256": "580ebc96497465f17cdffe46ecc995b3309b6df7e5403fabe58287d0c5b92ef1",
-      "afterSha256": "e4a14b1735dc3e582166ef8fb8712448f1d28c1de5db52f5c5a896f1a663c9c1"
+      "afterSha256": "8aca3d357ae521374733b522d10f9120d39302504b38c2c3127cda3d88e0928b"
     },
     {
       "sourcePath": "src/content/guides/private-debt-for-sme-borrowers.md",
       "beforeSha256": "6a516734920662b95ea017365920577bb34eeaf796ae9cf2456de9f3896c6517",
-      "afterSha256": "d9dea7d4a23d4737e7346143b4f300719b9be2015603ac15157c90e816ac628b"
+      "afterSha256": "609c5eb926e45efa7f93b46a342a0ad255677273ec14b490bebb0eba17877322"
     },
     {
       "sourcePath": "src/content/guides/purchase-order-finance-vs-trade-finance-in-australia.md",
@@ -122,17 +122,17 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-lender-document-checklist-from-broker-files.md",
       "beforeSha256": "947e3fc284eccccbea98dad68b9af7973937dae4e1b1d768260b6e7287b78b9c",
-      "afterSha256": "87c02993e4a3b217cee053cbf7ee4bfe6d16ed587c7449a5dfcf968425f65e84"
+      "afterSha256": "bdc102e5d7870cd7127c3f63eeeca934e3a1b6abac08adbe6d485ea162dd8db3"
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-vs-line-of-credit.md",
       "beforeSha256": "fd8a75b8011b4b2a5f16159013addd063e780b007bcacb535b6623a07191fede",
-      "afterSha256": "f83d466c354475a8990779ee8b300e0bd48e10247e0f0846fdb1a456f097efd6"
+      "afterSha256": "f4153c723afede6fe9f96c677a735fdd1c95c3a4b7bcc38107a8d2085589158e"
     },
     {
       "sourcePath": "src/content/guides/statutory-demand-business-finance-options-australia.md",
       "beforeSha256": "26bcf64101b0540828106ae885e179717198ed8acbe544987cf4d93057f8c2e7",
-      "afterSha256": "10d4ab86e34f7f54c1aae89a01d90d21d2d6fe0df57b9048f25b728e9f4f6b28"
+      "afterSha256": "05a02a312c8725596720c3159a08a877f1e140dc4cdd127e468cbf51af6fd53a"
     },
     {
       "sourcePath": "src/content/guides/supplier-deposit-finance-for-large-orders-australia.md",
@@ -252,8 +252,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — how short-term property-backed funding works.",
-      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: how short-term property-backed funding works.",
+      "from": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — how short-term property-backed funding works.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: how short-term property-backed funding works.",
       "sourcePaths": [
         "src/content/guides/ato-payment-plan-refused-business-finance-options-australia.md"
       ]
@@ -300,8 +300,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding explained.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding explained.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term property-backed funding explained.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding explained.",
       "sourcePaths": [
         "src/content/guides/ato-payment-plan-refused-business-finance-options-australia.md"
       ]
@@ -860,8 +860,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Short-term secured funding context for eligible commercial borrowers.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Short-term secured funding context for eligible commercial borrowers.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — Short-term secured funding context for eligible commercial borrowers.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: Short-term secured funding context for eligible commercial borrowers.",
       "sourcePaths": [
         "src/content/guides/commercial-property-loan-covenant-breach-refinance-options.md"
       ]
@@ -884,8 +884,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the caveat finance pillar guide on security, purpose and exit planning.",
-      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: the caveat finance pillar guide on security, purpose and exit planning.",
+      "from": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — the caveat finance pillar guide on security, purpose and exit planning.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: the caveat finance pillar guide on security, purpose and exit planning.",
       "sourcePaths": [
         "src/content/guides/commercial-strata-special-levy-finance-australia.md"
       ]
@@ -1172,8 +1172,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding context for urgent commercial transactions.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding context for urgent commercial transactions.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term property-backed funding context for urgent commercial transactions.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding context for urgent commercial transactions.",
       "sourcePaths": [
         "src/content/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business.md"
       ]
@@ -1540,8 +1540,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed finance for urgent business purposes",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed finance for urgent business purposes",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term property-backed finance for urgent business purposes",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed finance for urgent business purposes",
       "sourcePaths": [
         "src/content/guides/personal-guarantee-business-loan-australia.md"
       ]
@@ -1892,8 +1892,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — educational comparison of caveat security and registered second mortgages.",
-      "to": "- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.",
+      "from": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — educational comparison of caveat security and registered second mortgages.",
+      "to": "- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-lender-document-checklist-from-broker-files.md"
       ]
@@ -2340,8 +2340,8 @@
     },
     {
       "kind": "edited",
-      "from": "When a business opportunity requires immediate capital—such as stock purchases, contract deposits, or acquisition opportunities—a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.",
-      "to": "When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.",
+      "from": "When a business opportunity requires immediate capital—such as stock purchases, contract deposits, or acquisition opportunities—a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/services/first-second-mortgages) offer even faster alternatives when timing is critical.",
+      "to": "When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/services/first-second-mortgages) offer even faster alternatives when timing is critical.",
       "sourcePaths": [
         "src/content/guides/second-mortgage-vs-line-of-credit.md"
       ]
