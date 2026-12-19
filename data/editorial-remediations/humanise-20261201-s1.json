@@ -27,12 +27,12 @@
     {
       "sourcePath": "src/content/guides/business-loan-terms-explained-australia.md",
       "beforeSha256": "764b739d2b51c812981f7fceb4a65c5b8083866f8021f11efb046999b468d897",
-      "afterSha256": "1cfb032af28d7b4d36e598daf1101fd8d69e4fb8b6009d8f8bdf56b914009cc0"
+      "afterSha256": "826dbc14638208d4317c0fd4ad1a7a25274920be7cd5eaf9008225c394d1da4e"
     },
     {
       "sourcePath": "src/content/guides/business-loans-secured-by-residential-property-in-australia.md",
       "beforeSha256": "136b96f36932f5b612b7afc1e585ad20b4e8e6a951a80acca03786942b1cb85d",
-      "afterSha256": "d78031597f1758a2a24683d55d36689cc8ef620b2b63a63920efacd1ac6f4042"
+      "afterSha256": "47edc9fd965e2da65daaebe47cf4bb500f3f2ed6e8a64ded1165433bf36359c8"
     },
     {
       "sourcePath": "src/content/guides/commercial-mortgage-rates-australia-complete-guide.md",
@@ -47,7 +47,7 @@
     {
       "sourcePath": "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md",
       "beforeSha256": "9fa55798a7d84f782a1dd4b02c02f3403885a9ad6e79e312a1c63ffd20e90b05",
-      "afterSha256": "52f0969da880bb76b4770c600f764147d0ca1370fb7ab92fbaf1b7146ec77d5e"
+      "afterSha256": "0d4082624daad19b5172b61b5b58ea0d0f5bd8d8f8f5acaa16cf0f8150979018"
     },
     {
       "sourcePath": "src/content/guides/commercial-property-loan-deposits-how-much-do-you-need.md",
@@ -77,7 +77,7 @@
     {
       "sourcePath": "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md",
       "beforeSha256": "1862ebd0ecff196820b1a9f2a51005884bfa76a442d25f2c8bdc17a913620f3c",
-      "afterSha256": "c16ae32776b2b2fa130bd4b33e1aee496103e7989d4266bb8c3bf8a2ab0253a2"
+      "afterSha256": "48f36fbb8a597fb5c0d9fd5ffffa5072a1d657be7d144e126151d4c1f25559f8"
     },
     {
       "sourcePath": "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md",
@@ -87,7 +87,7 @@
     {
       "sourcePath": "src/content/guides/how-to-get-a-business-loan-australia.md",
       "beforeSha256": "3559d6c1f58605c4ea570fabab7092a2ffd3f855c7052d6244efe076eec75acb",
-      "afterSha256": "fbbb4b490e2c1fb137cb6e7374be7db11ca4481351b0e8a7b7dcb5ff2b6718de"
+      "afterSha256": "145a19ee023fb4b680ef056c45a9c517cd8c003c346fbcedf466bd5293768906"
     },
     {
       "sourcePath": "src/content/guides/low-doc-business-finance.md",
@@ -97,7 +97,7 @@
     {
       "sourcePath": "src/content/guides/merchant-cash-advance-refinance-australia.md",
       "beforeSha256": "81e88cd2f4b9c115d98618f14bf593c830cca2b868b2b6f57966d99480f83d56",
-      "afterSha256": "e194f6a730b72056d405fb2ec923d25ea7ddea8ded4d31750cfdd37a4587c72e"
+      "afterSha256": "cee989828655e573023a2cec618ae4f15bba30688dad47b22ba8aef2d161c1fe"
     },
     {
       "sourcePath": "src/content/guides/no-doc-abn-loans.md",
@@ -117,12 +117,12 @@
     {
       "sourcePath": "src/content/guides/private-debt-australia.md",
       "beforeSha256": "b4053d11c9bd10748a025b11262f684557467d8664757e064cce300cf9567726",
-      "afterSha256": "805db818b2d96680f5a768402527c6f36108d6e2b6b299f21ed7c08aacea9a01"
+      "afterSha256": "86a404bc04218dd7376475e7254b39db126632dbdf64d176837c8a79b0d4ddd0"
     },
     {
       "sourcePath": "src/content/guides/private-debt-vs-private-lending-australia.md",
       "beforeSha256": "dfcc6313bcd06715ac6db15b9a3e9988b9915817ab2c91817e65ffda9e281581",
-      "afterSha256": "2e952aa6145a57d8d5620f4e28e9a8c95ddfcace0672e36b2506beffcd87ac58"
+      "afterSha256": "ab76a2be42979d0dd643f49d04667288f57d524333af9599c8b8483c61a85e5b"
     },
     {
       "sourcePath": "src/content/guides/private-lending-mortgage.md",
@@ -132,7 +132,7 @@
     {
       "sourcePath": "src/content/guides/private-lending-vs-bank-lending-which-is-better.md",
       "beforeSha256": "149843fb83b40adf4793efdcf751f0e2b3540534b501b9a863666968cbec02dc",
-      "afterSha256": "7432f25280f470f45c8483e7e710f332cec1618eccb0b37b96b4cbdf804a9490"
+      "afterSha256": "e750bcdf349a9cb000e875a6e42a53901b1419f425add2c1edd6e83c5e95e9bf"
     },
     {
       "sourcePath": "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md",
@@ -147,12 +147,12 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-consent-refused-australia.md",
       "beforeSha256": "c0035bb167c99c5841331bdace9c94a7a13ae7e20770589cc391389938db3889",
-      "afterSha256": "8749ad6fc3f058fff1d64e604bc302f22dbf1bf3fcb9c85fbeb755e40f472edf"
+      "afterSha256": "48af383aaa62fddef9b4db27005c304e8b8971e428ffe5f2bd5b7fce2012ae05"
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-loan-equity-access-strategies.md",
       "beforeSha256": "a214244963103db06ef6307f0533908e3e742d911bf0b7d83ae9608e9682baa3",
-      "afterSha256": "a25e1bf899bbb935b85e5422e1d2568c8c5b2db8ce96d0c622e68c5efad231ce"
+      "afterSha256": "5f8118dcebcd5d01cd522335ade61c69982bb46636417aba134ec971d1de4452"
     },
     {
       "sourcePath": "src/content/guides/secured-vs-unsecured-business-loans-australia.md",
@@ -167,7 +167,7 @@
     {
       "sourcePath": "src/content/guides/short-term-private-lenders-fast-business-finance-solutions.md",
       "beforeSha256": "88881391a9ecd3af9433a5ce68a4609d84bc267c102fa6de30074242bae02f04",
-      "afterSha256": "b7611cfb07e43dae9819e7cbeeb27f3f96fdd601eb998a6d856da1de5deb1d00"
+      "afterSha256": "9046eb1e45f2875fa12f6adb6b25ec61269fe2903f35396eafcd6a76ec5e9ec0"
     },
     {
       "sourcePath": "src/content/guides/smsf-commercial-property-loan-refinance-options-australia.md",
@@ -187,7 +187,7 @@
     {
       "sourcePath": "src/content/guides/unsecured-business-loans-australia.md",
       "beforeSha256": "42cd2d2701108a0ee061b982e92c87fab22d74ae2ce5fd26b8ad479a805ea9e4",
-      "afterSha256": "dc4f13ff91f434c5548c4922c714b2b86d7cc25f28dc229c42eeb3f00514d486"
+      "afterSha256": "444db493b3d90aa1c3bdf5ec13b08564df41feddd9a962a1e1835bf856a06b6e"
     },
     {
       "sourcePath": "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md",
@@ -509,8 +509,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — When caveat security may be used for urgent business funding.",
-      "to": "- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: When caveat security may be used for urgent business funding.",
+      "from": "- **[Caveat Loans Australia](/services/first-second-mortgages)** — When caveat security may be used for urgent business funding.",
+      "to": "- **[Caveat Loans Australia](/services/first-second-mortgages)**: When caveat security may be used for urgent business funding.",
       "sourcePaths": [
         "src/content/guides/business-loans-secured-by-residential-property-in-australia.md"
       ]
@@ -1350,8 +1350,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — urgent property-backed business funding context.",
-      "to": "- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: urgent property-backed business funding context.",
+      "from": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — urgent property-backed business funding context.",
+      "to": "- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: urgent property-backed business funding context.",
       "sourcePaths": [
         "src/content/guides/private-debt-vs-private-lending-australia.md"
       ]
@@ -1462,8 +1462,8 @@
     },
     {
       "kind": "bold-lead-colon",
-      "from": "- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** — Useful where speed matters and property security is available",
-      "to": "- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Useful where speed matters and property security is available",
+      "from": "- **[Caveat Loans in Australia](/services/first-second-mortgages)** — Useful where speed matters and property security is available",
+      "to": "- **[Caveat Loans in Australia](/services/first-second-mortgages)**: Useful where speed matters and property security is available",
       "sourcePaths": [
         "src/content/guides/private-lending-vs-bank-lending-which-is-better.md"
       ]
