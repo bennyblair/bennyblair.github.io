@@ -105,7 +105,7 @@ Turnaround finance is not one product. The right structure depends on the busine
 
 **Private credit** may be relevant when bank timing, credit appetite, or documentation requirements do not fit the situation. It can be more flexible, but the borrower still needs a repayment plan and should compare total cost carefully.
 
-**Property-backed finance** may be considered where the business or directors hold suitable commercial property, investment property, or other acceptable security for a business-purpose loan. For short-term secured options, borrowers may compare [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), and [commercial property refinance](/services/refinancing-solutions).
+**Property-backed finance** may be considered where the business or directors hold suitable commercial property, investment property, or other acceptable security for a business-purpose loan. For short-term secured options, borrowers may compare [caveat loans](/services/first-second-mortgages), [second mortgages](/resources/guides/second-mortgages-for-business-guide), and [commercial property refinance](/services/refinancing-solutions).
 
 **Asset and equipment refinance** may help where usable equipment or vehicles can support liquidity. If an existing facility has a balloon or maturity pressure, see [equipment finance balloon payment refinance](/resources/guides/equipment-finance-balloon-payment-refinance-australia).
 

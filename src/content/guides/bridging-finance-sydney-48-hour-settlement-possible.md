@@ -97,7 +97,7 @@ Sydney bridging lenders can move quickly, but they cannot skip core facts. If th
 
 ### A second mortgage or caveat loan is the cleaner solution
 
-Some files are better suited to a [second mortgage in Sydney](/resources/guides/second-mortgages-in-sydney-fast-local-approval) or a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide). The right answer depends on whether the borrower needs a first-ranking transitional facility, a secondary layer, or maximum urgency against existing equity.
+Some files are better suited to a [second mortgage in Sydney](/resources/guides/second-mortgages-in-sydney-fast-local-approval) or a [caveat loan](/services/first-second-mortgages). The right answer depends on whether the borrower needs a first-ranking transitional facility, a secondary layer, or maximum urgency against existing equity.
 
 ## What Sydney Lenders Usually Need for a Fast Bridge
 

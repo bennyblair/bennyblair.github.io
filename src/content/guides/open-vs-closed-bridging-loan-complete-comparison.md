@@ -135,7 +135,7 @@ That is typically a closed bridge scenario. The exit is still subject to normal 
 
 Open bridges are usually a bad fit when the exit is just a hope. If the borrower has no credible refinance path, no active sale, weak equity, or no fallback if the first plan fails, the deal stops looking like bridging and starts looking like rescue capital.
 
-That does not automatically mean there is no solution. It means the borrower may need a different structure and a more realistic conversation. Sometimes the better answer is to revisit the transaction, reduce leverage, or compare alternatives such as [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) or other short-term commercial funding options.
+That does not automatically mean there is no solution. It means the borrower may need a different structure and a more realistic conversation. Sometimes the better answer is to revisit the transaction, reduce leverage, or compare alternatives such as [caveat loans](/services/first-second-mortgages) or other short-term commercial funding options.
 
 ## When Closed Bridging Loans Are a Bad Fit
 

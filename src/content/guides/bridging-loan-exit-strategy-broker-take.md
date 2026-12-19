@@ -118,7 +118,7 @@ Then attach evidence. For a sale, include agency agreement, campaign status, buy
 
 For a business capital event, show the contract, debtor evidence, settlement correspondence, or accountant-backed explanation. Do not make the lender infer the exit from scattered documents. Package it clearly.
 
-If the exit depends on releasing equity from another property, also review [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) so the security path is not confused.
+If the exit depends on releasing equity from another property, also review [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loan vs second mortgage](/services/first-second-mortgages) so the security path is not confused.
 
 ## Questions To Ask Before You Accept Bridging Terms
 

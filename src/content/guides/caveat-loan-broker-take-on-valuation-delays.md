@@ -21,13 +21,13 @@ author_name: "Daniel"
 
 A caveat loan valuation delay is a timing problem, not just an admin problem. In commercial caveat finance, the lender still needs enough confidence in the property value, equity position, title, and exit strategy before funds can move, even when the loan is designed to be faster than a standard mortgage.
 
-The practical broker take is simple: borrowers lose time when they treat valuation as something that happens after approval. In urgent caveat lending, valuation evidence should be prepared at the same time as the loan purpose, title documents, existing debt position, and exit pathway. This guide explains how valuation delays affect caveat files. For market structure, see the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide). If you need property-secured business funding, Emet Capital can help you compare [second mortgages](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [private lending](/resources/guides/what-is-private-lending-australia).
+The practical broker take is simple: borrowers lose time when they treat valuation as something that happens after approval. In urgent caveat lending, valuation evidence should be prepared at the same time as the loan purpose, title documents, existing debt position, and exit pathway. This guide explains how valuation delays affect caveat files. For market structure, see the [caveat loans Australia guide](/services/first-second-mortgages). If you need property-secured business funding, Emet Capital can help you compare [second mortgages](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [private lending](/resources/guides/what-is-private-lending-australia).
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — the core guide to caveat finance for business borrowers.
-- **[Quick Caveat Loans](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)** — what has to be ready before a fast settlement is realistic.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — why the repayment path matters as much as the security.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — the core guide to caveat finance for business borrowers.
+- **[Quick Caveat Loans](/services/first-second-mortgages)** — what has to be ready before a fast settlement is realistic.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — why the repayment path matters as much as the security.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — an alternative where a registered second mortgage is cleaner.
 - **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — how lenders think about value evidence.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — when non-bank assessment may fit better than a bank process.
@@ -74,7 +74,7 @@ A broker should check whether the property type fits the likely lender appetite 
 
 The broker should also test the exit strategy early. If the exit depends on a refinance, sale, incoming settlement, debtor collection, or business event, that evidence should be gathered upfront. A valuation delay is harder to manage when the exit is also vague.
 
-For borrowers comparing structures, [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) is useful because the same security questions arise: priority, consent, equity, documentation, and repayment pathway.
+For borrowers comparing structures, [caveat loan vs second mortgage](/services/first-second-mortgages) is useful because the same security questions arise: priority, consent, equity, documentation, and repayment pathway.
 
 ## Documents That Reduce Friction
 
@@ -148,7 +148,7 @@ The main lesson is to prepare valuation evidence before the lender asks for it. 
 
 ## Related Guides
 
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — when urgent business pressure drives the funding need.
+- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)** — when urgent business pressure drives the funding need.
 - **[Caveat Loans for Property Settlement](/resources/guides/caveat-loans-for-property-settlement-bridge-your-purchase)** — timing issues around settlement deadlines.
 - **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** — how valuation evidence affects lender assessment.
 - **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)** — keeping an existing first mortgage in place where suitable.

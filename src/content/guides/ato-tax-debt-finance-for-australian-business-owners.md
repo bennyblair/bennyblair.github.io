@@ -32,7 +32,7 @@ featuredImageAlt: "ATO tax debt finance options guide for Australian businesses"
 
 > **Direct answer:** ATO tax debt finance replaces or reduces a confirmed tax liability with commercial debt. It may fit when the business is viable, lodgments are current, the amount is reconciled, external finance is affordable and there is a credible repayment or refinance path. It should be compared with ATO engagement, a payment plan, asset sales and restructuring advice.
 
-This page is about the tax-debt decision, not general emergency funding. For cross-creditor cash-flow triage, use the [urgent business funding guide](/resources/guides/caveat-loan-emergency-business-funding).
+This page is about the tax-debt decision, not general emergency funding. For cross-creditor cash-flow triage, use the [urgent business funding guide](/services/first-second-mortgages).
 
 ## Start with the tax account, not the loan
 

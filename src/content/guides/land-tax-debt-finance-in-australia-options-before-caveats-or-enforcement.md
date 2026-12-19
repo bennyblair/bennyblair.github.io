@@ -30,7 +30,7 @@ For a commercial borrower, the practical question is simple: can the land tax pr
 - **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — How tax-debt funding is assessed when a business needs time or refinance support.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — The main guide to property-backed commercial lending and lender assessment.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Refinance pathways where existing facilities, arrears or pressure need to be restructured.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — How caveat-backed commercial finance works and when it may be considered.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — How caveat-backed commercial finance works and when it may be considered.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Using available equity without replacing the first mortgage.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Why non-bank lenders may assess urgent property-backed files differently.
 
@@ -112,7 +112,7 @@ A caveat loan may be considered for urgent business-purpose funding where there 
 
 This path should be handled carefully. Caveat lending can move faster than many bank processes, but the lender still reviews title, ownership, existing debt, property value, loan purpose, legal documents and repayment plan. If a caveat or other title issue already exists, the file may become more complex.
 
-For broader context, compare [caveat loans for business emergencies](/resources/guides/caveat-loan-emergency-business-funding) and [caveat loan exit strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) before assuming speed is the only factor.
+For broader context, compare [caveat loans for business emergencies](/services/first-second-mortgages) and [caveat loan exit strategies](/services/first-second-mortgages) before assuming speed is the only factor.
 
 ## Option 5: Sale, Capital Injection or Portfolio Restructure
 
@@ -192,7 +192,7 @@ If a payment plan is affordable and does not create other finance problems, it m
 - [ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 - [Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)
-- [Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)
+- [Caveat Loan Emergency Business Funding](/services/first-second-mortgages)
 - [Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

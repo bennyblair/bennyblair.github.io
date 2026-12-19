@@ -18,7 +18,6 @@ import { EMET_LOGO_URL, resolveArticleAuthor } from "@/lib/schema-utils";
 import {
   formatArticleDate,
   getArticlePublicationLabels,
-  resolveArticleDateModified,
 } from "@/lib/article-dates";
 
 const CaseStudyArticle = () => {
@@ -80,7 +79,6 @@ const CaseStudyArticle = () => {
   }
 
   const processedContent = stripFirstHeading(article.content);
-  const reviewedDate = resolveArticleDateModified(article);
   const publication = getArticlePublicationLabels(article);
   const canonicalAuthor = resolveArticleAuthor(article.authorName || article.author);
   const authorDisplayName = canonicalAuthor?.name || article.authorName || article.author || "Emet Capital";
@@ -128,7 +126,7 @@ const CaseStudyArticle = () => {
     "description": article.description,
     "image": new URL(article.featuredImage || "/hero-property-finance-poster.webp", "https://emetcapital.com.au").href,
     "datePublished": article.date,
-    "dateModified": reviewedDate,
+    "dateModified": publication.dateModified,
     "author": articleAuthorSchema,
     "publisher": {
       "@type": "Organization",
@@ -226,7 +224,7 @@ const CaseStudyArticle = () => {
                   )}
                 </span>
                 <span aria-hidden="true">|</span>
-                <span>Reviewed {formatArticleDate(reviewedDate)}</span>
+                <span>Reviewed {formatArticleDate(publication.dateModified)}</span>
                 {authorLinks.map((link) => (
                   <Link key={link.url} to={link.url} className="font-medium text-primary hover:underline underline-offset-4">
                     {link.label}

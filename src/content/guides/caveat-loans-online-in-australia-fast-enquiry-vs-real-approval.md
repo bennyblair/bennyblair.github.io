@@ -25,9 +25,9 @@ For Australian business owners, developers and property investors, the useful di
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia: Business Funding Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the pillar guide for caveat finance structure and risk.
-- **[Quick Caveat Loans: 48-Hour Settlement Possible?](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)** — what must be ready for compressed settlement.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — practical timing issues for same-week funding.
+- **[Caveat Loans Australia: Business Funding Guide](/services/first-second-mortgages)** — the pillar guide for caveat finance structure and risk.
+- **[Quick Caveat Loans: 48-Hour Settlement Possible?](/services/first-second-mortgages)** — what must be ready for compressed settlement.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — practical timing issues for same-week funding.
 - **[Caveat Loans for Property Settlement](/resources/guides/caveat-loans-for-property-settlement-bridge-your-purchase)** — when settlement pressure drives the enquiry.
 - **[Find Caveat Loan Brokers Australia](/resources/guides/find-caveat-loan-brokers-australia)** — how broker triage can speed complex scenarios.
 - **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader property lending context.
@@ -147,8 +147,8 @@ Neither is automatically better. A caveat loan may suit urgent short-term scenar
 
 ## Related Guides
 
-- [Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
-- [Quick Caveat Loans: 48-Hour Settlement Possible?](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)
+- [Caveat Loan vs Second Mortgage](/services/first-second-mortgages)
+- [Quick Caveat Loans: 48-Hour Settlement Possible?](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 - [Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)

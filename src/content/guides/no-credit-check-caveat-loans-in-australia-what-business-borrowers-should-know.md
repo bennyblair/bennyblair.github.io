@@ -40,9 +40,9 @@ For business owners, developers and property investors, the phrase "no credit ch
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia: Business Funding Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the main caveat finance pillar for business borrowers.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — how urgent assessment works when timing is tight.
-- **[Quick Caveat Loans: 48-Hour Settlement Possible?](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)** — what can and cannot be compressed.
+- **[Caveat Loans Australia: Business Funding Guide](/services/first-second-mortgages)** — the main caveat finance pillar for business borrowers.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — how urgent assessment works when timing is tight.
+- **[Quick Caveat Loans: 48-Hour Settlement Possible?](/services/first-second-mortgages)** — what can and cannot be compressed.
 - **[Caveat Loans vs Bank Loans](/resources/guides/caveat-loans-vs-bank-loans-speed-comparison)** — why lender assessment differs from mainstream banks.
 - **[Find Caveat Loan Brokers Australia](/resources/guides/find-caveat-loan-brokers-australia)** — how to assess broker support for urgent files.
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — broader private-credit context for property-backed deals.
@@ -148,10 +148,10 @@ The biggest risk is using short-term property-backed finance without a realistic
 
 ## Related Guides
 
-- [Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Quick Caveat Loans: 48-Hour Settlement Possible?](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)
+- [Caveat Loan vs Second Mortgage](/services/first-second-mortgages)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
+- [Quick Caveat Loans: 48-Hour Settlement Possible?](/services/first-second-mortgages)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 
 ## Related decision guides

@@ -62,7 +62,7 @@ It is not written for retail home-loan advice. Emet Capital deals in commercial 
 
 A mortgagee sale is the sale of a secured property by a lender after default, usually to recover the debt owed. Once that process is underway, the borrower loses negotiating leverage quickly. The earlier you act, the more options you usually have.
 
-That is why caveat finance is sometimes discussed alongside [urgent caveat-loan style solutions in broader guides like Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide). The funding is not meant to become long-term debt. It is meant to create a short window to fix the underlying problem before enforcement hardens.
+That is why caveat finance is sometimes discussed alongside [urgent caveat-loan style solutions in broader guides like Caveat Loans Australia](/services/first-second-mortgages). The funding is not meant to become long-term debt. It is meant to create a short window to fix the underlying problem before enforcement hardens.
 
 ## Direct Answer: When Can a Caveat Loan Actually Help?
 
@@ -220,9 +220,9 @@ Potentially, but only if the overall position is still salvageable. Where tax de
 
 ## Related Guides
 
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
+- [Caveat Loans Australia](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

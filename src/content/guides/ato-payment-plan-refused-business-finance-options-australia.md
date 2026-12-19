@@ -33,7 +33,7 @@ This guide explains the main finance options Australian business owners may comp
 
 - **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: the broader tax debt finance guide.
 - **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare ATO arrangements with external funding.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: how short-term property-backed funding works.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: how short-term property-backed funding works.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow facilities for Australian SMEs.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when combining debts may help, and when it may not.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare bank and private lender approaches.
@@ -71,7 +71,7 @@ Business finance may be considered when the tax debt is specific, the business r
 
 For example, a company may have a refused payment plan because the proposed term is too long, but it also has signed receivables due within weeks. In that case, [working capital finance](/resources/guides/working-capital-loans-for-smes), debtor finance, or a short-term secured facility may be compared.
 
-Another business may own property with usable equity but be unable to wait for a bank refinance. In that scenario, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [commercial property refinancing](/services/refinancing-solutions) may be considered, depending on security and timing.
+Another business may own property with usable equity but be unable to wait for a bank refinance. In that scenario, [caveat loans](/services/first-second-mortgages), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [commercial property refinancing](/services/refinancing-solutions) may be considered, depending on security and timing.
 
 ## When Finance May Be the Wrong Tool
 
@@ -159,7 +159,7 @@ For borrowers weighing private and bank lender options, the [private lending vs 
 
 - **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: start here for the broader tax debt finance framework.
 - **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare internal ATO arrangements with external funding.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding explained.
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding explained.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business cash-flow facilities and alternatives.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when combining obligations may help or hurt.
 

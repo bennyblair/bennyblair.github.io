@@ -74,7 +74,7 @@ That is why a calculator should be used to test multiple timelines, not just the
 
 Some bridging loans are structured with regular servicing, while others allow interest to be capitalised. The calculator should reflect the actual structure being discussed. A file that capitalises interest behaves differently from one that requires monthly cash flow support.
 
-This is especially important for borrowers comparing bridging finance with alternatives like [commercial loan refinance](/resources/guides/commercial-loan-refinance) or [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide).
+This is especially important for borrowers comparing bridging finance with alternatives like [commercial loan refinance](/resources/guides/commercial-loan-refinance) or [caveat loans in Australia](/services/first-second-mortgages).
 
 ### Exit type
 

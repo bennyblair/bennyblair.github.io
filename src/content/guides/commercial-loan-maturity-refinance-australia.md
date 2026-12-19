@@ -105,7 +105,7 @@ A bank renewal may be the lowest-friction option if the borrower still meets pol
 
 A non-bank refinance may suit borrowers who are still commercially viable but do not fit bank timing, documentation, security, or policy requirements. Non-bank lenders may take a more practical view of near-term lease issues, complex ownership, or temporary cash-flow pressure, but they still need a coherent repayment plan.
 
-A private credit bridge may suit a compressed maturity deadline where the borrower needs time to complete a sale, refinance, lease renewal, or debt restructure. For short-term structures, compare [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), [private lending](/resources/guides/what-is-private-lending-australia), and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) before assuming one product is the answer.
+A private credit bridge may suit a compressed maturity deadline where the borrower needs time to complete a sale, refinance, lease renewal, or debt restructure. For short-term structures, compare [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), [private lending](/resources/guides/what-is-private-lending-australia), and [caveat loans](/services/first-second-mortgages) before assuming one product is the answer.
 
 ## Documents To Prepare Before the Facility Expires
 

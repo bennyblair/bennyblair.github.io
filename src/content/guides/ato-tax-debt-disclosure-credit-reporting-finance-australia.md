@@ -71,7 +71,7 @@ Finance is usually a poor solution where the business cannot explain how the tax
 
 It may also be unsuitable where records are not current. Lenders need to see recent financials, BAS, bank statements, ATO integrated account details, and a credible trading picture. If the numbers are missing or unreliable, the file may need accountant-led clean-up before finance is realistic.
 
-Directors should also be careful with property security. A [second mortgage](/resources/guides/second-mortgages-for-business-guide), [caveat loan](/resources/guides/caveat-loans-australia-complete-guide), or private lender facility may solve an urgent deadline, but the asset risk must match the repayment certainty.
+Directors should also be careful with property security. A [second mortgage](/resources/guides/second-mortgages-for-business-guide), [caveat loan](/services/first-second-mortgages), or private lender facility may solve an urgent deadline, but the asset risk must match the repayment certainty.
 
 ## What Lenders Look At After ATO Disclosure
 

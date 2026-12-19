@@ -142,7 +142,7 @@ A borrower should compare lender type, capital source, security requirements, to
 - **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)**: private mortgage lender context for property-backed business borrowing.
 - **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term private lender files are assessed.
 - **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)**: refinance pathways for commercial borrowers.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: urgent property-backed business funding context.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: urgent property-backed business funding context.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when consolidation may be more suitable than short-term private debt.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

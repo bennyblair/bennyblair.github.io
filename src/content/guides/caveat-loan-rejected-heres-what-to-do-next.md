@@ -24,8 +24,8 @@ What matters next is how you respond. A rushed second application with the same 
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans in Australia: The Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — Core guide to how caveat loans work and where they fit.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — Useful if the timing issue is still real after the decline.
+- **[Caveat Loans in Australia: The Complete Guide](/services/first-second-mortgages)** — Core guide to how caveat loans work and where they fit.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — Useful if the timing issue is still real after the decline.
 - **[Bridging Finance in Australia: Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — Alternative short-term structure when caveat funding is not the best fit.
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Wider commercial private-credit context.
 - **[Commercial Property Due Diligence: Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — Good framework for fixing file quality fast.
@@ -169,7 +169,7 @@ If the situation is really a multi-month transition tied to a purchase or refina
 
 If the borrower has enough equity but needs a more structured property-backed facility, [1st & 2nd mortgages for business](/resources/guides/second-mortgages-for-business-guide) may be more relevant than a pure caveat approach.
 
-If the broader issue is understanding caveat lending mechanics, [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) covers how these facilities are commonly used and where the pressure points usually sit.
+If the broader issue is understanding caveat lending mechanics, [caveat loans in Australia](/services/first-second-mortgages) covers how these facilities are commonly used and where the pressure points usually sit.
 
 ## Mistakes to avoid after a rejection
 
@@ -257,8 +257,8 @@ The goal is not to force a yes from the wrong lender. The goal is to build a cle
 
 ## Related Guides
 
-- [Caveat Loan Exit Strategies: How to Repay or Refinance](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat Loan Exit Strategies: How to Repay or Refinance](/services/first-second-mortgages)
+- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)
 - [Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 - [Commercial Property Settlement Process: Finance Timeline](/resources/guides/commercial-property-settlement-process-finance-timeline)

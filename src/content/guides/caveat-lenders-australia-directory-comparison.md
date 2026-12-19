@@ -122,9 +122,9 @@ Provide a concise purpose and deadline, entity details, property ownership and d
 
 ## Related Guides
 
-- [Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
+- [Caveat Loans Australia](/services/first-second-mortgages)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker: it does not lend or fund loans, and it helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

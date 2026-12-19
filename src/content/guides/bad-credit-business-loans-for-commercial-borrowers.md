@@ -106,7 +106,7 @@ Bad credit business loans may be secured or unsecured, depending on the borrower
 
 If the borrower is comparing structure, read [secured vs unsecured business loans](/resources/guides/secured-vs-unsecured-business-loans-australia). Security can improve lender comfort, but it also creates risk for the borrower if the exit fails.
 
-Property-backed borrowers should also understand how [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), and private lending differ. A property-backed facility may be faster or more flexible, but it should still be matched to purpose and term.
+Property-backed borrowers should also understand how [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [caveat loans](/services/first-second-mortgages), and private lending differ. A property-backed facility may be faster or more flexible, but it should still be matched to purpose and term.
 
 ## Documents That Make The File Stronger
 

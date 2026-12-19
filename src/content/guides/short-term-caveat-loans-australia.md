@@ -23,14 +23,14 @@ metaDescription: "Short-term caveat loans in Australia explained for commercial 
 
 Short-term caveat loans are business-purpose loans that use property-backed security and are usually designed for urgent, temporary funding needs. In Australia, they are most often considered by business owners, property investors, and developers who need a defined amount of capital for a short period and have a clear exit such as refinance, sale proceeds, settlement funds, debtor recovery, or another commercial cash event.
 
-The key word is short-term. A caveat loan can be useful when timing is the main problem, but it is not a substitute for stable working capital or long-term refinance. This guide explains how short-term caveat loans work in the market. Compare it with the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [commercial property refinancing](/services/refinancing-solutions). This is general information only and not financial advice.
+The key word is short-term. A caveat loan can be useful when timing is the main problem, but it is not a substitute for stable working capital or long-term refinance. This guide explains how short-term caveat loans work in the market. Compare it with the [caveat loans Australia guide](/services/first-second-mortgages), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [commercial property refinancing](/services/refinancing-solutions). This is general information only and not financial advice.
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — the core guide to caveat finance, security, costs, documents, and exits.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — how borrowers plan repayment before a short-term facility settles.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — compare two common property-backed structures.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — how urgent files are prepared and assessed.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — the core guide to caveat finance, security, costs, documents, and exits.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — how borrowers plan repayment before a short-term facility settles.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — compare two common property-backed structures.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — how urgent files are prepared and assessed.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — when a registered second mortgage may be cleaner than a caveat loan.
 - **[Commercial Property Refinancing](/services/refinancing-solutions)** — longer-term refinance options when time allows.
 
@@ -151,9 +151,9 @@ The main risk is that a short-term facility becomes expensive or difficult if th
 
 ## Related Guides
 
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)**
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)**
+- **[Caveat Loans Australia](/services/first-second-mortgages)**
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)**
+- **[Urgent Caveat Loans](/services/first-second-mortgages)**
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**
 

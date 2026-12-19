@@ -47,7 +47,7 @@ This business-purpose guide compares the three paths from Emet Capital's positio
 ### Related In-Depth Guides
 
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the commercial property finance pillar guide.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: the caveat finance pillar guide on security, purpose and exit planning.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: the caveat finance pillar guide on security, purpose and exit planning.
 - **[Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)**: how time-limited property-secured facilities can address commercial deadlines.
 - **[Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)**: an overview of property-backed private lending structures.
 - **[Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: documents and checks relevant to commercial property funding.
@@ -182,7 +182,7 @@ The biggest risk is failing to repay or refinance by the facility's deadline. A 
 ## Related Guides
 
 - [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
-- [Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)
+- [Caveat Loans Australia Complete Guide](/services/first-second-mortgages)
 - [Private Mortgage Lending for Commercial Borrowers](/resources/guides/private-mortgage-lending-commercial-borrowers)
 - [Commercial Property Due Diligence Finance Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)
 - [Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)

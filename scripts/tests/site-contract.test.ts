@@ -54,6 +54,33 @@ test("redirect contract contains no self redirects or conflicting duplicate sour
   assert.equal(redirectRules.at(-1)?.from, "/*");
 });
 
+test("remaining retired caveat guides permanently redirect in one hop to first and second mortgages", () => {
+  const redirects = new Map(redirectRules.map((rule) => [rule.from, rule]));
+  const sources = [
+    "/resources/guides/caveat-loans-australia-complete-guide",
+    "/resources/guides/urgent-caveat-loans",
+    "/resources/guides/caveat-lenders-australia-directory-comparison",
+    "/resources/guides/caveat-loan-emergency-business-funding",
+    "/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance",
+    "/resources/guides/quick-caveat-loans-48-hour-settlement-possible",
+    "/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you",
+    "/resources/guides/how-to-remove-a-caveat-from-property-title-step-by-step",
+    "/resources/guides/caveat-loans-australia",
+    "/resources/guides/caveat-loans-australia-guide",
+    "/resources/guides/caveat-loans-australia-complete-property-guide",
+  ];
+  for (const from of sources) {
+    assert.deepEqual(redirects.get(from), {
+      from,
+      to: "/services/first-second-mortgages",
+      status: 301,
+    });
+    assert.equal(isRedirectSource("/services/first-second-mortgages"), false);
+    assert.equal(isRedirectSource(from), true);
+  }
+  assert.equal(isRedirectSource("/resources/guides/what-is-a-caveatable-interest"), false);
+});
+
 test("retired caveat loan product pages permanently redirect in one hop", () => {
   const redirects = new Map(redirectRules.map((rule) => [rule.from, rule]));
   const sources = [

@@ -104,7 +104,7 @@ The lender will want to understand asset quality, ownership, existing finance, v
 
 Some businesses use commercial or investment property equity to support working capital. This may involve a first mortgage, second mortgage, caveat loan, or private lending structure depending on urgency, title position, and lender appetite.
 
-Property-secured funding can provide larger capacity than unsecured cash-flow products, but it also introduces asset risk. A short-term facility should have a clear business purpose and a defined exit. If the purpose is urgent and property-backed, compare [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) and [second mortgages](/resources/guides/second-mortgages-for-business-guide) with other short-term property structures.
+Property-secured funding can provide larger capacity than unsecured cash-flow products, but it also introduces asset risk. A short-term facility should have a clear business purpose and a defined exit. If the purpose is urgent and property-backed, compare [caveat loans](/services/first-second-mortgages) and [second mortgages](/resources/guides/second-mortgages-for-business-guide) with other short-term property structures.
 
 ## Alternative 6: Business Debt Consolidation
 

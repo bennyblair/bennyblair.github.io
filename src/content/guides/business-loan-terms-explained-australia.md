@@ -100,7 +100,7 @@ Revolving facilities, such as a [business line of credit](/resources/guides/busi
 
 Security is the asset or support a lender relies on if the borrower does not repay. In commercial lending, security can include commercial property, business assets, equipment, receivables, stock, registered charges, director guarantees, or other property-backed structures.
 
-A property-backed facility may use a registered first or second mortgage, or specific asset security, depending on the lender and transaction. Borrowers should understand the difference between [second mortgages](/resources/guides/second-mortgages-for-business-guide) and standard commercial property finance before comparing terms. For how caveats on title work in the market, see the educational [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) guide.
+A property-backed facility may use a registered first or second mortgage, or specific asset security, depending on the lender and transaction. Borrowers should understand the difference between [second mortgages](/resources/guides/second-mortgages-for-business-guide) and standard commercial property finance before comparing terms. For how caveats on title work in the market, see the educational [caveat loans](/services/first-second-mortgages) guide.
 
 Asset-backed structures may use specific equipment, invoices, inventory, or broader business assets. The [asset-backed lending guide](/resources/guides/asset-backed-lending-and-asset-finance) explains how lenders may view different asset types.
 

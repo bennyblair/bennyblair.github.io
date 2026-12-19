@@ -34,7 +34,7 @@ This is not a consumer home-loan article. It is a commercial guide for business 
 
 - **[1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: Core guide to how first and second mortgage structures work in commercial lending
 - **[First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: Compare ranking, risk, lender focus, and common use cases
-- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: Useful if the settlement timeline is unusually tight
+- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)**: Useful if the settlement timeline is unusually tight
 - **[Second Mortgage for Business](/resources/guides/second-mortgages-for-business-guide)**: Practical guide to using second mortgages for business-purpose funding
 - **[Subordination Agreements in Second Mortgages: What They Mean](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: Legal context if another lender already holds first position
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when the second mortgage is only an interim step before refinance
@@ -65,7 +65,7 @@ A second mortgage is an additional loan secured against a property that already 
 
 In a divorce-related property division, that second facility may provide the funds needed to complete a negotiated payout, meet a court-driven timing requirement, or keep a commercial asset under one party's control while a broader refinance is prepared. That can be materially different from selling the property under pressure or trying to force a full refinance before the paperwork is ready.
 
-For example, a director who owns a warehouse through a company or trust may agree to buy out a former spouse's economic interest. If the first mortgage is still well priced and not worth disturbing, a second mortgage may create the liquidity needed to complete the restructure now and refinance later on cleaner terms. Where settlement timing is even tighter, borrowers sometimes compare this against a [caveat-loan-versus-second-mortgage structure](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) before deciding which security path is more realistic.
+For example, a director who owns a warehouse through a company or trust may agree to buy out a former spouse's economic interest. If the first mortgage is still well priced and not worth disturbing, a second mortgage may create the liquidity needed to complete the restructure now and refinance later on cleaner terms. Where settlement timing is even tighter, borrowers sometimes compare this against a [caveat-loan-versus-second-mortgage structure](/services/first-second-mortgages) before deciding which security path is more realistic.
 
 ## When To Use / When Not To Use
 
@@ -121,7 +121,7 @@ If a deadline is driving the file, lenders will want to understand why the money
 
 ### Buying out an interest in a business property
 
-One of the clearest use cases is where one party wants to retain a commercial premises or investment property and pay the other party a negotiated amount. A second mortgage may provide the capital to complete that transfer without replacing a well-structured first mortgage. In tighter settlement windows, borrowers sometimes compare this against a [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) path before choosing the cleaner fit.
+One of the clearest use cases is where one party wants to retain a commercial premises or investment property and pay the other party a negotiated amount. A second mortgage may provide the capital to complete that transfer without replacing a well-structured first mortgage. In tighter settlement windows, borrowers sometimes compare this against a [caveat loan vs second mortgage](/services/first-second-mortgages) path before choosing the cleaner fit.
 
 ### Holding an asset while a refinance is prepared
 
@@ -235,7 +235,7 @@ That is one of the more common reasons a second mortgage is considered. It can c
 - [1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)
 - [Second Mortgage for Business](/resources/guides/second-mortgages-for-business-guide)
 - [First Mortgage vs Second Mortgage: Key Differences](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)
-- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 
 ---

@@ -29,7 +29,7 @@ This guide explains what can realistically move quickly, what slows urgent settl
 
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The main pillar guide for commercial property finance.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: How short-term bridging structures work for property timing gaps.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Fast property-backed finance for commercial scenarios.
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: Fast property-backed finance for commercial scenarios.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Refinance pathways where an existing facility needs to be replaced.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: When second-ranking property security may support business funding.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How lender type affects speed, flexibility, and assessment.
@@ -98,7 +98,7 @@ Caveat loans may be considered for urgent business-purpose property funding wher
 
 Caveat finance can be faster than some registered mortgage processes, but it still requires consent, legal documentation, title checks, security assessment, and a clear commercial purpose. It should not be treated as a guaranteed same-day solution.
 
-A caveat loan may fit a short settlement gap, business cash-flow emergency, refinance delay, or time-sensitive commercial obligation. It is usually most appropriate where the repayment path is near-term and realistic. For deeper context, see [Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide).
+A caveat loan may fit a short settlement gap, business cash-flow emergency, refinance delay, or time-sensitive commercial obligation. It is usually most appropriate where the repayment path is near-term and realistic. For deeper context, see [Caveat Loans Australia](/services/first-second-mortgages).
 
 ## Option 4: Second Mortgage Finance
 
@@ -215,7 +215,7 @@ Yes. Emet Capital can help eligible commercial borrowers compare private, non-ba
 
 - [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
 - [Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)
-- [Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)
+- [Caveat Loans Australia Complete Guide](/services/first-second-mortgages)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 - [Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)
 

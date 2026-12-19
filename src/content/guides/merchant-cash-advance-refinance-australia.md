@@ -80,7 +80,7 @@ Lenders usually start with recent business bank statements. They want to see tra
 
 They will also review the current merchant cash advance contract, payout figure, fees, and repayment mechanics. A lender cannot properly assess refinance without knowing what must be paid out and whether any minimum term, break cost, or other condition applies.
 
-Security can change the options. Some borrowers can support a refinance with invoices, equipment, vehicles, stock, or property equity. Others rely mainly on business cash flow. If property security is relevant, guides such as [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) explain how secured structures differ.
+Security can change the options. Some borrowers can support a refinance with invoices, equipment, vehicles, stock, or property equity. Others rely mainly on business cash flow. If property security is relevant, guides such as [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loans in Australia](/services/first-second-mortgages) explain how secured structures differ.
 
 ## Refinance Options To Compare
 

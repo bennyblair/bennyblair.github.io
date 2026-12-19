@@ -25,14 +25,14 @@ metaDescription: "An anonymised Australian settlement shortfall scenario showing
 
 An urgent caveat loan settlement shortfall occurs when a commercial borrower is close to settlement but does not have enough available funds to complete on time. In that situation, a caveat loan may be assessed as short-term property-backed finance where the borrower has usable equity, a business purpose, clear documents, and a realistic repayment path.
 
-This anonymised case study shows the decision process, not a promise of approval or speed. This case study compares whether an [urgent caveat loan](/resources/guides/urgent-caveat-loans), [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement), bridging finance, a second mortgage, or another private lending structure is more suitable for the file.
+This anonymised case study shows the decision process, not a promise of approval or speed. This case study compares whether an [urgent caveat loan](/services/first-second-mortgages), [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement), bridging finance, a second mortgage, or another private lending structure is more suitable for the file.
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the core guide to caveat loan mechanics, risks, documents, and exits.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — the core guide to caveat loan mechanics, risks, documents, and exits.
 - **[Settlement Shortfall Finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement)** — what to do when completion funds are short before settlement.
 - **[Caveat Loans for Property Settlement](/resources/guides/caveat-loans-for-property-settlement-bridge-your-purchase)** — how caveat funding may be considered around property settlement timing.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — practical readiness checks for same-day or next-day assessment.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — practical readiness checks for same-day or next-day assessment.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — a registered mortgage alternative when timing and consent allow.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — broader bridging options where a sale or refinance exit is involved.
 
@@ -81,7 +81,7 @@ A caveat loan exit should be named before the loan is settled. In this scenario,
 
 A lender can assess a pending sale, refinance, receivable, or verified incoming settlement more clearly than a general claim that “cash flow will improve.” This does not make the loan risk-free, but it gives the lender a basis to test timing and repayment logic.
 
-For borrowers who are comparing options, the [caveat loan vs second mortgage guide](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) explains why a registered second mortgage may be more appropriate where timing, consent, and legal priority allow.
+For borrowers who are comparing options, the [caveat loan vs second mortgage guide](/services/first-second-mortgages) explains why a registered second mortgage may be more appropriate where timing, consent, and legal priority allow.
 
 ## When To Use This Type of Structure
 

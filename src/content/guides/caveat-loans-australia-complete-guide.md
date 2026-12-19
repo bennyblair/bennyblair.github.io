@@ -113,13 +113,13 @@ Yes. Short-term finance should have a specific and evidenced repayment event plu
 
 ### What should be compared between lenders?
 
-Compare eligibility, security position, net proceeds, interest method, all fees, required payments, conditions, guarantees, extension and default terms, and the lender's ability to assess the specific property and exit. The [caveat lender comparison guide](/resources/guides/caveat-lenders-australia-directory-comparison) provides a lender-type framework.
+Compare eligibility, security position, net proceeds, interest method, all fees, required payments, conditions, guarantees, extension and default terms, and the lender's ability to assess the specific property and exit. The [caveat lender comparison guide](/services/first-second-mortgages) provides a lender-type framework.
 
 ## Related Guides
 
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
+- [Caveat Loan vs Second Mortgage](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

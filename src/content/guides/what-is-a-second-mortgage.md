@@ -145,7 +145,7 @@ A second mortgage is usually a registered mortgage behind the first lender. A ca
 
 Some short-term funding in the market has used a caveat as the recorded interest rather than a registered mortgage. That is a security difference, not a current product to request or compare as an alternative. This page does not invite caveat funding.
 
-The [caveat loan vs second mortgage guide](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) explains that security difference in more detail.
+The [caveat loan vs second mortgage guide](/services/first-second-mortgages) explains that security difference in more detail.
 
 ## Second Mortgage Versus Other Options
 

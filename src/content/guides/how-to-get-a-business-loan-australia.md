@@ -114,7 +114,7 @@ If several debts are already creating pressure, [business debt consolidation](/r
 
 Security can change the lender pool, loan amount, pricing, and speed. Commercial security may include property, equipment, receivables, business assets, registered charges, guarantees, or related-party support.
 
-Property-backed loans can include commercial property, investment property, development sites, or second-ranking security. A borrower comparing property-backed structures should understand [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide).
+Property-backed loans can include commercial property, investment property, development sites, or second-ranking security. A borrower comparing property-backed structures should understand [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [caveat loans](/services/first-second-mortgages).
 
 Guarantees also matter. A company borrower may still create personal obligations for directors or guarantors if the facility includes guarantees or indemnities. Borrowers should obtain legal, accounting, or financial advice where appropriate before committing.
 

@@ -103,7 +103,7 @@ Where documents are incomplete, read [low doc commercial loans](/resources/guide
 
 Property-backed business lending is common where the borrower needs a larger facility, urgent settlement, refinance, debt consolidation, or commercial property funding. The property can support assessment, but it does not remove the need for purpose and exit.
 
-Borrowers comparing property-backed lenders should understand [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide). Each structure has a different security position and use case.
+Borrowers comparing property-backed lenders should understand [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [caveat loans](/services/first-second-mortgages). Each structure has a different security position and use case.
 
 ## How Do You Compare Business Lenders In Australia?
 

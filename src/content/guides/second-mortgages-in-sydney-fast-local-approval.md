@@ -34,7 +34,7 @@ For broad local service information, use the [Sydney 1st and 2nd mortgages servi
 - **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — Wider context on commercial property funding and lender assessment.
 - **[Private Lending vs Bank Lending Which Is Better](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — Useful if you are comparing non-bank flexibility with mainstream credit.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Relevant if a refinance may be cleaner than a second mortgage.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — Short-term option when speed matters more than structure.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — Short-term option when speed matters more than structure.
 - **[Sydney 1st and 2nd Mortgages Service Page](/services/first-second-mortgages/cities/sydney)** — Local conversion page for borrowers ready to discuss a Sydney mortgage-backed transaction.
 
 ## At a Glance
@@ -63,7 +63,7 @@ This is one of the most common reasons. If the existing first mortgage still has
 
 ### 2. The funding need is commercial and time-sensitive
 
-Common examples include acquisition deposits, settlement shortfalls, partner exits, urgent tax debt, or short-term working capital. If the file is really about speed against available equity, a second mortgage can be more realistic than waiting for a full bank refinance. Borrowers comparing this with ultra-fast funding should also review [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) and [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide).
+Common examples include acquisition deposits, settlement shortfalls, partner exits, urgent tax debt, or short-term working capital. If the file is really about speed against available equity, a second mortgage can be more realistic than waiting for a full bank refinance. Borrowers comparing this with ultra-fast funding should also review [caveat loans](/services/first-second-mortgages) and [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide).
 
 ### 3. The exit is visible
 
@@ -161,7 +161,7 @@ Common examples include offices, warehouses, retail premises, mixed-use properti
 
 ### Is a second mortgage always the fastest option?
 
-Not always. It can be faster than a full refinance, but in some urgent cases a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may be quicker. The right structure depends on the timeline, property, and repayment path.
+Not always. It can be faster than a full refinance, but in some urgent cases a [caveat loan](/services/first-second-mortgages) may be quicker. The right structure depends on the timeline, property, and repayment path.
 
 ### When should I avoid a second mortgage?
 

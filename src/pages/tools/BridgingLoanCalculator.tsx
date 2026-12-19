@@ -354,7 +354,7 @@ const BridgingLoanCalculator = () => {
               </p>
 
               <p className="text-muted-foreground leading-relaxed">
-                A caveat on title can delay a sale or refinance exit even when the bridging interest looks manageable. That is a title issue, not a product Emet Capital offers. For educational background on caveats on title, see <Link to="/resources/guides/caveat-loans-australia-complete-guide" className="text-primary hover:underline">Caveat loans in Australia</Link>.
+                A caveat on title can delay a sale or refinance exit even when the bridging interest looks manageable. That is a title issue, not a product Emet Capital offers. For educational background on caveats on title, see <Link to="/resources/guides/what-is-a-caveatable-interest" className="text-primary hover:underline">what a caveatable interest is</Link>.
               </p>
 
               <h2 className="text-foreground text-2xl font-bold mt-8 mb-4">When Calculator Results Suggest Alternatives</h2>

@@ -25,9 +25,9 @@ This article is general information only, not financial advice. The facts are an
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — the main guide to caveat finance for business borrowers.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — how borrowers plan repayment before settlement.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — when speed may matter more than registered second-ranking security.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — the main guide to caveat finance for business borrowers.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — how borrowers plan repayment before settlement.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — when speed may matter more than registered second-ranking security.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — options when the exit is a refinance.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — short-term property-backed finance for timing gaps.
 - **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — where private capital may fit complex commercial timing.
@@ -99,7 +99,7 @@ The primary exit was the delayed bank refinance. The borrower expected the refin
 
 The backup exit mattered just as much. If the bank delay continued, the borrower needed another route, such as a different refinance lender, asset sale, partial repayment event, or negotiated extension. Short-term finance becomes risky when there is only one fragile exit and no Plan B.
 
-This is why [caveat loan exit strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) should be planned before the money settles, not after the first repayment deadline arrives.
+This is why [caveat loan exit strategies](/services/first-second-mortgages) should be planned before the money settles, not after the first repayment deadline arrives.
 
 ## When To Use This Structure
 
@@ -127,8 +127,8 @@ A caveat-loan exit plan should identify a credible repayment source, timing, sup
 
 ## Related Guides
 
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)**
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)**
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**
 - **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)**
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**

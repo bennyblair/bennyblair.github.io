@@ -36,7 +36,7 @@ sources:
 
 > **Direct answer:** A caveat loan broker in Australia packages a short-term, property-secured commercial file, identifies lender types that may fit, submits a consistent pack and helps compare written terms. The lender—not the broker—makes the credit decision and provides funds. Vet a broker by checking legal identity and ABN, any ASIC credit licence or credit representative status that applies, caveat-file experience, how they access lenders, fee and conflict disclosure, and whether they will work from written terms. A credible broker does not promise approval or settlement before the lender has assessed security, purpose, valuation, identity, legal documents and the proposed repayment path.
 
-This page is a broker-selection guide. It does not rank brokers and does not claim that Emet Capital is the only broker, the best broker, or suitable for every borrower. For how caveat loans work as a product, read the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide). For comparing lender types rather than brokers, use the [caveat lenders Australia types and comparison guide](/resources/guides/caveat-lenders-australia-directory-comparison).
+This page is a broker-selection guide. It does not rank brokers and does not claim that Emet Capital is the only broker, the best broker, or suitable for every borrower. For how caveat loans work as a product, read the [caveat loans Australia guide](/services/first-second-mortgages). For comparing lender types rather than brokers, use the [caveat lenders Australia types and comparison guide](/services/first-second-mortgages).
 
 Emet Capital is a commercial finance broker, not a lender. It does not fund loans.
 
@@ -180,7 +180,7 @@ Provide the purpose, security, current debt, deadline and exit evidence. General
 
 ## Related Guides
 
-- [Caveat loans Australia: business borrower guide](/resources/guides/caveat-loans-australia-complete-guide)
-- [Caveat lenders Australia: types and comparison](/resources/guides/caveat-lenders-australia-directory-comparison)
+- [Caveat loans Australia: business borrower guide](/services/first-second-mortgages)
+- [Caveat lenders Australia: types and comparison](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. It is not legal or tax advice.

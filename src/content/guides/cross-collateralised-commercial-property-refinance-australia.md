@@ -102,7 +102,7 @@ Cost also matters. Valuations, legal work, mortgage registrations, discharge cos
 
 ## Alternatives To Compare
 
-Before cross-collateralising a portfolio, compare the cleanest available structure. A single-property refinance may be simpler. A [second mortgage](/resources/guides/what-is-a-second-mortgage) may preserve the first facility if first mortgagee consent is available and the risk fits. A [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may suit very short-term business-purpose funding where legally appropriate and exit is clear.
+Before cross-collateralising a portfolio, compare the cleanest available structure. A single-property refinance may be simpler. A [second mortgage](/resources/guides/what-is-a-second-mortgage) may preserve the first facility if first mortgagee consent is available and the risk fits. A [caveat loan](/services/first-second-mortgages) may suit very short-term business-purpose funding where legally appropriate and exit is clear.
 
 A staged refinance may also work. The borrower might refinance one property first, sell another property, release a title after partial repayment, or use short-term funding before moving to a longer-term facility.
 

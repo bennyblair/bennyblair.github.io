@@ -138,7 +138,7 @@ Pre-settlement finance can be structured in several ways. The right structure de
 
 Private lenders may be more flexible than banks on timing and documentation, but they still need a coherent file. The guide to [private lending in Australia](/resources/guides/what-is-private-lending-australia) explains how private credit is assessed for commercial borrowers.
 
-If a borrower has existing property equity and does not want to refinance the first mortgage, a [second mortgage for business](/resources/guides/second-mortgages-for-business-guide) may sometimes form part of the structure. Where speed is critical and a caveat structure is being considered, the [caveat loans guide](/resources/guides/caveat-loans-australia-complete-guide) gives useful context on how those facilities are assessed.
+If a borrower has existing property equity and does not want to refinance the first mortgage, a [second mortgage for business](/resources/guides/second-mortgages-for-business-guide) may sometimes form part of the structure. Where speed is critical and a caveat structure is being considered, the [caveat loans guide](/services/first-second-mortgages) gives useful context on how those facilities are assessed.
 
 ## What Lenders Usually Want To See
 

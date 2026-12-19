@@ -103,7 +103,7 @@ Invoice finance is not a cure for weak margins. It works best when the business 
 
 Asset-backed or property-backed finance may be considered where the tax debt is larger, time-sensitive, or connected to a broader refinance. Security may include equipment, vehicles, receivables, commercial property, or other acceptable assets depending on the lender.
 
-This can open lender appetite, but it increases risk. Using real property or business assets to clear tax debt should be supported by a clear exit, not a hope that trading improves. Borrowers should compare [asset-backed lending and asset finance](/resources/guides/asset-backed-lending-and-asset-finance), [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [private lending](/resources/guides/what-is-private-lending-australia) before proceeding.
+This can open lender appetite, but it increases risk. Using real property or business assets to clear tax debt should be supported by a clear exit, not a hope that trading improves. Borrowers should compare [asset-backed lending and asset finance](/resources/guides/asset-backed-lending-and-asset-finance), [caveat loans](/services/first-second-mortgages), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [private lending](/resources/guides/what-is-private-lending-australia) before proceeding.
 
 Property-backed finance may be relevant for commercial borrowers, developers, and investors who have equity but face an urgent payment deadline. It should not be treated as routine funding for recurring tax obligations.
 

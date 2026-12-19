@@ -212,7 +212,7 @@ Borrowers with limited financial documentation may also need to understand how a
 - **[Commercial Mortgage Rates in Australia](/resources/guides/commercial-mortgage-rates-australia-complete-guide)**: Why pricing varies by risk, security, term, and lender type.
 - **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: How business assets may support funding structures.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: When broader business cash flow is part of the pressure.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: Short-term secured funding context for eligible commercial borrowers.
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: Short-term secured funding context for eligible commercial borrowers.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A comparison of lender assessment styles.
 
 ## FAQ

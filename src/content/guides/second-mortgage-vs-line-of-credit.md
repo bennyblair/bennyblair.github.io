@@ -96,7 +96,7 @@ Business owners with multiple high-interest debts may consolidate into a single 
 Investors acquiring additional property may use a second mortgage against existing holdings to fund the deposit or full purchase. This is a one-time capital requirement with repayment linked to rental income or eventual property sale.
 
 **Time-sensitive opportunities:**
-When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) offer even faster alternatives when timing is critical.
+When a business opportunity requires immediate capital, such as stock purchases, contract deposits, or acquisition opportunities, a second mortgage provides lump sum funding quickly without refinancing existing facilities. For urgent financing needs, [caveat loans](/services/first-second-mortgages) offer even faster alternatives when timing is critical.
 
 **Key advantages:**
 - Predictable repayment structure

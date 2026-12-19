@@ -359,9 +359,9 @@ const guideAliases: Record<string, string> = {
   "settlement-shortfall-finance-in-australia": "settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
   "2nd-mortgages-with-bad-credit": "second-mortgage-bad-credit-qualify",
   "second-mortgage-for-poor-credit": "second-mortgage-bad-credit-qualify",
-  "caveat-loans-australia": "caveat-loans-australia-complete-guide",
-  "caveat-loans-australia-guide": "caveat-loans-australia-complete-guide",
-  "caveat-loans-australia-complete-property-guide": "caveat-loans-australia-complete-guide",
+  "caveat-loans-australia": "../../services/first-second-mortgages",
+  "caveat-loans-australia-guide": "../../services/first-second-mortgages",
+  "caveat-loans-australia-complete-property-guide": "../../services/first-second-mortgages",
   "bridging-loans-australia": "bridging-finance-australia-complete-property-guide",
   "bridging-finance-commercial-property-australia": "bridging-finance-australia-complete-property-guide",
   "commercial-bridging-loan": "bridging-finance-australia-complete-property-guide",
@@ -448,6 +448,20 @@ const guideAliases: Record<string, string> = {
   "can-a-caveat-loan-stop-a-mortgagee-sale-in-australia":
     "../../services/first-second-mortgages",
   "caveat-loan-exit-plan-after-bank-delay-case-study":
+    "../../services/first-second-mortgages",
+  // W1 remaining retired caveat guides. Owner-approved: all 8 301 in one hop
+  // to /services/first-second-mortgages, including the two an earlier draft
+  // mapped to a second-mortgage guide and to what-is-a-caveatable-interest.
+  "caveat-loans-australia-complete-guide": "../../services/first-second-mortgages",
+  "urgent-caveat-loans": "../../services/first-second-mortgages",
+  "caveat-lenders-australia-directory-comparison": "../../services/first-second-mortgages",
+  "caveat-loan-emergency-business-funding": "../../services/first-second-mortgages",
+  "caveat-loan-exit-strategies-how-to-repay-or-refinance":
+    "../../services/first-second-mortgages",
+  "quick-caveat-loans-48-hour-settlement-possible": "../../services/first-second-mortgages",
+  "caveat-loan-vs-second-mortgage-which-is-right-for-you":
+    "../../services/first-second-mortgages",
+  "how-to-remove-a-caveat-from-property-title-step-by-step":
     "../../services/first-second-mortgages",
   "caveat-loans-for-property-settlement-bridge-your-purchase":
     "settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",

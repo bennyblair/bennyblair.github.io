@@ -165,7 +165,7 @@ For newer businesses, [startup business loan](/resources/guides/business-loans-f
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — compare short-term cash-flow funding options.
 - **[Business Line of Credit](/resources/guides/business-line-of-credit-australia)** — understand revolving credit for recurring funding needs.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare mainstream and non-bank lender channels.
-- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** — review urgent property-secured funding for commercial borrowers.
+- **[Caveat Loans in Australia](/services/first-second-mortgages)** — review urgent property-secured funding for commercial borrowers.
 
 ## Frequently Asked Questions
 

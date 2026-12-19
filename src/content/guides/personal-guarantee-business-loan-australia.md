@@ -31,7 +31,7 @@ This guide explains how personal guarantees work in Australian business lending,
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: flexible non-bank funding for commercial borrowers
 - **[Business Loans Secured by Residential Property](/resources/guides/business-loans-secured-by-residential-property-in-australia)**: what changes when business debt is supported by property equity
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: using equity behind an existing first mortgage
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed finance for urgent business purposes
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed finance for urgent business purposes
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consolidating commercial obligations without hiding the underlying issue
 
 ## At a Glance
@@ -128,7 +128,7 @@ Clear documents reduce ambiguity. They also help Emet Capital compare whether th
 
 In [private lending](/resources/guides/what-is-private-lending-australia), guarantees are often assessed alongside property equity, urgency, and exit strategy. The lender may move quickly, but the guarantee still needs careful review.
 
-In [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), guarantees may sit beside a caveat lodged over property. The short-term nature of the facility makes the exit especially important.
+In [caveat loans](/services/first-second-mortgages), guarantees may sit beside a caveat lodged over property. The short-term nature of the facility makes the exit especially important.
 
 In asset and equipment finance, the financed asset may support the loan, but guarantees can still be required where the borrower is a small company. In invoice finance, the debtor book may support the facility, but directors may still stand behind representations, collections, or shortfalls.
 

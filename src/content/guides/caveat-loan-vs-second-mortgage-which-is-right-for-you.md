@@ -17,7 +17,7 @@ author_name: "Daniel"
 
 A caveat loan is usually a short-term speed tool, while a [second mortgage](/services/first-second-mortgages) is usually a more formal property-backed loan sitting behind an existing first mortgage. The right choice depends on timing, security position, exit strategy, and whether the borrower needs urgent bridging support or a more structured funding facility.
 
-For Australian business owners, property investors, and developers, the comparison is not simply “which one is cheaper?” It is “which structure solves the commercial problem without creating a worse exit problem later?” Borrowers can compare the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [private lending](/resources/guides/what-is-private-lending-australia), and [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide) based on the actual file, not a generic product label.
+For Australian business owners, property investors, and developers, the comparison is not simply “which one is cheaper?” It is “which structure solves the commercial problem without creating a worse exit problem later?” Borrowers can compare the [caveat loans Australia guide](/services/first-second-mortgages), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [private lending](/resources/guides/what-is-private-lending-australia), and [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide) based on the actual file, not a generic product label.
 
 ## Caveat Loan vs Second Mortgage
 
@@ -25,11 +25,11 @@ A caveat loan is generally used when a business borrower needs fast, short-term 
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — Full guide to caveat lending mechanics, risk, timing, and exit planning.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — Full guide to caveat lending mechanics, risk, timing, and exit planning.
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — How second mortgages work for commercial borrowers using property equity.
 - **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — Broader guide to first and second ranking mortgage structures.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — How borrowers repay, refinance, or restructure out of short-term caveat finance.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — What fast caveat lending usually requires in practice.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — How borrowers repay, refinance, or restructure out of short-term caveat finance.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — What fast caveat lending usually requires in practice.
 - **[Private Mortgage Lenders Australia Directory](/resources/guides/private-mortgage-lenders-australia-directory)** — Private lender landscape across caveat, first mortgage, and second mortgage scenarios.
 - **[Commercial Property Refinance](/services/refinancing-solutions)** — When refinance may be a cleaner exit than a new short-term facility.
 
@@ -57,7 +57,7 @@ A caveat loan is short-term finance commonly supported by lodging a caveat over 
 
 In practical terms, borrowers usually look at caveat finance because timing is compressed. They may need funds before a bank can complete a refinance, before a settlement deadline, before an asset sale lands, or before a commercial obligation becomes more expensive.
 
-A caveat loan should usually be treated as a bridge, not a permanent capital solution. If the borrower cannot explain how the loan will be repaid, the structure can become risky quickly. That is why [exit strategy](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) is central to caveat lending.
+A caveat loan should usually be treated as a bridge, not a permanent capital solution. If the borrower cannot explain how the loan will be repaid, the structure can become risky quickly. That is why [exit strategy](/services/first-second-mortgages) is central to caveat lending.
 
 ## What Is a Second Mortgage?
 
@@ -202,7 +202,7 @@ The better option depends on the business problem. A caveat loan may suit a genu
 - [Priority Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)
 - [Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)
 - Caveat Loan Interest Rates
-- [Quick Caveat Loans: Is 48-Hour Settlement Possible?](/resources/guides/quick-caveat-loans-48-hour-settlement-possible)
+- [Quick Caveat Loans: Is 48-Hour Settlement Possible?](/services/first-second-mortgages)
 - [Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)
 - [Short-Term Property Loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance)
 
