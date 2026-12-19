@@ -33,6 +33,23 @@ test("EnquiryCta source pins phone and email and does not hardcode analytics eve
   assert.doesNotMatch(source, /data-analytics-event="/);
 });
 
+test("public tel links use E.164 and never the retired number, and the mobile header call is visible in CSS", () => {
+  const retired = /0485\s*931\s*539|0485931539/;
+  const unnormalized = /(?:href|HREF)=["']tel:0485952651["']/;
+  for (const file of walkSource(srcRoot)) {
+    const source = fs.readFileSync(file, "utf8");
+    assert.doesNotMatch(source, retired, file);
+    assert.doesNotMatch(source, unnormalized, file);
+  }
+  const navbar = fs.readFileSync(path.join(srcRoot, "components/Navbar.tsx"), "utf8");
+  assert.match(navbar, /className="nav-mobile-call"/);
+  assert.match(navbar, /href="tel:\+61485952651"/);
+  assert.match(navbar, /0485 952 651/);
+  const css = fs.readFileSync(path.join(srcRoot, "styles/architectural.css"), "utf8");
+  assert.match(css, /\.nav-mobile-call\{display:none/);
+  assert.match(css, /\.nav-mobile-call\{display:inline-flex\}/);
+});
+
 test("literal analytics events stay on the existing allowlist", () => {
   const allowed = new Set([
     "header_enquiry_cta",

@@ -10,6 +10,7 @@ import { generateServiceSchema } from "@/lib/schema-utils";
 import FAQSection, { FAQItem } from "@/components/FAQSection";
 import RelatedReading, { RelatedArticle } from "@/components/RelatedReading";
 import DiscoveryGuides from "@/components/DiscoveryGuides";
+import CallbackEnquiryForm from "@/components/CallbackEnquiryForm";
 
 const RefinancingSolutions = () => {
   const faqs: FAQItem[] = [
@@ -80,13 +81,15 @@ const RefinancingSolutions = () => {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="tel:0485952651">
+                <a href="tel:+61485952651">
                   <Phone className="mr-2 h-5 w-5" />
                   Call Expert
                 </a>
               </Button>
             </div>
           </div>
+
+          <CallbackEnquiryForm initialPurpose="refinance" />
 
           {/* Main Content */}
           <div className="service-body max-w-4xl mx-auto space-y-12 mb-16">
@@ -263,7 +266,7 @@ const RefinancingSolutions = () => {
                   <Link to="/contact?purpose=refinance" data-analytics-event="service_enquiry" data-transaction-purpose="refinance"><FileText className="mr-2 h-5 w-5" />Start Application</Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>
-                  <a href="tel:0485952651"><Phone className="mr-2 h-5 w-5" />Speak with Specialist</a>
+                  <a href="tel:+61485952651"><Phone className="mr-2 h-5 w-5" />Speak with Specialist</a>
                 </Button>
               </div>
             </ServiceChapter>

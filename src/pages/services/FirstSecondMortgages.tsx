@@ -12,6 +12,7 @@ import RelatedReading, { RelatedArticle } from "@/components/RelatedReading";
 import DiscoveryGuides from "@/components/DiscoveryGuides";
 import PropertyFinanceDisclosure from "@/components/PropertyFinanceDisclosure";
 import TransactionEnquiryForm from "@/components/TransactionEnquiryForm";
+import CallbackEnquiryForm from "@/components/CallbackEnquiryForm";
 import { EnquiryCta } from "@/components/EnquiryCta";
 
 const FirstSecondMortgages = () => {
@@ -113,6 +114,7 @@ const FirstSecondMortgages = () => {
             <p className="text-sm text-muted-foreground mt-3">Or <a href="#enquire" className="underline">send a short enquiry on this page</a>, or email <a href="mailto:enquiry@emetcapital.com.au" className="underline">enquiry@emetcapital.com.au</a>.</p>
           </div>
 
+          <CallbackEnquiryForm initialPurpose="equity_release" />
           <PropertyFinanceDisclosure />
 
           <div className="service-body max-w-4xl mx-auto space-y-12 mb-16">

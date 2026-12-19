@@ -2,6 +2,10 @@ import { isDesignPreview } from "./design-preview";
 
 export type EnquirySubmissionResult = "accepted" | "preview" | "ignored";
 
+/** Shown when the honeypot is filled (including browser autofill). The submission is never sent. */
+export const ENQUIRY_SPAM_TRAP_MESSAGE =
+  "Your enquiry could not be submitted. Please call 0485 952 651 directly.";
+
 export function isPreviewSubmission(hostname = typeof window === "undefined" ? "" : window.location.hostname) {
   return isDesignPreview || Boolean(import.meta.env?.DEV) || ["localhost", "127.0.0.1", "[::1]"].includes(hostname);
 }

@@ -126,6 +126,25 @@ try {
   assert.doesNotMatch(analytics, /private@example|test@example|Isolated Test|500,000|Private suburb|1,200,000|300,000|Private repayment|Private message/);
   await snapshot("contact-mobile-success");
 
+  // Autofill of the hidden bot-field must show a call fallback, not a silent drop.
+  await page.goto("https://enquiry-check.invalid/contact");
+  await page.locator('form[name="contact"][data-enquiry-ready="true"]').waitFor();
+  await page.locator("#contact-purpose").selectOption("purchase");
+  await contactDetails("contact");
+  const leadsBeforeHoneypot = await leadCount(page);
+  const postsBeforeHoneypot = posts.length;
+  await page.locator("form.transaction-enquiry input[name='bot-field']").evaluate((input: HTMLInputElement) => {
+    input.value = "browser-autofill";
+  });
+  assert.equal(await page.locator("form.transaction-enquiry input[name='bot-field']").inputValue(), "browser-autofill");
+  await submit();
+  await page.locator("form.transaction-enquiry [role='alert']").filter({ hasText: "0485 952 651" }).waitFor();
+  await page.locator("form.transaction-enquiry [role='alert']").filter({ hasText: "directly" }).waitFor();
+  assert.equal(posts.length, postsBeforeHoneypot);
+  assert.equal(await leadCount(page), leadsBeforeHoneypot);
+  assert.ok(await page.locator('a.nav-mobile-call[href="tel:+61485952651"]').isVisible());
+  assert.match(await page.locator("a.nav-mobile-call").innerText(), /0485 952 651/);
+
   // Homepage has the same four journeys and a separate Netlify form name.
   // Isolated harness serves dist/index.html immediately, so an h1 wait can pass
   // before Homepage hydrates. Wait for the form's ready flag, as service pages do.
@@ -206,6 +225,7 @@ try {
     await page.getByRole("heading", { level: 1 }).waitFor();
     assert.equal(await page.getByRole("heading", { level: 1 }).count(), 1, service);
     assert.ok((await page.locator("main").innerText()).includes("residential or commercial"), service);
+    assert.equal(await page.locator('form[data-callback-enquiry="true"]').count(), 1, service);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), service + " overflows");
   }
 
@@ -238,6 +258,46 @@ try {
     assert.equal(serviceLead.enquiry_path, "/services/" + slug, slug);
     const serviceAnalytics = await page.evaluate(() => JSON.stringify(window.dataLayer));
     assert.doesNotMatch(serviceAnalytics, /test@example|Isolated Test/, slug);
+  }
+
+  await page.goto("https://enquiry-check.invalid/services/commercial-property-finance");
+  await page.locator('form[data-callback-enquiry="true"][data-enquiry-ready="true"]').waitFor();
+  await page.locator("#callback-purpose").selectOption("purchase");
+  await page.locator("#callback-timing").selectOption("Urgent");
+  await page.locator("#callback-phone").fill("0400000000");
+  const postsBeforeCallbackBot = posts.length;
+  const leadsBeforeCallbackBot = await leadCount(page);
+  await page.locator("form[data-callback-enquiry='true'] input[name='bot-field']").evaluate((input: HTMLInputElement) => {
+    input.value = "browser-autofill";
+  });
+  await page.getByRole("button", { name: "Request a callback" }).click();
+  await page.locator("form[data-callback-enquiry='true'] [role='alert']").filter({ hasText: "0485 952 651" }).waitFor();
+  assert.equal(posts.length, postsBeforeCallbackBot);
+  assert.equal(await leadCount(page), leadsBeforeCallbackBot);
+  await page.locator("form[data-callback-enquiry='true'] input[name='bot-field']").evaluate((input: HTMLInputElement) => {
+    input.value = "";
+  });
+  await page.locator("#callback-email").fill("callback@example.invalid");
+  const callbackPost = waitForEnquiryPost();
+  await page.getByRole("button", { name: "Request a callback" }).click();
+  assert.equal((await callbackPost).status(), 200);
+  await page.getByRole("status").filter({ hasText: "Your enquiry has been submitted" }).waitFor();
+  assert.equal(posts.at(-1)?.get("form-name"), "contact");
+  assert.equal(posts.at(-1)?.get("transactionPurpose"), "purchase");
+  assert.equal(posts.at(-1)?.get("timing"), "Urgent");
+  assert.equal(await leadCount(page), leadsBeforeCallbackBot + 1);
+  const callbackAnalytics = await page.evaluate(() => JSON.stringify(window.dataLayer));
+  assert.doesNotMatch(callbackAnalytics, /callback@example|0400000000/);
+
+  for (const route of [
+    "/services/private-lending/cities/melbourne",
+    "/services/asset-backed-lending",
+    "/resources/guides/low-doc-business-finance",
+  ]) {
+    await page.goto("https://enquiry-check.invalid" + route);
+    await page.locator('form[data-callback-enquiry="true"]').waitFor();
+    assert.equal(await page.locator('form[data-callback-enquiry="true"]').count(), 1, route);
+    assert.equal(await page.locator('form[data-callback-enquiry="true"] input[name="form-name"]').inputValue(), "contact", route);
   }
 
   await page.goto("https://enquiry-check.invalid/services/bridging-finance?purpose=refinance");
@@ -285,6 +345,7 @@ try {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("https://enquiry-check.invalid/");
   await page.getByRole("heading", { level: 1 }).waitFor();
+  assert.equal(await page.locator("a.nav-mobile-call").isVisible(), false);
   await snapshot("homepage-desktop");
   await page.locator(".homepage-page > section:first-child").screenshot({ path: path.join(output, "homepage-desktop-hero.png") });
   assert.equal(await page.locator(".homepage-page > section:first-child video").count(), 0);
@@ -298,7 +359,7 @@ try {
   await page.locator(".article-closing-cta a[href='/contact?purpose=bridge']").waitFor();
   await page.locator(".article-closing-cta").screenshot({ path: path.join(output, "guide-cta-desktop.png") });
   assert.deepEqual(errors, []);
-  console.log(JSON.stringify({ status: "pass", interceptedPosts: posts.length, realExternalRequests: 0, externalRequestsBlocked: blockedExternal, screenshots: output, checks: ["mobile and desktop", "four journeys", "service-purpose prefill", "failed submission retains data and emits no lead", "accepted contact/home forms emit one lead", "shared enquiryId on Netlify body and generate_lead", "first-touch trafficChannel and utm fields", "private fields excluded from analytics", "landing category retained", "newsletter posts to Netlify without generate_lead", "localhost preview does not send or count", "four service pages", "embedded service contact forms", "url purpose wins over initialPurpose", "localhost service preview does not send or count", "guide enquiry CTA purpose and phone_click"] }, null, 2));
+  console.log(JSON.stringify({ status: "pass", interceptedPosts: posts.length, realExternalRequests: 0, externalRequestsBlocked: blockedExternal, screenshots: output, checks: ["mobile and desktop", "four journeys", "service-purpose prefill", "failed submission retains data and emits no lead", "honeypot shows call fallback and emits no lead", "accepted contact/home forms emit one lead", "shared enquiryId on Netlify body and generate_lead", "first-touch trafficChannel and utm fields", "private fields excluded from analytics", "landing category retained", "newsletter posts to Netlify without generate_lead", "localhost preview does not send or count", "four service pages", "embedded service contact forms", "callback form on core services and selected landings", "callback honeypot fallback and accepted contact post", "mobile header call button", "url purpose wins over initialPurpose", "localhost service preview does not send or count", "guide enquiry CTA purpose and phone_click"] }, null, 2));
 } finally {
   await browser.close();
 }

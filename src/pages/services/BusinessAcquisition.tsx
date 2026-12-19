@@ -72,7 +72,7 @@ const BusinessAcquisition = () => {
                 </Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="tel:0485952651">
+                <a href="tel:+61485952651">
                   <Phone className="mr-2 h-5 w-5" />
                   Call Expert
                 </a>
@@ -191,7 +191,7 @@ const BusinessAcquisition = () => {
                   <Link to="/contact"><FileText className="mr-2 h-5 w-5" />Start Application</Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>
-                  <a href="tel:0485952651"><Phone className="mr-2 h-5 w-5" />Speak with Specialist</a>
+                  <a href="tel:+61485952651"><Phone className="mr-2 h-5 w-5" />Speak with Specialist</a>
                 </Button>
               </div>
             </ServiceChapter>

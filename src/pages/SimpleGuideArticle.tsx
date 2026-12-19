@@ -706,7 +706,7 @@ const SimpleGuideArticle = () => {
                 Get Your Quote
               </a>
               <a 
-                href="tel:0485952651" 
+                href="tel:+61485952651" 
                 className="border border-white/20 text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"
               >
                 Call 0485 952 651
