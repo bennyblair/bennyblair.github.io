@@ -31,7 +31,7 @@ This guide explains how residential property can support commercial borrowing, w
 - **[First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: The broader mortgage-security framework for business borrowers.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: How property-backed commercial lending is assessed.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Why lender type affects speed, flexibility and risk.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: When caveat security may be used for urgent business funding.
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: When caveat security may be used for urgent business funding.
 - **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: Comparing secured and unsecured commercial finance.
 
 ## At a Glance
@@ -85,7 +85,7 @@ Second mortgages require enough equity after the first mortgage and any prior cl
 
 In urgent commercial scenarios, a caveat or short-term private facility may be considered. This may suit a time-sensitive business purpose, provided there is usable equity and a clear exit.
 
-Caveat-style lending should not be treated as guaranteed or casual. It involves legal documentation, title checks, consent, lender assessment and real consequences if the loan is not repaid. For urgent cases, compare it with [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) and broader private lending options.
+Caveat-style lending should not be treated as guaranteed or casual. It involves legal documentation, title checks, consent, lender assessment and real consequences if the loan is not repaid. For urgent cases, compare it with [caveat loans](/services/first-second-mortgages) and broader private lending options.
 
 ## What Lenders Assess
 

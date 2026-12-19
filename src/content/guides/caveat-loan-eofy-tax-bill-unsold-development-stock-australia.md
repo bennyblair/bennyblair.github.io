@@ -27,9 +27,9 @@ This guide explains the scenario from Emet Capital's position as a broker connec
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the core caveat finance explainer for business borrowers.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — the core caveat finance explainer for business borrowers.
 - **[ATO Tax Debt Finance for Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — options when tax debt creates commercial funding pressure.
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — urgent caveat funding scenarios and document preparation.
+- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)** — urgent caveat funding scenarios and document preparation.
 - **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — the broader funding context for developers.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — longer-term exits once the short-term pressure is resolved.
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)** — how private lending differs from bank-style assessment.
@@ -125,7 +125,7 @@ Prepare:
 9. project completion evidence, occupation certificates, or practical completion documents;
 10. exit plan showing expected repayment source and timing.
 
-For urgent files, compare this with [quick caveat loans](/resources/guides/quick-caveat-loans-48-hour-settlement-possible) and [urgent caveat loans](/resources/guides/urgent-caveat-loans). Speed still depends on documents, title, legal work, lender appetite, and borrower responsiveness.
+For urgent files, compare this with [quick caveat loans](/services/first-second-mortgages) and [urgent caveat loans](/services/first-second-mortgages). Speed still depends on documents, title, legal work, lender appetite, and borrower responsiveness.
 
 ## Caveat Loan vs ATO Payment Plan vs Refinance
 
@@ -139,7 +139,7 @@ The right path depends on timing, cost, risk, and whether the tax issue is tempo
 | Refinance | Longer-term restructure after the project stabilises | Bank-style processes can be too slow for EOFY pressure. |
 | Sale proceeds | Cleanest exit where contracts are firm | Settlement may not occur before the tax deadline. |
 
-If the choice is between caveat finance and a second mortgage, read [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) and [second mortgages for business](/resources/guides/second-mortgages-for-business-guide).
+If the choice is between caveat finance and a second mortgage, read [caveat loan vs second mortgage](/services/first-second-mortgages) and [second mortgages for business](/resources/guides/second-mortgages-for-business-guide).
 
 ## Key Risks to Manage
 
@@ -195,7 +195,7 @@ That depends on the borrower's tax position, cash flow, property equity, timing,
 
 ## Related Guides
 
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — plan repayment before taking short-term caveat debt.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — plan repayment before taking short-term caveat debt.
 - **[ATO Tax Debt Finance for Australian Business Owners](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)** — compare tax debt funding pathways.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — refinance pathways after the timing gap is resolved.
 - **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)** — broader developer funding context.

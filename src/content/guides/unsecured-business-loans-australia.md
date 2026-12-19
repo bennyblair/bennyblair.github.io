@@ -160,7 +160,7 @@ Avoid:
 - choosing the fastest lender without checking total cost and repayment fit
 - treating “unsecured” as meaning no director responsibility
 
-If the issue is urgent and property security is available, borrowers sometimes compare unsecured funding with [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) or other private lending options. That comparison should be handled carefully because the structures solve different problems.
+If the issue is urgent and property security is available, borrowers sometimes compare unsecured funding with [caveat loans](/services/first-second-mortgages) or other private lending options. That comparison should be handled carefully because the structures solve different problems.
 
 ## Related Guides
 

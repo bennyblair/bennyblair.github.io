@@ -3,6 +3,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { HUMANISE_ALLOWED_WORD_SET } from "./humanise-allowed-words.mjs";
+import { isInternalLinkOnlyChange } from "./content-change-policy.mjs";
 
 export const HUMANISE_PACKAGE_ID = "humanise-20261201";
 export const HUMANISE_SCHEMA_VERSION = 1;
@@ -286,12 +287,22 @@ export function isHumaniseFileSupersededByContentRepair(currentHash, file = {}, 
   return isCurrentHashOnContentRepairChain(currentHash, startHash, edges);
 }
 
+export function isHumaniseFileLinkOnlySuccessor(contents, file = {}, options = {}) {
+  const appliedContents = options.appliedContents;
+  if (typeof appliedContents !== "string") return false;
+  if (!isInternalLinkOnlyChange(appliedContents, contents)) return false;
+  const { appliedContents: _ignored, ...baseOptions } = options;
+  const baseState = classifyHumaniseFileBytes(appliedContents, file, baseOptions);
+  return baseState === "applied" || baseState === "pending" || baseState === "superseded";
+}
+
 export function classifyHumaniseFileBytes(contents, file = {}, options = {}) {
   const hash = sha256Utf8(contents);
   if (hex64(file.afterSha256) && hash === file.afterSha256) return "applied";
   if (hex64(file.beforeSha256) && hash === file.beforeSha256) return "pending";
   const repairs = resolveContentRepairPages(options);
   if (isHumaniseFileSupersededByContentRepair(hash, file, repairs)) return "superseded";
+  if (isHumaniseFileLinkOnlySuccessor(contents, file, options)) return "link-only";
   if (hex64(file.afterSha256) || hex64(file.beforeSha256)) return "drift";
   return "unknown";
 }
@@ -669,7 +680,18 @@ export function validateHumaniseRemediation(data, options = {}) {
       try {
         const contents = readFile(sourcePath);
         fileContents.set(sourcePath, contents);
-        const state = classifyHumaniseFileBytes(contents, filesByPath.get(sourcePath), classifyOptions);
+        let appliedContents;
+        try {
+          appliedContents = typeof options.readAppliedFile === "function"
+            ? options.readAppliedFile(sourcePath)
+            : undefined;
+        } catch {
+          appliedContents = undefined;
+        }
+        const state = classifyHumaniseFileBytes(contents, filesByPath.get(sourcePath), {
+          ...classifyOptions,
+          appliedContents,
+        });
         fileStates.set(sourcePath, state);
         if (state === "drift") {
           errors.push(`${sourcePath}: bytes drifted from beforeSha256 and afterSha256`);
@@ -690,7 +712,8 @@ export function validateHumaniseRemediation(data, options = {}) {
         const requireFromPresent = options.requireFromPresent !== false
           && state !== "applied"
           && state !== "drift"
-          && state !== "superseded";
+          && state !== "superseded"
+          && state !== "link-only";
         if (requireFromPresent) {
           const unprotected = findUnprotectedFromLines(contents, [pair.from]);
           if (!unprotected.length) {

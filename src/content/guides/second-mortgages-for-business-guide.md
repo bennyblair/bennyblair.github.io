@@ -36,8 +36,8 @@ This guide provides a systematic decision framework for evaluating whether first
 - **[Second Mortgage for a Business Partner Buyout](/resources/guides/second-mortgage-for-a-business-partner-buyout-in-australia)**: focused buyout structure, valuation, and exit planning.
 - **[Second Mortgage Loan Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)**: compare equity release use cases before choosing a structure.
 - **[Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)**: useful where revolving access may be compared with a fixed second mortgage.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: understand how urgent secured funding differs from a planned second mortgage.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)**: plan repayment before taking short-term secured debt.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: understand how urgent secured funding differs from a planned second mortgage.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)**: plan repayment before taking short-term secured debt.
 - **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: relevant where equity release supports a buyout or acquisition.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: relevant where the second mortgage is part of a debt restructure.
 
@@ -241,7 +241,7 @@ Ready to evaluate whether second mortgages suit your business? Conduct thorough 
 
 ## Related Guides
 
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: consider when a full refinance may be cleaner than layered debt.
 - **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: useful where equity release supports an ownership or acquisition event.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: compare unsecured or cash-flow-led options before using property equity.

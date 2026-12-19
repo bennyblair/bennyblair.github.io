@@ -144,6 +144,6 @@ No. Emet Capital is a commercial finance broker, not a lender. An enquiry is a r
 
 - [Bridging finance preparation and repayment planning](/resources/guides/bridging-finance-australia-complete-property-guide)
 - [Second mortgages for business: questions to investigate](/resources/guides/second-mortgages-for-business-guide)
-- [Caveat finance: preparation and legal questions](/resources/guides/caveat-loans-australia-complete-guide)
+- [Caveat finance: preparation and legal questions](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

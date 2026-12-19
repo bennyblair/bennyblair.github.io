@@ -144,7 +144,7 @@ A second mortgage can make sense when the borrower has equity in property and wa
 
 ### Caveat or urgent short-term property-backed funding
 
-Where time is extremely tight, a short-term [emergency property-backed solution](/resources/guides/caveat-loan-emergency-business-funding) may be used as a bridge into a cleaner refinance or asset sale.
+Where time is extremely tight, a short-term [emergency property-backed solution](/services/first-second-mortgages) may be used as a bridge into a cleaner refinance or asset sale.
 
 ### Wider refinance or debt consolidation
 

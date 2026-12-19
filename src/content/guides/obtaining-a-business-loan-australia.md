@@ -73,7 +73,7 @@ A line of credit suits recurring timing gaps. It can be useful when cash arrives
 
 Invoice finance suits businesses with reliable trade debtors and delayed customer payments. It connects borrowing capacity to receivables rather than relying only on balance-sheet strength.
 
-Property-backed finance may suit larger or more complex needs where real property security is available. That can involve [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), or bridging structures depending on priority, timing, and exit.
+Property-backed finance may suit larger or more complex needs where real property security is available. That can involve [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), [caveat loans](/services/first-second-mortgages), or bridging structures depending on priority, timing, and exit.
 
 ## Step 3: Prepare the Documents Lenders Expect
 

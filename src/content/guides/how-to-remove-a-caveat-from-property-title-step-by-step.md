@@ -30,10 +30,10 @@ At Emet Capital, we see this issue most often in short-term business lending, re
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans in Australia: The Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — Core explanation of how caveat-backed lending works.
+- **[Caveat Loans in Australia: The Complete Guide](/services/first-second-mortgages)** — Core explanation of how caveat-backed lending works.
 - **[What Is a Caveatable Interest?](/resources/guides/what-is-a-caveatable-interest)** — Useful if the dispute is about whether the caveat should exist at all.
-- **[Caveat Loan Exit Strategies: How to Repay or Refinance](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — Relevant when the caveat sits behind a short-term facility.
-- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — Helpful if you are considering a refinance out of caveat debt.
+- **[Caveat Loan Exit Strategies: How to Repay or Refinance](/services/first-second-mortgages)** — Relevant when the caveat sits behind a short-term facility.
+- **[Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)** — Helpful if you are considering a refinance out of caveat debt.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — Useful where the removal depends on takeout finance.
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — Broader context for private and specialist commercial debt.
 
@@ -57,7 +57,7 @@ It is not personal legal advice, and it is not written for consumer mortgage dis
 
 A caveat is a notice recorded on title claiming an interest in the property. In practice, it warns the world that someone says they have rights that should not be ignored. In commercial lending, that often arises when a lender secures a short-term facility over real property rather than taking a full registered mortgage.
 
-That is why caveats matter so much in urgent transactions. They can restrict sale, refinance, or further dealings until the claimed interest is resolved. If you need the broader mechanics, start with the [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) guide.
+That is why caveats matter so much in urgent transactions. They can restrict sale, refinance, or further dealings until the claimed interest is resolved. If you need the broader mechanics, start with the [caveat loans in Australia](/services/first-second-mortgages) guide.
 
 ## When a Caveat Is Usually Removed
 
@@ -69,7 +69,7 @@ Most commercial caveats come off title when the underlying issue is resolved. Co
 - the caveat lapses under the relevant land-title process
 - a court determines the caveat should not remain
 
-In short, caveat removal usually follows the **resolution of the interest**, not a standalone request. If the caveat secures a short-term property-backed facility, repayment or refinance is often the cleanest path. That is why [caveat loan exit strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) matter so much.
+In short, caveat removal usually follows the **resolution of the interest**, not a standalone request. If the caveat secures a short-term property-backed facility, repayment or refinance is often the cleanest path. That is why [caveat loan exit strategies](/services/first-second-mortgages) matter so much.
 
 ## Step 1: Identify Who Lodged the Caveat and Why
 
@@ -113,7 +113,7 @@ That is where the commercial question becomes legal very quickly. The court will
 
 A borrower used a caveat facility to solve an urgent settlement issue. The short-term lender now needs to be repaid, and the borrower is trying to move into a more stable long-term structure. In that case, the caveat usually comes off once the payout is completed and the lender signs the required release or withdrawal documents.
 
-That is one reason many borrowers compare [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) when planning an exit.
+That is one reason many borrowers compare [caveat loan vs second mortgage](/services/first-second-mortgages) when planning an exit.
 
 ### Sale Delayed by a Caveat on Title
 
@@ -163,10 +163,10 @@ If the caveat secures debt that is genuinely owed, the fastest path is often rep
 
 ## Related Guides
 
-- [Caveat Loans in Australia: The Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)
+- [Caveat Loans in Australia: The Complete Guide](/services/first-second-mortgages)
 - [What Is a Caveatable Interest?](/resources/guides/what-is-a-caveatable-interest)
-- [Caveat Loan Exit Strategies: How to Repay or Refinance](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat Loan Exit Strategies: How to Repay or Refinance](/services/first-second-mortgages)
+- [Caveat Loan vs Second Mortgage: Which Is Right for You?](/services/first-second-mortgages)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

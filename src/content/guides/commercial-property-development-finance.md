@@ -156,7 +156,7 @@ Borrowers should compare development finance with bridging or private lending wh
 
 A dedicated construction facility is usually better suited to a project with approved plans, a builder contract, staged costs, and milestone drawdowns. [Private lending](/resources/guides/what-is-private-lending-australia) or bridging finance may be more relevant where the borrower needs time to complete approvals, settle a site purchase, resolve an existing lender issue, or bridge to a known exit.
 
-A [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may be considered in narrower urgent property-backed scenarios, but short-term funding should not be treated as a substitute for a full development plan. The exit has to be clear before the facility is used.
+A [caveat loan](/services/first-second-mortgages) may be considered in narrower urgent property-backed scenarios, but short-term funding should not be treated as a substitute for a full development plan. The exit has to be clear before the facility is used.
 
 ## Common Mistakes in Development Finance Applications
 

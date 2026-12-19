@@ -33,7 +33,7 @@ This guide explains what to prepare before applying for a [second mortgage for b
 - **[Getting a Second Mortgage](/services/first-second-mortgages)**: how the process usually works from enquiry to settlement.
 - **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: a broker-side view of the documents lenders commonly ask for.
 - **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: how priority, risk, and lender assessment differ.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)**: educational comparison of caveat security and registered second mortgages.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property lending context.
 
 ### At a Glance
@@ -59,7 +59,7 @@ A second mortgage application checklist is a structured list of the documents an
 
 The key issue is priority. A second mortgage lender sits behind the first mortgage lender on title, so assessment is different from a standard first mortgage. The lender needs to know how much equity remains, whether the first lender will allow the second mortgage, and whether the borrower has a credible repayment plan.
 
-If the file is urgent, borrowers sometimes compare a second mortgage with [caveat loans](/resources/guides/caveat-loans-australia-complete-guide). The right structure depends on timing, legal documents, first-lender consent, loan size, term, and the exit strategy.
+If the file is urgent, borrowers sometimes compare a second mortgage with [caveat loans](/services/first-second-mortgages). The right structure depends on timing, legal documents, first-lender consent, loan size, term, and the exit strategy.
 
 ## Step 1: Confirm the Property and Existing Debt
 
@@ -111,7 +111,7 @@ A broker can help decide how much detail to lead with. Too little information cr
 
 ## Step 7: Compare the Structure Before You Commit
 
-A second mortgage is not always the right answer. If the loan is very short-term and consent is slow, a [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) comparison may be needed. If the first mortgage can be replaced entirely, a refinance may be cleaner.
+A second mortgage is not always the right answer. If the loan is very short-term and consent is slow, a [caveat loan vs second mortgage](/services/first-second-mortgages) comparison may be needed. If the first mortgage can be replaced entirely, a refinance may be cleaner.
 
 If the business needs broader funding after a bank decline, compare [private lending](/resources/guides/what-is-private-lending-australia), second mortgages, caveat loans, and commercial refinance options. The cheapest-looking structure can become expensive if it does not fit the timing or exit.
 

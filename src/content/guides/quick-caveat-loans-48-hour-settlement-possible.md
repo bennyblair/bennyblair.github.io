@@ -92,7 +92,7 @@ faqSchema: {
 
 # Quick Caveat Loans: What Affects Fast Settlement?
 
-[Quick caveat loans](/resources/guides/caveat-loans-australia-complete-guide) are marketed around speed, but actual settlement timing depends on the file, security, documents, legal coordination, and lender assessment. For business owners facing urgent cash flow needs, ATO debt deadlines, or time-sensitive opportunities, these rapid funding claims are incredibly appealing. But can lenders genuinely deliver funding within two days, or is this marketing hype masking a more complex reality?
+[Quick caveat loans](/services/first-second-mortgages) are marketed around speed, but actual settlement timing depends on the file, security, documents, legal coordination, and lender assessment. For business owners facing urgent cash flow needs, ATO debt deadlines, or time-sensitive opportunities, these rapid funding claims are incredibly appealing. But can lenders genuinely deliver funding within two days, or is this marketing hype masking a more complex reality?
 
 The truth sits somewhere between promise and practicality. A well-prepared file with clean security can move faster than a standard bank process, but no fixed settlement timeframe should be assumed until the lender, valuation, legal work, existing security position, and borrower documents are confirmed.
 
@@ -100,7 +100,7 @@ Understanding what determines actual settlement speed helps you assess whether q
 
 ---
 
-> **📖 Series Context**: This guide is part of the **Caveat Loans** series. For a complete overview, see the [Complete Caveat Loans Guide](/resources/guides/caveat-loans-australia-complete-guide).
+> **📖 Series Context**: This guide is part of the **Caveat Loans** series. For a complete overview, see the [Complete Caveat Loans Guide](/services/first-second-mortgages).
 
 ### At a Glance
 

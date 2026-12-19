@@ -32,7 +32,7 @@ The document pack matters because private lending is not a shortcut around risk 
 - **[Low Doc and No Doc Commercial Loans](/resources/guides/no-doc-abn-loans)** — what alternative documentation really means.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — property-backed commercial loan evidence.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — documents for second-ranking security.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term caveat finance context.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term caveat finance context.
 
 ## At a Glance
 
@@ -131,7 +131,7 @@ Before approaching a private lender, prepare:
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how assessment styles differ.
 - **[Low Doc and No Doc Commercial Loans](/resources/guides/no-doc-abn-loans)** — alternative evidence explained.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — second-ranking security requirements.
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — urgent caveat loan context.
+- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)** — urgent caveat loan context.
 
 ## Frequently Asked Questions
 

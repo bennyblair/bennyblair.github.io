@@ -169,7 +169,7 @@ A second mortgage is often a tactical tool. A refinance is often a structural to
 
 A caveat loan and a second mortgage are both property-backed structures, but they are not the same. A second mortgage is typically a registered mortgage behind a first mortgage. A caveat is a legal notice claiming an interest in the property.
 
-Caveat-style lending may move quickly in urgent commercial scenarios, but it has different legal mechanics and risk considerations. Borrowers should compare [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) before choosing based on speed alone.
+Caveat-style lending may move quickly in urgent commercial scenarios, but it has different legal mechanics and risk considerations. Borrowers should compare [caveat loans in Australia](/services/first-second-mortgages) before choosing based on speed alone.
 
 ## Documents To Prepare
 
@@ -242,7 +242,7 @@ No. A second mortgage is usually second-ranking mortgage security, while a cavea
 - [First and Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)
 - [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
 - [Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)
-- [Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)
+- [Caveat Loans Australia Complete Guide](/services/first-second-mortgages)
 
 ## Related decision guides
 

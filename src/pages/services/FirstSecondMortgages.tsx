@@ -259,11 +259,6 @@ const FirstSecondMortgages = () => {
                   <p className="text-sm text-muted-foreground mb-2">Prepare the business purpose, security, consent questions, costs and repayment plan.</p>
                   <span className="text-accent text-sm inline-flex items-center">Read Guide <ArrowRight className="ml-1 h-3 w-3" /></span>
                 </Link>
-                <Link to="/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you" className="block p-5 border border-border rounded-lg hover:border-accent/40 hover:bg-accent/5 transition-all">
-                  <h3 className="font-semibold text-foreground mb-2">Caveat Loan vs Second Mortgage</h3>
-                  <p className="text-sm text-muted-foreground mb-2">Compare the questions to ask about each proposed short-term structure.</p>
-                  <span className="text-accent text-sm inline-flex items-center">Read Guide <ArrowRight className="ml-1 h-3 w-3" /></span>
-                </Link>
                 <Link to="/resources/guides/first-mortgage-loans-primary-property-finance" className="block p-5 border border-border rounded-lg hover:border-accent/40 hover:bg-accent/5 transition-all">
                   <h3 className="font-semibold text-foreground mb-2">First Mortgage Finance</h3>
                   <p className="text-sm text-muted-foreground mb-2">Understand the primary security position and application preparation.</p>

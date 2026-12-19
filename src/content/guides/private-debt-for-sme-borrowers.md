@@ -102,7 +102,7 @@ Not every file needs every document. The aim is to provide the evidence that pro
 | Second mortgage | Property equity release behind an existing first mortgage | Requires enough equity and often first mortgage consent. |
 | Caveat loan | Very urgent short-term property-backed funding | Not suitable as a long-term fix. |
 
-For SMEs with property security, private debt may overlap with [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide). For SMEs with equipment, receivables, or stock, [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) may reduce reliance on real property.
+For SMEs with property security, private debt may overlap with [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loans](/services/first-second-mortgages). For SMEs with equipment, receivables, or stock, [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) may reduce reliance on real property.
 
 ## How Emet Capital Reviews an SME Private Debt Request
 

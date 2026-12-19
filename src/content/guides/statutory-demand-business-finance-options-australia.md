@@ -79,7 +79,7 @@ Lenders usually start with urgency. They need to know the statutory demand date,
 
 Next comes debt quality. The lender will ask whether the debt is tax, supplier, landlord, judgment-related, loan-related, or another commercial obligation. A clear creditor statement is stronger than a vague verbal summary.
 
-Security matters because urgent funding often needs a strong fallback. This may include commercial property, investment property, business assets, invoices, equipment, or a defined receivable. Property-backed options may overlap with [commercial property refinancing](/services/refinancing-solutions), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), depending on title position and timing.
+Security matters because urgent funding often needs a strong fallback. This may include commercial property, investment property, business assets, invoices, equipment, or a defined receivable. Property-backed options may overlap with [commercial property refinancing](/services/refinancing-solutions), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [caveat loans](/services/first-second-mortgages), depending on title position and timing.
 
 Serviceability still matters. Even where security is strong, the lender needs to understand whether the business can carry the facility or repay it through a defined event. Security alone does not make a poor exit safe.
 

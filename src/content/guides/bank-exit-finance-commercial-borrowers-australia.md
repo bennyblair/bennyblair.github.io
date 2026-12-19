@@ -129,7 +129,7 @@ Bank exit finance can be structured several ways.
 
 **Bridging finance** may be relevant when a sale, lease event, refinance approval, or settlement proceeds are expected but timing does not match the bank deadline. The borrower should compare [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide) and [bridging loan exit strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path).
 
-**Second mortgage or caveat loan structures** may be considered in limited business-purpose scenarios where the bank exit is part of a wider funding gap. These structures need careful review because they may require first mortgagee consent or carry short-term security risk. Compare [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you).
+**Second mortgage or caveat loan structures** may be considered in limited business-purpose scenarios where the bank exit is part of a wider funding gap. These structures need careful review because they may require first mortgagee consent or carry short-term security risk. Compare [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [caveat loan vs second mortgage](/services/first-second-mortgages).
 
 ## Bank Exit Document Checklist
 

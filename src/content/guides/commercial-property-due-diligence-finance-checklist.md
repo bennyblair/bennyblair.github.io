@@ -136,7 +136,7 @@ Use the structure that matches the pressure point, not the one that sounds faste
 
 [Bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) may fit when the borrower needs temporary funding around a sale, purchase, refinance, or timing gap. [Commercial property refinancing](/services/refinancing-solutions) may fit when the existing facility no longer suits the asset, lender appetite, or cash-flow position.
 
-A [second mortgage](/resources/guides/second-mortgages-for-business-guide) may be considered where equity exists and the first mortgage remains in place, but the lender will still assess priority, exit, and risk carefully. For urgent short-term cases, a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may be relevant, but it should only be assessed against a clear commercial purpose and repayment pathway.
+A [second mortgage](/resources/guides/second-mortgages-for-business-guide) may be considered where equity exists and the first mortgage remains in place, but the lender will still assess priority, exit, and risk carefully. For urgent short-term cases, a [caveat loan](/services/first-second-mortgages) may be relevant, but it should only be assessed against a clear commercial purpose and repayment pathway.
 
 ## What Current Debt Stack Should You Review?
 

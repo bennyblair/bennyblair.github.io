@@ -86,7 +86,7 @@ Caveat pricing is usually driven by urgency, enforceability, and the lender’s 
 
 The strongest caveat files are not always the prettiest files. They are the files with a believable exit. If the lender can see how repayment happens, whether through sale, refinance, or another near-term event, the risk story is easier to price.
 
-That is why the [caveat loan exit strategies guide](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) is one of the most important companion pieces to any pricing discussion. If the exit is vague, pricing usually gets worse and lender appetite narrows.
+That is why the [caveat loan exit strategies guide](/services/first-second-mortgages) is one of the most important companion pieces to any pricing discussion. If the exit is vague, pricing usually gets worse and lender appetite narrows.
 
 ### Equity and security position
 
@@ -98,7 +98,7 @@ Where the title position is more layered, borrowers may also need to understand 
 
 If a borrower needs a very fast turnaround, the lender is taking on execution pressure. The faster the lender is expected to move, the more important clean documents, direct communication, and a simple security story become.
 
-That is why [quick caveat loans](/resources/guides/quick-caveat-loans-48-hour-settlement-possible) are possible in some scenarios and unrealistic in others. Speed is not just a marketing claim. It depends on title, documents, legal readiness, and whether the borrower is organised.
+That is why [quick caveat loans](/services/first-second-mortgages) are possible in some scenarios and unrealistic in others. Speed is not just a marketing claim. It depends on title, documents, legal readiness, and whether the borrower is organised.
 
 ### Borrower and transaction complexity
 
@@ -129,7 +129,7 @@ A cheaper-looking facility can still be the worse outcome if it is slow, fragile
 
 In caveat lending, certainty matters. If the borrower is facing a tax deadline, urgent supplier pressure, a property settlement, or another hard date, the lender’s ability to complete can matter more than a marginal pricing difference.
 
-That is one reason caveat finance is often compared with [urgent business funding structures](/resources/guides/caveat-loan-emergency-business-funding) rather than long-term debt products.
+That is one reason caveat finance is often compared with [urgent business funding structures](/services/first-second-mortgages) rather than long-term debt products.
 
 ## When caveat pricing is worth paying attention to
 
@@ -195,9 +195,9 @@ The most important thing a caveat lender usually looks at is exit clarity. If th
 
 ## Related Guides
 
-- [Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
+- [Caveat Loans Australia](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

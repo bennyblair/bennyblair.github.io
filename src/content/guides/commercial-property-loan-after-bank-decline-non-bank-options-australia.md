@@ -51,7 +51,7 @@ This guide explains how to triage a declined commercial property loan, when non-
 
 This guide is for commercial property investors, business owners buying premises, developers, and SME borrowers whose bank application has been declined, delayed, reduced, or made conditional in a way that no longer solves the transaction.
 
-It is not for personal home loans, retail consumer credit, or owner-occupier residential mortgage advice. If the issue is a short settlement deadline rather than a formal decline, compare this with [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide).
+It is not for personal home loans, retail consumer credit, or owner-occupier residential mortgage advice. If the issue is a short settlement deadline rather than a formal decline, compare this with [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) and [caveat loans](/services/first-second-mortgages).
 
 ## Why Banks Decline Commercial Property Loans
 

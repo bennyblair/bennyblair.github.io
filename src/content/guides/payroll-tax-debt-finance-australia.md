@@ -69,7 +69,7 @@ Payroll tax debt finance usually should not be used when the business has no rea
 
 It is also a poor fit where the tax debt is growing every month and the business cannot meet current obligations. In that situation, new finance may simply move the problem from the revenue office to a lender. Directors should get accounting, legal, and restructuring input before adding secured debt.
 
-If the borrower is considering property-backed funding, the risk is higher because business failure can affect the secured asset. Read this alongside [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) and [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) before using real property as support.
+If the borrower is considering property-backed funding, the risk is higher because business failure can affect the secured asset. Read this alongside [caveat loans in Australia](/services/first-second-mortgages) and [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) before using real property as support.
 
 ## What Lenders Assess
 

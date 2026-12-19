@@ -92,7 +92,7 @@ Another option is offering different security. If the borrower has another comme
 
 A lower loan amount may also help. If the consent refusal was linked to leverage or risk appetite, reducing the facility size can sometimes change the conversation. It will not fix a lender policy that bans second mortgages altogether.
 
-In limited urgent commercial scenarios, a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) or [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement) may be discussed. Legal advice is important because caveats, mortgages, and consent rights are different security concepts.
+In limited urgent commercial scenarios, a [caveat loan](/services/first-second-mortgages) or [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement) may be discussed. Legal advice is important because caveats, mortgages, and consent rights are different security concepts.
 
 ## What To Do Before Reapplying
 
@@ -154,6 +154,6 @@ No. Consent can be refused because of lender policy or security structure, even 
 - **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**
+- **[Caveat Loans Australia](/services/first-second-mortgages)**
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

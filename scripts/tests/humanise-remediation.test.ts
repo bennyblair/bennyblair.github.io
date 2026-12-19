@@ -585,12 +585,19 @@ test("content:humanise check exits 0 for zero or more data files", () => {
 
 test("committed humanise remediation files validate and listed files are idempotent at HEAD", () => {
   const files = listHumaniseDataFiles();
+  const qaBase = process.env.CONTENT_QA_BASE || "origin/main";
+  const readAppliedFile = (sourcePath: string) => {
+    const shown = spawnSync("git", ["show", `${qaBase}:${sourcePath}`], { encoding: "utf8" });
+    if (shown.status !== 0) throw new Error(shown.stderr || `git show ${qaBase}:${sourcePath} failed`);
+    return shown.stdout;
+  };
   for (const filePath of files) {
     assert.match(path.basename(filePath), HUMANISE_FILENAME_RE);
     const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
     assert.deepEqual(
       validateHumaniseRemediation(data, {
         readFile: (sourcePath: string) => fs.readFileSync(sourcePath, "utf8"),
+        readAppliedFile,
         requireFromPresent: false,
       }),
       [],
@@ -1136,6 +1143,58 @@ test("classifyHumaniseFileBytes returns applied, pending, or drift from recorded
   assert.equal(classifyHumaniseFileBytes(before, file, isolated), "pending");
   assert.equal(classifyHumaniseFileBytes(`${after}x`, file, isolated), "drift");
   assert.equal(classifyHumaniseFileBytes(after, { sourcePath: GUIDE }, isolated), "unknown");
+});
+
+test("destination-only successor of afterSha256 is link-only, not unmanifested drift", () => {
+  const { data, after, otherAfter, pairsByPath } = appliedFixture();
+  const applied = `${after}See the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide).\n`;
+  const destOnly = `${after}See the [caveat loans Australia guide](/services/first-second-mortgages).\n`;
+  const file = { ...data.files[0], beforeSha256: sha256Utf8(sourceWith(APPLIED_FROM)), afterSha256: sha256Utf8(applied) };
+  const dataWithLink = { ...data, files: [file, data.files[1]] };
+  const contents = new Map([
+    [GUIDE, destOnly],
+    [OTHER, otherAfter],
+  ]);
+  const appliedByPath = new Map([
+    [GUIDE, applied],
+    [OTHER, otherAfter],
+  ]);
+
+  assert.equal(
+    classifyHumaniseFileBytes(destOnly, file, { contentRepairs: [], appliedContents: applied }),
+    "link-only",
+  );
+  assert.equal(classifyHumaniseFileBytes(destOnly, file, { contentRepairs: [] }), "drift");
+  const repaired = `${applied}Later reviewed repair copy.\n`;
+  const destOnlyFromRepair = `${destOnly}Later reviewed repair copy.\n`;
+  const matchingRepair = {
+    sourcePath: GUIDE,
+    beforeSha256: sha256Utf8(applied),
+    afterSha256: sha256Utf8(repaired),
+  };
+  assert.equal(
+    classifyHumaniseFileBytes(repaired, file, { contentRepairs: [matchingRepair] }),
+    "superseded",
+  );
+  assert.equal(
+    classifyHumaniseFileBytes(destOnlyFromRepair, file, {
+      contentRepairs: [matchingRepair],
+      appliedContents: repaired,
+    }),
+    "link-only",
+  );
+  assert.deepEqual(
+    validateHumaniseRemediation(dataWithLink, {
+      readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+      readAppliedFile: (sourcePath: string) => appliedByPath.get(sourcePath) as string,
+      contentRepairs: [],
+    }),
+    [],
+  );
+  assert.deepEqual(
+    isolatedCheck(dataWithLink, contents, appliedByPath, [], pairsByPath),
+    [],
+  );
 });
 
 test("validateHumaniseRemediation accepts an already-applied file whose bytes hash to afterSha256", () => {

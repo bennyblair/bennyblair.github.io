@@ -98,9 +98,30 @@ function sydneyCalendarDay(value: string): string | null {
   return date ? new Intl.DateTimeFormat("en-CA", sydneyDayFormat).format(date) : null;
 }
 
-/** Same value currently written to JSON-LD `dateModified`. */
-export function resolveArticleDateModified(article: ArticleDateSource): string {
-  return article.reviewedDate || article.date;
+function sydneyToday(now: Date): string {
+  return new Intl.DateTimeFormat("en-CA", sydneyDayFormat).format(now);
+}
+
+function isFutureArticleDate(value: string, now: Date): boolean {
+  const day = sydneyCalendarDay(value);
+  return Boolean(day && day > sydneyToday(now));
+}
+
+/**
+ * Shared date used for JSON-LD `dateModified`, visible Updated, and visible
+ * Reviewed. `reviewedAt` counts only for a canonical content-repair review
+ * that is strictly later than publication and not in the future.
+ */
+export function resolveArticleDateModified(
+  article: ArticleDateSource,
+  now: Date = new Date(),
+): string {
+  if (article.reviewedBy?.trim() !== CANONICAL_CONTENT_REPAIR_REVIEWER) return article.date;
+  const reviewedAt = article.reviewedAt?.trim();
+  if (!reviewedAt) return article.date;
+  if (!isLaterArticleDate(reviewedAt, article.date)) return article.date;
+  if (isFutureArticleDate(reviewedAt, now)) return article.date;
+  return reviewedAt;
 }
 
 export function formatArticleDate(value: string): string {
@@ -130,22 +151,27 @@ export function isLaterArticleDate(modified: string, published: string): boolean
   return Boolean(modifiedDay && publishedDay && modifiedDay > publishedDay);
 }
 
-/** Visible update uses canonical repair `reviewedAt` only when later than publish. */
-export function getVisibleArticleUpdateDate(article: ArticleDateSource): string | null {
-  if (article.reviewedBy?.trim() !== CANONICAL_CONTENT_REPAIR_REVIEWER) return null;
-  if (!article.reviewedAt?.trim()) return null;
-  return isLaterArticleDate(article.reviewedAt, article.date) ? article.reviewedAt : null;
+/** Visible update uses the shared resolver; null when that date is the publish date. */
+export function getVisibleArticleUpdateDate(
+  article: ArticleDateSource,
+  now: Date = new Date(),
+): string | null {
+  const dateModified = resolveArticleDateModified(article, now);
+  return dateModified === article.date ? null : dateModified;
 }
 
-export function getArticlePublicationLabels(article: ArticleDateSource): {
+export function getArticlePublicationLabels(
+  article: ArticleDateSource,
+  now: Date = new Date(),
+): {
   dateModified: string;
   publishedText: string;
   publishedDateTime: string;
   updatedText: string | null;
   updatedDateTime: string | null;
 } {
-  const dateModified = resolveArticleDateModified(article);
-  const updatedDate = getVisibleArticleUpdateDate(article);
+  const dateModified = resolveArticleDateModified(article, now);
+  const updatedDate = getVisibleArticleUpdateDate(article, now);
   return {
     dateModified,
     publishedText: `Published ${formatArticleDate(article.date)}`,

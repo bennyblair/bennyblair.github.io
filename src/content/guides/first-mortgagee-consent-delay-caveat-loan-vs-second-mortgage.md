@@ -29,8 +29,8 @@ This guide gives business borrowers a decision framework for comparing a delayed
 
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)** — the main second mortgage hub for business borrowers.
 - **[Second Mortgage Consent Refused](/resources/guides/second-mortgage-consent-refused-australia)** — what to consider when consent is declined rather than delayed.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — broader comparison of the two structures.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — caveat finance fundamentals and risk points.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — broader comparison of the two structures.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — caveat finance fundamentals and risk points.
 - **[Priority Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)** — why priority paperwork can slow a second mortgage.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how private lender assessment differs from bank-style processes.
 
@@ -57,7 +57,7 @@ A first mortgagee consent delay occurs when the existing first mortgage lender h
 
 This matters because a second mortgage usually ranks behind the first mortgage. The first lender may want to review the borrower, the new lender, the loan amount, priority deed, purpose, security, and default implications before allowing another registered interest behind it.
 
-For the borrower, the practical issue is time. The funding need may be tied to tax, settlement, supplier pressure, a business acquisition, or a refinance deadline. If consent is slow, the borrower may ask whether a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) could bridge the gap.
+For the borrower, the practical issue is time. The funding need may be tied to tax, settlement, supplier pressure, a business acquisition, or a refinance deadline. If consent is slow, the borrower may ask whether a [caveat loan](/services/first-second-mortgages) could bridge the gap.
 
 ## Second Mortgage vs Caveat Loan: The Core Difference
 
@@ -100,7 +100,7 @@ Examples include:
 - a refinance gap where the longer-term lender is approved but not ready to settle;
 - a sale contract where proceeds are expected but settlement is not immediate.
 
-For urgent timing scenarios, compare [urgent caveat loans](/resources/guides/urgent-caveat-loans), [quick caveat loans](/resources/guides/quick-caveat-loans-48-hour-settlement-possible), and [commercial property settlement process finance timeline](/resources/guides/commercial-property-settlement-process-finance-timeline).
+For urgent timing scenarios, compare [urgent caveat loans](/services/first-second-mortgages), [quick caveat loans](/services/first-second-mortgages), and [commercial property settlement process finance timeline](/resources/guides/commercial-property-settlement-process-finance-timeline).
 
 ## When Not To Switch to Caveat Finance
 
@@ -232,7 +232,7 @@ The biggest risk is using short-term finance without a reliable repayment source
 
 - **[Priority Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)** — understand the paperwork that often causes delays.
 - **[Intercreditor Agreements Second Mortgage Complexity](/resources/guides/intercreditor-agreements-second-mortgage-complexity)** — deeper context on multi-lender security positions.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — plan repayment before choosing a caveat fallback.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — plan repayment before choosing a caveat fallback.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — longer-term refinance pathways after the urgent issue is solved.
 - **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — private lending basics for commercial borrowers.
 

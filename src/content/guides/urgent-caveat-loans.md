@@ -105,7 +105,7 @@ Add a contingency. If the exit is one month late, can the facility be extended, 
 
 Pause if the lender or intermediary will not provide written terms, avoids disclosing fees, discourages legal advice, promises approval before reviewing the file, describes the property as the only relevant factor, or cannot explain extension and default provisions. Also pause if the borrower does not understand which property is exposed or how the debt will be repaid.
 
-For a broader product explanation, read the [complete caveat loans guide](/resources/guides/caveat-loans-australia-complete-guide). For a transaction whose defining feature is the gap between a current obligation and a property sale or refinance, compare [commercial bridging finance](/services/bridging-finance). A registered [second mortgage](/resources/guides/second-mortgages-for-business-guide) or a conventional refinance may fit better where timing permits. If the choice is between caveat security and a registered second mortgage, see [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you).
+For a broader product explanation, read the [complete caveat loans guide](/services/first-second-mortgages). For a transaction whose defining feature is the gap between a current obligation and a property sale or refinance, compare [commercial bridging finance](/services/bridging-finance). A registered [second mortgage](/resources/guides/second-mortgages-for-business-guide) or a conventional refinance may fit better where timing permits. If the choice is between caveat security and a registered second mortgage, see [caveat loan vs second mortgage](/services/first-second-mortgages).
 
 ## Action checklist
 
@@ -141,8 +141,8 @@ The descriptions can overlap, but the comparison should focus on legal structure
 
 ## Related Guides
 
-- [Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)
-- [Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat Loans Australia Complete Guide](/services/first-second-mortgages)
+- [Caveat Loan vs Second Mortgage](/services/first-second-mortgages)
 - [Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)
 - [first and second mortgages page](/services/first-second-mortgages)
 

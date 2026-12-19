@@ -57,7 +57,7 @@ This transition view differs from a general [business acquisition finance](/reso
 - **[Second Mortgage Loan Equity Access Strategies](/resources/guides/second-mortgage-loan-equity-access-strategies)** — how equity release can support business transitions without replacing the first mortgage.
 - **[Second Mortgage vs Line of Credit](/resources/guides/second-mortgage-vs-line-of-credit)** — compare structured buyout funding against revolving credit.
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** — broader context on non-bank and private lender decision-making.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — planning repayment and refinance pathways before taking short-term secured debt.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — planning repayment and refinance pathways before taking short-term secured debt.
 
 > **📖 Series Context**: This guide is part of our **First & Second Mortgages** series. For a complete overview, see our [Definitive Guide to 1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide).
 

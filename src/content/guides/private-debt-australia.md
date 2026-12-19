@@ -109,7 +109,7 @@ A second mortgage sits behind an existing first mortgage. It may suit borrowers 
 
 ### Caveat loan private debt
 
-A caveat loan may be considered for urgent business-purpose funding supported by property. It is usually short-term and should have a clear exit. Borrowers should compare [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) with mortgage-backed options before committing.
+A caveat loan may be considered for urgent business-purpose funding supported by property. It is usually short-term and should have a clear exit. Borrowers should compare [caveat loans](/services/first-second-mortgages) with mortgage-backed options before committing.
 
 ### Business cash-flow private debt
 

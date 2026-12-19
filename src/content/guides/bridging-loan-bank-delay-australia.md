@@ -93,7 +93,7 @@ If a second mortgage is being considered as part of the structure, review the [s
 
 ## Bridging Loan vs Caveat Loan vs Second Mortgage
 
-A bridging loan is usually broader than a caveat loan because it may be structured around settlement, refinance, or sale timing. A [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may be faster in some urgent commercial scenarios, but it depends heavily on the legal position and lender appetite.
+A bridging loan is usually broader than a caveat loan because it may be structured around settlement, refinance, or sale timing. A [caveat loan](/services/first-second-mortgages) may be faster in some urgent commercial scenarios, but it depends heavily on the legal position and lender appetite.
 
 A second mortgage may fit where the first mortgage stays in place and the borrower needs additional secured capital. The [second mortgages for business guide](/resources/guides/second-mortgages-for-business-guide) explains how consent, priority, equity, and exit planning affect that structure.
 
@@ -143,6 +143,6 @@ Borrowers should speak with their accountant, solicitor, and commercial finance 
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**
+- **[Caveat Loans Australia](/services/first-second-mortgages)**
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital provides commercial lending solutions to eligible business borrowers. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

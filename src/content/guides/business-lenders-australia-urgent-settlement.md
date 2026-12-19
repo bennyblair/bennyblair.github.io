@@ -138,7 +138,7 @@ No. Urgent business finance can relate to commercial property, supplier payments
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexible private assessment with mainstream bank processes.
 - **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: understand settlement timing and finance pressure points.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property loan files are assessed.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)**: short-term property-backed funding where a caveat structure may be relevant.
+- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding where a caveat structure may be relevant.
 - **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: when a second-ranking facility may avoid disturbing an existing first mortgage.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

@@ -55,7 +55,7 @@ This case-study-style guide explains the funding gap from Emet Capital's positio
 - **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)** — how revolving business facilities work.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — funding tied to eligible business receivables.
 - **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)** — when business assets or property support a facility.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — the caveat finance pillar guide for short-term commercial uses.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — the caveat finance pillar guide for short-term commercial uses.
 
 ## At a Glance
 
@@ -214,7 +214,7 @@ Useful documents include policy and claim correspondence, repair reports, quotes
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)** — releasing cash from eligible receivables.
 - **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)** — security structures for business borrowing.
 - **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)** — the private lending pillar and assessment process.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term caveat finance for eligible commercial borrowers.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term caveat finance for eligible commercial borrowers.
 
 ## Disclaimer
 

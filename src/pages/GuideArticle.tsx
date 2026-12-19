@@ -16,7 +16,6 @@ import { purposeForServicePath } from "@/lib/transactions";
 import {
   formatArticleDate,
   getArticlePublicationLabels,
-  resolveArticleDateModified,
 } from "@/lib/article-dates";
 
 const GuideArticle = () => {
@@ -292,7 +291,6 @@ const GuideArticle = () => {
   const designatedService = article ? getDesignatedService(article) : null;
   const seoImage = article.featuredImage || `/hero-property-finance-poster.webp`;
   const fullSeoImage = seoImage.startsWith("http") ? seoImage : `https://emetcapital.com.au${seoImage}`;
-  const reviewedDate = resolveArticleDateModified(article);
   const publication = getArticlePublicationLabels(article);
   const canonicalAuthor = resolveArticleAuthor(article.authorName || article.author);
   const authorDisplayName = canonicalAuthor?.name || article.authorName || article.author || "Emet Capital";
@@ -334,7 +332,7 @@ const GuideArticle = () => {
     "description": article.description,
     "image": fullSeoImage,
     "datePublished": article.date,
-    "dateModified": reviewedDate,
+    "dateModified": publication.dateModified,
     "author": articleAuthorSchema,
     "publisher": {
       "@type": "Organization",
@@ -446,7 +444,7 @@ const GuideArticle = () => {
                 )}
               </span>
               <span aria-hidden="true">|</span>
-              <span>Reviewed {formatArticleDate(reviewedDate)}</span>
+              <span>Reviewed {formatArticleDate(publication.dateModified)}</span>
               {authorLinks.map((link) => (
                 <Link key={link.url} to={link.url} className="font-medium text-primary hover:underline underline-offset-4">
                   {link.label}

@@ -5535,43 +5535,43 @@
     {
       "pageId": "pg_e1056093dce04b44a6c55690692a93df",
       "path": "/resources/guides/caveat-lenders-australia-directory-comparison",
-      "sourcePath": "src/content/guides/caveat-lenders-australia-directory-comparison.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "caveat lenders Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "caveat lenders australia directory comparison legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO content audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-10-05T00:00:00+10:00",
         "protectedUntil": "2026-10-05T00:00:00+10:00",
         "lastMaterialChangeId": "chg_content_review_2026_08_05",
         "lastMaterialChangeAt": "2026-08-05"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -5711,43 +5711,43 @@
     {
       "pageId": "pg_871b48fdbd064b1ca687d28f875b345f",
       "path": "/resources/guides/caveat-loan-emergency-business-funding",
-      "sourcePath": "src/content/guides/caveat-loan-emergency-business-funding.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "urgent business funding Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "caveat loan emergency business funding legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-10-05T00:00:00+10:00",
         "protectedUntil": "2026-10-05T00:00:00+10:00",
         "lastMaterialChangeId": "chg_content_review_2026_08_05",
         "lastMaterialChangeAt": "2026-08-05"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -5842,43 +5842,43 @@
     {
       "pageId": "pg_c0ca52b4e9e9404b805904ba69aef046",
       "path": "/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance",
-      "sourcePath": "src/content/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "caveat loan exit",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "caveat loan exit strategies how to repay or refinance legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -6020,43 +6020,43 @@
     {
       "pageId": "pg_81b04f9a3f3a4862a84da1faa57e11e4",
       "path": "/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you",
-      "sourcePath": "src/content/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "caveat loan vs second mortgage",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "caveat loan vs second mortgage which is right for you legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -6068,8 +6068,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_89b8505c36a643b199e6361e50dffb02",
-      "redirectToPath": "/resources/guides/caveat-loans-australia-complete-guide",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "caveat loans australia legacy route",
         "intent": "redirect",
@@ -6106,43 +6106,43 @@
     {
       "pageId": "pg_89b8505c36a643b199e6361e50dffb02",
       "path": "/resources/guides/caveat-loans-australia-complete-guide",
-      "sourcePath": "src/content/guides/caveat-loans-australia-complete-guide.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "caveat loans Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "caveat loans australia complete guide legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO content audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-10-19T00:00:00+11:00",
         "protectedUntil": "2026-10-19T00:00:00+11:00",
         "lastMaterialChangeId": "chg_content_review_2026_08_05",
         "lastMaterialChangeAt": "2026-08-05"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -6156,8 +6156,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_89b8505c36a643b199e6361e50dffb02",
-      "redirectToPath": "/resources/guides/caveat-loans-australia-complete-guide",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "caveat loans australia complete property guide legacy route",
         "intent": "redirect",
@@ -6199,8 +6199,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_89b8505c36a643b199e6361e50dffb02",
-      "redirectToPath": "/resources/guides/caveat-loans-australia-complete-guide",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "caveat loans australia guide legacy route",
         "intent": "redirect",
@@ -10742,43 +10742,43 @@
     {
       "pageId": "pg_5d8e359b18204c6ca52202ea9fefbc7b",
       "path": "/resources/guides/how-to-remove-a-caveat-from-property-title-step-by-step",
-      "sourcePath": "src/content/guides/how-to-remove-a-caveat-from-property-title-step-by-step.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "remove caveat from title",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "how to remove a caveat from property title step by step legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -13669,43 +13669,43 @@
     {
       "pageId": "pg_c6cac0b651f940b28beaf5b5b0ca7f0e",
       "path": "/resources/guides/quick-caveat-loans-48-hour-settlement-possible",
-      "sourcePath": "src/content/guides/quick-caveat-loans-48-hour-settlement-possible.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "quick caveat loans",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "quick caveat loans 48 hour settlement possible legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -16162,43 +16162,43 @@
     {
       "pageId": "pg_484f4bf45a8d42c89164ae676e2e9843",
       "path": "/resources/guides/urgent-caveat-loans",
-      "sourcePath": "src/content/guides/urgent-caveat-loans.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "urgent caveat loans Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "urgent caveat loans legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO content audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_commit_c18cbee",
         "lastMaterialChangeAt": "2026-08-05T15:57:57+10:00"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -23296,5 +23296,5 @@
       "programIds": []
     }
   ],
-  "checksum": "e703dcfb7eb4ab5a2993fa08663143369ecc826f421550eea7fada270f3212f3"
+  "checksum": "00a696cc17d18c2e1492cd9b4cbcd1fe2df67d724aed0c3c84c1492c0deb5fb3"
 }

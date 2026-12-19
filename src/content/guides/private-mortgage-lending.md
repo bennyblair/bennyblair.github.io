@@ -43,7 +43,7 @@ Emet Capital helps business owners, property investors, and developers compare w
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — when a second registered mortgage may be more suitable than a first mortgage refinance.
 - **[Commercial Property Loans Guide](/resources/guides/commercial-property-loans-australia-complete-guide)** — mainstream commercial property loan assessment context.
 - **[Commercial Property Refinancing](/services/refinancing-solutions)** — refinancing options when the goal is a longer-term debt structure.
-- **[Caveat Loans Australia](/resources/guides/caveat-loans-australia-complete-guide)** — short-term property-backed funding where speed is the main driver.
+- **[Caveat Loans Australia](/services/first-second-mortgages)** — short-term property-backed funding where speed is the main driver.
 
 ## At a Glance
 

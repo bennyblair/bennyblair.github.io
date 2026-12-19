@@ -115,7 +115,7 @@ A lender will usually consider:
 - The proposed repayment source.
 - The fallback position if the first exit is delayed.
 
-For asset-heavy SMEs, [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) may be an important part of the discussion. For property-backed borrowers, [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) may be relevant depending on urgency and structure.
+For asset-heavy SMEs, [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance) may be an important part of the discussion. For property-backed borrowers, [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), or [caveat loans](/services/first-second-mortgages) may be relevant depending on urgency and structure.
 
 ## Common SME Use Cases
 
@@ -135,7 +135,7 @@ For businesses funding stock or import cycles, guides on [inventory finance](/re
 
 Private credit may be considered where a business needs to stabilise ATO arrears, creditor pressure, or enforcement risk. It should be approached carefully because refinancing tax debt only makes sense if the business can meet future obligations.
 
-For more detail, see [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners), [ATO GIC refinancing](/resources/guides/ato-gic-is-no-longer-deductible-should-businesses-refinance-tax-debt), and [caveat loan emergency business funding](/resources/guides/caveat-loan-emergency-business-funding).
+For more detail, see [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners), [ATO GIC refinancing](/resources/guides/ato-gic-is-no-longer-deductible-should-businesses-refinance-tax-debt), and [caveat loan emergency business funding](/services/first-second-mortgages).
 
 ### Business acquisitions and partner buyouts
 

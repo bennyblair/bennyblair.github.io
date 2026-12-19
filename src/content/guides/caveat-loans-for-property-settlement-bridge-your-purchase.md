@@ -25,11 +25,11 @@ This guide explains when caveat finance can help with settlement, when [bridging
 
 ### Related In-Depth Guides
 
-- **[Complete Caveat Loans Guide](/resources/guides/caveat-loans-australia-complete-guide)** — The main guide to caveat loan structure, risks, documents, and exits.
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)** — Useful when the settlement pressure is urgent and property-backed timing matters.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — How borrowers plan repayment before taking short-term caveat finance.
+- **[Complete Caveat Loans Guide](/services/first-second-mortgages)** — The main guide to caveat loan structure, risks, documents, and exits.
+- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)** — Useful when the settlement pressure is urgent and property-backed timing matters.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — How borrowers plan repayment before taking short-term caveat finance.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** — A broader property bridge option where there is more time to document the loan.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — How caveat security compares with registered second mortgage security.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — How caveat security compares with registered second mortgage security.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — Longer-term commercial property finance context after a settlement bridge.
 
 ## At a Glance
@@ -46,7 +46,7 @@ This guide explains when caveat finance can help with settlement, when [bridging
 
 This guide is for commercial borrowers, property investors, and developers who need to understand whether caveat finance can bridge a property settlement deadline.
 
-It may be relevant if you have a purchase contract, a funding delay, equity in another property, and a clear plan for repaying the short-term loan. It is also useful if you are comparing [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), [private lending](/resources/guides/what-is-private-lending-australia), second mortgages, and standard bridging finance.
+It may be relevant if you have a purchase contract, a funding delay, equity in another property, and a clear plan for repaying the short-term loan. It is also useful if you are comparing [caveat loans](/services/first-second-mortgages), [private lending](/resources/guides/what-is-private-lending-australia), second mortgages, and standard bridging finance.
 
 It is not a guide for consumer borrowing or personal financial decisions. Emet Capital works with eligible business borrowers seeking commercial lending solutions.
 
@@ -90,7 +90,7 @@ A caveat loan may be used where the lender is comfortable taking caveat security
 
 Second mortgages can be useful when there is existing first mortgage debt and enough remaining equity. They may involve more documentation and coordination with the existing lender, but they can provide clearer mortgage security.
 
-If you are deciding between the two, compare urgency, property title position, existing lender requirements, loan size, legal timing, and the exit. The comparison is explained in more detail in the [caveat loan vs second mortgage guide](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you).
+If you are deciding between the two, compare urgency, property title position, existing lender requirements, loan size, legal timing, and the exit. The comparison is explained in more detail in the [caveat loan vs second mortgage guide](/services/first-second-mortgages).
 
 ## What Lenders Assess Before Funding a Settlement Gap
 
@@ -197,10 +197,10 @@ If standard lending can meet the deadline and structure the loan properly, it ma
 
 ## Related Guides
 
-- [Complete Caveat Loans Guide](/resources/guides/caveat-loans-australia-complete-guide)
-- [Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
+- [Complete Caveat Loans Guide](/services/first-second-mortgages)
+- [Caveat Loan Emergency Business Funding](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
 - [Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)
-- [Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat Loan vs Second Mortgage](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

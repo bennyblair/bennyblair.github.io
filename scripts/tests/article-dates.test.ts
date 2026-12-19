@@ -90,13 +90,80 @@ function expectedVisibleUpdateSlugs(): string[] {
     .sort();
 }
 
-test("JSON-LD dateModified is reviewedDate when present, otherwise the publish date", () => {
+const FROZEN_NOW = new Date("2026-12-19T12:00:00Z");
+
+test("JSON-LD dateModified is the publication date when there is no substantive review", () => {
+  assert.equal(resolveArticleDateModified({ date: "2025-10-17" }, FROZEN_NOW), "2025-10-17");
   assert.equal(
-    resolveArticleDateModified({ date: "2025-10-17", reviewedDate: "2026-10-13T22:06:06Z" }),
+    resolveArticleDateModified({ date: "2025-10-17", reviewedDate: "2026-10-13T22:06:06Z" }, FROZEN_NOW),
+    "2025-10-17",
+  );
+  assert.equal(
+    resolveArticleDateModified({ date: "2025-10-17", reviewedDate: "" }, FROZEN_NOW),
+    "2025-10-17",
+  );
+  assert.equal(
+    getArticlePublicationLabels({ date: "2025-10-17", reviewedDate: "2026-05-15" }, FROZEN_NOW).dateModified,
+    "2025-10-17",
+  );
+});
+
+test("JSON-LD dateModified uses canonical content-repair reviewedAt when it is later than publication", () => {
+  assert.equal(
+    resolveArticleDateModified(
+      {
+        date: "2025-10-17",
+        reviewedBy: CANONICAL,
+        reviewedAt: "2026-10-13T22:06:06Z",
+      },
+      FROZEN_NOW,
+    ),
     "2026-10-13T22:06:06Z",
   );
-  assert.equal(resolveArticleDateModified({ date: "2025-10-17" }), "2025-10-17");
-  assert.equal(resolveArticleDateModified({ date: "2025-10-17", reviewedDate: "" }), "2025-10-17");
+});
+
+test("JSON-LD dateModified ignores non-substantive bulk audit review stamps", () => {
+  assert.ok(RETIREABLE_AUTOMATED_REVIEWERS.length >= 5);
+  for (const reviewedBy of RETIREABLE_AUTOMATED_REVIEWERS) {
+    assert.equal(
+      resolveArticleDateModified(
+        {
+          date: "2025-10-17",
+          reviewedBy,
+          reviewedAt: "2026-10-13T22:06:06Z",
+          reviewedDate: "2026-10-13T22:06:06Z",
+        },
+        FROZEN_NOW,
+      ),
+      "2025-10-17",
+      reviewedBy,
+    );
+  }
+});
+
+test("JSON-LD dateModified ignores future reviewedAt even for the canonical repair reviewer", () => {
+  assert.equal(
+    resolveArticleDateModified(
+      {
+        date: "2025-10-17",
+        reviewedBy: CANONICAL,
+        reviewedAt: "2027-06-01T00:00:00Z",
+      },
+      FROZEN_NOW,
+    ),
+    "2025-10-17",
+  );
+  assert.equal(
+    getVisibleArticleUpdateDate(
+      {
+        date: "2025-10-17",
+        reviewedBy: CANONICAL,
+        reviewedAt: "2027-06-01T00:00:00Z",
+      },
+      FROZEN_NOW,
+    ),
+    null,
+  );
 });
 
 test("formats article dates in Australia/Sydney as D Month YYYY", () => {
@@ -243,7 +310,7 @@ test("second-mortgage equity guide shows Updated from canonical reviewedAt", () 
   assert.ok(article, "expected the second-mortgage equity guide in the content index");
   assert.equal(article.reviewedBy, CANONICAL);
   const labels = getArticlePublicationLabels(article);
-  assert.equal(labels.dateModified, article.reviewedDate);
+  assert.equal(labels.dateModified, article.reviewedAt);
   assert.equal(labels.dateModified, "2026-10-13T22:06:06Z");
   assert.equal(labels.publishedText, "Published 17 October 2025");
   assert.equal(labels.publishedDateTime, "2025-10-17");

@@ -167,7 +167,7 @@ If property security is central to the file, the [commercial property loans guid
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: foundation guide to private commercial lending.
 - **[Private Debt vs Private Lending](/resources/guides/private-debt-vs-private-lending-australia)**: terminology and structure differences.
 - **[Business Lenders Australia for Urgent Settlement](/resources/guides/business-lenders-australia-urgent-settlement)**: lender comparison context under deadline pressure.
-- **[Caveat Loan Emergency Business Funding](/resources/guides/caveat-loan-emergency-business-funding)**: short-term property-backed funding under urgency.
+- **[Caveat Loan Emergency Business Funding](/services/first-second-mortgages)**: short-term property-backed funding under urgency.
 
 ## Frequently Asked Questions
 

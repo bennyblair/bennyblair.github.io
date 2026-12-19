@@ -24,7 +24,7 @@ Getting a second mortgage for business purposes means using available property e
 
 For Australian business owners, developers, and property investors, a second mortgage is usually considered when there is a defined business purpose and the first mortgage is not the right facility to change. That might be because the first loan has favourable terms, a refinance would take too long, the bank will not increase the facility, or the borrower needs a short-term commercial solution.
 
-This guide explains how getting a second mortgage works, who it may suit, what lenders assess, which documents matter, when not to use one, and how to compare it with [private lending](/resources/guides/what-is-private-lending-australia), [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [commercial property refinance](/services/refinancing-solutions).
+This guide explains how getting a second mortgage works, who it may suit, what lenders assess, which documents matter, when not to use one, and how to compare it with [private lending](/resources/guides/what-is-private-lending-australia), [caveat loans](/services/first-second-mortgages), [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), and [commercial property refinance](/services/refinancing-solutions).
 
 ### Related In-Depth Guides
 
@@ -100,7 +100,7 @@ It may also be the wrong structure when a full refinance is cheaper and practica
 
 ## Second Mortgage vs Caveat Loan
 
-A second mortgage is a registered mortgage behind the first mortgage. A [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) usually relies on a caveat interest and may be considered where speed is the dominant issue and the file suits that narrower structure.
+A second mortgage is a registered mortgage behind the first mortgage. A [caveat loan](/services/first-second-mortgages) usually relies on a caveat interest and may be considered where speed is the dominant issue and the file suits that narrower structure.
 
 ## Second Mortgage vs Full Refinance
 

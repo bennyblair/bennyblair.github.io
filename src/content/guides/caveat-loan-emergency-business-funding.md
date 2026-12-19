@@ -32,7 +32,7 @@ featuredImageAlt: "Urgent business funding options for ATO debt and cash-flow pr
 
 > **Direct answer:** Urgent business funding may help a viable business meet a defined deadline, but only when the amount, creditor consequence, repayment capacity, available security and exit are evidenced. The first step is to triage the obligation and contact the creditor or ATO where appropriate. Borrowing is not a substitute for fixing recurring losses or insolvency risk.
 
-This page owns emergency-file triage across ATO, payroll, supplier and settlement pressure. The [ATO tax debt finance guide](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) covers tax-specific options in more depth; the [caveat loans guide](/resources/guides/caveat-loans-australia-complete-guide) explains the security product.
+This page owns emergency-file triage across ATO, payroll, supplier and settlement pressure. The [ATO tax debt finance guide](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) covers tax-specific options in more depth; the [caveat loans guide](/services/first-second-mortgages) explains the security product.
 
 ## The emergency funding triage
 
@@ -102,7 +102,7 @@ For property-backed funding, include the consequence of enforcement against the 
 6. Document the primary and fallback exits.
 7. Give lender and lawyer the same facts.
 
-See [caveat loan exit strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) before accepting a short-term maturity.
+See [caveat loan exit strategies](/services/first-second-mortgages) before accepting a short-term maturity.
 
 ## Illustrative emergency file — not a client outcome
 
@@ -141,8 +141,8 @@ Where ATO debt, creditor enforcement or insolvency concerns are involved, obtain
 ## Related Guides
 
 - [ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)
-- [Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)
-- [Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)
+- [Urgent Caveat Loans](/services/first-second-mortgages)
+- [Caveat Loan Exit Strategies](/services/first-second-mortgages)
 - [first and second mortgages page](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

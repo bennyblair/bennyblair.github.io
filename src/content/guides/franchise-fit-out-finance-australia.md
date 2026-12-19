@@ -113,7 +113,7 @@ The [working capital loans guide](/resources/guides/working-capital-loans-for-sm
 
 Some fit-out costs are difficult to fund cleanly because they become attached to the premises or have limited resale value. A lender may prefer property-backed or asset-backed security where the amount is larger, the opening deadline is tight, or the borrower wants one facility for mixed costs.
 
-This can involve business assets, receivables, or real property depending on the borrower position. Property-backed finance may open lender appetite, but it increases risk and should be matched to a clear exit strategy. Borrowers should compare [private lending](/resources/guides/what-is-private-lending-australia), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) before choosing a short-term secured path.
+This can involve business assets, receivables, or real property depending on the borrower position. Property-backed finance may open lender appetite, but it increases risk and should be matched to a clear exit strategy. Borrowers should compare [private lending](/resources/guides/what-is-private-lending-australia), [second mortgages for business](/resources/guides/second-mortgages-for-business-guide), and [caveat loans](/services/first-second-mortgages) before choosing a short-term secured path.
 
 This is most relevant where the fit-out is part of a larger commercial transaction, such as acquiring an existing site, relocating into larger premises, or funding a multi-site rollout.
 

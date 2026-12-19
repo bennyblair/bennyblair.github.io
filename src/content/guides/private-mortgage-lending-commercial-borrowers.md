@@ -112,7 +112,7 @@ A caveat loan is usually more urgent and narrower than a private mortgage facili
 
 The practical distinction is risk and timing. A caveat structure may be faster where the file is simple and urgent. A mortgage-backed private loan may offer a clearer structure where there is enough time for documentation, valuation, legal work, and settlement coordination.
 
-Borrowers comparing these options should also review [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) because the same issues often arise: priority, consent, equity, timing, and exit certainty.
+Borrowers comparing these options should also review [caveat loan vs second mortgage](/services/first-second-mortgages) because the same issues often arise: priority, consent, equity, timing, and exit certainty.
 
 ## Private Mortgage Lending vs Second Mortgages
 

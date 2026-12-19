@@ -271,10 +271,6 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
   for (const sourcePath of listed) {
     const meta = filesByPath.get(sourcePath);
     const contents = readDisk(sourcePath);
-    const diskState = classifyHumaniseFileBytes(contents, meta, classifyOptions);
-    if (diskState === "drift") {
-      failures.push(`${sourcePath}: on-disk bytes drifted from beforeSha256 and afterSha256`);
-    }
 
     let previous;
     try {
@@ -285,11 +281,23 @@ export function collectHumaniseApplicationCheckFailures(data, options = {}) {
     }
     baseContentsByPath.set(sourcePath, previous);
     const baseState = classifyHumaniseFileBytes(previous, meta, classifyOptions);
+    const diskState = classifyHumaniseFileBytes(contents, meta, {
+      ...classifyOptions,
+      appliedContents: previous,
+    });
     baseStateByPath.set(sourcePath, baseState);
+    if (diskState === "drift") {
+      failures.push(`${sourcePath}: on-disk bytes drifted from beforeSha256 and afterSha256`);
+    }
     if (baseState === "drift") {
       failures.push(`${sourcePath}: ${baseLabel} bytes drifted from beforeSha256 and afterSha256`);
     }
-    if (baseState === "applied" && diskState !== "applied" && diskState !== "superseded") {
+    if (
+      baseState === "applied"
+      && diskState !== "applied"
+      && diskState !== "superseded"
+      && diskState !== "link-only"
+    ) {
       failures.push(`${sourcePath}: applied file must match afterSha256 exactly`);
     }
 

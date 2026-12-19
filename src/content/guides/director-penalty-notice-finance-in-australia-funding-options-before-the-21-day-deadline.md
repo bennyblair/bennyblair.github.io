@@ -44,7 +44,7 @@ For Emet Capital, the practical question is simple: can finance create enough br
 - **[ATO Garnishee Notice Finance for Australian Businesses](/resources/guides/ato-garnishee-notice-finance-for-australian-businesses)** - what changes when the ATO moves from arrears to collection action.
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)** - how private lending works for urgent commercial situations.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** - cash-flow funding structures for Australian businesses.
-- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** - fast property-secured finance where timing is critical.
+- **[Caveat Loans in Australia](/services/first-second-mortgages)** - fast property-secured finance where timing is critical.
 - **[Business Debt Consolidation in Australia](/resources/guides/business-debt-consolidation-australia)** - consolidating multiple business liabilities into a more manageable structure.
 
 ## What Is a Director Penalty Notice?
@@ -75,7 +75,7 @@ A useful rule is to split the response into three tracks: adviser advice, ATO en
 
 Finance can help when the underlying business is viable, the ATO debt is defined, and there is a credible exit strategy. In that situation, short-term funding may give the director time to pay the liability, replace urgent tax debt with a structured commercial facility, or prevent a collection action from damaging business cash flow.
 
-Common use cases include a profitable business with a temporary cash-flow gap, a property-backed borrower awaiting settlement proceeds, or a director who needs to clear tax pressure before refinancing through a longer-term lender. Where property security is available and the timeline is compressed, a [caveat loan](/resources/guides/caveat-loans-australia-complete-guide) may be considered as one possible short-term structure.
+Common use cases include a profitable business with a temporary cash-flow gap, a property-backed borrower awaiting settlement proceeds, or a director who needs to clear tax pressure before refinancing through a longer-term lender. Where property security is available and the timeline is compressed, a [caveat loan](/services/first-second-mortgages) may be considered as one possible short-term structure.
 
 Funding can also help when a business needs to protect supplier confidence, payroll continuity or trading licences while an adviser negotiates the tax position. The objective is not to hide the problem. The objective is to turn a forced timeline into a controlled commercial response.
 
@@ -170,6 +170,6 @@ Directors should speak to their accountant, tax adviser or lawyer immediately, t
 - **[ATO Garnishee Notice Finance for Australian Businesses](/resources/guides/ato-garnishee-notice-finance-for-australian-businesses)**
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**
-- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)**
+- **[Caveat Loans in Australia](/services/first-second-mortgages)**
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

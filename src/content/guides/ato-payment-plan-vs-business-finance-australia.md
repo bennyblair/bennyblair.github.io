@@ -80,7 +80,7 @@ Business finance may be considered when the ATO debt is part of a wider commerci
 
 Finance can also be considered when an ATO plan has already failed or where the required instalments are not realistic for the business. In those cases, the question becomes whether a structured facility can reduce immediate pressure while the business repairs cash flow.
 
-The common options include [working capital loans](/resources/guides/working-capital-loans-for-smes), secured business loans, [business loans secured by residential property](/resources/guides/business-loans-secured-by-residential-property-in-australia), [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), second mortgages, refinance, or broader [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide).
+The common options include [working capital loans](/resources/guides/working-capital-loans-for-smes), secured business loans, [business loans secured by residential property](/resources/guides/business-loans-secured-by-residential-property-in-australia), [caveat loans](/services/first-second-mortgages), second mortgages, refinance, or broader [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide).
 
 ## Decision Framework: Which Option Is Cleaner?
 

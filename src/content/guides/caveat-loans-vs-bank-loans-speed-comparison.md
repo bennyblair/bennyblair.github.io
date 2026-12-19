@@ -121,7 +121,7 @@ This comprehensive caveat loan comparison examines approval speeds, cost structu
 
 ---
 
-> **📖 Series Context**: This guide is part of the **Caveat Loans** series. For a complete overview, see the [Complete Caveat Loans Guide](/resources/guides/caveat-loans-australia-complete-guide).
+> **📖 Series Context**: This guide is part of the **Caveat Loans** series. For a complete overview, see the [Complete Caveat Loans Guide](/services/first-second-mortgages).
 
 ### At a Glance
 
@@ -146,7 +146,7 @@ Initial assessment occurs within 2-6 hours of application submission, with indic
 
 Property valuation uses desktop assessments or automated models rather than physical inspections, enabling same-day value determination. Caveat lodgment proceeds immediately upon approval, with electronic systems enabling same-day registration in most Australian jurisdictions.
 
-Understanding [caveat loans in Australia](/resources/guides/caveat-loans-australia-complete-guide) provides comprehensive detail on how these ultra-fast facilities work and when they make financial sense despite premium pricing.
+Understanding [caveat loans in Australia](/services/first-second-mortgages) provides comprehensive detail on how these ultra-fast facilities work and when they make financial sense despite premium pricing.
 
 ### Bank Loan Timeline
 

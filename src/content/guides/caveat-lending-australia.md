@@ -26,15 +26,15 @@ Caveat lending is short-term, business-purpose finance where a lender's interest
 
 The key point is simple: caveat lending is not just a fast loan. It is a property-backed structure that depends on title position, equity, legal documentation, borrower consent, loan purpose, and exit strategy. If any of those pieces are weak, speed can create risk rather than solve the problem.
 
-For context, compare this guide with the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide), the guide to [short-term caveat loans](/resources/guides/short-term-caveat-loans-australia), and the broader [private lending Australia guide](/resources/guides/what-is-private-lending-australia). This article is general information only and not financial advice.
+For context, compare this guide with the [caveat loans Australia guide](/services/first-second-mortgages), the guide to [short-term caveat loans](/resources/guides/short-term-caveat-loans-australia), and the broader [private lending Australia guide](/resources/guides/what-is-private-lending-australia). This article is general information only and not financial advice.
 
 ### Related In-Depth Guides
 
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)** — the main pillar guide for business caveat loan structures, risks, and exits.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)** — the main pillar guide for business caveat loan structures, risks, and exits.
 - **[Short-Term Caveat Loans](/resources/guides/short-term-caveat-loans-australia)** — how short-tenor caveat facilities are assessed and repaid.
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — practical ways borrowers plan repayment before settlement.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — when a registered second mortgage may be more appropriate.
-- **[Urgent Caveat Loans](/resources/guides/urgent-caveat-loans)** — what changes when timing pressure is the main driver.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — practical ways borrowers plan repayment before settlement.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — when a registered second mortgage may be more appropriate.
+- **[Urgent Caveat Loans](/services/first-second-mortgages)** — what changes when timing pressure is the main driver.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)** — broader commercial property finance context.
 
 ### At a Glance
@@ -66,7 +66,7 @@ The loan process usually starts with the borrower explaining the purpose, securi
 
 If the file is acceptable, legal documents are prepared and the caveat can be lodged. Funds are then advanced under the agreed commercial terms. The caveat is removed when the facility is repaid and discharge requirements are satisfied.
 
-Caveat lending is often compared with [quick caveat loans](/resources/guides/quick-caveat-loans-48-hour-settlement-possible), but speed depends on the file. Clean ownership, simple title, complete documents, and a realistic exit usually matter more than the headline promise of fast funding.
+Caveat lending is often compared with [quick caveat loans](/services/first-second-mortgages), but speed depends on the file. Clean ownership, simple title, complete documents, and a realistic exit usually matter more than the headline promise of fast funding.
 
 ## When Caveat Lending May Be Used
 
@@ -135,7 +135,7 @@ Caveat lending is only one secured commercial finance option. The right structur
 | Bridging finance | Funding is needed between purchase, sale, refinance, or development milestones. | The bridge must have a defined repayment event. |
 | Refinance | There is time to replace or restructure debt. | Slower process, more documentation, and valuation conditions. |
 
-For direct comparison, see [caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you) and [private lending vs bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better). These comparisons help borrowers avoid choosing a caveat facility simply because it sounds fast.
+For direct comparison, see [caveat loan vs second mortgage](/services/first-second-mortgages) and [private lending vs bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better). These comparisons help borrowers avoid choosing a caveat facility simply because it sounds fast.
 
 ## Exit Planning: The Most Important Part
 
@@ -186,8 +186,8 @@ Once the facility is repaid and discharge requirements are met, the caveat is re
 
 ## Related Guides
 
-- **[Caveat Loan Exit Strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance)** — plan repayment before relying on short-term secured funding.
-- **[Caveat Loan vs Second Mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)** — compare two common property-backed structures.
+- **[Caveat Loan Exit Strategies](/services/first-second-mortgages)** — plan repayment before relying on short-term secured funding.
+- **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)** — compare two common property-backed structures.
 - **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — understand non-bank commercial lending options.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)** — compare longer-term refinance pathways after urgent funding.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)** — review business cash-flow alternatives.

@@ -99,7 +99,7 @@ Exit means how the debt reduces over time. The exit may be ordinary amortisation
 
 A bank may suit clean consolidation where trading history is strong, tax is up to date, security is simple, and the business can pass standard policy. A non-bank lender may suit files with timing pressure, limited history, or a more flexible security mix.
 
-Private lending may be relevant where the business has strong security and a genuine commercial purpose but cannot wait for a standard process. It should still have a clear exit. Borrowers should compare this with [short-term property loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance) and [caveat loan exit strategies](/resources/guides/caveat-loan-exit-strategies-how-to-repay-or-refinance) before using very short-term secured debt.
+Private lending may be relevant where the business has strong security and a genuine commercial purpose but cannot wait for a standard process. It should still have a clear exit. Borrowers should compare this with [short-term property loans](/resources/guides/short-term-property-loans-when-you-need-fast-finance) and [caveat loan exit strategies](/services/first-second-mortgages) before using very short-term secured debt.
 
 ## Practical Example: Consolidating Short-Term Business Debt
 

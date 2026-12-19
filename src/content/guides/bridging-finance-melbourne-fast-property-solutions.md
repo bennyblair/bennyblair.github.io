@@ -33,7 +33,7 @@ Use this page to understand where fast settlement or refinance timing can realis
 - **[Commercial Property Finance Melbourne](/resources/guides/commercial-property-finance-melbourne-local-expert-hub)** — local Melbourne commercial finance context.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — how private lenders differ from banks when timing is tight.
 - **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — the settlement milestones that create funding pressure.
-- **[Caveat Loans in Australia](/resources/guides/caveat-loans-australia-complete-guide)** — an urgent alternative where a caveat structure is more suitable.
+- **[Caveat Loans in Australia](/services/first-second-mortgages)** — an urgent alternative where a caveat structure is more suitable.
 - **[Melbourne Bridging Finance Service Page](/services/bridging-finance/cities/melbourne)** — Local conversion page for Melbourne borrowers with a live transaction.
 
 ## At a Glance
@@ -78,7 +78,7 @@ Melbourne commercial borrowers often use bridging finance for settlement timing 
 
 Developers may use a bridge when residual stock is being sold but proceeds are not yet available. Investors may use one when repositioning a property, negotiating a refinance, or waiting for lease documentation to satisfy a longer-term lender.
 
-For buyers comparing funding choices, it helps to understand the difference between a bridge, a caveat loan, a second mortgage, and a full commercial mortgage. [First and second mortgages for business](/resources/guides/second-mortgages-for-business-guide) explains how registered mortgage security can sit behind or ahead of other debt, while [caveat loans](/resources/guides/caveat-loans-australia-complete-guide) explains a faster but narrower style of property-backed funding.
+For buyers comparing funding choices, it helps to understand the difference between a bridge, a caveat loan, a second mortgage, and a full commercial mortgage. [First and second mortgages for business](/resources/guides/second-mortgages-for-business-guide) explains how registered mortgage security can sit behind or ahead of other debt, while [caveat loans](/services/first-second-mortgages) explains a faster but narrower style of property-backed funding.
 
 ## What Lenders Assess First
 

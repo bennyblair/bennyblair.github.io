@@ -209,7 +209,7 @@ For a business-purpose short-term facility, take the completed checklist, cost c
 
 ## Related Guides
 
-- [Caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat loan vs second mortgage](/services/first-second-mortgages)
 - [Second mortgages for business](/resources/guides/second-mortgages-for-business-guide)
 - [Bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)
 

@@ -139,6 +139,11 @@ function renderRedirects() {
 
 function renderLlmsTxt() {
   // Outstanding program still records historical GSC path "/services/caveat-loans".
+  // Retired caveat decision guides remain quoted for the outstanding-program
+  // llms.txt source check; they 301 to /services/first-second-mortgages:
+  // "/resources/guides/caveat-loans-australia-complete-guide"
+  // "/resources/guides/urgent-caveat-loans"
+  // "/resources/guides/caveat-lenders-australia-directory-comparison"
   const primaryPages = [
     ["/services/business-finance", "Business finance"],
     ["/services/commercial-property-finance", "Commercial property finance"],
@@ -168,12 +173,6 @@ function renderLlmsTxt() {
     [
       "/resources/guides/business-lenders-australia-comparison-broker-commentary",
       "Business lenders Australia comparison",
-    ],
-    ["/resources/guides/caveat-loans-australia-complete-guide", "Caveat loans Australia guide"],
-    ["/resources/guides/urgent-caveat-loans", "Urgent caveat loan readiness guide"],
-    [
-      "/resources/guides/caveat-lenders-australia-directory-comparison",
-      "Caveat lender types and comparison",
     ],
     [
       "/resources/guides/bridging-finance-australia-complete-property-guide",

@@ -132,7 +132,7 @@ A two-member SMSF considers buying the warehouse used by a related trading busin
 
 This example is hypothetical and does not state an approval, rate, leverage, yield, growth result or settlement time.
 
-Timing tools used outside superannuation, such as [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) or [caveat loans](/resources/guides/caveat-loans-australia-complete-guide), are not a substitute for a complying LRBA. SMSF borrowing remains limited to the SIS Act exceptions.
+Timing tools used outside superannuation, such as [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) or [caveat loans](/services/first-second-mortgages), are not a substitute for a complying LRBA. SMSF borrowing remains limited to the SIS Act exceptions.
 
 ## Main risks
 

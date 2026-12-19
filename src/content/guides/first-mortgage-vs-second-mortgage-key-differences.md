@@ -154,6 +154,6 @@ Use the [first and second mortgages service](/services/first-second-mortgages) w
 - [What is a second mortgage?](/resources/guides/what-is-a-second-mortgage)
 - [Second mortgages for business](/resources/guides/second-mortgages-for-business-guide)
 - [Second mortgage without refinancing your first mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)
-- [Caveat loan vs second mortgage](/resources/guides/caveat-loan-vs-second-mortgage-which-is-right-for-you)
+- [Caveat loan vs second mortgage](/services/first-second-mortgages)
 
 This article is for informational purposes only and does not constitute financial advice. It is not legal or tax advice.

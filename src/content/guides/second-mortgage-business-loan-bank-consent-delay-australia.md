@@ -155,7 +155,7 @@ It may also be the wrong fit where the funding deadline will pass before consent
 
 Lodging a caveat does not erase restrictions in existing loan or mortgage documents. If consent is required for the proposed transaction, changing the label or security structure does not necessarily remove that requirement. Independent legal advice should confirm the position.
 
-For general background, read the [Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide). Where the timing gap relates to an incoming sale or refinance, [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide) may also be relevant, subject to lender and legal assessment.
+For general background, read the [Caveat Loans Australia Complete Guide](/services/first-second-mortgages). Where the timing gap relates to an incoming sale or refinance, [bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide) may also be relevant, subject to lender and legal assessment.
 
 ## Practical Example: A Stock Purchase Deadline
 
@@ -195,7 +195,7 @@ A full refinance may be one option, but it changes the entire senior facility an
 - **First Mortgagee Consent Delay: Caveat Loan vs Second Mortgage**: a detailed fallback comparison.
 - **[Priority Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: priority terms and why they matter.
 - **[How To Get a Business Loan in Australia](/resources/guides/how-to-get-a-business-loan-australia)**: broader business-purpose funding preparation.
-- **[Caveat Loans Australia Complete Guide](/resources/guides/caveat-loans-australia-complete-guide)**: caveat finance fundamentals and legal risk points.
+- **[Caveat Loans Australia Complete Guide](/services/first-second-mortgages)**: caveat finance fundamentals and legal risk points.
 
 ## The Bottom Line
 
