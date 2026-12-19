@@ -1,235 +1,129 @@
 ---
-title: "First Mortgage Loans: Understanding Primary Property Finance"
-description: "Understanding first mortgage loans for commercial property. Learn how primary lending works, LVR limits, rates and when first mortgages suit your business financing needs."
+title: "First Mortgage Business Loans in Australia: Commercial Property Finance Guide"
+description: "What a first mortgage business loan is in Australia, how commercial or investment property can be first-ranking security, and how a broker compares lender options."
 date: "2025-11-02"
 category: "Guides"
-readingTime: 12
+readingTime: 10
 author: "Ben"
-reviewed_date: "2026-05-15"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
 keywords:
+  - "first mortgage business loan"
+  - "first mortgage business loans"
   - "first mortgage loans"
   - "primary property finance"
   - "commercial first mortgage"
-  - "first mortgage rates"
   - "business property loans"
+metaTitle: "First Mortgage Business Loans in Australia"
+metaDescription: "What a first mortgage business loan is in Australia, how property is used as first-ranking security, and how a broker compares bank, non-bank and private options."
+primaryQuery: "first mortgage business loan"
+searchIntent: "informational"
+designatedServicePage: "/services/first-second-mortgages"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-19T22:15:00.000Z"
+expiresAt: "2027-06-17T22:15:00.000Z"
+featuredImage: "/images/articles/commercial-property-investor-loan-checklist.jpg"
+featuredImageAlt: "Commercial building facade on an Australian street; representative property photograph, not a client property."
+sources:
+  - label: "ASIC: Disputes about commercial loans"
+    url: "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "First Mortgage Loans: Understanding Primary Property Finance",
-  "description": "Understanding first mortgage loans for commercial property. Learn how primary lending works, LVR limits, rates and when first mortgages suit your business financing needs.",
-  "author": {
-    "@type": "Organization",
-    "name": "Emet Capital"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Emet Capital",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://emetcapital.com.au/images/emet-capital-logo.png"
-    }
-  },
-  "datePublished": "2025-11-02",
-  "dateModified": "2025-11-02"
-}
-</script>
+A first mortgage business loan in Australia is a business-purpose facility secured by a first-ranking registered mortgage over property. The lender's interest is recorded first on title, so sale or enforcement proceeds are applied to that debt before later-ranking claims. Business borrowers use commercial property, or investment property held for a business purpose, as that first-ranking security when buying, refinancing, or raising funds against an asset that can take a senior mortgage.
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can I get a first mortgage with limited business trading history?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Securing a first mortgage with less than two years trading history is challenging but possible. Lenders typically want 2+ years of financial statements to assess serviceability, but some will consider newer businesses with strong directors' guarantees, larger deposits (40-50% equity), or businesses in established industries with proven demand. Alternative lenders and private funders are more flexible than major banks for newer businesses."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What happens to my first mortgage if property values drop?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Your first mortgage remains in place regardless of property value changes, and you're still required to meet repayments according to your loan agreement. Lenders can't demand immediate repayment simply because property values decline, provided you maintain scheduled payments. However, falling values could affect refinancing options if your LVR increases beyond acceptable limits."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use a first mortgage to purchase property through my SMSF?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, SMSFs can use first mortgages to purchase commercial property under limited recourse borrowing arrangements. The structure requires a bare trust arrangement where the property is held separately from other SMSF assets, and the lender's recourse is limited to the purchased property. SMSF first mortgages typically have lower LVRs (60-70%) and require the property to meet superannuation investment rules."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does refinancing a first mortgage work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Refinancing involves applying for a new first mortgage with a different lender to pay out your existing first mortgage. The process mirrors obtaining an original first mortgage—the new lender conducts fresh valuations, serviceability assessments, and credit checks. If approved, the new lender pays out your existing first mortgage at settlement, and their security interest replaces the previous lender's position."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What's the difference between a first mortgage and a standard business loan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A first mortgage is specifically secured against property with registered security on the title, while standard business loans might be unsecured or secured against other assets like equipment, vehicles, or receivables. First mortgages offer lower rates (6.5-8.5%) compared to unsecured business loans (9-15%) because the lender's security position is stronger."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I have multiple first mortgages across different properties?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, you can hold first mortgages on multiple properties simultaneously, with each first mortgage secured solely against its respective property. Each property has one first mortgage lender with first-priority security over that specific asset. Lenders assess each application independently, though they'll consider your overall debt position when evaluating serviceability."
-      }
-    }
-  ]
-}
-</script>
+Emet Capital is an Australian commercial finance broker, not a lender. It does not lend, fund, or approve credit. It gathers the security, entity, purpose and exit facts, then compares bank, non-bank and [private first-mortgage options](/resources/guides/what-is-private-lending-australia) for eligible business borrowers and presents terms for the borrower to decide. For a live file, start with [first and second mortgages arranged through a broker](/services/first-second-mortgages).
 
-# First Mortgage Loans: Understanding Primary Property Finance
+This page is general information on business-purpose first mortgage finance, including primary property finance for commercial assets. It is not a home loan guide and it is not an offer of consumer credit.
 
-When you're securing finance for commercial property, you'll likely encounter the term "[first mortgage](/resources/guides/second-mortgages-for-business-guide) loan." It's the most common form of property lending in Australia, but understanding how it works, and why it takes priority over other debts, can make a significant difference to your borrowing capacity and interest rate.
+## What Is a First Mortgage Business Loan?
 
-A first mortgage loan is a loan secured by a property where the lender holds first priority over the asset. If you default on repayments, that lender gets first claim on sale proceeds before any other creditors. This priority position means lenders typically offer lower interest rates and higher loan amounts compared to [second mortgages](/resources/guides/second-mortgages-for-business-guide) or unsecured finance.
+A first mortgage business loan is a loan used to fund a business, where the lender takes first-ranking security over property. "First" describes ranking on the title, not the borrower's first-ever loan. Only one first-ranking mortgage can sit against a given property at a time. Later mortgages, if any, rank behind it.
 
-For business owners and property investors, first mortgages represent the foundation of [commercial property](/resources/guides/commercial-property-loans-australia-complete-guide) finance. If you are purchasing an office building in Melbourne, a warehouse in Brisbane, or a retail space in Perth, your first mortgage will likely provide 60-70% of the property's value. The security position, loan terms, and interest rates all differ significantly from second-tier lending options.
+The security is usually the commercial property being bought or refinanced, or another commercial or investment property the borrower already holds. Primary property finance in this sense means the senior facility against that asset, not a second-ranking top-up and not an unsecured working-capital product. For broader commercial property finance, see the [commercial property loans Australia guide](/resources/guides/commercial-property-loans-australia-complete-guide).
 
-This guide explains how first mortgage loans work in the Australian commercial property market, what lenders look for when assessing applications, and how they compare to other financing structures. We'll cover everything from loan-to-value ratios to interest rate expectations, helping you determine whether a first mortgage suits your business financing strategy. Emet Capital offers [first and second mortgage solutions](/services/first-second-mortgages) for businesses seeking flexible property-backed finance.
+This page is for business-purpose borrowing only. [ASIC's information on disputes about commercial loans](https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans) is Information Sheet 207 (INFO 207). The laws, and the protections they provide to borrowers, differ depending on the purpose of the loan. The law provides the lowest level of protection to commercial loans, including loans to small businesses. Commercial loans are loans provided to companies and business owners. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA.
 
----
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Ranking does not make the loan cheap, fast, or certain. Property type, occupancy, title, existing debt, the borrower entity and the repayment plan still drive whether a lender will consider the file.
 
-> **📖 Series Context**: This guide is part of our **First & Second Mortgages** series. For a complete overview, see our [Definitive Guide to 1st & 2nd Mortgages for Business](/resources/guides/second-mortgages-for-business-guide).
+## Bank vs Non-Bank vs Private First Mortgage Business Loans
 
-### At a Glance
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) guidance on applying for a business loan includes shopping around. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
-| | |
-|---|---|
-| **Who this guide is for** | Business owners seeking primary property-secured lending |
-| **What it addresses** | First mortgage structures, LVRs, and qualification requirements for business purposes |
-| **When this is appropriate** | When purchasing property or refinancing with no existing mortgage debt |
-| **When it's NOT appropriate** | When there's an existing first mortgage you need to work around |
+There is no universal rate, fee or loan-size figure for any of these channels. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. Speed depends on a complete file, valuation, title work and the lender's own process. The table below is a practical comparison, not a quote.
 
----
+| Feature | Bank first mortgage | Non-bank first mortgage | Private first mortgage |
+|---|---|---|---|
+| Documentation | Full financials, valuation, credit and serviceability assessment | Still evidence-based; some lenders accept a narrower pack when the asset and purpose are clear | Often asset-led; still needs purpose, security, entity and a documented exit |
+| Speed | Policy and committee layers; slower when information is missing | Can move with fewer layers when the file is complete | Used when timing or structure sits outside bank policy; not a promised turnaround |
+| Asset flexibility | Strongest on standard commercial or investment property | Broader on some specialised or mixed-use assets | More flexible when the security or story does not fit bank templates |
+| Typical commercial use | Purchase or refinance of a straightforward commercial or investment property | Purchase, refinance or business-purpose funding where bank policy is a poor fit | First-ranking funding when banks will not take the file on policy, timing or asset grounds |
 
-## What Is a First Mortgage Loan?
+## First Mortgage Business Loans vs Second Mortgages
 
-A first mortgage loan is a debt secured against property where the lender registers their interest as the primary charge. This registration happens through the relevant state or territory's land titles office, creating a legal priority that protects the lender's position. When you take out a first mortgage, that lender's security interest appears before any other financial claims on the property title.
+A first mortgage business loan is the senior facility. A second mortgage sits behind an existing first mortgage and is generally repaid from enforcement or sale proceeds only after the first lender's secured claim and relevant costs. Use a new or refinanced first mortgage when the senior facility itself should change. Use a second mortgage when the existing first should stay, the need is defined, and usable equity and cash flow can support the extra debt.
 
-The "first" designation matters because it determines repayment priority if the property is sold or foreclosed. If your business defaults and the property sells for $2 million, the first mortgage lender receives their full amount owed before second mortgage lenders, unsecured creditors, or equity holders receive anything. This superior position allows first mortgage lenders to offer more competitive terms than subordinate debt providers.
+That ranking comparison is owned by [first mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences). For equity release without replacing the first facility, read [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [second mortgage without refinancing your first mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia). Emet Capital can help compare those structures on the same file; it does not lend either of them.
 
-In commercial property finance, first mortgages typically cover the primary purchase price or refinancing amount. A Sydney business buying a $3 million warehouse might secure a $2.1 million first mortgage at 7.2% interest, using the property itself as collateral. The lender's security is registered on the title, giving them legal recourse to the asset if repayments aren't met.
+## Illustrative Scenarios
 
-Most Australian commercial lenders only provide first mortgage finance. They won't take a secondary position behind another lender because the increased risk doesn't align with their lending policies. This means your first mortgage will usually come from a bank, credit union, or mainstream commercial lender, while [second mortgages](/resources/guides/second-mortgage-lenders-australia-directory) typically involve specialist finance providers or private lenders.
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees or loan-size numbers. They are not case studies, not completed transactions, and not an indication that a similar file would be approved.
 
-## How First Mortgages Differ from Second Mortgages
+**Illustrative scenario A: buying with first-ranking security.** A trading company wants to buy the warehouse it occupies. The property would be the first-ranking security for a business-purpose purchase loan. A broker compares bank, non-bank and private first-mortgage options against the entity, the occupancy story, the title position and a refinance or sale exit. The borrower still has to show how repayments will be met after settlement.
 
-The primary difference between first and second mortgages lies in their security position and the risk each lender assumes. A first mortgage holder gets paid first from sale proceeds, while a [second mortgage](/resources/guides/second-mortgages-for-business-guide) lender only receives payment after the first mortgage is fully satisfied. This fundamental distinction creates significant differences in lending terms, interest rates, and loan structures.
+**Illustrative scenario B: refinancing an existing first mortgage.** A business already has a first mortgage on an investment property used in its operations and wants to replace that senior facility, not add a second ranking. The work is a new first mortgage business loan: fresh valuation, serviceability and security documents, then payout of the outgoing first lender at settlement. Whether that path is available depends on the current lender's evidence, not on the previous loan existing.
 
-Interest rates reflect this risk differential. First mortgage rates for commercial property currently sit between 6.5-8.5% for most borrowers, depending on property type, location, and borrower strength. Second mortgage rates typically range from 9.5-15% or higher because lenders face greater potential loss if the property value drops or the business defaults.
+**Illustrative scenario C: extra capital while the first mortgage stays.** A business needs additional funds and wants to leave the existing first mortgage in place. That is a second-mortgage question, not a first mortgage business loan. The first lender's documents, consent or priority issues, remaining equity and the exit from the second-ranking debt all have to be checked before anyone treats it as extra senior capacity.
 
-Loan-to-value ratios also differ substantially. First mortgage lenders might advance 65-70% of a commercial property's value, sometimes reaching 80% for premium assets or strong borrowers. Second mortgage lenders typically cap their combined loan-to-value ratio (first mortgage plus second mortgage) at 75-85%, meaning they're lending into whatever equity remains after the first mortgage.
+## Borrower Readiness Checklist
 
-A Brisbane business might secure a $1.8 million first mortgage on a $3 million property at 7.5% interest. If they need additional capital, they could add a $450,000 [second mortgage](/resources/guides/second-mortgage-loan-equity-access-strategies) at 12% interest, bringing the total lending to $2.25 million (75% LVR). The second mortgage lender accepts higher risk because they're only protected by the remaining $750,000 equity buffer.
+A clearer first mortgage business loan enquiry usually includes the items below. Lenders still set their own requirements. Missing pieces delay assessment; they do not prove the file will fail.
 
-Documentation and approval processes also differ. First mortgage applications typically involve financial analysis, formal property valuations, and detailed serviceability assessments. Second mortgages often move faster with less documentation, but they compensate for streamlined processes with higher rates and fees. Both loan types serve different purposes in a business's capital structure.
+- **Security details.** Property address, ownership, title type, occupancy or lease position, existing mortgages or other interests, and any valuation or inspection material already held.
+- **Entity and ABN.** Company, trust or sole-trader structure, ABN, directors or trustees, and who will grant security or guarantees.
+- **Purpose of funds.** A plain-English business purpose: purchase, refinance, or another documented commercial use. Household or personal-purpose borrowing is outside this guide.
+- **Exit or serviceability profile.** How the loan will be repaid or refinanced, what income or lease evidence supports repayments, and what happens if a sale, refinance or trading result is delayed.
+- **Supporting documents.** Identification, financial reports, cash-flow information, contracts or leases, and existing facility statements where a refinance is proposed.
 
-## Typical First Mortgage Loan Terms and Rates
+## How a Broker Compares First Mortgage Options
 
-Commercial first mortgage interest rates in Australia currently range from 6.5% to 8.5% for most borrowers, though rates vary based on property type, location, borrower experience, and loan size. A well-established business buying an office building in a major CBD might secure rates around 6.8-7.2%, while a newer business purchasing a regional warehouse could see rates closer to 7.8-8.2%.
+Emet Capital's role on a first mortgage business loan is to prepare the file and compare third-party lenders. It does not lend, fund, approve or quote a rate. An enquiry starts a discussion about options, not an approval or a promised outcome. Call 0485 952 651 or use the [first and second mortgages](/services/first-second-mortgages) page to outline the security, purpose, timing and exit.
 
-Loan-to-value ratios for first mortgages typically max out at 65-70% for most commercial properties. Premium assets in high-demand locations, like retail spaces in established Melbourne shopping districts, might qualify for 75% LVR. Industrial properties, specialised assets, or properties in regional areas often face stricter limits around 60-65% LVR. Your deposit or equity requirement will be 30-40% of the property's value.
-
-Loan terms for commercial first mortgages generally span 5 to 25 years, with many lenders offering terms around 10-15 years. Unlike residential mortgages where 30-year terms are common, commercial lenders prefer shorter timeframes that align with business lifecycles and property market conditions. A Perth business buying a $2.5 million retail property might structure their $1.75 million first mortgage over 15 years at 7.4% interest.
-
-Interest-only periods of 1-5 years are common with commercial first mortgages, allowing businesses to manage cash flow during establishment or growth phases. After the interest-only period ends, loans convert to principal-and-interest repayments. Some borrowers refinance before this conversion, while others transition to full repayments as their business income increases.
-
-Fees typically include application fees ($1,000-$5,000), valuation costs ($2,000-$5,000 depending on property complexity), legal fees for documentation, and ongoing monthly or annual service fees. Lenders may also charge establishment fees around 0.5-1% of the loan amount. These costs add up quickly on larger loans, so factor them into your total borrowing calculations.
-
-## Who Should Consider a First Mortgage Loan?
-
-Business owners purchasing [commercial property](/resources/guides/commercial-property-development-finance) will almost always use a first mortgage as their primary financing tool. If you're buying your first office, warehouse, or retail space, a first mortgage provides the foundational funding that makes the purchase possible. A Brisbane consulting firm buying a $1.2 million office might secure an $840,000 first mortgage (70% LVR), using savings or other assets for the $360,000 deposit.
-
-Established businesses refinancing existing commercial property loans often switch to new first mortgages with better rates or terms. If you've built equity in your property or improved your business's financial position, refinancing your first mortgage could reduce your interest rate by 0.5-1.5%, saving thousands annually. The existing first mortgage is paid out and replaced with a new first mortgage from a different lender.
-
-Property investors expanding their commercial property portfolio will use first mortgages for each new acquisition. Unlike residential lending where servicing calculations across multiple properties can limit borrowing, commercial lending typically assesses each property's income independently. A Sydney investor might hold first mortgages on three separate commercial properties, each secured solely against its respective asset.
-
-Businesses needing maximum borrowing capacity at competitive rates should prioritise first mortgage finance over other options. Since first mortgages offer the lowest commercial property rates and highest LVRs, they provide the most cost-effective funding for substantial property purchases. Second mortgages or alternative finance might fill gaps, but shouldn't replace first mortgage lending where available.
-
-Self-managed super funds buying commercial property for retirement savings commonly use first mortgages, though [SMSF lending](/resources/guides/smsf-loans-for-commercial-property) has specific restrictions. An SMSF might secure a $700,000 first mortgage to purchase a $1 million commercial property, with the property leased back to the business owner's company. These structures require specialist advice but follow first mortgage principles.
-
-## The Application and Approval Process
-
-The first mortgage application process begins with financial documentation that demonstrates your business's ability to service the loan. Lenders typically require two years of financial statements, recent business activity statements, tax returns, and current bank statements showing trading history. A Melbourne business applying for a $1.5 million first mortgage would compile these documents alongside a detailed business plan explaining how the property supports their operations.
-
-Property valuation forms a critical component of first mortgage approval. Lenders engage registered valuers to assess the property's market value, condition, and income potential. The valuation determines the maximum loan amount through the LVR calculation. If a valuer assesses your Adelaide warehouse at $2.8 million but you've contracted to purchase it for $3 million, the lender will base their $1.96 million first mortgage on the lower valuation figure.
-
-Serviceability assessment examines whether your business generates sufficient income to meet loan repayments plus expenses. Lenders apply serviceability buffers, stress-testing repayments at rates 2-3% higher than the actual loan rate. They'll also consider existing debts, operational costs, and industry-specific factors. A construction business with variable cash flow faces stricter serviceability scrutiny than a medical practice with stable rental income.
-
-Security documentation includes the property title search, building inspections, environmental assessments, and insurance requirements. Lenders want confidence that the property is legally sound, structurally adequate, and appropriately insured. They'll also examine any encumbrances, easements, or restrictions that might affect the property's value or their security position.
-
-Approval timeframes for commercial first mortgages typically run 4-8 weeks from complete application to settlement, though complex scenarios can extend longer. Straightforward applications with strong financials and standard properties might receive conditional approval within 2-3 weeks. Working with experienced finance brokers can streamline the process by ensuring applications are properly structured and documented from the outset.
-
-## Key Considerations Before Committing
-
-Exit strategy planning matters significantly with first mortgage loans because commercial property isn't as liquid as residential real estate. Before committing to a 15-year first mortgage on a Perth warehouse, consider how you'll refinance or sell the property if your business circumstances change. Some commercial properties in specialised industries or regional locations can take 12-24 months to sell, which affects your flexibility.
-
-Interest rate structure, fixed versus variable, requires careful thought for commercial first mortgages. Fixed rates provide certainty for budgeting but typically carry break costs if you need to exit early. Variable rates offer flexibility but expose you to rate increases. Many businesses split their first mortgage between fixed and variable portions, balancing certainty and flexibility. A $2 million first mortgage might be 50% fixed at 7.1% for five years, 50% variable starting at 7.4%.
-
-Prepayment restrictions and break costs can be substantial with commercial first mortgages. Unlike residential loans with minimal prepayment limits, commercial loans often have strict conditions around early repayment or refinancing. If you refinance a fixed-rate first mortgage with three years remaining, break costs could reach $50,000-$100,000 on a large loan. Review these terms carefully before signing.
-
-Property income expectations affect serviceability calculations and your ability to maintain repayments. If you're purchasing a tenanted commercial property, factor in vacancy periods, tenant defaults, and market rental movements. A first mortgage serviceability calculation might assume 90% occupancy, but if your Adelaide retail property sits vacant for six months, you'll need other income sources to maintain repayments.
-
-Professional advice from experienced finance brokers, accountants, and lawyers is valuable before committing to a commercial first mortgage. The loan structure, entity ownership, tax implications, and security arrangements all require specialist knowledge. Discuss their fee structure upfront: brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models. This investment in professional guidance often saves significantly more than it costs.
+The useful comparison is the one that matches the actual asset and purpose: bank where the property and financials fit policy, non-bank where a specialist credit process is a better match, and private first-ranking funding where timing or asset type sits outside those channels. The borrower still decides which terms to accept after reading the lender's documents.
 
 ## Frequently Asked Questions
 
-### Can I get a first mortgage with limited business trading history?
+### What is a first mortgage business loan in Australia?
 
-Securing a first mortgage with less than two years trading history is challenging but possible. Lenders typically want 2+ years of financial statements to assess serviceability, but some will consider newer businesses with strong directors' guarantees, larger deposits (40-50% equity), or businesses in established industries with proven demand. A startup tech company might struggle, while a medical practice run by an experienced GP could succeed despite limited trading history. Alternative lenders and [private funders](/resources/guides/private-mortgage-lenders-australia-directory) are more flexible than major banks for newer businesses.
+It is a business-purpose loan secured by a first-ranking registered mortgage over commercial or investment property. The first mortgage lender is paid first from sale or enforcement proceeds. Ranking describes security order; it does not by itself set pricing, loan size or settlement timing.
 
-### What happens to my first mortgage if property values drop?
+### Does Emet Capital lend first mortgage business loans?
 
-Your first mortgage remains in place regardless of property value changes, and you're still required to meet repayments according to your loan agreement. Lenders can't demand immediate repayment simply because property values decline, provided you maintain scheduled payments. However, falling values could affect refinancing options if your LVR increases beyond acceptable limits. If a Brisbane property drops from $3 million to $2.5 million and your $2.1 million first mortgage remains unchanged, your LVR rises from 70% to 84%, limiting refinancing choices.
+No. Emet Capital is a commercial finance broker, not a lender. It helps eligible business borrowers compare bank, non-bank and private first-mortgage options and prepare the file. It does not lend, fund, approve or quote rates.
 
-### Can I use a first mortgage to purchase property through my SMSF?
+### How does a first mortgage business loan differ from a second mortgage?
 
-Yes, SMSFs can use first mortgages to purchase commercial property under limited recourse borrowing arrangements. The structure requires a bare trust arrangement where the property is held separately from other SMSF assets, and the lender's recourse is limited to the purchased property. SMSF first mortgages typically have lower LVRs (60-70%) and require the property to meet superannuation investment rules. Many businesses lease commercial property from their own SMSF, with the SMSF using a first mortgage to fund the purchase.
+A first mortgage is the senior registered claim. A second mortgage ranks behind it and depends on value remaining after the first claim. Refinance or replace the first when the senior facility should change. Add a second mortgage when the existing first should stay and the extra debt has a defined purpose and exit.
 
-### How does refinancing a first mortgage work?
+### Can commercial or investment property be used as first-ranking security?
 
-Refinancing involves applying for a new first mortgage with a different lender to pay out your existing first mortgage. The process mirrors obtaining an original first mortgage: the new lender conducts fresh valuations, serviceability assessments, and credit checks. If approved, the new lender pays out your existing first mortgage at settlement, and their security interest replaces the previous lender's position. Refinancing makes sense when you can secure rates 0.5%+ lower, need to access equity, or want different loan terms.
+Yes, where the purpose is a business purpose and the lender accepts that asset as senior security. Occupancy, lease quality, title, location and how the property supports the business all affect whether a lender will consider it. Offering property as security puts that property at risk if agreed repayments are not made.
 
-### What's the difference between a first mortgage and a standard business loan?
+### What should a business borrower prepare before comparing first mortgage options?
 
-A first mortgage is specifically secured against property with registered security on the title, while standard business loans might be unsecured or secured against other assets like equipment, vehicles, or receivables. First mortgages offer lower rates (6.5-8.5%) compared to unsecured business loans (9-15%) because the lender's security position is stronger. First mortgages also provide larger loan amounts relative to the asset value and longer repayment terms than typical business loans.
+Prepare security details, entity and ABN information, a clear purpose of funds, and an exit or serviceability profile, plus the documents listed in the checklist above. A complete outline lets a broker compare suitable lenders without treating an enquiry as an application or an approval.
 
-### Can I have multiple first mortgages across different properties?
+## Related Guides
 
-Yes, you can hold first mortgages on multiple properties simultaneously, with each first mortgage secured solely against its respective property. A Melbourne business might have a $1.2 million first mortgage on their office building and a separate $800,000 first mortgage on a warehouse. Each property has one first mortgage lender with first-priority security over that specific asset. Lenders assess each application independently, though they'll consider your overall debt position when evaluating serviceability.
+- [First mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)
+- [Second mortgages for business](/resources/guides/second-mortgages-for-business-guide)
+- [Second mortgage without refinancing your first mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)
+- [Commercial property loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)
+- [What is private lending in Australia](/resources/guides/what-is-private-lending-australia)
 
-## Making First Mortgage Loans Work for Your Business
-
-First mortgage loans represent the cornerstone of commercial property finance in Australia, offering businesses the most competitive rates and largest loan amounts available in the property lending market. Understanding how these loans work, from security positions to LVR calculations to interest rate structures, helps you make informed decisions about whether a first mortgage suits your property acquisition or refinancing needs.
-
-The key advantages of first mortgages stem from their priority security position. Lower interest rates, higher borrowing capacity, and longer repayment terms all flow from the lender's first claim on the property. For most businesses purchasing commercial property, a first mortgage will provide 65-70% of the funding requirement, with your equity or other financing sources covering the remaining 30-35%.
-
-Successfully securing a first mortgage requires strong financial documentation, realistic serviceability calculations, and thorough property due diligence. The 4-8 week approval process rewards businesses that prepare applications with properly structured entity arrangements and clear business cases. Working with experienced finance brokers can streamline this process while ensuring you access appropriate lender options for your specific property and business situation.
-
-Before committing to a commercial first mortgage, carefully review the loan terms, prepayment restrictions, and interest rate structure. Consider your exit strategy, factor in potential vacancy periods if the property generates rental income, and seek professional advice on the tax and legal implications of your property ownership structure. These considerations help you avoid costly mistakes and structure your first mortgage for long-term success.
-
-**Disclaimer:** This article provides general information only and should not be considered financial advice. Consult with a licensed finance professional for advice specific to your circumstances.
-
-**Author:** Written by the expert team at Emet Capital, experienced finance brokers specialising in commercial property and business lending across Australia.
+This article is for informational purposes only and does not constitute financial advice.
