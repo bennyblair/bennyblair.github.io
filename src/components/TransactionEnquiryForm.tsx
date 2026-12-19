@@ -4,7 +4,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { getLandingAttribution, trackEnquiryStep, trackLead, type LandingAttribution } from "@/lib/analytics";
-import { createEnquiryId, isPreviewSubmission, submitEnquiry } from "@/lib/enquiry-submission";
+import { EMET_PHONE_DISPLAY, EMET_PHONE_HREF } from "@/components/EnquiryCta";
+import { createEnquiryId, ENQUIRY_SPAM_TRAP_MESSAGE, isPreviewSubmission, submitEnquiry } from "@/lib/enquiry-submission";
 import { ENQUIRY_RESPONSE_MESSAGE, enquiryPurposeLabel, normaliseTransactionPurpose, TRANSACTION_JOURNEYS, type TransactionPurpose } from "@/lib/transactions";
 
 const selectClass = "mt-1 flex min-h-11 w-full rounded-md border border-input bg-background px-3 py-2 text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring";
@@ -76,7 +77,10 @@ export default function TransactionEnquiryForm({ formName, className = "", initi
       formData.set("enquiryId", enquiryId);
       formData.set("enquiryPath", window.location.pathname);
       const result = await submitEnquiry(formData, isPreviewSubmission());
-      if (result === "ignored") return;
+      if (result === "ignored") {
+        setNotice({ kind: "error", text: ENQUIRY_SPAM_TRAP_MESSAGE });
+        return;
+      }
       if (result === "preview") {
         setNotice({ kind: "preview", text: "Preview only: no enquiry was sent or counted." });
         return;
@@ -158,7 +162,18 @@ export default function TransactionEnquiryForm({ formName, className = "", initi
           <Button type="submit" disabled={submitting} className="flex-1 min-h-11">{submitting ? "Submitting..." : "Submit business finance enquiry"}</Button>
         </div>
       </fieldset>
-      {notice && <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "text-destructive" : "text-foreground"}>{notice.text}</p>}
+      {notice && (
+        <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "text-destructive" : "text-foreground"}>
+          {notice.text === ENQUIRY_SPAM_TRAP_MESSAGE ? (
+            <>
+              Your enquiry could not be submitted. Please call{" "}
+              <a href={EMET_PHONE_HREF}>{EMET_PHONE_DISPLAY}</a> directly.
+            </>
+          ) : (
+            notice.text
+          )}
+        </p>
+      )}
     </form>
   );
 }

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import fs from "node:fs";
-import { createEnquiryId, submitEnquiry, submitNetlifyForm } from "../../src/lib/enquiry-submission";
+import { createEnquiryId, ENQUIRY_SPAM_TRAP_MESSAGE, submitEnquiry, submitNetlifyForm } from "../../src/lib/enquiry-submission";
 import { enquiryPurposeLabel, normaliseTransactionPurpose, TRANSACTION_JOURNEYS } from "../../src/lib/transactions";
 import { registerAnalyticsPaths, resetLandingAttributionForTests, safeAnalyticsPath, landingCategory, trackLead } from "../../src/lib/analytics";
 
@@ -60,6 +60,19 @@ test("preview, honeypot, failed HTTP and network responses cannot be accepted en
   assert.equal(await submitEnquiry(bot, false, noNetwork), "ignored");
   await assert.rejects(submitEnquiry(form(), false, async () => new Response("", { status: 500 })));
   await assert.rejects(submitEnquiry(form(), false, noNetwork));
+});
+
+test("spam-trap ignored results surface a direct-call fallback and never count a lead", () => {
+  assert.match(ENQUIRY_SPAM_TRAP_MESSAGE, /could not be submitted/);
+  assert.match(ENQUIRY_SPAM_TRAP_MESSAGE, /0485 952 651/);
+  assert.match(ENQUIRY_SPAM_TRAP_MESSAGE, /directly/);
+  for (const file of ["src/components/TransactionEnquiryForm.tsx", "src/components/CallbackEnquiryForm.tsx"]) {
+    const source = fs.readFileSync(file, "utf8");
+    assert.match(source, /ENQUIRY_SPAM_TRAP_MESSAGE/);
+    assert.match(source, /result === "ignored"/);
+    assert.doesNotMatch(source, /if \(result === "ignored"\) return;/);
+    assert.doesNotMatch(source, /trackEvent\(|data-analytics-event="/);
+  }
 });
 
 test("preview mode returns preview and never sends when enquiryPath is present", async () => {
@@ -155,6 +168,28 @@ test("both static Netlify declarations cover every named input in the shared Rea
     const declaration = html.match(new RegExp('<form name="' + formName + '"[^>]*>[\\s\\S]*?</form>'))?.[0];
     assert.ok(declaration, formName);
     for (const field of fields) assert.ok(declaration.includes('name="' + field + '"'), formName + " is missing " + field);
+  }
+});
+
+test("the callback form posts to the registered contact form without new field names", () => {
+  const source = fs.readFileSync("src/components/CallbackEnquiryForm.tsx", "utf8");
+  const fields = [...source.matchAll(/name="([^"]+)"/g)].map((match) => match[1]);
+  const html = fs.readFileSync("index.html", "utf8");
+  const declaration = html.match(/<form name="contact"[^>]*>[\s\S]*?<\/form>/)?.[0];
+  assert.ok(declaration);
+  for (const field of fields) assert.ok(declaration.includes('name="' + field + '"'), "contact is missing " + field);
+  assert.match(source, /name="form-name"[^>]*value="contact"|name="form-name" value="contact"/);
+  assert.match(source, /data-callback-enquiry="true"/);
+  assert.match(source, /trackLead\("contact"/);
+  assert.doesNotMatch(source, /trackEnquiryStep|console\.log/);
+  for (const slug of [
+    "commercial-property-development-finance",
+    "commercial-property-loans-brisbane-queensland-market-guide",
+    "private-lending-mortgage",
+    "low-doc-business-finance",
+    "commercial-mortgage-rates-australia-complete-guide",
+  ]) {
+    assert.match(source, new RegExp('"' + slug + '"'));
   }
 });
 

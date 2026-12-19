@@ -299,7 +299,7 @@ const Services = () => {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" asChild className="bg-accent hover:bg-accent-light text-accent-foreground">
-              <a href="tel:0485952651">
+              <a href="tel:+61485952651">
                 <Phone className="mr-2 h-5 w-5" />
                 Call 0485 952 651
               </a>
@@ -821,7 +821,7 @@ const Services = () => {
                 variant="outline"
                 className="border-accent-foreground text-accent-foreground hover:bg-accent-foreground hover:text-accent px-8 py-4 text-lg"
               >
-                <a href="tel:0485952651">
+                <a href="tel:+61485952651">
                   <Phone className="mr-2 h-5 w-5" />
                   Call us on 0485 952 651
                 </a>

@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { generateServiceSchema } from '@/lib/schema-utils';
+import CallbackEnquiryForm from '@/components/CallbackEnquiryForm';
 
 type DetailedScenario = {
   title: string;
@@ -129,6 +130,10 @@ export default function PrivateLendingCityPage({ city, canonical, title, descrip
             </Button>
           </div>
         </section>
+
+        {canonical === "/services/private-lending/cities/melbourne" && (
+          <CallbackEnquiryForm initialPurpose="private_lending" />
+        )}
 
         <section className="max-w-5xl mx-auto grid lg:grid-cols-2 gap-6 mb-12">
           <div className="bg-card border border-border rounded-xl p-8">

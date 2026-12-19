@@ -129,7 +129,7 @@ const Contact = () => {
                   className="w-full bg-gradient-to-r from-accent to-accent-light hover:from-accent-dark hover:to-accent text-accent-foreground"
                   asChild
                 >
-                  <a href="tel:0485952651">Call Now: 0485 952 651</a>
+                  <a href="tel:+61485952651">Call Now: 0485 952 651</a>
                 </Button>
               </CardContent>
             </Card>

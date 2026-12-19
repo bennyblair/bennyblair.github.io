@@ -33,7 +33,7 @@ const ComplaintsProcess = () => {
               <a href="mailto:enquiry@emetcapital.com.au">enquiry@emetcapital.com.au</a>
             </li>
             <li>
-              <strong>Phone:</strong> <a href="tel:0485952651">0485 952 651</a>
+              <strong>Phone:</strong> <a href="tel:+61485952651">0485 952 651</a>
             </li>
           </ul>
 
@@ -124,7 +124,7 @@ const ComplaintsProcess = () => {
             Email:{" "}
             <a href="mailto:enquiry@emetcapital.com.au">enquiry@emetcapital.com.au</a>
             <br />
-            Phone: <a href="tel:0485952651">0485 952 651</a>
+            Phone: <a href="tel:+61485952651">0485 952 651</a>
           </p>
         </article>
       </div>

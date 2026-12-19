@@ -11,6 +11,7 @@ import SEO from "@/components/SEO";
 import { initializeArticleEnhancements } from "@/lib/article-enhancements";
 import { EMET_LOGO_URL, resolveArticleAuthor } from "@/lib/schema-utils";
 import { EnquiryCta } from "@/components/EnquiryCta";
+import CallbackEnquiryForm, { isCallbackGuideSlug } from "@/components/CallbackEnquiryForm";
 import { getDesignatedService, rankRelatedArticles } from "@/lib/seo-links";
 import { purposeForServicePath } from "@/lib/transactions";
 import {
@@ -455,6 +456,10 @@ const GuideArticle = () => {
             </div>
           )}
         </header>
+
+        {isCallbackGuideSlug(slug) && (
+          <CallbackEnquiryForm initialPurpose={purposeForServicePath(designatedService?.path)} className="mb-10" />
+        )}
 
         {article.featuredImage && (
           <figure className="article-image">
