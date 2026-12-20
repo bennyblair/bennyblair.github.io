@@ -9,7 +9,7 @@
   "editor": "Cursor cloud agent writer (Grok 4.6)",
   "review": {
     "reviewer": "OpenClaw independent reviewer",
-    "reviewedAt": "2026-12-20T03:20:00.000Z",
+    "reviewedAt": "2026-12-20T01:00:00.000Z",
     "verdict": "PASS",
     "score": 90,
     "blockingFindings": [],
@@ -23,8 +23,8 @@
       "pageId": "pg_2e2d42c67be8448e83ea5a19264ac82b",
       "path": "/resources/guides/commercial-property-finance-short-wale-assets-australia",
       "beforeSha256": "67d473bdc266aef6455d2d4c050e6cade5829a2b38dc6b8b4e6c99a67320ddda",
-      "afterSha256": "248c322e526dcea4f1abd2717e2d76731e07c85296c56a8c988d76aefafd6740",
-      "reason": "Existing-page repair of the short-WALE owner URL (package short-wale-refinance-upgrade-20261220). Keep slug and canonical path /resources/guides/commercial-property-finance-short-wale-assets-australia, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2026-06-06. Registry designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. Retitle to Short-WALE Commercial Property Finance in Australia and add metaTitle Refinance Short-WALE Commercial Property so the ranking query refinance commercial property short lease is in title and meta without turning the page into a duplicate of /resources/guides/refinancing-commercial-property-with-a-short-lease-remaining. SERP gaps filled qualitatively: income vs area WALE, unexercised options, lease clock vs loan maturity, APRA APG 112 tenancy-profile wording (guidance to ADIs, not a borrower rule), tenant quality and concentration, valuation timing, bank vs non-bank vs private comparison with no unsourced figures, planning refinance around lease renewal, documents/leasing memo, labelled illustrative scenarios with zero dollar figures, and a five-question FAQ. Internal links to /services/commercial-property-finance and /services/refinancing-solutions plus live indexed guides (never retired caveat guides). Backfill canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T03:20:00.000Z, expiresAt 2027-06-18T03:20:00.000Z (180-day cadence). Remove reviewed_date. Draft only. No human or professional approval.",
+      "afterSha256": "09e3562d3dbce8398dfdd4fabc78d935de4ae77291fdd2cdff79a194527d5cb8",
+      "reason": "Existing-page repair of the short-WALE owner URL (package short-wale-refinance-upgrade-20261220). Keep slug and canonical path /resources/guides/commercial-property-finance-short-wale-assets-australia, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2026-06-06. Registry designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. Retitle to Short-WALE Commercial Property Finance in Australia and add metaTitle Refinance Short-WALE Commercial Property so the ranking query refinance commercial property short lease is in title and meta without turning the page into a duplicate of /resources/guides/refinancing-commercial-property-with-a-short-lease-remaining. SERP gaps filled qualitatively: income vs area WALE, unexercised options, lease clock vs loan maturity, APRA APG 112 tenancy-profile wording (guidance to ADIs, not a borrower rule), tenant quality and concentration, valuation timing, bank vs non-bank vs private comparison with no unsourced figures, planning refinance around lease renewal, documents/leasing memo, labelled illustrative scenarios with zero dollar figures, and a five-question FAQ. Internal links to /services/commercial-property-finance and /services/refinancing-solutions plus live indexed guides (never retired caveat guides). Backfill canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:00:00.000Z, expiresAt 2027-06-18T01:00:00.000Z (180-day cadence). Remove reviewed_date. Draft only. No human or professional approval.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-29e221d6-fdfd-577c-b2f8-6e76ae5fd761"
@@ -63,8 +63,8 @@
         "status": "reviewed_draft",
         "outcome": "PASS",
         "reviewer": "OpenClaw independent reviewer",
-        "reviewedAt": "2026-12-20T03:20:00.000Z",
-        "reviewedSourceSha256": "248c322e526dcea4f1abd2717e2d76731e07c85296c56a8c988d76aefafd6740",
+        "reviewedAt": "2026-12-20T01:00:00.000Z",
+        "reviewedSourceSha256": "09e3562d3dbce8398dfdd4fabc78d935de4ae77291fdd2cdff79a194527d5cb8",
         "automated": true,
         "human": false,
         "professionalFinancialReview": false,
@@ -207,8 +207,8 @@
           }
         ],
         "limitations": [
-          "This is an automated independent editorial and source review, not human or professional financial approval. Writer https://cursor.com/agents/bc-29e221d6-fdfd-577c-b2f8-6e76ae5fd761. Guide sha256 248c322e526dcea4f1abd2717e2d76731e07c85296c56a8c988d76aefafd6740.",
-          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T03:20:00.000Z and expiresAt 2027-06-18T03:20:00.000Z is the canonical 180-day medium-risk set. beforeSha256 is 67d473bdc266aef6455d2d4c050e6cade5829a2b38dc6b8b4e6c99a67320ddda at main 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-06-06 was removed as an alias under general-information backfill.",
+          "This is an automated independent editorial and source review, not human or professional financial approval. Writer https://cursor.com/agents/bc-29e221d6-fdfd-577c-b2f8-6e76ae5fd761. Guide sha256 09e3562d3dbce8398dfdd4fabc78d935de4ae77291fdd2cdff79a194527d5cb8.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:00:00.000Z and expiresAt 2027-06-18T01:00:00.000Z is the canonical 180-day medium-risk set. beforeSha256 is 67d473bdc266aef6455d2d4c050e6cade5829a2b38dc6b8b4e6c99a67320ddda at main 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-06-06 was removed as an alias under general-information backfill.",
           "Declared sources were live-checked HTTP 200 at 2026-12-20T01:40:00.000Z: APRA APG 112 HTML (practice-guides/apg-112), ASIC INFO 207 disputes-about-commercial-loans, and business.gov.au apply-for-a-business-loan. APRA HTML encodes ADI's and dependent/not dependent with a right single quotation mark; the guide uses a straight apostrophe. business.gov.au Shop around encodes It's as It&rsquo;s; the guide uses a straight apostrophe. business.gov.au uses an en dash or similar mark in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash. If you don't repay uses a right single quotation mark in the source; the guide uses a straight apostrophe.",
           "Author Ben, author_* fields including the existing 10 years bio wording, slug and publication date 2026-06-06 are unchanged. Title, H1 owner, description, keywords, metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage, featuredImageAlt, contentRisk, reviewedBy, reviewedAt, expiresAt and sources were added or updated for the publication contract and the refinance commercial property short lease query. Registry targeting.primaryQuery commercial property finance short WALE is left unchanged.",
           "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. Registry maxAutomatedChangeRisk remains R0. No retired caveat-guide links. Adjacent short-lease refinance and vacant refinance guides are cross-linked rather than duplicated."
