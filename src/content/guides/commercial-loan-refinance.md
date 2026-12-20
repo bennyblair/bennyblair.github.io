@@ -6,7 +6,6 @@ category: "Business Finance"
 tags: ["Commercial Loan Refinance", "Business Refinance", "Debt Consolidation", "Private Lending", "Commercial Finance"]
 readingTime: 11
 author: "Ben"
-reviewed_date: "2026-05-15"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
@@ -22,6 +21,9 @@ primaryQuery: "commercial loan refinance"
 searchIntent: "informational"
 designatedServicePage: "/services/refinancing-solutions"
 contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-20T01:51:45.000Z"
+expiresAt: "2027-06-18T01:51:45.000Z"
 sources:
   - label: "ASIC: Disputes about commercial loans"
     url: "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
