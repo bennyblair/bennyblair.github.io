@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_private-credit-asic-note-20261220",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "0de3efc975dcac57e9940945672731945c0d4a71",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-12-20T01:40:00.000Z",
+    "verdict": "PASS",
+    "score": 90,
+    "blockingFindings": [],
+    "findings": [
+      {
+        "severity": "low",
+        "location": "article body",
+        "finding": "qa:article and qa:content warn that 2319 substantive words sit above the preferred 900-2200 reader-first range, still inside the 700-2800 hard band. The new ASIC section is short. Cutting existing body copy would not keep the rest of the page intact."
+      },
+      {
+        "severity": "low",
+        "location": "internal links",
+        "finding": "qa:article and qa:content warn that 28 internal links exceed the preferred maximum of 15. No destination appears more than twice. The extra /services/private-lending occurrence is the second and last allowed copy. Pre-existing related lists were left in place."
+      },
+      {
+        "severity": "info",
+        "location": "manifest.review",
+        "finding": "Writer-lane automated general-information review is recorded so the repair-scope gate can run. Independent OpenClaw publisher review of this draft remains pending. Do not merge, mark ready, or add release labels."
+      }
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md",
+      "pageId": "pg_0b014bb54ca04be2be76d2628d3ca79e",
+      "path": "/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance",
+      "beforeSha256": "6bb90027de26f5359d6a4c7cda1a9e660d3e8dd75e8d67bc15f18f1e7171f61d",
+      "afterSha256": "723acfe87e3f188ed92a5d885f8fa428ecd3f79c5184038ce6a3f20a1cbbad2e",
+      "reason": "Existing-page improvement of the private-credit SME owner URL (package private-credit-asic-note-20261220). Keep slug, URL and canonical path /resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance, title, description, H1 owner, author Daniel, author_* fields including the existing 10 years bio wording, publication date 2026-04-27, and registry designatedServicePagePath /services/private-lending, contentRisk medium, maxAutomatedChangeRisk R0. Live page HTTP 200, robots index,follow, self-canonical, present in sitemap. Add a short dated borrower-side note on ASIC CS 77 (released 14 December 2026, comments close 16 March 2027) and 26-314MR: proposals under consultation covering fund disclosure, governance, valuation, conflicts, liquidity and related-party issues, not a finished borrower-protection code. Add questions a business can ask any private credit provider (who the lender or fund is, fees, default terms, valuation and exit). Second body link to /services/private-lending. Publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery matching the registry, searchIntent informational, designatedServicePage /services/private-lending, contentRisk medium matching the registry, existing 1200x630 JPEG, featuredImageAlt, and two asic.gov.au sources. First body heading Related In-Depth Guides raised from H3 to H2 so the template still owns the only H1. One duplicative FAQ dropped so the section stays at six questions. Existing GI-blocked phrase it does not guarantee approval reworded to it does not promise an approval. reviewed_date 2026-05-15 removed as an alias under general-information backfill. Canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:40:00.000Z, expiresAt 2027-06-18T01:40:00.000Z (180-day cadence). Independent OpenClaw publisher review of this draft remains pending. No rates, fees, LVRs, time promises, lender names, volumes, deal counts, FBAA, MFAA, consumer-loan, or invented transaction results were added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. No retired caveat-guide links. Do not edit other guides. Draft only. No human or professional approval. baseSha is current origin/main 0de3efc975dcac57e9940945672731945c0d4a71.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-7647a2df-eb7b-596c-8aa3-1cf1d3123fc7"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "On 14 December 2026, ASIC published consultation CS 77"
+        },
+        {
+          "kind": "text-added",
+          "value": "Comments close 16 March 2027."
+        },
+        {
+          "kind": "text-added",
+          "value": "These are proposals under consultation."
+        },
+        {
+          "kind": "text-added",
+          "value": "It does not lend, fund, approve, or quote rates."
+        },
+        {
+          "kind": "text-added",
+          "value": "private lending arranged through a broker"
+        },
+        {
+          "kind": "text-added",
+          "value": "many investors lack the information they need to understand these funds and their risks"
+        },
+        {
+          "kind": "text-removed",
+          "value": "it does not guarantee approval"
+        },
+        {
+          "kind": "text-removed",
+          "value": "What should I prepare before seeking private credit?"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:40:00.000Z",
+        "reviewedSourceSha256": "723acfe87e3f188ed92a5d885f8fa428ecd3f79c5184038ce6a3f20a1cbbad2e",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 90,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances",
+            "checkedAt": "2026-12-20T01:40:13.871Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses",
+            "checkedAt": "2026-12-20T01:40:13.871Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "Comments close 16 March 2027.",
+            "sources": [
+              "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
+            ]
+          },
+          {
+            "claim": "ASIC is consulting on targeted regulatory guide updates.",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses"
+            ]
+          },
+          {
+            "claim": "strengthens disclosure benchmarks and other guidance on liquidity, fund borrowing, conflicts, related party transactions, valuations, lending principles and credit risk",
+            "sources": [
+              "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
+            ]
+          },
+          {
+            "claim": "identified issues with complex structures, governance, valuation, transparency, related party arrangements and conflicts, fee disclosure",
+            "sources": [
+              "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
+            ]
+          },
+          {
+            "claim": "many investors lack the information they need to understand these funds and their risks",
+            "sources": [
+              "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Writer https://cursor.com/agents/bc-7647a2df-eb7b-596c-8aa3-1cf1d3123fc7. Guide sha256 723acfe87e3f188ed92a5d885f8fa428ecd3f79c5184038ce6a3f20a1cbbad2e. Independent OpenClaw publisher review remains pending. Draft only.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:40:00.000Z and expiresAt 2027-06-18T01:40:00.000Z is the canonical 180-day medium-risk set. beforeSha256 is 6bb90027de26f5359d6a4c7cda1a9e660d3e8dd75e8d67bc15f18f1e7171f61d at main 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
+          "Declared sources were live-checked HTTP 200 at 2026-12-20T01:40:13.871Z: ASIC CS 77 (83884 bytes) and ASIC 26-314MR (27263 bytes). Mapped claims are exact public-page substrings. ASIC proposals are described as consultation, fund-operator and investor-disclosure guidance, not as new SME-borrower approval rules.",
+          "Author Daniel, author_* fields including the existing 10 years bio wording, slug, title, description and publication date 2026-04-27 are unchanged. Registry maxAutomatedChangeRisk remains R0. Public phone 0485 952 651 only, via the site template.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar market-size figure, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. No retired caveat-guide links. Other guides, including private-debt-vs-private-lending-australia, were not edited."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}

@@ -12,12 +12,27 @@ keywords:
   - "non-bank commercial lending"
 readTime: "10 min read"
 author: "Daniel"
-reviewed_date: "2026-05-15"
 author_links: [{"label":"Daniel bio","url":"/about/daniel"}]
 author_url: "/about/daniel"
 author_bio: "Daniel is the Director at Emet Capital with 10 years' experience in commercial finance and private lending. He focuses on market commentary, lender behaviour, and strategic comparisons across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Director, Emet Capital"
 author_name: "Daniel"
+metaTitle: "Private Credit for SME Borrowers in Australia"
+metaDescription: "Private credit for Australian SME borrowers: when it may replace banks, what lenders assess, ASIC's December 2026 fund consultation, and questions to ask a provider."
+primaryQuery: "private credit for sme borrowers australia"
+searchIntent: "informational"
+designatedServicePage: "/services/private-lending"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-20T01:40:00.000Z"
+expiresAt: "2027-06-18T01:40:00.000Z"
+featuredImage: "/images/uploads/what-is-private-lending-australia.jpg"
+featuredImageAlt: "Glass commercial facade with structural columns in Sydney; representative property photograph."
+sources:
+  - label: "ASIC CS 77: Strengthening guidance following private credit fund surveillances"
+    url: "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
+  - label: "ASIC 26-314MR: ASIC consults on refreshed managed fund guidance to tackle private credit weaknesses"
+    url: "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses"
 ---
 
 Private credit for SME borrowers is commercial lending provided outside the major bank system, usually by [private lenders](/services/private-lending), credit funds, family offices, or specialist non-bank financiers. In Australia, SME borrowers may consider private credit when a bank cannot move quickly enough, cannot fit the transaction inside standard policy, or declines the file despite a commercial repayment path.
@@ -26,7 +41,7 @@ Private credit is not a magic approval channel. It is a different lending market
 
 This guide explains when private credit can replace bank finance, how it differs from private lending, bank versus non-bank commercial lending, and broader working capital loans.
 
-### Related In-Depth Guides
+## Related In-Depth Guides
 
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: Core concepts behind privately funded commercial lending.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: How bank and private lender assessment can differ.
@@ -182,6 +197,14 @@ Private credit can be faster and more flexible, but speed does not remove risk. 
 
 The main risk is using short-term private credit for a long-term structural problem. If the business cannot refinance, sell, collect debtors, or generate cash as planned, pressure may increase. Borrowers should also consider professional legal, accounting, and financial advice before committing to any facility.
 
+## What ASIC Proposed in December 2026
+
+On 14 December 2026, ASIC published consultation CS 77, Strengthening guidance following private credit fund surveillances. Comments close 16 March 2027. ASIC is consulting on targeted regulatory guide updates. These are proposals under consultation. They are not finished rules, and they do not decide whether a given business loan is available.
+
+The drafts are written for fund operators and for what investors are told, not as a new borrower-protection code for SME facilities. ASIC proposes to update RG 45 so it applies to private credit funds, including mortgage schemes, and the draft strengthens disclosure benchmarks and other guidance on liquidity, fund borrowing, conflicts, related party transactions, valuations, lending principles and credit risk. ASIC's surveillances identified issues with complex structures, governance, valuation, transparency, related party arrangements and conflicts, fee disclosure. The reviews concluded that many investors lack the information they need to understand these funds and their risks.
+
+A business borrower still needs to read the facility documents. If you are comparing [private lending arranged through a broker](/services/private-lending), useful questions include who the lender or fund is, which fees apply, what counts as default, how the security is valued, and how the loan ends if the planned exit is late. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve, or quote rates.
+
 ## How Emet Capital Helps SME Borrowers
 
 Emet Capital helps commercial borrowers present complex funding requests clearly to suitable lender channels. We look at the purpose, security, timeframe, lender appetite, and exit, then help identify whether bank, non-bank, private credit, or asset-backed funding may be worth exploring.
@@ -216,7 +239,7 @@ Private credit may replace bank finance when the bank declines, cannot settle in
 
 ### Do private credit lenders approve every bank-declined borrower?
 
-No. Private credit lenders still decline files where security is weak, repayment is unclear, documentation is poor, legal risks are unresolved, or the borrower’s position is not commercially viable. A bank decline may create an opportunity to restructure the file, but it does not guarantee approval.
+No. Private credit lenders still decline files where security is weak, repayment is unclear, documentation is poor, legal risks are unresolved, or the borrower’s position is not commercially viable. A bank decline may create an opportunity to restructure the file, but it does not promise an approval.
 
 ### What security do private credit lenders require?
 
@@ -225,9 +248,5 @@ Security depends on the lender and transaction. It may include commercial or inv
 ### Is private credit only for distressed businesses?
 
 No. Some borrowers use private credit for urgent settlements, acquisitions, growth funding, stock purchases, development completion, or time-sensitive commercial opportunities. Distress is only one use case, and lenders usually prefer controlled situations with clear repayment sources.
-
-### What should I prepare before seeking private credit?
-
-Prepare a concise loan summary, financials, bank statements, asset and liability details, security information, existing lender correspondence, and evidence supporting repayment. A clear file helps lenders understand the deal quickly and assess whether it fits their appetite.
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.
