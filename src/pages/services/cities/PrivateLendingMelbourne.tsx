@@ -8,6 +8,7 @@ import { Link } from "react-router-dom";
 import SEO from "@/components/SEO";
 import { generateFAQPageSchema, generateServiceSchema } from "@/lib/schema-utils";
 import PropertyFinanceDisclosure from "@/components/PropertyFinanceDisclosure";
+import CallbackEnquiryForm from "@/components/CallbackEnquiryForm";
 import { EMET_PHONE_DISPLAY, EMET_PHONE_HREF, EnquiryCta } from "@/components/EnquiryCta";
 
 const CANONICAL = "/services/private-lending/cities/melbourne";
@@ -211,6 +212,7 @@ export default function PrivateLendingMelbourne() {
             </div>
           </header>
 
+          <CallbackEnquiryForm initialPurpose="private_lending" />
           <PropertyFinanceDisclosure />
 
           <div className="service-body max-w-5xl mx-auto space-y-12 mb-16">
