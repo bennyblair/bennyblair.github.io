@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_settlement-timeline-upgrade-20261220",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "0de3efc975dcac57e9940945672731945c0d4a71",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "pending-independent-review",
+    "reviewedAt": "pending",
+    "verdict": "PENDING",
+    "score": null,
+    "blockingFindings": [
+      "Writer draft only. Independent OpenClaw general-information review is not complete. The writer does not attest a score."
+    ],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/commercial-property-settlement-process-finance-timeline.md",
+      "pageId": "pg_3b7233f2630f449ba832436e18b6f833",
+      "path": "/resources/guides/commercial-property-settlement-process-finance-timeline",
+      "beforeSha256": "74c3b08a90e95cbf7b8cb98af97752702faa1ea91073ea1bfcb7b933f4b77be0",
+      "afterSha256": "4abc17fdfae60dfc0f72b6f6fe2f3229651260e6ef0c6933eab6fa83ca4ca4f6",
+      "reason": "Existing-page repair of the commercial property settlement finance timeline owner URL (package content-repair-settlement-timeline-upgrade-20261220). Keep slug and canonical path /resources/guides/commercial-property-settlement-process-finance-timeline, author Ben, publication date 2026-03-20, designatedServicePage /services/commercial-property-finance, contentRisk high, reviewedBy OpenClaw SEO source audit, reviewedAt 2026-08-05, reviewed_date 2026-05-15, reviewStatus automated-editorial-review, humanReviewRequired true, expiresAt 2026-11-05 and protectedUntil 2026-10-19T00:00:00+11:00. Registry pageId pg_3b7233f2630f449ba832436e18b6f833, maxAutomatedChangeRisk R0 and reviewOwner financial-review are left unchanged. Retitle H1/title to Commercial Property Settlement Finance: Process and Timeline and set primaryQuery to commercial property settlement finance. Sharpen the answer-first opening. Add borrower gaps the SERP covers that this page did not: deposit and balance, lender conditions precedent, valuation, payout figures, settlement shortfall and GST timing, PEXA/settlement booking, and what delays settlement. Add a short Christmas and New Year 2026-2027 shutdown section using fetched NSW, Queensland, PEXA and NSW Registrar General sources only. Replace the 403 ATO API source with live 200 sources. Link /services/commercial-property-finance, /services/bridging-finance and live indexed guides; never /services/caveat-loans. No rates, LVR, fees, dollar examples, time promises, lender names, volumes, FBAA/MFAA/CAFBA, or invented results. Draft only. Review fields pending. No human or professional approval. Writer https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c. baseSha is current origin/main 0de3efc975dcac57e9940945672731945c0d4a71.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "Commercial property settlement finance is the funding that has to be ready when the contract says the purchase or refinance completes."
+        },
+        {
+          "kind": "text-added",
+          "value": "Deposit and the balance due at settlement"
+        },
+        {
+          "kind": "text-added",
+          "value": "Settlements across the Christmas and New Year shutdown"
+        },
+        {
+          "kind": "text-added",
+          "value": "PEXA also lists instrument lodgement exclusions."
+        },
+        {
+          "kind": "text-removed",
+          "value": "This page owns settlement coordination."
+        },
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "pending_independent_review",
+        "outcome": "PENDING",
+        "reviewer": "pending-independent-review",
+        "reviewedAt": "pending",
+        "reviewedSourceSha256": "4abc17fdfae60dfc0f72b6f6fe2f3229651260e6ef0c6933eab6fa83ca4ca4f6",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": null,
+        "blockingFindings": [
+          "Writer draft. Independent OpenClaw general-information-v1 review is not complete."
+        ],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "pending",
+        "unmappedFactualClaims": [],
+        "sources": [],
+        "sourceClaimMap": [],
+        "limitations": [
+          "Writer draft only. OpenClaw independent reviewer must complete general-information-v1 review of the exact resulting bytes. Writer does not attest a score or claim map. Writer https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c. Guide sha256 4abc17fdfae60dfc0f72b6f6fe2f3229651260e6ef0c6933eab6fa83ca4ca4f6 at beforeSha256 74c3b08a90e95cbf7b8cb98af97752702faa1ea91073ea1bfcb7b933f4b77be0, base 0de3efc975dcac57e9940945672731945c0d4a71.",
+          "Protected review metadata is unchanged: contentRisk high, reviewedBy OpenClaw SEO source audit, reviewedAt 2026-08-05, reviewed_date 2026-05-15, reviewStatus automated-editorial-review, humanReviewRequired true, expiresAt 2026-11-05. humanReviewRequired true blocks review-metadata supersession in validateRepairManifest. expiresAt is already in the past on origin/main; the independent reviewer must restamp review metadata if the publication contract requires a future expiry.",
+          "Declared sources were writer-fetched GET at 2026-12-20: NSW contracts and deposits HTTP 200; NSW public holidays HTTP 200; Queensland public holidays HTTP 200; PEXA hours of operation HTTP 200; NSW Registrar General end of year operating hours HTTP 200; business.gov.au apply-for-a-business-loan HTTP 200. The previous ATO API URL returned HTTP 403 from this environment and was removed. ATO GST pages and Business Victoria holiday pages also returned 403, so Victoria-specific holiday dates are not cited.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, CAFBA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. No retired caveat-guide or /services/caveat-loans links. Registry maxAutomatedChangeRisk remains R0. Draft only. No human or professional approval."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}
