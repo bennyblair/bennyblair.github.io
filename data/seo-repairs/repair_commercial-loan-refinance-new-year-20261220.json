@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_commercial-loan-refinance-new-year-20261220",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "0de3efc975dcac57e9940945672731945c0d4a71",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": null,
+    "verdict": "pending",
+    "score": null,
+    "blockingFindings": [],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/commercial-loan-refinance.md",
+      "pageId": "pg_fa1b69d96ba849cdbff9c94e97ea1379",
+      "path": "/resources/guides/commercial-loan-refinance",
+      "beforeSha256": "654af0c403a43bc023ae4b3eb7331a07a0f60ddbcb6ddfbdcd2c97258fb947ab",
+      "afterSha256": "ff96a8b3579521c5c5de9fb496993536d710c97c331ef169238ddf8679fce041",
+      "reason": "Existing-page repair of the commercial-loan-refinance owner URL (package commercial-loan-refinance-new-year-20261220). Keep slug, URL and canonical path /resources/guides/commercial-loan-refinance, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-03-29, and reviewed_date 2026-05-15 pending independent review. Registry designatedServicePagePath /services/business-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged in the registry. Indexable, self-canonical, in sitemap; GSC inspect: Crawled currently not indexed, robots index follow. Add a practical start-of-year refinance review section (January date check: maturity and review dates, fixed or interest-only expiry, covenants, lease changes, documents to gather) and when refinancing may or may not make sense, qualitative only. Improve the answer-first opening. Keep title on informational commercial loan refinance so it does not cannibalise /services/refinancing-solutions, which remains the designated service page in frontmatter and owns transactional commercial property refinance queries. Add publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery commercial loan refinance, searchIntent informational, designatedServicePage /services/refinancing-solutions, contentRisk medium matching the registry, featuredImageAlt, and ASIC INFO 207 plus business.gov.au sources. Remove the body H1 (template owns H1), Related In-Depth Guides extra link list, and the caveat-loan product mention. Labelled illustrative scenarios contain no dollar figures. Draft only. Review fields pending independent OpenClaw review. No human or professional approval. Writer https://cursor.com/agents/bc-0fc23041-2069-5a69-bfcf-5641fabffab3. baseSha is current origin/main 0de3efc975dcac57e9940945672731945c0d4a71.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-0fc23041-2069-5a69-bfcf-5641fabffab3"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "A start-of-year refinance review is a date-and-documents check."
+        },
+        {
+          "kind": "text-added",
+          "value": "Start-of-year refinance review"
+        },
+        {
+          "kind": "text-added",
+          "value": "The following scenarios are labelled illustrations."
+        },
+        {
+          "kind": "text-removed",
+          "value": "Short-term bridging, private lending, caveat loans, or high-cost second-position debt may need to be refinanced once the original urgency passes."
+        },
+        {
+          "kind": "text-removed",
+          "value": "Related In-Depth Guides"
+        },
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/commercial-loan-maturity-refinance-australia"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "pending",
+        "outcome": "pending",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": null,
+        "reviewedSourceSha256": "ff96a8b3579521c5c5de9fb496993536d710c97c331ef169238ddf8679fce041",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": null,
+        "blockingFindings": [],
+        "completePageChecked": false,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "pending",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+            "checkedAt": "2026-12-20T01:37:00.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-20T01:37:00.000Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [],
+        "limitations": [
+          "Writer draft only. Independent OpenClaw review is pending. Writer https://cursor.com/agents/bc-0fc23041-2069-5a69-bfcf-5641fabffab3. Guide sha256 ff96a8b3579521c5c5de9fb496993536d710c97c331ef169238ddf8679fce041.",
+          "Do not treat this manifest as a completed general-information-v1 review. reviewedBy, reviewedAt and expiresAt were not written into the guide. reviewed_date 2026-05-15 is unchanged pending independent review.",
+          "Declared sources were live-checked HTTP 200 at 2026-12-20T01:37:00.000Z by the writer: ASIC INFO 207 disputes-about-commercial-loans (75976 bytes) and business.gov.au apply-for-a-business-loan (355887 bytes). The independent reviewer must re-check and map factual claims.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug, URL, canonical path and publication date 2026-03-29 are unchanged. Title kept on commercial loan refinance so the page does not compete with the service page title Commercial Property Refinance Broker Australia.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. Registry maxAutomatedChangeRisk remains R0. Caveat-loan product copy was removed. No retired caveat-guide links."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": true,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": false,
+          "resultingFileIndependentlyReviewed": false
+        }
+      }
+    }
+  ]
+}

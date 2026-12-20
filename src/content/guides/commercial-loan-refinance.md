@@ -1,10 +1,10 @@
 ---
 title: "Commercial Loan Refinance: When Business Borrowers Should Rework Existing Debt"
 date: "2026-03-29"
-description: "A practical guide to commercial loan refinance for Australian business borrowers, including when refinancing can make sense, what lenders assess, common structures, and when it may not be the right move."
+description: "When a commercial loan refinance can make sense for Australian business borrowers, what to check in January, and when replacing existing business-purpose debt may not help."
 category: "Business Finance"
 tags: ["Commercial Loan Refinance", "Business Refinance", "Debt Consolidation", "Private Lending", "Commercial Finance"]
-readingTime: 10
+readingTime: 11
 author: "Ben"
 reviewed_date: "2026-05-15"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
@@ -13,184 +13,167 @@ author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' e
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
 featuredImage: "/images/commercial-loan-refinance.jpg"
+featuredImageAlt: "Glass commercial facade with structural columns in Sydney; representative property photograph."
 keywords: ["commercial loan refinance", "refinance commercial loan", "business loan refinance", "refinancing commercial debt"]
 slug: "commercial-loan-refinance"
+metaTitle: "Commercial Loan Refinance in Australia"
+metaDescription: "When commercial loan refinance can make sense, what to check in January, and when replacing existing business-purpose debt may not be the right move."
+primaryQuery: "commercial loan refinance"
+searchIntent: "informational"
+designatedServicePage: "/services/refinancing-solutions"
+contentRisk: "medium"
+sources:
+  - label: "ASIC: Disputes about commercial loans"
+    url: "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-# Commercial Loan Refinance: When Business Borrowers Should Rework Existing Debt
+A commercial loan refinance is the process of paying out an existing business-purpose loan with a new facility. The new loan can come from the same lender or a different one. Sometimes the aim is a lower cost. Sometimes it is a longer term, simpler repayments, debt consolidation, equity for a business use, or a lender that actually fits the current asset and story.
 
-Commercial loan refinance means replacing an existing business or commercial-purpose debt facility with a new one that better suits the borrower's current position. Sometimes the goal is a lower rate. Sometimes it is a longer term, cleaner structure, improved monthly cash flow, debt consolidation, equity release, or simply moving away from a lender that no longer fits the transaction.
+That is not the same as chasing a headline rate. In commercial work, refinance is often a restructure. The borrower may be facing a maturity date, an interest-only period that is ending, a covenant review, a lease change, or a short-term facility that has done its job. The question to answer first is simple: what problem would a new loan actually solve?
 
-That distinction matters because refinancing is not automatically a "save money" exercise. In many commercial scenarios, it is really a restructuring exercise. A borrower may be solving lender maturity pressure, replacing short-term debt, simplifying multiple facilities, or buying time for a stronger long-term outcome. That is why a commercial loan refinance should be judged against the borrower's real objective, not just the advertised interest rate.
-
-For Australian business owners, property investors, and directors with secured business borrowings, the right refinance can improve control and reduce pressure. The wrong refinance can just shift the same problem into a new facility. That is why borrowers often need to compare a standard refinance with alternatives such as [business debt consolidation](/resources/guides/business-debt-consolidation-australia), [commercial property refinancing](/services/refinancing-solutions), or a shorter-term [private lending](/resources/guides/what-is-private-lending-australia) bridge where timing is the actual issue.
-
-### Related In-Depth Guides
-
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Core reference for property-backed refinance structures.
-- **[Business Debt Consolidation in Australia](/resources/guides/business-debt-consolidation-australia)**: Useful if multiple facilities are the real problem.
-- **[Private Lending vs Bank Lending: Which Is Better?](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Helpful when lender fit matters more than headline rate.
-- **[Refinancing Commercial Property with a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)**: Relevant where lease expiry is affecting refinance appetite.
-- **[Vacant Commercial Property Refinance in Australia: What Lenders Look For](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**: Useful if the refinance is complicated by vacancy risk.
-- **[What is Private Lending? A Guide for Australian Businesses](/resources/guides/what-is-private-lending-australia)**: Worth reading when mainstream policy is too tight or too slow.
-
-## At a Glance
-
-- Commercial loan refinance means replacing an existing business or commercial-purpose loan with a new structure.
-- The aim may be lower cost, better cash flow, debt consolidation, equity release, or a cleaner lender fit.
-- Refinance outcomes usually depend on security quality, current leverage, repayment capacity, timing, and lender appetite.
-- A refinance is not always the best answer if the asset is transitional, the debt is too short-term, or the borrower has no clear strategy after settlement.
-- In some cases, a staged non-bank or private refinance can be more realistic than forcing a standard bank outcome too early.
-
-## Who This Is For
-
-This guide is for:
-
-- business owners looking to replace or simplify existing commercial debt
-- borrowers carrying short-term, expensive, or soon-to-mature business facilities
-- commercial property owners wanting to restructure debt, improve terms, or release equity
-- directors comparing a refinance with debt consolidation, private lending, or staged transition finance
-- advisers helping clients judge whether refinancing solves the real problem or only delays it
+This page is general information for Australian business owners, directors, and investors with commercial-purpose debt. It is not a consumer home-loan guide. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve credit, or quote rates. For a live property-backed refinance file, use the [commercial property refinancing service](/services/refinancing-solutions). Call 0485 952 651 to outline the current facility, security, purpose, and dates.
 
 ## What is a commercial loan refinance?
 
-A commercial loan refinance is the process of repaying an existing commercial or business-purpose loan with funds from a new facility. The new loan may come from the same lender or a different one, but the idea is the same: replace the current structure with one that better matches the current need.
+A commercial loan refinance uses funds from a new business-purpose facility to repay an existing one. The security, entity, term, and repayment type can stay similar, or they can change. The outgoing lender is paid out at settlement. The new lender takes on the risk on its own terms.
 
-That need can vary widely. A borrower may want to lower repayments, extend the term, move out of a private facility, consolidate multiple debts, or release equity for another business purpose.
+This guide covers that decision for business-purpose debt. A commercial property refinance is one common form of it, when the security is property and the purpose is still commercial. The service page owns that transaction path. This article owns the planning question: when replacing the current loan is worth doing, and when it is not.
 
-So the important question is not just "can I refinance?" It is "what problem am I actually trying to solve by refinancing?"
+[ASIC's information on disputes about commercial loans](https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans) is Information Sheet 207 (INFO 207). The laws, and the protections they provide to borrowers, differ depending on the purpose of the loan. The law provides the lowest level of protection to commercial loans, including loans to small businesses. Commercial loans are loans provided to companies and business owners. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA.
+
+Household or personal-purpose borrowing sits outside this guide.
+
+## Start-of-year refinance review
+
+January is a practical time to read the facility letter, not a reason to refinance by default. Many borrowers plan the year's cash flow, leases, and capital jobs at the same time. That is when maturity dates, review dates, and repayment changes tend to show up. A start-of-year refinance review is a date-and-documents check. It is not an application, and it is not a sign that a new loan will be available.
+
+### Maturity and review dates
+
+Find the current expiry date and any scheduled review date. Write down what the letter says happens if the lender does not renew. Some facilities expect repayment at term. Some expect a fresh credit decision. Do not rely on last year's memory or an old email summary. If the date is this year, read the [commercial loan maturity refinance](/resources/guides/commercial-loan-maturity-refinance-australia) guide before the outgoing lender's date becomes urgent.
+
+### Fixed-rate or interest-only expiry
+
+A fixed period or an interest-only period can end while the loan term still has years left. Repayments can change without a refinance. Check the contract for the next scheduled amount, the remaining term, and whether an extension is even a request the current lender will consider. For the document list on that change, see [commercial interest-only expiry](/resources/guides/commercial-interest-only-period-ending-refinance-australia).
+
+### Covenants
+
+Look at gearing, interest cover, occupancy, reporting, and any other tests the current letter uses. A breach, or a test that will be tight after a lease or trading change, can turn a quiet facility into a review file. That does not automatically mean refinance is the answer. It does mean the file needs current numbers, not last year's pack. If a covenant is already under pressure, compare the options in [commercial property loan covenant breach refinance](/resources/guides/commercial-property-loan-covenant-breach-refinance-options).
+
+### Lease changes
+
+Tenancy is often the quiet driver of refinance appetite. Note option dates, expiries, vacancies, rent reviews, and any tenant that is not yet in occupation. A short remaining lease does not always block a refinance, but it changes how lenders read income. Use [refinancing commercial property with a short lease remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining) when the income story is the issue, not the interest rate.
+
+### Documents to gather in January
+
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) guidance on applying for a business loan includes shopping around. It's a good idea to compare loan products from multiple lenders before applying. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+
+Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information.
+
+For a refinance review, add the current facility statements, payout figure, any break or exit costs the outgoing lender has confirmed in writing, security and title details, a rent roll or occupancy note where the asset is leased, and a one-sentence purpose for any extra funds. Missing papers slow the discussion. They do not prove a lender will decline the file, and a complete pack is not an approval.
 
 ## Why business borrowers refinance commercial debt
 
 ### To improve cash flow
 
-Some borrowers refinance because monthly repayments have become too heavy for the business. Extending the loan term, restructuring repayment type, or moving to a different lender may improve breathing room.
+Monthly repayments can become too heavy after trading, lease, or rate-period changes. Extending the term, changing the repayment type, or moving to a different lender may ease the calendar. It can also cost more over the life of the loan. Compare the whole structure, not only the first instalment.
 
 ### To replace short-term or expensive debt
 
-A facility that made sense six months ago may not make sense now. Short-term bridging, private lending, caveat loans, or high-cost second-position debt may need to be refinanced once the original urgency passes. That transition is often where [private lending](/resources/guides/private-lending-vs-bank-lending-which-is-better) and refinance strategy overlap.
+A facility that made sense for a settlement, fit-out, or timing gap may not belong as permanent debt. Once the original event has passed, borrowers often compare a longer commercial facility with a further [private lending](/resources/guides/what-is-private-lending-australia) step. The cleaner path is the one that matches the current stage, not the one that was fastest last year.
 
-### To consolidate multiple liabilities
+### To consolidate several liabilities
 
-If the borrower is juggling several business debts with different due dates and rates, refinancing into one cleaner facility may simplify the structure. In that case, the more precise comparison may be with [business debt consolidation](/resources/guides/business-debt-consolidation-australia), not just a like-for-like refinance.
+If the business is juggling several debts with different due dates, a refinance into one clearer facility may help. That is only useful if it reduces complexity and servicing pressure. If the real job is combining several facilities, read [business debt consolidation in Australia](/resources/guides/business-debt-consolidation-australia).
 
-### To release equity
+### To release equity for a business purpose
 
-A refinance may also be used to increase the facility size where valuation and lender appetite allow. That can fund business expansion, a new acquisition, capital expenditure, or other commercial priorities.
+A refinance can increase the facility where value and lender appetite allow. Extra funds still need a documented commercial use: expansion, a purchase, capital works, or another business purpose. Releasing equity to paper over a trading hole usually recreates the same problem on a larger loan.
 
-### To move to a lender better suited to the asset
+### To move to a lender that fits the asset
 
-Some refinance decisions are not about pricing at all. They are about lender fit. A mainstream lender may be too rigid, or a short-term lender may no longer be appropriate once the asset or business has stabilised.
+Some decisions are not about price. A mainstream lender may be too rigid for the asset or the entity. A short-term lender may no longer fit once the property or the business has settled. Lender fit is a real refinance reason. Prestige is not.
 
 ## When a commercial loan refinance can make sense
 
-### The business or asset is stronger than when the existing debt was written
+Refinance is worth comparing when the new structure would improve control, cash flow, or clarity, and the current file can be explained without yesterday's story.
 
-If the business is now more stable, the security position has improved, or the original timing pressure has passed, refinance may open better terms and lender options.
+That often includes:
 
-### The current facility is expiring soon
+- the business or the security is stronger than when the existing debt was written
+- the current facility expires this year and waiting until the last weeks would leave no fallback
+- a short-term facility has finished its job and should not drift into becoming permanent debt
+- several facilities can be simplified without stretching the debt past what the income can service
+- the borrower can say, in one sentence, what the new loan is for and how it is repaid
 
-A maturing commercial loan can force a decision even before the borrower feels ready. In that situation, refinance is often about preserving control before expiry pressure turns into a problem.
+## When refinance may not be the right move
 
-### The existing debt no longer matches the purpose
+Refinance is a poor first step when the underlying issue is still unsolved. Weak security, an unclear exit, incomplete financials, or a lease that no longer supports the old valuation story will follow the borrower into the new lender's pack.
 
-A short-term facility used for a temporary event should not drift into becoming permanent debt by accident. If the transaction has moved into a different phase, the debt structure usually needs to move with it.
+It also may not be the right move when:
 
-### The borrower wants to simplify a messy capital stack
+- the only goal is a slightly different headline rate, and exit, establishment, valuation, and legal costs have not been compared
+- the outgoing lender's date is so close that a standard assessment cannot finish in time, and the borrower still talks as if a long-term bank refinance is the only path
+- extra funds would be used without a business purpose
+- the borrower is relying on an old valuation, old rent, or old trading result
+- the file needs accounting, legal, or insolvency advice before anyone adds more debt
 
-Layered facilities, mixed terms, and multiple creditors can create operational drag. A refinance can be valuable if it reduces complexity and creates a more manageable repayment profile.
+In those cases, a shorter specialist facility, a stay-put review with the current lender, a sale, or a staged debt reduction may be the honest comparison. Timing pressure is not a reason to pretend the file is already bank-ready. For how different lenders read the same file, see [private lending versus bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better).
 
-## When refinance may not be the right answer yet
+## Common refinance structures
 
-### The underlying issue has not been solved
+### Like-for-like switch
 
-If the security is still weak, the business is still under pressure, or the exit strategy is still vague, refinancing may simply rename the same problem.
-
-### Timing is too tight for a standard lender
-
-Some borrowers assume refinance means bank refinance. But if the current lender deadline is close, a standard process may not settle in time. In those cases, a shorter-term specialist facility may be the realistic first step.
-
-### The borrower is anchored to an old valuation story
-
-A refinance that depends on yesterday's valuation, rent profile, or business performance may disappoint quickly. The current market view matters more than past assumptions.
-
-## Common refinance structures business borrowers compare
-
-### Like-for-like lender switch
-
-This is the simplest version. The borrower replaces one commercial loan with another, usually to improve pricing, term, or flexibility.
+The borrower replaces one commercial loan with another, usually to change lender, term, or flexibility. This is the simplest version, and it still needs a current valuation view, current financials, and a payout figure.
 
 ### Refinance plus equity release
 
-If there is sufficient value and lender support, the new loan may both repay the outgoing facility and release additional capital. This can be useful, but it also means the borrower should be clear about how the extra funds will be used.
+The new loan repays the outgoing facility and raises extra funds. This only helps if the extra amount has a clear business use and the income can service the larger debt.
 
-### Refinance plus debt consolidation
+### Refinance plus consolidation
 
-Here the refinance repays not just the main commercial debt, but also other business liabilities. This can make sense where the real value is simplification and cash flow improvement.
+The new loan also clears other business liabilities. Useful when the value is simpler servicing. Unhelpful when it just lengthens a problem.
 
-### Transitional refinance through a specialist lender
+### Transitional refinance
 
-Sometimes a borrower is not ready for a mainstream long-term refinance today, but still needs to replace the outgoing debt. A specialist or private lender may provide a shorter-term refinance while the borrower works toward a stronger bankable position.
+The borrower is not ready for a long-term mainstream facility, but the current loan still needs to be repaid. A specialist or private lender may provide a shorter refinance while the file is cleaned up. That is a bridge in substance. It needs an exit, not optimism.
 
 ## What lenders usually assess
 
-### Security quality
+Lenders read the current file, not the original approval. They typically look at:
 
-Whether the refinance is property-backed or otherwise secured, the lender wants to understand the asset quality, marketability, and current value. If the security is commercial property, that often overlaps with the issues covered in [commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements).
+- **Security quality.** Asset type, marketability, occupancy, and current value. Property-backed files overlap with [commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements).
+- **Current gearing.** High debt relative to value narrows appetite and reduces flexibility on term and repayment type.
+- **Serviceability or exit.** Trading cash flow, lease income, or a documented repayment event.
+- **Reason for refinance.** A coherent story beats "better terms" with no change in the facts.
+- **Conduct and completeness.** Arrears, statutory debts, missing statements, and unexplained changes in the entity or the asset all slow the assessment.
 
-### Current leverage
+None of those items is a quote, a credit decision, or a timeline. Each lender sets its own process.
 
-A refinance is easier when leverage is sensible. High leverage narrows lender appetite and can reduce flexibility on term, repayment type, and pricing.
+## Illustrative scenarios
 
-### Business performance and serviceability
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees, or loan-size numbers. They are not case studies, not completed transactions, and not a sign that a similar file would be approved.
 
-If the loan depends on business cash flow, lenders will want to understand current trading, repayment capacity, and whether the debt fits the business realistically.
+**Illustrative scenario A: start-of-year date check.** A company director sits down in January with the facility letter and the lease calendar. The loan review date is later in the year, an interest-only period ends before that, and one tenant option is due in the same quarter. The useful first step is a document pack and a timeline, not a refinance application. Refinance only becomes the comparison if the current lender will not extend on terms the business can live with, or if the repayment change cannot be serviced.
 
-### Reason for refinance
+**Illustrative scenario B: replacing a maturing private facility.** A borrower used a private lender to settle a time-sensitive commercial property purchase. Months later, the lease position is stronger and the financials are current. A longer commercial facility may now be worth comparing because the original urgency has passed. It still depends on today's value, income, and conduct, not on the private loan having existed.
 
-Lenders usually respond better to a coherent reason than a vague desire for "better terms." They want to know what is changing and why the new structure makes more sense now.
-
-### Exit and future control
-
-Even long-term lenders care about where the facility is headed. If the borrower is refinancing out of short-term pressure, the lender will usually want comfort that the pressure does not simply return in six months.
-
-## Example scenarios
-
-### Scenario 1: Replacing a maturing private facility
-
-A borrower used a private lender to settle a time-sensitive commercial property transaction. Nine months later, the lease position is stronger and the file is cleaner. Refinancing into a longer-term commercial loan may now make sense because the urgency has passed.
-
-### Scenario 2: Consolidating multiple business debts
-
-A business owner has one secured property-backed loan, two unsecured business facilities, and tax debt. A refinance may work if it genuinely simplifies the debt stack and improves monthly servicing instead of just extending the problem.
-
-### Scenario 3: Deadline too close for a bank refinance
-
-A borrower wants a mainstream refinance, but the outgoing lender needs repayment in three weeks. The practical answer may be a short-term specialist refinance first, then a later move into a more stable facility.
-
-## How to improve your refinance position before applying
-
-### Clarify the purpose in one sentence
-
-If you cannot explain the reason for the refinance simply, the structure may not be ready. Lenders like a clear story.
-
-### Bring current numbers, not old assumptions
-
-Use current financials, current debt balances, current valuation support, and current lease or income information where relevant.
-
-### Separate short-term rescue from long-term structure
-
-If the debt is under pressure now, solve that honestly. Do not package a transitional problem as if it were already a stable long-term file.
-
-### Match the lender to the stage of the deal
-
-A fully stabilised asset and business may suit one lender. A transitional or time-sensitive refinance may suit another. The point is fit, not prestige.
+**Illustrative scenario C: deadline too close for a standard refinance.** A borrower wants a mainstream refinance, but the outgoing lender needs repayment in a few weeks. A standard process may not finish in time. The practical comparison may be a short specialist refinance first, then a later move, or a negotiated extension if the current lender will consider one. Treating the short date as if it were a long-term bank file usually wastes the remaining time.
 
 ## Frequently Asked Questions
 
+### Is a commercial loan refinance the same as a commercial property refinance?
+
+Not always. A commercial loan refinance is any replacement of business-purpose debt with a new facility. A commercial property refinance is the subset where property is the security. This guide covers the planning decision. Property-backed files that are ready to discuss with lenders belong on the refinancing service page.
+
+### What should a borrower check in a start-of-year refinance review?
+
+Check maturity and review dates, any fixed-rate or interest-only end date, covenants, and lease changes for the year ahead. Gather current facility statements, financials, identity and entity papers, and lease or occupancy evidence. The review decides whether refinance is even the right comparison.
+
 ### When should a business review a commercial loan refinance?
 
-A refinance review may make sense when repayment pressure, loan maturity, changing security values, bank policy shifts, or business cash-flow changes make the current facility a poor fit. The review should compare total cost, documentation effort, security impact, and whether a refinance solves the underlying problem.
+A review may make sense when repayment pressure, loan maturity, security-value changes, lender policy shifts, or cash-flow changes make the current facility a poor fit. Compare total cost, document effort, security impact, and whether a new loan solves the real problem.
 
 ### What information helps a refinance file?
 
@@ -198,30 +181,18 @@ Useful information includes current facility statements, repayment history, secu
 
 ### Can refinancing help after a bank delay or decline?
 
-It can, but only if another lender can understand the risk differently. A bank delay or decline often points to documentation gaps, security concerns, conduct issues, or policy fit. A refinance approach should address those issues directly rather than simply resubmitting the same file elsewhere.
+It can, but only if another lender can understand the risk differently. A bank delay or decline often points to documentation gaps, security concerns, conduct issues, or policy fit. Address those issues rather than sending the same pack somewhere else.
 
-### What are the risks of refinancing commercial debt?
+### When might refinancing not make sense?
 
-Risks include break costs, new establishment costs, valuation changes, additional security requirements, and a longer assessment process than expected. If the refinance is only moving short-term pressure to another lender without improving the repayment path, it may not be the right solution.
-
-### How should borrowers compare refinance options?
-
-Borrowers should compare total cost, term, security requirements, covenants, repayment flexibility, timing, and documentation burden. The best option is not always the cheapest quoted facility; it is the structure that fits the business purpose, security position, and repayment plan with manageable execution risk.
-
-## Bottom line
-
-Commercial loan refinance can be a smart move when the new structure genuinely improves the borrower's position.
-
-The best refinance outcomes usually come from solving a specific commercial problem: reducing pressure, simplifying debt, replacing short-term funding, improving cash flow, or moving to a lender that better fits the current asset or business stage.
-
-But refinancing is not automatically a win. If it does not improve control, clarity, or sustainability, it may just move the same problem into a new document set. That is why borrowers should compare refinance against alternatives like [debt consolidation](/resources/guides/business-debt-consolidation-australia), [commercial property refinancing](/services/refinancing-solutions), or transitional [private lending](/resources/guides/what-is-private-lending-australia) when timing and structure matter more than a headline rate.
+It may not make sense when the asset or the business is still unstable, the exit is vague, the date is too tight for a standard process, or the only change would be a new set of fees without a better repayment path. In those cases, stay, restructure with the current lender, or fix the file before shopping.
 
 ## Related Guides
 
-- [Commercial Property Refinancing Solutions](/services/refinancing-solutions)
-- [Business Debt Consolidation in Australia](/resources/guides/business-debt-consolidation-australia)
-- [Commercial Property Valuation for Finance: Lender Requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)
-- [Refinancing Commercial Property with a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)
-- [Vacant Commercial Property Refinance in Australia: What Lenders Look For](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)
+- [Commercial property refinancing solutions](/services/refinancing-solutions)
+- [Commercial loan maturity refinance](/resources/guides/commercial-loan-maturity-refinance-australia)
+- [Commercial interest-only expiry](/resources/guides/commercial-interest-only-period-ending-refinance-australia)
+- [Business debt consolidation in Australia](/resources/guides/business-debt-consolidation-australia)
+- [Refinancing commercial property with a short lease remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)
 
-This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.
+This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders.
