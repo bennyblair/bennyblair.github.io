@@ -3,18 +3,17 @@ title: "Commercial Property Settlement Finance: Process and Timeline"
 description: "How commercial property settlement finance works in Australia, from deposit and lender conditions through valuation, PEXA booking, GST timing and holiday shutdowns."
 date: 2026-03-20
 author: "Ben"
-reviewed_date: "2026-05-15"
 pillar: Commercial Property Loans in Australia
 primaryQuery: "commercial property settlement finance"
 searchIntent: "commercial investigation"
 intentCluster: "commercial-property-settlement"
 designatedServicePage: "/services/commercial-property-finance"
 contentRisk: "high"
-reviewedBy: "OpenClaw SEO source audit"
-reviewedAt: "2026-08-05"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-20T01:58:36.000Z"
 reviewStatus: "automated-editorial-review"
 humanReviewRequired: true
-expiresAt: "2026-11-05"
+expiresAt: "2027-03-20T01:58:36.000Z"
 sources:
   - label: "NSW Government: Contracts and deposits"
     url: "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
