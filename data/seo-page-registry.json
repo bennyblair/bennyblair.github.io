@@ -11000,6 +11000,49 @@
       "programIds": []
     },
     {
+      "pageId": "pg_810d3db175cd49b8a24a4c21cb7783b3",
+      "path": "/resources/guides/interest-rates-2027-commercial-business-borrowers",
+      "sourcePath": "src/content/guides/interest-rates-2027-commercial-business-borrowers.md",
+      "pageType": "guide",
+      "indexability": "indexable",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "targeting": {
+        "primaryQuery": "will interest rates go down in 2027",
+        "intent": "informational",
+        "designatedServicePagePath": "/services/refinancing-solutions",
+        "designatedServicePageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
+        "serviceOwnershipException": null,
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R1",
+        "contentOwner": "seo-content",
+        "reviewOwner": "seo-content-review",
+        "sourceRequired": false,
+        "sourceCount": 10,
+        "reviewEveryDays": 365,
+        "reviewedBy": "PENDING",
+        "reviewedAt": "2026-12-20T02:30:00.000Z",
+        "expiresAt": "2027-03-20T02:30:00.000Z"
+      },
+      "lifecycle": {
+        "state": "observing",
+        "decision": "none",
+        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "nonbrand_click_and_service_assist",
+        "successRuleId": "sr_supporting_demand_v1",
+        "exitRuleId": "er_low_value_overlap_v1"
+      },
+      "programIds": []
+    },
+    {
       "pageId": "pg_85d5ab8978694bd0a63e31ae25aee182",
       "path": "/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow",
       "sourcePath": "src/content/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow.md",
@@ -23296,5 +23339,5 @@
       "programIds": []
     }
   ],
-  "checksum": "00a696cc17d18c2e1492cd9b4cbcd1fe2df67d724aed0c3c84c1492c0deb5fb3"
+  "checksum": "bab3b64e7de322e861d1f70f0348b2ed9728a7cab5edf742a85d697787993c3e"
 }
