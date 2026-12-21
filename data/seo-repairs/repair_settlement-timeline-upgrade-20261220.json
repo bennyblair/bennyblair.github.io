@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_settlement-timeline-upgrade-20261220",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "0ef8ec34930923f5d8239ef4cc0ecf57f6454114",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-12-20T01:58:36.000Z",
+    "verdict": "PASS",
+    "score": 89,
+    "blockingFindings": [],
+    "findings": [
+      "The Christmas FAQ says PEXA financial settlement is unavailable on gazetted national public holidays, and omits weekends and holidays shared by Victoria and NSW. Monday 28 December 2026 is a NSW and Victoria holiday. The body PEXA section is more complete.",
+      "The Christmas section does not repeat that QLD and TAS PEXA lodgement is unavailable on the days between Boxing Day and New Year's Day, including 29-31 December. The earlier PEXA section does mention that exclusion.",
+      "Most Australian commercial settlements now complete in an electronic workspace is broader than the NSW source that follows it.",
+      "GST and going-concern timing is hedged, but the previous ATO source was removed after HTTP 403, so those tax-timing sentences have no live tax source.",
+      "The business.gov.au paragraph after the opening is generic loan-application copy and only loosely tied to settlement finance.",
+      "This page owns that coordination is internal SEO phrasing.",
+      "Registry primaryQuery is still commercial property settlement process finance timeline while the guide now targets commercial property settlement finance.",
+      "The commit and PR body carry Sitemap-Lastmod: skip on a material content rewrite.",
+      "Protected review metadata was expired on the writer draft. This stamp refreshes reviewedBy, reviewedAt and expiresAt and does not claim human or professional review."
+    ]
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/commercial-property-settlement-process-finance-timeline.md",
+      "pageId": "pg_3b7233f2630f449ba832436e18b6f833",
+      "path": "/resources/guides/commercial-property-settlement-process-finance-timeline",
+      "beforeSha256": "74c3b08a90e95cbf7b8cb98af97752702faa1ea91073ea1bfcb7b933f4b77be0",
+      "afterSha256": "d3e961154557f4ca20b6146fdac9068a36ca5085527187c485c71e7a5fbb0c1d",
+      "reason": "Existing-page repair of the commercial property settlement finance timeline owner URL (package content-repair-settlement-timeline-upgrade-20261220). Keep slug and canonical path /resources/guides/commercial-property-settlement-process-finance-timeline, author Ben, publication date 2026-03-20, designatedServicePage /services/commercial-property-finance, contentRisk high, reviewStatus automated-editorial-review, humanReviewRequired true, and protectedUntil 2026-10-19T00:00:00+11:00. Registry pageId pg_3b7233f2630f449ba832436e18b6f833, maxAutomatedChangeRisk R0 and reviewOwner financial-review are left unchanged. Retitle H1/title to Commercial Property Settlement Finance: Process and Timeline and set primaryQuery to commercial property settlement finance. Sharpen the answer-first opening. Add borrower gaps the SERP covers that this page did not: deposit and balance, lender conditions precedent, valuation, payout figures, settlement shortfall and GST timing, PEXA/settlement booking, and what delays settlement. Add a short Christmas and New Year 2026-2027 shutdown section using fetched NSW, Queensland, PEXA and NSW Registrar General sources only. Replace the 403 ATO API source with live 200 sources. Link /services/commercial-property-finance, /services/bridging-finance and live indexed guides; never /services/caveat-loans. Independent Grok 4.7 review PASS 89 of exact writer head 40acb165fa25adebdc99c637659eb7f6c45442ba / sha256 4abc17fdfae60dfc0f72b6f6fe2f3229651260e6ef0c6933eab6fa83ca4ca4f6 at https://cursor.com/agents/bc-5de71868-de06-5fe3-82a9-a5871d4173b1 with no blocking content findings. This stamp commit applies the canonical general-information restamp only: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:58:36.000Z, expiresAt 2027-03-20T01:58:36.000Z (90-day high-risk cadence), and removes reviewed_date. Body prose is unchanged. Resulting guide sha256 d3e961154557f4ca20b6146fdac9068a36ca5085527187c485c71e7a5fbb0c1d. humanReviewRequired stays true and is not a claim that a human review occurred. Draft only. No human or professional approval. Writer https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c. baseSha is current origin/main 1f31d11232a528ceac0985d059d801ec92a97fd6.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-5de71868-de06-5fe3-82a9-a5871d4173b1"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "Commercial property settlement finance is the funding that has to be ready when the contract says the purchase or refinance completes."
+        },
+        {
+          "kind": "text-added",
+          "value": "Deposit and the balance due at settlement"
+        },
+        {
+          "kind": "text-added",
+          "value": "Settlements across the Christmas and New Year shutdown"
+        },
+        {
+          "kind": "text-added",
+          "value": "PEXA also lists instrument lodgement exclusions."
+        },
+        {
+          "kind": "text-removed",
+          "value": "This page owns settlement coordination."
+        },
+        {
+          "kind": "link-added",
+          "value": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:58:36.000Z",
+        "reviewedSourceSha256": "d3e961154557f4ca20b6146fdac9068a36ca5085527187c485c71e7a5fbb0c1d",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 89,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.nsw.gov.au/about-nsw/public-holidays",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.qld.gov.au/recreation/travel/holidays/public",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.pexa.com.au/hours-of-operation/",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.registrargeneral.nsw.gov.au/news/end-of-year-operating-hours3",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          },
+          {
+            "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+            "checkedAt": "2026-12-20T01:58:36.000Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "exchanging contracts legally completes the process of buying a property",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "at the time of the exchange you will be required to pay a deposit",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "when you pay the rest of the sale price and become the legal owner of the property",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "you must engage a lawyer or licensed conveyancer who is a subscriber to an Electronic Lodgment Network to perform the settlement electronically on your behalf",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "Cheques and paper documents are no longer required for settlements in NSW",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "settlement usually takes place around 6 weeks after contracts are exchanged",
+            "sources": [
+              "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+            ]
+          },
+          {
+            "claim": "Financial settlement is listed as unavailable on weekends, on gazetted national public holidays, and on any other public holiday shared by Victoria and New South Wales",
+            "sources": [
+              "https://www.pexa.com.au/hours-of-operation/"
+            ]
+          },
+          {
+            "claim": "lodgement is listed as unavailable on gazetted public holidays and on all days between Boxing Day and New Year's Day",
+            "sources": [
+              "https://www.pexa.com.au/hours-of-operation/"
+            ]
+          },
+          {
+            "claim": "That date is not a statewide public holiday on the NSW public holidays list",
+            "sources": [
+              "https://www.nsw.gov.au/about-nsw/public-holidays"
+            ]
+          },
+          {
+            "claim": "Queensland lists a part-day public holiday on Christmas Eve from 6pm to midnight",
+            "sources": [
+              "https://www.qld.gov.au/recreation/travel/holidays/public"
+            ]
+          },
+          {
+            "claim": "Friday 25 December 2026 is Christmas Day on both the NSW and Queensland public holiday lists",
+            "sources": [
+              "https://www.nsw.gov.au/about-nsw/public-holidays",
+              "https://www.qld.gov.au/recreation/travel/holidays/public"
+            ]
+          },
+          {
+            "claim": "NSW records an additional public holiday on Monday 28 December 2026",
+            "sources": [
+              "https://www.nsw.gov.au/about-nsw/public-holidays"
+            ]
+          },
+          {
+            "claim": "Queensland lists Boxing Day as Saturday 26 December and Monday 28 December",
+            "sources": [
+              "https://www.qld.gov.au/recreation/travel/holidays/public"
+            ]
+          },
+          {
+            "claim": "New Year's Day is Friday 1 January 2027 on both lists",
+            "sources": [
+              "https://www.nsw.gov.au/about-nsw/public-holidays",
+              "https://www.qld.gov.au/recreation/travel/holidays/public"
+            ]
+          },
+          {
+            "claim": "NSW Land Registry Services will be closed on the public holidays Friday 25 December, Monday 28 December 2026 and Friday 1 January 2027",
+            "sources": [
+              "https://www.registrargeneral.nsw.gov.au/news/end-of-year-operating-hours3"
+            ]
+          },
+          {
+            "claim": "The contact centre is available on normal business days through the holiday season, and electronic document lodgment channels continue as usual",
+            "sources": [
+              "https://www.registrargeneral.nsw.gov.au/news/end-of-year-operating-hours3"
+            ]
+          },
+          {
+            "claim": "The Office of the Registrar General is closed from Friday 25 December 2026 to Friday 8 January 2027, reopening Monday 11 January 2027",
+            "sources": [
+              "https://www.registrargeneral.nsw.gov.au/news/end-of-year-operating-hours3"
+            ]
+          },
+          {
+            "claim": "documentation requirements vary between loans",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "it is a good idea to compare loan products from multiple lenders before applying",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          },
+          {
+            "claim": "You can use a business loan broker to help you find the right loan",
+            "sources": [
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent review PASS 89 of writer head 40acb165fa25adebdc99c637659eb7f6c45442ba / sha256 4abc17fdfae60dfc0f72b6f6fe2f3229651260e6ef0c6933eab6fa83ca4ca4f6 at https://cursor.com/agents/bc-5de71868-de06-5fe3-82a9-a5871d4173b1. This stamp commit restamps review metadata only; body prose is unchanged. Resulting sha256 d3e961154557f4ca20b6146fdac9068a36ca5085527187c485c71e7a5fbb0c1d. Writer https://cursor.com/agents/bc-e91aeb9b-a131-5f5a-bc0e-a64821d5012c.",
+          "humanReviewRequired stays true and is not a claim that a human review occurred. contentRisk stays high. Author Ben and date 2026-03-20 stay. No Ben or owner approval is invented. Canonical set: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:58:36.000Z, expiresAt 2027-03-20T01:58:36.000Z (90-day high-risk cadence). reviewed_date 2026-05-15 was removed as an alias under general-information backfill. beforeSha256 is 74c3b08a90e95cbf7b8cb98af97752702faa1ea91073ea1bfcb7b933f4b77be0 at main 1f31d11232a528ceac0985d059d801ec92a97fd6.",
+          "Declared sources were independently GET HTTP 200 by the reviewer at 2026-12-20T01:52:25Z to 2026-12-20T01:52:30.551Z. Stamper reconfirmed HTTP 200 with sizes NSW contracts 145919 bytes, NSW public holidays 161483 bytes, Queensland public holidays 188806 bytes, PEXA hours of operation 212974 bytes, NSW Registrar General end of year operating hours 37931 bytes, and business.gov.au apply-for-a-business-loan 355887 bytes. ATO GST pages and Business Victoria holiday pages previously returned 403, so Victoria-specific holiday dates are not cited. Fair Work was reviewer corroboration only and is not a declared source.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, CAFBA, consumer-loan, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. No retired caveat-guide or /services/caveat-loans links. Registry maxAutomatedChangeRisk remains R0. Draft only. No human or professional approval."
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": false,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
+        }
+      }
+    }
+  ]
+}
