@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "prop_6688179171d049c39a74c4973f66d7bc",
+  "pageId": "pg_49102fa292a942b19daf98e222dd13bc",
+  "path": "/resources/guides/commercial-business-loans-company-trust-borrowers",
+  "sourcePath": "src/content/guides/commercial-business-loans-company-trust-borrowers.md",
+  "status": "approved",
+  "risk": "R2",
+  "problem": "A business owner borrowing through a company or trust needs a dedicated owner page for how lenders assess that entity, what documents and guarantees are usually involved, and what a broker does. GSC demand for company-entity mortgage queries is split across unrelated pages. General information only; Emet is a broker and does not lend or fund.",
+  "targeting": {
+    "primaryQuery": "company loan australia",
+    "intent": "commercial-investigation",
+    "audience": "Australian business-purpose borrowers using a company or trust, including a corporate trustee, for commercial property or business loans",
+    "country": "AU"
+  },
+  "uniqueValue": [
+    "Broker-written explainer of company versus trust versus individual borrowers for business-purpose commercial property and business loans, covering typical documents, guarantees, security mismatches and broker role, without tax or structuring advice, rates, LVRs or lender names."
+  ],
+  "evidence": [
+    {
+      "type": "gsc-gap",
+      "summary": "AU GSC latest 28 days: company entity mortgage 72 impressions versus 7 the month before. Landing pages are split across the guides hub, business-loan-against-outright-owned-property, private-lending-mortgage and /services/first-second-mortgages. No dedicated page owns the query. Related: company loan australia 18 (prev 1), mortgage broker for company 11 (prev 0).",
+      "checkedAt": "2026-12-20T01:45:00.000Z",
+      "reference": "gsc performance Australia latest 28 days versus prior 28 days, brief company-trust-borrowers-20261220"
+    },
+    {
+      "type": "openseo-keyword-metrics",
+      "summary": "Paid AU keyword metrics in the brief: trust loan about 110/mo KD 0; company loan about 140/mo KD 27. Exact owner query company loan australia is a distinct commercial-investigation gap.",
+      "checkedAt": "2026-12-20T01:45:00.000Z",
+      "reference": "OpenSEO AU keyword metrics supplied in brief company-trust-borrowers-20261220"
+    },
+    {
+      "type": "current-search-results",
+      "summary": "Live AU SERP for company and trust loan queries is mostly small brokers plus CommBank and Bendigo, partly home-loan framed. This page stays strictly business-purpose and does not copy competitor rates, LVRs or lender lists.",
+      "checkedAt": "2026-12-20T01:45:00.000Z",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+    },
+    {
+      "type": "cannibalisation_distinct_owner",
+      "summary": "Does not take primary queries from guarantor-requirements-for-commercial-property-loans (commercial property loan guarantor), personal-guarantee-business-loan-australia (personal guarantee business loan australia), business-loan-against-outright-owned-property-australia (business loan outright owned property documents), how-to-get-a-business-loan-australia, or commercial-property-loans-australia-complete-guide (commercial property loans Australia). Those pages remain the owners of those queries. Division 7A is noindex and is not linked or duplicated.",
+      "checkedAt": "2026-12-20T01:45:00.000Z"
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+      "summary": "business.gov.au says documentation requirements vary between loans, lists typical paperwork including identification, a business plan, financial reports, forecasts, lease agreements and personal financial information, says to work out who will guarantee the loan if a guarantor is needed, to talk to an accountant or business adviser if you need help understanding how much you can borrow, to compare loan products from multiple lenders before applying, that a good broker will understand your business needs, recommend some loan options and handle most of the paperwork, and to search the name or ABN on the ASIC register."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/for-business-and-companies/small-business-director-essentials/becoming-a-company-director",
+      "summary": "ASIC records that a company is a separate legal entity from the people who run or own it, that it can enter contracts, own property and take on debts in its own name, that lenders often require personal guarantees or security over personal assets when a company borrows, and warns against signing personal guarantees or other documents if you feel pressured, rushed or unsure."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+      "summary": "ASIC records that commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business, such as supplies, machinery or premises, and that protections differ by loan purpose."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/planning/business-structures-and-types/business-structures/company",
+      "summary": "business.gov.au records that a company is a separate legal entity with the same rights as a natural person and can incur debt, sue and be sued, and that members are not liable for the company's debts in that capacity, while directors may be held personally liable if they breach their obligations."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/planning/business-structures-and-types/business-structures/trust",
+      "summary": "business.gov.au records that a trustee holds the business for beneficiaries, that a trustee can be a person or a company, that a trust requires a formal trust deed, and that before you register as a trust you should seek advice from a professional business adviser, lawyer or accountant."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/for-business-and-companies/business-basics/sole-trader-partnership-company-trust",
+      "summary": "ASIC records that the most common business structures in Australia are sole trader, partnership, company and trust; that a company is a separate legal entity that can incur debt, sue and be sued; that a trust holds property or assets for beneficiaries and the trustee can be a person or a company; and that trusts are not on the companies register except that a company trustee must be."
+    }
+  ],
+  "internalLinks": {
+    "from": [],
+    "to": [
+      "/services/commercial-property-finance",
+      "/services/first-second-mortgages",
+      "/resources/guides/guarantor-requirements-for-commercial-property-loans",
+      "/resources/guides/personal-guarantee-business-loan-australia",
+      "/resources/guides/business-loan-against-outright-owned-property-australia",
+      "/resources/guides/first-mortgage-vs-second-mortgage-key-differences"
+    ]
+  },
+  "measurement": {
+    "primaryOutcome": "Relevant Australian organic visits to this guide that continue to /services/commercial-property-finance and a business-purpose enquiry where attribution is available.",
+    "successRule": "Review at 28, 56 and 90 days: inspect GSC impressions and position for company loan australia and company entity mortgage, service-page transitions and available qualified opportunities. Missing lead data stays unavailable.",
+    "exitRule": "Investigate consolidation only if actual query or intent overlap with an existing owner is demonstrated; low traffic alone is not a removal rule.",
+    "reviewDays": [
+      28,
+      56,
+      90
+    ],
+    "firstReviewAt": "2027-01-17T00:00:00.000Z"
+  },
+  "score": {
+    "components": {
+      "commercialFit": 24,
+      "demonstratedDemand": 15,
+      "top20Probability": 8,
+      "conversionPotential": 13,
+      "evidenceAuthority": 9,
+      "differentiation": 9,
+      "internalLinkFit": 5
+    },
+    "penalties": {
+      "cannibalisation": 0,
+      "templatedLocation": 0,
+      "unsupportedClaim": 0,
+      "noBusinessPath": 0
+    },
+    "total": 83,
+    "reviewer": "Grok 4.6 writer editorial review",
+    "reviewedAt": "2026-12-20T01:45:00.000Z",
+    "rationale": {
+      "commercialFit": "Core commercial property and business-purpose enquiry with an existing designated service owner at /services/commercial-property-finance.",
+      "demonstratedDemand": "GSC company entity mortgage 72 impressions in 28 days, up from 7. OpenSEO AU about 140/mo for company loan and 110/mo for trust loan. Demand is shown without a current owner URL.",
+      "top20Probability": "Editorial judgement only. The live SERP is small brokers plus banks and is partly home-loan framed; keyword difficulty 27 for company loan is not a rank forecast.",
+      "conversionPotential": "An entity borrower file can continue to the commercial-property-finance service enquiry; no conversion forecast.",
+      "evidenceAuthority": "Six live primary sources (business.gov.au apply-for-a-business-loan, company and trust pages; ASIC director, commercial-loan disputes and business-structure pages) support the claims actually made.",
+      "differentiation": "Neutral broker explainer of company and trust borrowers, not a restatement of guarantor, personal-guarantee, outright-owned-property or general business-loan owners, and not Division 7A depth.",
+      "internalLinkFit": "Existing commercial-property-finance and first-second-mortgage service pages, plus distinct supporting guides on guarantors, personal guarantees, unencumbered property documents and mortgage ranking, can receive contextual links without changing query ownership."
+    },
+    "sourceSha256": "37f7e708e79690fc40c363d769ba2ff55dddd4eab642a2ec17e0ae5b3250b596"
+  },
+  "approval": {
+    "automated": true,
+    "approvedBy": "seo-policy-bot",
+    "approvedAt": "2026-12-20T01:45:00.000Z",
+    "policyId": "daily-content-automerge",
+    "policyVersion": "2026-09-27.1",
+    "policyChecksum": "bba5ac5994c7a69c6ee7d1e058ade10f0857f3f08b6ed034abbb454f0c77c644",
+    "basis": "Due reviewed low-risk R2 package with eligibility review, article quality review of at least 85, and live primary-source revalidation under the current single-publisher policy. Independent grok-4.7 page review remains PENDING."
+  },
+  "eligibilityReview": {
+    "commercialFit": true,
+    "intentOwnerChecked": true,
+    "permissionChecked": true,
+    "evidenceReady": true,
+    "professionalReviewRequired": false,
+    "checkedAt": "2026-12-20T01:45:00.000Z",
+    "blockingFindings": []
+  },
+  "qualityReview": {
+    "promptVersion": "article-quality-v1",
+    "evaluatorModel": "grok-4.6",
+    "reviewedAt": "2026-12-20T01:45:00.000Z",
+    "dimensions": {
+      "intentCoverage": 92,
+      "informationGain": 88,
+      "specificity": 90,
+      "evidence": 90,
+      "readability": 90,
+      "repetition": 86,
+      "compliance": 94,
+      "aiAnswerUsefulness": 90
+    },
+    "overallScore": 90.0,
+    "blockingFindings": [],
+    "sourceClaimMap": [
+      {
+        "claim": "ASIC's page on business structures records that the most common structures in Australia are sole trader, partnership, company and trust. The structure is who owns the business and who makes decisions about it.",
+        "sourceUrl": "https://www.asic.gov.au/for-business-and-companies/business-basics/sole-trader-partnership-company-trust",
+        "assessment": "Direct ASIC structures-page wording. The article does not recommend a structure.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC business-structures page"
+      },
+      {
+        "claim": "A company is a separate legal entity from the people who own and run it. ASIC and business.gov.au both record that a company can incur debt, sue and be sued in its own name.",
+        "sourceUrl": "https://business.gov.au/planning/business-structures-and-types/business-structures/company",
+        "assessment": "Direct business.gov.au company-page wording, also supported by ASIC. No conclusion is drawn about a named company.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au company page"
+      },
+      {
+        "claim": "ASIC's director guidance records that lenders often require personal guarantees or security over personal assets when a company borrows.",
+        "sourceUrl": "https://www.asic.gov.au/for-business-and-companies/small-business-director-essentials/becoming-a-company-director",
+        "assessment": "Direct ASIC director-page wording used as a typical support request, not as a consumer home-loan offer.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC becoming-a-company-director page"
+      },
+      {
+        "claim": "ASIC records that when a business is operated through a trust, the trustee is responsible for its operation, and the trustee can be a person or a company.",
+        "sourceUrl": "https://www.asic.gov.au/for-business-and-companies/business-basics/sole-trader-partnership-company-trust",
+        "assessment": "Direct ASIC trust wording. The article does not choose a trustee type.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC business-structures page"
+      },
+      {
+        "claim": "business.gov.au records that a trust needs a formal trust deed that outlines how the trust operates, and that a company trustee can provide some asset protection.",
+        "sourceUrl": "https://business.gov.au/planning/business-structures-and-types/business-structures/trust",
+        "assessment": "Direct business.gov.au trust-page wording. Asset protection is not treated as a promise.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au trust page"
+      },
+      {
+        "claim": "The trust itself is not a company and is not on ASIC's companies register. A company trustee must be.",
+        "sourceUrl": "https://www.asic.gov.au/for-business-and-companies/business-basics/sole-trader-partnership-company-trust",
+        "assessment": "Direct ASIC registers wording for trusts and company trustees.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC business-structures page"
+      },
+      {
+        "claim": "ASIC's page on disputes about commercial loans records that commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business, such as supplies, machinery or premises.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 wording used as a purpose test, not as a product name.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of ASIC INFO 207"
+      },
+      {
+        "claim": "business.gov.au says documentation requirements vary between loans.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct support for the document-pack paragraph. No pack is treated as an approval.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au also lists a business plan, financial forecasts, lease agreements and personal financial information as items you may need. It says to work out who will guarantee the loan if a guarantor is needed, and to talk to an accountant or business adviser if you need help understanding how much you can borrow.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct paperwork and guarantor wording. No amount is quoted.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au notes that a good broker will understand your business needs, recommend some loan options and handle most of the paperwork, and that you should still compare products and read the terms. It also says to compare loan products from multiple lenders before applying, and to search the name or ABN on the ASIC register.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Supports the broker-fit section. Emet is not described as a lender.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au says that before you register as a trust you should seek advice from a professional business adviser, lawyer or accountant.",
+        "sourceUrl": "https://business.gov.au/planning/business-structures-and-types/business-structures/trust",
+        "assessment": "Direct trust-page wording. The article does not give structuring conclusions.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au trust page"
+      },
+      {
+        "claim": "ASIC's director page warns against signing personal guarantees or other documents if you feel pressured, rushed or unsure.",
+        "sourceUrl": "https://www.asic.gov.au/for-business-and-companies/small-business-director-essentials/becoming-a-company-director",
+        "assessment": "Direct ASIC warning-sign wording. No named firm is accused.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T01:45:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ASIC becoming-a-company-director page"
+      }
+    ],
+    "reviewer": "Grok 4.6 writer editorial review",
+    "automated": true,
+    "isHumanFinancialReview": false,
+    "sourceSha256": "37f7e708e79690fc40c363d769ba2ff55dddd4eab642a2ec17e0ae5b3250b596"
+  }
+}
