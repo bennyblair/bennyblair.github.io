@@ -1,181 +1,174 @@
 ---
-title: "Commercial Property Finance for Short-WALE Assets in Australia"
-description: "Commercial property finance for short-WALE assets explained, including WALE, lender assessment, lease risk, valuation, refinance strategy, and borrower documents."
+title: "Short-WALE Commercial Property Finance in Australia"
+description: "How lenders treat a short WALE when you refinance commercial property with a short lease, including vacancy risk, tenant quality, valuation, documents and lender type."
 date: "2026-06-06"
 category: "Commercial Property Finance"
 slug: "commercial-property-finance-short-wale-assets-australia"
 keywords:
+  - "refinance commercial property short lease"
+  - "short WALE refinance"
   - "commercial property finance short WALE"
   - "short WALE commercial property loan"
-  - "WALE commercial property finance"
   - "commercial property lease risk finance"
-readTime: "9 min read"
+readTime: "11 min read"
 author: "Ben"
-reviewed_date: "2026-06-06"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
+metaTitle: "Refinance Short-WALE Commercial Property"
+metaDescription: "Refinance a commercial property with a short lease or short WALE: how lenders view expiry, vacancy, tenant quality, valuation and documents."
+primaryQuery: "refinance commercial property short lease"
+searchIntent: "informational"
+designatedServicePage: "/services/commercial-property-finance"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-20T01:54:59.678Z"
+expiresAt: "2027-06-18T01:54:59.678Z"
+featuredImage: "/images/articles/commercial-property-valuation-for-finance-lender-requirements.webp"
+featuredImageAlt: "Street front of an Australian commercial building; representative photograph, not a client property."
+sources:
+  - label: "APRA: APG 112 Capital Adequacy: Standardised Approach to Credit Risk"
+    url: "https://www.apra.gov.au/practice-guides/apg-112"
+  - label: "ASIC: Disputes about commercial loans"
+    url: "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Commercial property finance for a short-WALE asset is funding for a property where the weighted average lease expiry is short enough to concern lenders. In plain terms, WALE measures how long the income from the leases is expected to continue. A short WALE can make a property harder to fund because the lender may see higher vacancy, valuation, refinance, and cash-flow risk.
+A commercial property with a short remaining lease can still be refinanced. The lender is funding the income story attached to the building, not only the bricks. When weighted average lease expiry (WALE) is short, that story looks fragile even if rent is being paid today. Credit teams then test expiry timing, vacancy risk, tenant quality, valuation, and what happens if the tenant does not renew before the new loan runs its course.
 
-A short WALE does not automatically make a property unfinanceable. It changes the questions. Lenders want to know tenant quality, lease expiry timing, vacancy risk, re-leasing strategy, rent evidence, borrower liquidity, and the exit plan if the lease is not renewed.
+This page is general information on business-purpose [commercial property finance](/services/commercial-property-finance) for short-WALE assets in Australia: purchase, refinance, and transitional funding while leases are renewed or replaced. It is not a rate sheet, an eligibility promise, or consumer credit. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve credit, or quote rates.
 
-### Related In-Depth Guides
+For a refinance file built around one lease that is close to expiry, also read [refinancing commercial property with a short lease remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining).
 
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main commercial property finance pillar.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: how lenders assess income and debt capacity.
-- **[Commercial Property Due Diligence Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)**: finance checks before buying.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: refinance pathways when the current structure does not fit.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite differs.
-- **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: short-term property funding context.
+## What WALE actually measures
 
-## At a Glance
+WALE is the average remaining lease term across the income-producing leases, weighted by rent or by floor area. It is a schedule compressed into one number. It does not say whether a tenant will stay, whether the rent is at market, or whether the building will re-let quickly if someone leaves.
 
-| Question | Practical answer |
-|---|---|
-| **What is short WALE?** | A lease profile where the weighted average lease expiry is relatively short. |
-| **Why it matters** | Shorter income certainty can affect valuation, LVR, lender appetite, and refinance options. |
-| **Who uses finance here?** | Commercial property investors, developers, business owners, and borrowers buying or refinancing leased assets. |
-| **Best fit** | Assets with a credible tenant strategy, equity buffer, borrower liquidity, and clear exit. |
-| **Poor fit** | Properties with weak tenants, no re-leasing plan, thin equity, and no fallback if income stops. |
-| **Common alternatives** | Lower leverage, private lending, bridging finance, staged refinance, or wait until leases strengthen. |
+The two weightings are not interchangeable. Income-weighted WALE asks how long the rent is contracted. Area-weighted WALE asks how much of the floor plate is committed. A warehouse whose largest rent payer has the shortest lease can look acceptable by area and weak by income. Ask which method was used, and ask for the expiry schedule lease by lease.
 
-## Who This Is For
+Unexercised options usually should not be treated as remaining term unless the lender or valuer says so. A break clause cuts the other way: the cautious reading is the earliest date the tenant can leave. If a report quotes WALE without stating options, breaks, and the weighting, it is incomplete for a credit file.
 
-This guide is for Australian commercial property investors, business owners, and developers assessing finance for assets with short remaining leases. It is relevant for purchases, refinances, equity releases, and transitional funding while a landlord renews, replaces, or repositions tenants.
+This page is for business-purpose borrowing only. [ASIC's information on disputes about commercial loans](https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans) is Information Sheet 207 (INFO 207). The laws, and the protections they provide to borrowers, differ depending on the purpose of the loan. The law provides the lowest level of protection to commercial loans, including loans to small businesses. Commercial loans are loans provided to companies and business owners. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA.
 
-It is not a recommendation to buy a short-WALE asset. Lease risk is commercial risk. Borrowers should review leases, tenant strength, valuation evidence, tax position, and legal documents with qualified advisers before committing.
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses.
 
-## What WALE Means In Commercial Property Finance
+## Why a short lease changes a refinance
 
-WALE stands for weighted average lease expiry. It estimates the average remaining lease term across the income-producing leases in a property, weighted by rent or area depending on the method used.
+Refinance trouble often starts before the tenant has vacated. The current facility may be approaching review or maturity. The lease may still have months left. Those two clocks are not the same, and the finance date can arrive first.
 
-For lenders, WALE is a shortcut for income durability. A longer WALE often suggests more predictable rental income. A shorter WALE suggests the lender may need to think harder about vacancy, incentives, re-leasing costs, market rent, and what happens if the tenant leaves.
+On a leased investment, APRA's guidance to banks is about capital treatment, not a published rule for your file. Those documents are prudential practice guides. PPGs frequently discuss legal requirements from legislation, regulations, or APRA's prudential standards, but do not themselves create enforceable requirements. In making this determination, an ADI is required under APS 112 to assess the tenancy profile relative to the maturity of the loan. If the property is leased by multiple lessees, an ADI's assessment may consider whether the weighted average lease expiry (WALE) sufficiently exceeds loan maturity.
 
-WALE is not the only factor. A short lease to a strong tenant in a tightly held location may be easier to explain than a longer lease to a weak tenant in a thin market. The details matter.
+That is why a short WALE refinance is judged as income durability, not as a cosmetic lease issue. APRA expects the primary source of cash flows for commercial property 'dependent' on property cash flows would generally be lease or rental payments, or the sale of the property. An example of a commercial property 'not dependent' on property cash flows would be a small- and medium-size enterprise (SME) loan that is secured by commercial property, but is serviced using business revenue. Owner-occupied files are often read that second way: the trading business has to carry the debt if the internal lease is given little weight.
 
-## When Short-WALE Finance Can Work
+Vacancy risk is the practical version of the same point. If the tenant leaves, rent stops, incentives and downtime start, and the valuation basis can shift. A specialised building in a thin leasing market is harder to explain than a standard industrial unit with local occupier demand. The [vacant commercial property refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for) guide covers the empty-building end of that spectrum. A short WALE file sits one step before it.
 
-Short-WALE finance can work when the borrower can show a credible plan. That may include a signed heads of agreement for renewal, evidence of tenant demand, a strong sponsor balance sheet, conservative leverage, or a realistic refinance after the lease profile improves.
+## How lenders read tenant quality
 
-A lender may be comfortable if the borrower is buying at a price that reflects the lease risk, has enough equity, and can handle a vacancy period. The lender may also want evidence that the asset has alternate uses or market demand if the current tenant exits.
+Term without a credible tenant is thin comfort. A national occupier with a clean rent history is treated differently from a related-party tenant, a new entity, or a trader in arrears. Lenders look at who pays the rent, how concentrated it is, and whether that tenant could actually sign a new term.
 
-For due diligence before purchase, read [commercial property due diligence](/resources/guides/commercial-property-due-diligence-finance-checklist). For broader loan structure, compare [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide).
+Single-tenant assets concentrate both income and expiry. Multi-tenant assets can still be short-WALE if the largest rent line expires first. The credit question is which lease, if it failed, would break serviceability.
 
-## When It Is Usually Harder To Fund
+Related-party leases need extra care. A lease from a property trust to the operating company can be legally real and still be treated as owner occupation. Do not assume rent-supported assessment will accept an internal lease at face value.
 
-A short-WALE asset is harder to fund when the lender cannot see the exit if income stops. Warning signs include a single tenant close to expiry, a specialised building, limited local demand, weak borrower liquidity, high leverage, or a valuation that depends on optimistic renewal assumptions.
+## Valuation on a short WALE
 
-It can also be difficult when the borrower wants bank-style pricing for private-credit risk. If the lease profile is transitional, the structure may need to reflect that through lower leverage, stronger security, interest reserves, staged funding, or a shorter-term bridge to a cleaner refinance.
+A valuer may be instructed on passing rent, market rent, or vacant possession. Passing rent above market can look strong on a rent roll and weak once a renewal is modelled. Incentives and rent-free periods change effective rent. If income hangs on a tenant who can leave soon, office and secondary retail are usually read more cautiously than well-located industrial stock.
 
-If the file has a broader refinance issue, compare [commercial property refinancing](/services/refinancing-solutions) and [private lending vs bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better).
+Order the valuation after the lease position is as clear as it can be. A report written on an imminent expiry may need to be done again once a renewal is signed. For the evidence lenders usually want, see [commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements).
 
-## How Lenders Assess Short WALE
+If rent is haircut or the lender looks through to other borrower income, supportable debt can shrink while the building is unchanged. See [commercial property loan serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow).
 
-Lenders usually assess the property, lease profile, borrower, and exit together. A short WALE is rarely viewed in isolation.
+## Bank, non-bank, and private refinance paths
 
-| Assessment area | What the lender wants to understand |
-|---|---|
-| Lease expiry | How soon income could change and whether options exist. |
-| Tenant quality | Trading strength, history, industry risk, and rent payment conduct. |
-| Property type | Whether the asset can be re-leased or repurposed if vacant. |
-| Location | Depth of tenant demand and comparable leasing evidence. |
-| Valuation | Whether the valuation reflects lease risk and incentives. |
-| Borrower strength | Liquidity, experience, other assets, and capacity to carry vacancy. |
-| Exit strategy | Renewal, sale, re-tenanting, refinance, or business cash flow. |
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) guidance on applying for a business loan includes shopping around. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
-Serviceability also matters. The [commercial property loan serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow) guide explains how income and debt capacity are assessed.
+There is no universal rate, fee, loan size, or turnaround for any of these channels. Documentation requirements vary between loans, but a short-WALE refinance usually needs the lease pack as well as entity, financial, and security evidence. The table is a practical comparison, not a quote.
 
-## Loan Structure Options
+| Feature | Bank | Non-bank | Private |
+|---|---|---|---|
+| Lease profile | Strongest when remaining term, tenant, and asset type fit policy | Broader on transitional leases when the asset and exit are clear | Used when timing, concentration, or vacancy sits outside bank templates |
+| How income is read | Often wants durable contracted rent, or a full-doc view of the borrower | May still test rent, then look at other income and equity | More asset-led; still needs purpose, security, and a documented exit |
+| Term | Some products read loan term against remaining firm lease | More room to set a shorter term while a renewal is worked | Commonly shorter, built around renewal, re-letting, sale, or later refinance |
+| Typical use | Clean leased investment or owner-occupied file with time to complete | Short WALE, mixed-use, or a bank policy mismatch | Facility maturity close, lease still in play, or a bridge to a cleaner take-out |
 
-The right structure depends on how temporary the lease risk is. A borrower with a near-term renewal may need a different facility from a borrower repositioning a partly vacant asset.
+A rent-supported assessment is more exposed to a short firm term than a full-doc assessment that can use other accepted income. That is a product difference, not a promise that one path will accept the file.
 
-Common structures include:
+If the need is to replace the current facility, start with [commercial property refinancing](/services/refinancing-solutions). For lender type, read [private lending versus bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better). A shorter facility while leases catch up is a [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) question when there is a dated take-out.
 
-- lower-LVR senior debt where the equity buffer is strong;
-- short-term private lending while leases are renewed;
-- bridging finance between purchase and refinance;
-- staged refinance after the WALE improves;
-- interest reserve or cash buffer where vacancy risk is material; and
-- second mortgage or additional security where appropriate for a business-purpose transaction.
+## Plan the refinance around the lease, not after it
 
-For temporary property funding, read [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide). For equity behind an existing mortgage, compare [second mortgages for business](/resources/guides/second-mortgages-for-business-guide).
+The useful sequence is lease first, valuation second, refinance third. Start renewal or re-leasing work while the tenant is still in place. A signed renewal, an exercised option, or a heads of agreement with clear commercial terms is stronger than an email saying talks are positive. If the tenant is leaving, the file becomes a re-letting or vacant story. The [re-tenant then refinance](/resources/guides/re-tenant-then-refinance-commercial-property-finance) path is for that case: hold the asset, put a new lease on it, then refinance once the income is real.
 
-## Documents That Strengthen The File
+Watch four dates on one page: lease expiry (and any break), option notice dates, the current loan's review or maturity, and the date a valuation would go stale. If loan maturity lands first, the refinance has to stand without pretending the lease has already been extended.
 
-A short-WALE file should give the lender confidence that the borrower understands the lease risk. Do not rely only on a rent roll. Provide the story behind the rent roll.
+Buying a short-WALE asset is the same logic with a settlement date instead of a loan maturity. Price should reflect lease risk. Treat the lease schedule as a purchase due-diligence item before the finance clause runs out of time.
 
-Useful documents include:
+## Documents that help a short-WALE refinance
 
-- lease schedule and signed leases;
-- rent roll and arrears report;
-- tenant option and expiry details;
-- tenant correspondence about renewal, if available;
-- valuation or agent leasing evidence;
-- comparable market rent evidence;
-- re-leasing budget and incentive assumptions;
-- borrower financials and liquidity evidence;
-- current loan statements; and
-- written exit strategy.
+The lender needs the story behind the rent roll. Useful items include:
 
-If the borrower has limited financial documents, [low-doc commercial loans](/resources/guides/no-doc-abn-loans) may explain alternative evidence. Short WALE plus unclear documents is a harder combination, so packaging matters.
+- signed leases, variations, and the current rent roll, with arrears;
+- expiry, option, and break dates for every tenancy, with the WALE method stated;
+- tenant financials or trading evidence where they exist, and any renewal correspondence;
+- a leasing memo: who is staying, who is leaving, likely downtime, incentives, and asking rent;
+- comparable leasing evidence and, if already obtained, the valuation;
+- borrower financials, liquidity to carry a vacancy, and current loan statements;
+- a written exit: renewal, re-tenanting, sale, or later refinance, with what happens if that event is late.
 
-## Practical Example
+A heads of agreement helps only when the commercial terms are clear and the remaining conditions are honest. A vague intention to renew is not a lease.
 
-A borrower is purchasing a small industrial property with one tenant and nine months left on the lease. The tenant has traded from the site for several years but has not yet signed a renewal. The borrower wants high leverage because the purchase price looks attractive.
+## Illustrative scenarios
 
-A lender may ask for renewal evidence, market rent support, comparable vacancy data, borrower liquidity, and a fallback plan. If the borrower can show strong demand and a conservative equity position, finance may be possible. If the borrower cannot carry vacancy and the property is specialised, the lender may reduce leverage or decline the file.
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees, or loan-size numbers. They are not case studies, not completed transactions, and not an indication that a similar file would be approved.
 
-This is why a broker-led finance package should explain the risk plainly rather than pretending the short WALE does not matter.
+**Illustrative scenario A: refinance before the tenant signs.** An investor holds a single-tenant industrial unit. The lease ends inside the current loan term. The tenant has traded from the site for years and has not signed a renewal. A bank may wait for executed terms, reduce how much of the rent it will count, or both. A non-bank or private path may still look at the asset, the sponsor's capacity to carry downtime, and a dated plan to renew, re-let, or refinance later. None of that is an approval.
 
-## How Does Short WALE Affect Commercial Property Finance?
+**Illustrative scenario B: renewal first.** The same building, but the option is exercised or a new lease is executed before the valuation is ordered. The WALE lengthens on contracted terms. The refinance is then a more ordinary leased-investment file, still subject to tenant, location, and borrower tests.
 
-Short WALE affects commercial property finance because it reduces the lender's confidence in future rental income. A lender may respond by lowering LVR, requiring stronger borrower liquidity, asking for lease renewal evidence, adjusting serviceability, pricing for higher risk, or preferring a short-term structure until the lease profile improves. A short WALE property can still be financed where the borrower has a clear tenant strategy, equity buffer, documents, and exit plan. This is general information only and not financial advice.
+**Illustrative scenario C: the tenant is leaving.** Notice has been given. The owner has a leasing campaign and enough liquidity to run vacant for a period. Any refinance is closer to vacant-possession lending or a short facility through the re-letting. Pretending the outgoing rent will continue is how this file usually fails.
 
-## Broker Checklist Before Applying
+## Short-WALE refinance checklist
 
-Before seeking terms, prepare the lease and exit story clearly.
+1. Write the expiry schedule and the WALE method (income or area; options in or out).
+2. Line up lease dates against loan review, maturity, and valuation timing.
+3. Gather tenant quality evidence and any renewal or re-leasing proof.
+4. Decide whether the debt is meant to be paid from rent, from the trading business, or from both.
+5. Prepare a vacancy fallback: time, cost, and who funds it.
+6. Compare bank, non-bank, private, and bridging paths against that story, not against a hoped-for price.
 
-1. Calculate the WALE and show the method used.
-2. Confirm lease expiries, options, and incentives.
-3. Gather rent roll, arrears, and tenant evidence.
-4. Prepare valuation and leasing market support.
-5. Map the vacancy and re-leasing fallback.
-6. Confirm borrower liquidity and other security.
-7. Compare bank, non-bank, private, and bridging pathways.
+For the wider product map, see the [commercial property loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide) guide. To discuss a live business-purpose file, call 0485 952 651 or use the [commercial property finance](/services/commercial-property-finance) page. An enquiry starts a comparison of lender options. It is not an application outcome.
 
-If speed is the issue, read [fast commercial property loans for urgent settlement](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia) before assuming a standard refinance will meet the deadline.
+## Frequently Asked Questions
+
+### Can you refinance a commercial property with a short lease or short WALE?
+
+Yes, a short lease does not automatically stop a refinance. Lenders still test remaining term, tenant quality, reletting prospects, valuation, and whether the borrower can carry a vacancy. Some files stay with a bank after a renewal is documented. Others need a shorter non-bank or private facility until the lease profile improves.
+
+### Do unexercised lease options count as WALE?
+
+Not unless the calculation says they do. Many credit readings run to the earliest date the tenant can leave. An option is useful evidence only once it is exercised or the lender's product treats options as remaining term. State the method on the schedule you send.
+
+### What documents help a short-WALE refinance?
+
+Signed leases, a rent roll with arrears, expiry and option dates, renewal or leasing correspondence, a written re-leasing plan, valuation or leasing comps, borrower financials, current loan statements, and a clear exit. Documentation requirements vary between loans, but the lease pack is what makes a short WALE file readable.
+
+### Should the refinance wait until the lease is renewed?
+
+If there is time before loan maturity, getting the lease signed first usually produces a cleaner valuation and a simpler credit read. If the current facility matures first, waiting can be the larger risk. Then the job is to fund through the leasing event with a structure that matches the remaining uncertainty.
+
+### How does Emet Capital help with short-WALE commercial property finance?
+
+Emet Capital is a commercial finance broker, not a lender. It helps eligible business borrowers package lease evidence, compare bank, non-bank, private, and bridging pathways, and present terms for the borrower to decide. It does not lend, fund, approve, or quote rates. This is general information only, not financial advice.
 
 ## Related Guides
 
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: core commercial property lending guide.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: lender income assessment.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: valuation evidence lenders use.
-- **[Vacant Commercial Property Refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**: related vacancy-risk lending context.
 - **[Refinancing Commercial Property With a Short Lease Remaining](/resources/guides/refinancing-commercial-property-with-a-short-lease-remaining)**: adjacent short-lease refinance strategy.
-
-## Frequently Asked Questions
-
-### What does WALE mean in commercial property finance?
-WALE means weighted average lease expiry. It measures the average remaining lease term across a commercial property's leases and helps lenders assess income certainty.
-
-### Is a short-WALE commercial property impossible to finance?
-No. A short-WALE property may still be financeable if the borrower has enough equity, clear lease evidence, strong tenant or market demand, borrower liquidity, and a realistic exit strategy.
-
-### Why do lenders reduce LVR for short-WALE assets?
-Lenders may reduce LVR because short lease terms can increase vacancy, valuation, income, and refinance risk. A lower LVR gives the lender a larger equity buffer.
-
-### What documents help a short-WALE finance application?
-Useful documents include leases, rent roll, arrears report, tenant renewal evidence, valuation, leasing market evidence, borrower financials, current loan statements, and a written exit strategy.
-
-### Can private lending help with a short-WALE property?
-Private lending may help in some transitional commercial scenarios, especially where the borrower has property equity and a clear plan to renew, re-tenant, sell, or refinance. It still needs a credible exit.
-
-### How does Emet Capital help with short-WALE commercial property finance?
-Emet Capital helps eligible commercial borrowers package lease evidence, compare lender appetite, assess bank, non-bank, private, or bridging pathways, and match the structure to the property's risk profile. This is general information only, not financial advice.
+- **[Vacant Commercial Property Refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**: related vacancy-risk lending context.
+- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: valuation evidence lenders use.
 
 ## Disclaimer
 
