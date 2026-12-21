@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "prop_7d7bb32eab9847a8a6a897b47a5e3ffa",
+  "pageId": "pg_810d3db175cd49b8a24a4c21cb7783b3",
+  "path": "/resources/guides/interest-rates-2027-commercial-business-borrowers",
+  "sourcePath": "src/content/guides/interest-rates-2027-commercial-business-borrowers.md",
+  "status": "approved",
+  "risk": "R2",
+  "problem": "A commercial or business borrower searching will interest rates go down in 2027 needs a dated, attributed 2027 outlook and a facility-review checklist before the next RBA decision. Live AU results are mostly homeowner-framed. Existing Emet pages own how commercial mortgage pricing works, not this 2027 outlook. General information only; Emet is a broker and does not lend, quote rates, or predict the cash rate.",
+  "targeting": {
+    "primaryQuery": "will interest rates go down in 2027",
+    "intent": "informational",
+    "audience": "Australian business-purpose commercial and business borrowers reviewing facilities ahead of 2027 cash-rate decisions",
+    "country": "AU"
+  },
+  "uniqueValue": [
+    "Business and commercial borrower angle on the 2027 cash-rate outlook: dated third-party views without quoting rate levels, how cash-rate moves reach variable, fixed and reviewable facilities, and a qualitative review checklist before 9 February 2027."
+  ],
+  "evidence": [
+    {
+      "type": "openseo-keyword-metrics",
+      "summary": "OpenSEO AU keyword metrics 20 Dec 2026: will interest rates go down in 2027 volume 320/mo, KD 0, monthly trend 170 then 480 then 2400. Related: interest rate predictions 2027 140/mo KD 3; will interest rates go up in 2027 50/mo KD 2.",
+      "checkedAt": "2026-12-20T02:30:00.000Z",
+      "reference": "OpenSEO AU keyword metrics 20 Dec 2026, project f8f8b5cd-f435-4bd0-9bd4-5b9b08a8bc34"
+    },
+    {
+      "type": "current-search-results",
+      "summary": "Live AU SERP for will interest rates go down in 2027 is homeowner-framed: Canstar, Mortgage Choice, NAB news and Australian Property Update lead; everstonefinance.com.au ranks 8 and zippyfinancial.com.au ranks 10. Emet has no competing URL. This page owns the commercial and business facility review, not home-loan repayment tables.",
+      "checkedAt": "2026-12-20T02:30:00.000Z",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+    },
+    {
+      "type": "cannibalisation_distinct_owner",
+      "summary": "Does not take primary queries from commercial-mortgage-rates-australia-complete-guide (commercial mortgage rates Australia), commercial-interest-only-period-ending-refinance-australia (commercial interest only expiry loan review documents), or commercial-loan-maturity-refinance-australia (commercial loan maturity refinance). Those pages remain the owners of those queries.",
+      "checkedAt": "2026-12-20T02:30:00.000Z"
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "summary": "On 8 December 2026 the RBA Monetary Policy Board left the cash rate target unchanged and judged it appropriate for financial conditions to remain restrictive for a time. Inflation is forecast to remain elevated through much of 2027 and to return to the target band in late 2027."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.rba.gov.au/schedules-events/calendar/",
+      "summary": "The RBA calendar lists the next Monetary Policy Decision statement for 9 February 2027."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.rba.gov.au/education/resources/explainers/banks-funding-costs-and-lending-rates.html",
+      "summary": "The cash rate has an important role in determining the interest rates on banks' funding sources. Those funding rates do not necessarily move by the same amount or at the same speed as a change in the cash rate. Changes in the cash rate are typically transmitted quickly to market reference rates."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.rba.gov.au/education/resources/explainers/the-transmission-of-monetary-policy.html",
+      "summary": "The cash rate has a strong influence over other interest rates. It is an anchor, not the only determinant; funding conditions, competition and loan-type risk also influence lending rates. Variable-rate loans typically respond faster than existing fixed-rate loans."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.nab.com.au/news/economy-markets/rba-watch--expecting-an-earlier-start-to-the-easing-cycle",
+      "summary": "NAB economists on 14 December 2026 forecast cuts in 2027 starting in May, and said a stable labour market, stickier inflation, or easier financial conditions could delay the start of that cycle."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.nab.com.au/news/economy-markets/australian-forward-view-december-2026--worn-down-",
+      "summary": "NAB's December 2026 Australian Forward View expects the RBA to begin cutting interest rates in May 2027, with further cuts later in the year."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html",
+      "summary": "Commonwealth Bank economists on 3 December 2026 judged debate about an early easing cycle as too soon and forecast cuts in August and November 2027."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/",
+      "summary": "Westpac economists on 9 December 2026, after the December hold, continued to expect a first cut in August 2027."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.anz.com.au/bluenotes/2026/dec/rba-rate-relief-on-the-horizon-angala/",
+      "summary": "ANZ Research, in a December 2026 bluenotes note, still expected a first cut in June 2027, with a later cut in August."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+      "summary": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, and that documentation requirements vary between loans."
+    }
+  ],
+  "internalLinks": {
+    "from": [],
+    "to": [
+      "/services/refinancing-solutions",
+      "/resources/guides/commercial-mortgage-rates-australia-complete-guide",
+      "/resources/guides/commercial-interest-only-period-ending-refinance-australia",
+      "/resources/guides/commercial-loan-maturity-refinance-australia",
+      "/resources/guides/commercial-property-loans-australia-complete-guide"
+    ]
+  },
+  "measurement": {
+    "primaryOutcome": "Relevant Australian organic visits to this guide that continue to /services/refinancing-solutions and a business-purpose enquiry where attribution is available.",
+    "successRule": "Review at 28, 56 and 90 days: inspect GSC impressions and position for will interest rates go down in 2027, service-page transitions and available qualified opportunities. Missing lead data stays unavailable.",
+    "exitRule": "Investigate consolidation only if actual query or intent overlap with an existing owner is demonstrated; low traffic alone is not a removal rule.",
+    "reviewDays": [
+      28,
+      56,
+      90
+    ],
+    "firstReviewAt": "2027-01-17T00:00:00.000Z"
+  },
+  "score": {
+    "components": {
+      "commercialFit": 24,
+      "demonstratedDemand": 14,
+      "top20Probability": 9,
+      "conversionPotential": 13,
+      "evidenceAuthority": 9,
+      "differentiation": 9,
+      "internalLinkFit": 5
+    },
+    "penalties": {
+      "cannibalisation": 0,
+      "templatedLocation": 0,
+      "unsupportedClaim": 0,
+      "noBusinessPath": 0
+    },
+    "total": 83,
+    "reviewer": "Grok 4.6 writer editorial review",
+    "reviewedAt": "2026-12-20T02:30:00.000Z",
+    "rationale": {
+      "commercialFit": "Direct business-purpose facility review with an existing designated service owner at /services/refinancing-solutions.",
+      "demonstratedDemand": "OpenSEO AU 320/mo for will interest rates go down in 2027 (KD 0), with November 2026 volume 2400. Demand is shown; exact commercial-borrower volume is not separately measured.",
+      "top20Probability": "Editorial judgement only. The live SERP is homeowner-framed with KD 0; this is not a rank forecast.",
+      "conversionPotential": "A facility-review file can continue to the refinancing service enquiry; no conversion forecast.",
+      "evidenceAuthority": "Live primary sources (RBA 8 Dec 2026 statement and calendar, RBA funding and transmission explainers, NAB 14 Dec 2026 RBA Watch and December Forward View, Commonwealth Bank 3 Dec 2026, Westpac 9 Dec 2026, ANZ December 2026 bluenotes, business.gov.au) support the claims actually made. A guessed Bloomberg URL returned HTTP 403 and is not cited. No cash-rate, margin, fee or LVR figures are stated.",
+      "differentiation": "Commercial and business facility review against a homeowner SERP, without duplicating the commercial-mortgage-rates pricing owner.",
+      "internalLinkFit": "Existing refinancing service and distinct supporting guides can receive contextual links without changing query ownership."
+    },
+    "sourceSha256": "4746b9757ff614a33c87e33826e0f3a9afd299c23728e60534d1f4c4657a832b"
+  },
+  "approval": {
+    "automated": true,
+    "approvedBy": "seo-policy-bot",
+    "approvedAt": "2026-12-20T02:30:00.000Z",
+    "policyId": "daily-content-automerge",
+    "policyVersion": "2026-09-27.1",
+    "policyChecksum": "bba5ac5994c7a69c6ee7d1e058ade10f0857f3f08b6ed034abbb454f0c77c644",
+    "basis": "Due reviewed low-risk R2 package with eligibility review, article quality review of at least 85, and live primary-source revalidation under the current single-publisher policy. Independent page review remains PENDING."
+  },
+  "eligibilityReview": {
+    "commercialFit": true,
+    "intentOwnerChecked": true,
+    "permissionChecked": true,
+    "evidenceReady": true,
+    "professionalReviewRequired": false,
+    "checkedAt": "2026-12-20T02:30:00.000Z",
+    "blockingFindings": []
+  },
+  "qualityReview": {
+    "promptVersion": "article-quality-v1",
+    "evaluatorModel": "grok-4.6",
+    "reviewedAt": "2026-12-20T02:30:00.000Z",
+    "dimensions": {
+      "intentCoverage": 92,
+      "informationGain": 88,
+      "specificity": 90,
+      "evidence": 90,
+      "readability": 90,
+      "repetition": 86,
+      "compliance": 94,
+      "aiAnswerUsefulness": 90
+    },
+    "overallScore": 90,
+    "blockingFindings": [],
+    "sourceClaimMap": [
+      {
+        "claim": "On 8 December 2026 the RBA Monetary Policy Board left the cash rate target unchanged and judged it appropriate for financial conditions to remain restrictive for a time.",
+        "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+        "assessment": "Direct statement wording. The article does not quote the cash-rate level.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the RBA media release"
+      },
+      {
+        "claim": "The same RBA statement said inflation is forecast to remain elevated through much of 2027 and to return to the target band in late 2027.",
+        "sourceUrl": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+        "assessment": "Qualitative inflation-path wording only. The 2 to 3 per cent band figure is not copied.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the RBA media release"
+      },
+      {
+        "claim": "The RBA calendar lists the next Monetary Policy Decision statement for 9 February 2027.",
+        "sourceUrl": "https://www.rba.gov.au/schedules-events/calendar/",
+        "assessment": "Direct calendar listing for the February 2027 decision announcement.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the RBA calendar"
+      },
+      {
+        "claim": "The cash rate has an important role in determining the interest rates on banks' funding sources, and those funding rates do not necessarily move by the same amount or at the same speed as a change in the cash rate.",
+        "sourceUrl": "https://www.rba.gov.au/education/resources/explainers/banks-funding-costs-and-lending-rates.html",
+        "assessment": "Direct explainer wording. No pass-through percentage is stated.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the RBA funding-costs explainer"
+      },
+      {
+        "claim": "The cash rate is an anchor for other interest rates, not the only determinant. Funding conditions, competition and the risk of different loan types also influence what borrowers pay.",
+        "sourceUrl": "https://www.rba.gov.au/education/resources/explainers/the-transmission-of-monetary-policy.html",
+        "assessment": "Direct transmission-explainer support. No product is priced.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the RBA transmission explainer"
+      },
+      {
+        "claim": "NAB economists on 14 December 2026 forecast cuts in 2027 starting in May, and said a stable labour market, stickier inflation, or easier financial conditions could delay the start of that cycle.",
+        "sourceUrl": "https://www.nab.com.au/news/economy-markets/rba-watch--expecting-an-earlier-start-to-the-easing-cycle",
+        "assessment": "Direction and first-cut month only. Cut count and cash-rate level are not copied.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the NAB RBA Watch page"
+      },
+      {
+        "claim": "NAB's December 2026 Australian Forward View expects the RBA to begin cutting interest rates in May 2027, with further cuts later in the year.",
+        "sourceUrl": "https://www.nab.com.au/news/economy-markets/australian-forward-view-december-2026--worn-down-",
+        "assessment": "Same qualitative direction as RBA Watch. No cash-rate endpoint is stated.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the NAB Australian Forward View page"
+      },
+      {
+        "claim": "Commonwealth Bank economists on 3 December 2026 judged debate about an early easing cycle as too soon and forecast cuts in August and November 2027.",
+        "sourceUrl": "https://www.commbank.com.au/articles/newsroom/2026/12/commbank-view-domestic-view.html",
+        "assessment": "Dated contrasting bank view. No cash-rate level is copied.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of The Domestic View"
+      },
+      {
+        "claim": "Westpac economists on 9 December 2026, after the December hold, continued to expect a first cut in August 2027.",
+        "sourceUrl": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/",
+        "assessment": "Dated contrasting bank view after the hold. No cash-rate level is copied.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the Westpac news page"
+      },
+      {
+        "claim": "ANZ Research, in a December 2026 bluenotes note, still expected a first cut in June 2027, with a later cut in August.",
+        "sourceUrl": "https://www.anz.com.au/bluenotes/2026/dec/rba-rate-relief-on-the-horizon-angala/",
+        "assessment": "Dated contrasting bank view. Personal names from the page are not used in the article.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the ANZ bluenotes page"
+      },
+      {
+        "claim": "business.gov.au says it is a good idea to compare loan products from multiple lenders before applying, and that documentation requirements vary between loans.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct shop-around and documentation wording. No pack is treated as an approval.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-20T02:30:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au page"
+      }
+    ],
+    "reviewer": "Grok 4.6 writer editorial review",
+    "automated": true,
+    "isHumanFinancialReview": false,
+    "sourceSha256": "4746b9757ff614a33c87e33826e0f3a9afd299c23728e60534d1f4c4657a832b"
+  }
+}
