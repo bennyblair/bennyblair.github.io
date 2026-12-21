@@ -5,7 +5,7 @@
   "policyVersion": "2026-10-03.1",
   "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
   "authorizationRef": "automatic-general-information-programme-2026-10-03",
-  "baseSha": "86159096da1b9eea0a1ad604bbaa2141e8803475",
+  "baseSha": "b76e60b33bb751286faf7b49d1e5f64f43305e0a",
   "editor": "Cursor cloud agent writer (Grok 4.6)",
   "review": {
     "reviewer": "OpenClaw independent reviewer",
@@ -197,7 +197,7 @@
         ],
         "limitations": [
           "This is an automated independent editorial and source review, not human or professional financial approval. Independent Grok 4.7 review PASS 91 observed 2026-12-20T01:55:47.425Z at https://cursor.com/agents/bc-b8e063a5-6e21-5253-ada7-6a95d14ab67e against git c6b9e3aaa099af7de3baf2ce2e2940c908a96139 / pre-stamp sha256 869ab0f577ddbb0bed6f829d9695e9466188df8582c0b72cdc65a6f017607197. This commit applies only the authorized review metadata pair and this manifest. Resulting sha256 0a41e74841e32d9febc87ab200e06b19d4798d6c83a6a94da2b821290ec0bd49. Writer https://cursor.com/agents/bc-32e7497c-99bd-5e4a-9f01-f28be1ea3e69.",
-          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:55:47.425Z and expiresAt 2027-06-18T01:55:47.425Z is the canonical 180-day medium-risk set. beforeSha256 is 9965cb44169791b5966f2ba3c083bd2c4096df484340c86ab12fb7364f28ef78 at main 86159096da1b9eea0a1ad604bbaa2141e8803475. The land-tax guide bytes on main are unchanged from 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:55:47.425Z and expiresAt 2027-06-18T01:55:47.425Z is the canonical 180-day medium-risk set. beforeSha256 is 9965cb44169791b5966f2ba3c083bd2c4096df484340c86ab12fb7364f28ef78 at main b76e60b33bb751286faf7b49d1e5f64f43305e0a. The land-tax guide bytes on main are unchanged from 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
           "Declared sources were live-checked HTTP 200 at 2026-12-20T01:41:11.225Z: Revenue NSW preparing-for-land-tax-in-2027 (73145 bytes), payment-options (91430 bytes), overdue-land-tax (101657 bytes); Queensland Revenue Office land-tax/pay/assessment (104233 bytes) and land-tax/pay/instalments (109680 bytes). Victorian SRO pages returned HTTP 403 to the default fetcher and were not cited. Dollar land-tax thresholds were not added.",
           "Author Ben, author_* fields including the existing 10 years bio wording, slug and publication date 2026-05-12 are unchanged. Title and H1 owner are unchanged. designatedServicePage /services/working-capital matches the trusted registry. featuredImage was switched to a publication-contract-compliant 1200x630 asset because the previous /images/commercial-property-loans-guide.jpg exceeds 250 KB and is not a social-card ratio.",
           "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Caveat-loan product pitch, recommendation and links were removed. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. Registry maxAutomatedChangeRisk remains R0."
