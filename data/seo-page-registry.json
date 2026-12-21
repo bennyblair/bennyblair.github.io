@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://emetcapital.com.au",
-  "generatedAt": "2026-12-08T09:54:29.508Z",
+  "generatedAt": "2026-12-20T01:45:00.000Z",
   "bootstrap": {
     "capturedAt": "2026-08-06T00:00:00.000Z",
     "baselineCommit": "2cd594074c5495220c77f1c016569852fe527bd3",
@@ -6890,6 +6890,49 @@
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
       ]
+    },
+    {
+      "pageId": "pg_49102fa292a942b19daf98e222dd13bc",
+      "path": "/resources/guides/commercial-business-loans-company-trust-borrowers",
+      "sourcePath": "src/content/guides/commercial-business-loans-company-trust-borrowers.md",
+      "pageType": "guide",
+      "indexability": "indexable",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "targeting": {
+        "primaryQuery": "company loan australia",
+        "intent": "commercial-investigation",
+        "designatedServicePagePath": "/services/commercial-property-finance",
+        "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
+        "serviceOwnershipException": null,
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R1",
+        "contentOwner": "seo-content",
+        "reviewOwner": "seo-content-review",
+        "sourceRequired": false,
+        "sourceCount": 6,
+        "reviewEveryDays": 365,
+        "reviewedBy": "PENDING",
+        "reviewedAt": "2026-12-20T01:45:00.000Z",
+        "expiresAt": "2027-03-20T01:45:00.000Z"
+      },
+      "lifecycle": {
+        "state": "observing",
+        "decision": "none",
+        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "nonbrand_click_and_service_assist",
+        "successRuleId": "sr_supporting_demand_v1",
+        "exitRuleId": "er_low_value_overlap_v1"
+      },
+      "programIds": []
     },
     {
       "pageId": "pg_4c453e453ef040339b8f54a5d080b054",
@@ -23339,5 +23382,5 @@
       "programIds": []
     }
   ],
-  "checksum": "bab3b64e7de322e861d1f70f0348b2ed9728a7cab5edf742a85d697787993c3e"
+  "checksum": "7fbc40a3c6edfd4b17aaf0ddcde031916090c02779b61814cc0dd3c1e76bf592"
 }
