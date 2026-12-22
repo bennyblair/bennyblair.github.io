@@ -25,8 +25,6 @@ reviewedBy: "OpenClaw independent reviewer"
 reviewedAt: "2026-12-20T01:51:45.000Z"
 expiresAt: "2027-06-18T01:51:45.000Z"
 sources:
-  - label: "ASIC: Disputes about commercial loans"
-    url: "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans"
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
@@ -42,8 +40,6 @@ This page is general information for Australian business owners, directors, and 
 A commercial loan refinance uses funds from a new business-purpose facility to repay an existing one. The security, entity, term, and repayment type can stay similar, or they can change. The outgoing lender is paid out at settlement. The new lender takes on the risk on its own terms.
 
 This guide covers that decision for business-purpose debt. A commercial property refinance is one common form of it, when the security is property and the purpose is still commercial. The service page owns that transaction path. This article owns the planning question: when replacing the current loan is worth doing, and when it is not.
-
-[ASIC's information on disputes about commercial loans](https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans) is Information Sheet 207 (INFO 207). The laws, and the protections they provide to borrowers, differ depending on the purpose of the loan. The law provides the lowest level of protection to commercial loans, including loans to small businesses. Commercial loans are loans provided to companies and business owners. Lenders that only provide commercial loans are not required to have a credit licence and are not legally required to be a member of AFCA.
 
 Household or personal-purpose borrowing sits outside this guide.
 
