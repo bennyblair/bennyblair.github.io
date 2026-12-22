@@ -29,10 +29,10 @@ expiresAt: "2027-06-18T01:55:27.000Z"
 featuredImage: "/images/uploads/what-is-private-lending-australia.jpg"
 featuredImageAlt: "Glass commercial facade with structural columns in Sydney; representative property photograph."
 sources:
-  - label: "ASIC CS 77: Strengthening guidance following private credit fund surveillances"
-    url: "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances"
-  - label: "ASIC 26-314MR: ASIC consults on refreshed managed fund guidance to tackle private credit weaknesses"
-    url: "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses"
+  - label: "ASIC CS 77 Attachment 8: Summary of changes to regulatory guides"
+    url: "https://download.asic.gov.au/media/ldubu5ht/attachment-8-to-cs77-published-14-december-2026.pdf"
+  - label: "ASIC REP 846: Private credit funds: Do investors know what they're getting?"
+    url: "https://download.asic.gov.au/media/d5chhc4g/rep846-published-10-november-2026.pdf"
 ---
 
 Private credit for SME borrowers is commercial lending provided outside the major bank system, usually by [private lenders](/services/private-lending), credit funds, family offices, or specialist non-bank financiers. In Australia, SME borrowers may consider private credit when a bank cannot move quickly enough, cannot fit the transaction inside standard policy, or declines the file despite a commercial repayment path.
@@ -199,9 +199,9 @@ The main risk is using short-term private credit for a long-term structural prob
 
 ## What ASIC Proposed in December 2026
 
-On 14 December 2026, ASIC published consultation CS 77, Strengthening guidance following private credit fund surveillances. Comments close 16 March 2027. ASIC is consulting on targeted regulatory guide updates. These are proposals under consultation. They are not finished rules, and they do not decide whether a given business loan is available.
+On 14 December 2026, ASIC published consultation CS 77, Strengthening guidance following private credit fund surveillances. Comments close 16 March 2027. These are proposals under consultation. They are not finished rules, and they do not decide whether a given business loan is available.
 
-The drafts are written for fund operators and for what investors are told, not as a new borrower-protection code for SME facilities. ASIC proposes to update RG 45 so it applies to private credit funds, including mortgage schemes, and the draft strengthens disclosure benchmarks and other guidance on liquidity, fund borrowing, conflicts, related party transactions, valuations, lending principles and credit risk. ASIC's surveillances identified issues with complex structures, governance, valuation, transparency, related party arrangements and conflicts, fee disclosure. The reviews concluded that many investors lack the information they need to understand these funds and their risks.
+The drafts are written for fund operators and for what investors are told, not as a new borrower-protection code for SME facilities. ASIC's [CS 77 Attachment 8](https://download.asic.gov.au/media/ldubu5ht/attachment-8-to-cs77-published-14-december-2026.pdf) summarises the draft guide changes. It states: "The proposed changes include updates to reflect our recent private credit surveillance findings," "Introduces new benchmark and key matter disclosures for conflicts of interest risk", and "Introduces a new benchmark and key matter disclosures for credit risk." [Report 846](https://download.asic.gov.au/media/d5chhc4g/rep846-published-10-november-2026.pdf) records poorer practices under the heading Complex structures and related-party arrangements. However, complex structures and arrangements can make it difficult for investors to understand how a fund is built. The reviews concluded that many investors lack the information they need to understand these funds and their risks.
 
 A business borrower still needs to read the facility documents. If you are comparing [private lending arranged through a broker](/services/private-lending), useful questions include who the lender or fund is, which fees apply, what counts as default, how the security is valued, and how the loan ends if the planned exit is late. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve, or quote rates.
 
