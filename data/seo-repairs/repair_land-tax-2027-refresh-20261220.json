@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "repairId": "repair_land-tax-2027-refresh-20261220",
+  "policyId": "property-content-repair",
+  "policyVersion": "2026-10-03.1",
+  "policyChecksum": "f0eed6f990499b778fb59ec9dc16bae21e0aca53995fad4d6ca111fb47cb1c86",
+  "authorizationRef": "automatic-general-information-programme-2026-10-03",
+  "baseSha": "3b06c456314a65456e8a9fde73212eda38f99dfd",
+  "editor": "Cursor cloud agent writer (Grok 4.6)",
+  "review": {
+    "reviewer": "OpenClaw independent reviewer",
+    "reviewedAt": "2026-12-20T01:55:47.425Z",
+    "verdict": "PASS",
+    "score": 91,
+    "blockingFindings": [],
+    "findings": []
+  },
+  "kind": "substantive",
+  "reviewMode": "general-information-v1",
+  "pages": [
+    {
+      "sourcePath": "src/content/guides/land-tax-debt-finance-in-australia-options-before-caveats-or-enforcement.md",
+      "pageId": "pg_5873971c6a304a8b82c2f5343cc52552",
+      "path": "/resources/guides/land-tax-debt-finance-in-australia-options-before-caveats-or-enforcement",
+      "beforeSha256": "9965cb44169791b5966f2ba3c083bd2c4096df484340c86ab12fb7364f28ef78",
+      "afterSha256": "0a41e74841e32d9febc87ab200e06b19d4798d6c83a6a94da2b821290ec0bd49",
+      "reason": "Existing-page repair of the land-tax debt finance owner URL (package land-tax-2027-refresh-20261220). Keep slug, canonical path /resources/guides/land-tax-debt-finance-in-australia-options-before-caveats-or-enforcement, title, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2026-05-12. Registry designatedServicePagePath /services/working-capital, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. Refresh the page for the 2027 assessment cycle using official state revenue office sources. Add Preparing Before 2027 Assessments Arrive and If You Cannot Pay a Land Tax Bill on Time. Remove caveat-loan product pitch, recommendation and links while keeping educational wording that a revenue-office caveat is an enforcement tool on title, not a loan product. Independent Grok 4.7 review PASS 91 of writer head c6b9e3aaa099af7de3baf2ce2e2940c908a96139 / pre-stamp sha256 869ab0f577ddbb0bed6f829d9695e9466188df8582c0b72cdc65a6f017607197 at https://cursor.com/agents/bc-b8e063a5-6e21-5253-ada7-6a95d14ab67e. This stamp changes only reviewedBy, reviewedAt 2026-12-20T01:55:47.425Z and expiresAt 2027-06-18T01:55:47.425Z (180-day medium cadence) and this manifest. Resulting guide sha256 0a41e74841e32d9febc87ab200e06b19d4798d6c83a6a94da2b821290ec0bd49. Remove reviewed_date. Draft only. No human or professional approval.",
+      "evidence": [
+        {
+          "reference": "https://cursor.com/agents/bc-32e7497c-99bd-5e4a-9f01-f28be1ea3e69"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-b8e063a5-6e21-5253-ada7-6a95d14ab67e"
+        }
+      ],
+      "verification": [
+        {
+          "kind": "text-added",
+          "value": "Revenue NSW will start issuing land tax assessment notices on 18 January 2027."
+        },
+        {
+          "kind": "text-added",
+          "value": "Preparing Before 2027 Assessments Arrive"
+        },
+        {
+          "kind": "text-added",
+          "value": "If You Cannot Pay a Land Tax Bill on Time"
+        },
+        {
+          "kind": "text-added",
+          "value": "A revenue-office caveat is not a loan product."
+        },
+        {
+          "kind": "text-removed",
+          "value": "Option 4: Caveat Loan or Short-Term Private Facility"
+        },
+        {
+          "kind": "text-removed",
+          "value": "Can a caveat loan help with land tax arrears?"
+        }
+      ],
+      "generalInformationReview": {
+        "schemaVersion": 1,
+        "reviewType": "independent-automated-editorial",
+        "mode": "general-information-v1",
+        "status": "reviewed_draft",
+        "outcome": "PASS",
+        "reviewer": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:55:47.425Z",
+        "reviewedSourceSha256": "0a41e74841e32d9febc87ab200e06b19d4798d6c83a6a94da2b821290ec0bd49",
+        "automated": true,
+        "human": false,
+        "professionalFinancialReview": false,
+        "score": 91,
+        "blockingFindings": [],
+        "completePageChecked": true,
+        "businessPurposeOnly": true,
+        "noPersonalAdvice": true,
+        "unsupportedClaimsRemoved": true,
+        "noFabricatedTransactionOrReview": true,
+        "noUnsupportedRatesSpeedOrEligibilityPromise": true,
+        "noLegalOrTaxConclusion": true,
+        "claimCoverage": "complete",
+        "unmappedFactualClaims": [],
+        "sources": [
+          {
+            "url": "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027",
+            "checkedAt": "2026-12-20T01:41:11.225Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/payment-options",
+            "checkedAt": "2026-12-20T01:41:11.225Z",
+            "status": 200
+          },
+          {
+            "url": "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/overdue-land-tax",
+            "checkedAt": "2026-12-20T01:41:11.225Z",
+            "status": 200
+          },
+          {
+            "url": "https://qro.qld.gov.au/land-tax/pay/assessment/",
+            "checkedAt": "2026-12-20T01:41:11.225Z",
+            "status": 200
+          },
+          {
+            "url": "https://qro.qld.gov.au/land-tax/pay/instalments/",
+            "checkedAt": "2026-12-20T01:41:11.225Z",
+            "status": 200
+          }
+        ],
+        "sourceClaimMap": [
+          {
+            "claim": "Revenue NSW will start issuing land tax assessment notices on 18 January 2027.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027"
+            ]
+          },
+          {
+            "claim": "set up an interest-free payment plan for up to 9 months",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027"
+            ]
+          },
+          {
+            "claim": "Once your interest-free payment plan has been cancelled, it cannot be reinstated.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027"
+            ]
+          },
+          {
+            "claim": "If you will be completing a property settlement in early 2027, such as in January or February, you can request an early issue of your 2027 assessment notice.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027"
+            ]
+          },
+          {
+            "claim": "Make sure clearance certificate applications are submitted at least 14 days before the scheduled settlement date.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/news-media-releases/preparing-for-land-tax-in-2027"
+            ]
+          },
+          {
+            "claim": "Revenue NSW sends annual assessment notices from January.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/payment-options"
+            ]
+          },
+          {
+            "claim": "You have 60 days after the issue date to choose your preferred payment option.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/payment-options"
+            ]
+          },
+          {
+            "claim": "Pay your tax in full or set up a payment plan by the due date on your assessment notice.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/payment-options"
+            ]
+          },
+          {
+            "claim": "These payment options are outlined on the assessment notice.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/payment-options"
+            ]
+          },
+          {
+            "claim": "These taxes are legally considered a first charge",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/overdue-land-tax"
+            ]
+          },
+          {
+            "claim": "Revenue NSW may register a caveat on the title of the land with NSW Land Registry Services.",
+            "sources": [
+              "https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/pay/overdue-land-tax"
+            ]
+          },
+          {
+            "claim": "Annual assessment notices generally begin issuing from August each year and continue for several months.",
+            "sources": [
+              "https://qro.qld.gov.au/land-tax/pay/assessment/"
+            ]
+          },
+          {
+            "claim": "You must apply for an EPO within 35 days of the assessment notice issue date.",
+            "sources": [
+              "https://qro.qld.gov.au/land-tax/pay/assessment/"
+            ]
+          },
+          {
+            "claim": "We consider applications to pay by instalments on a case-by-case basis.",
+            "sources": [
+              "https://qro.qld.gov.au/land-tax/pay/instalments/"
+            ]
+          }
+        ],
+        "limitations": [
+          "This is an automated independent editorial and source review, not human or professional financial approval. Independent Grok 4.7 review PASS 91 observed 2026-12-20T01:55:47.425Z at https://cursor.com/agents/bc-b8e063a5-6e21-5253-ada7-6a95d14ab67e against git c6b9e3aaa099af7de3baf2ce2e2940c908a96139 / pre-stamp sha256 869ab0f577ddbb0bed6f829d9695e9466188df8582c0b72cdc65a6f017607197. This commit applies only the authorized review metadata pair and this manifest. Resulting sha256 0a41e74841e32d9febc87ab200e06b19d4798d6c83a6a94da2b821290ec0bd49. Writer https://cursor.com/agents/bc-32e7497c-99bd-5e4a-9f01-f28be1ea3e69.",
+          "Guide frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-20T01:55:47.425Z and expiresAt 2027-06-18T01:55:47.425Z is the canonical 180-day medium-risk set. beforeSha256 is 9965cb44169791b5966f2ba3c083bd2c4096df484340c86ab12fb7364f28ef78 at main 3b06c456314a65456e8a9fde73212eda38f99dfd. The land-tax guide bytes on main are unchanged from 0de3efc975dcac57e9940945672731945c0d4a71. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
+          "Declared sources were live-checked HTTP 200 at 2026-12-20T01:41:11.225Z: Revenue NSW preparing-for-land-tax-in-2027 (73145 bytes), payment-options (91430 bytes), overdue-land-tax (101657 bytes); Queensland Revenue Office land-tax/pay/assessment (104233 bytes) and land-tax/pay/instalments (109680 bytes). Victorian SRO pages returned HTTP 403 to the default fetcher and were not cited. Dollar land-tax thresholds were not added.",
+          "Author Ben, author_* fields including the existing 10 years bio wording, slug and publication date 2026-05-12 are unchanged. Title and H1 owner are unchanged. designatedServicePage /services/working-capital matches the trusted registry. featuredImage was switched to a publication-contract-compliant 1200x630 asset because the previous /images/commercial-property-loans-guide.jpg exceeds 250 KB and is not a social-card ratio.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, or invented transaction result was added. Caveat-loan product pitch, recommendation and links were removed. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Public phone 0485 952 651 only. Registry maxAutomatedChangeRisk remains R0."
+        ],
+        "metadataChanges": [
+          {
+            "before": "reviewedBy: OpenClaw independent reviewer; reviewedAt: 2026-12-20T01:40:00.000Z; expiresAt: 2027-06-18T01:40:00.000Z",
+            "after": "reviewedBy: OpenClaw independent reviewer; reviewedAt: 2026-12-20T01:55:47.425Z; expiresAt: 2027-06-18T01:55:47.425Z",
+            "reason": "Canonical independent-review metadata on the registered 180-day medium-risk cadence. Guide prose is otherwise identical to the PASS 91 review of c6b9e3aaa099af7de3baf2ce2e2940c908a96139."
+          }
+        ],
+        "scopeVerification": {
+          "canonicalWebsiteTouched": false,
+          "urlAndCanonicalUnchanged": true,
+          "contentRiskUnchanged": true,
+          "authorAndPublicationDateUnchanged": true,
+          "reviewMetadataUnchangedPendingIndependentReview": false,
+          "metadataChecked": true,
+          "allInternalLinksResolved": true,
+          "canonicalReviewMetadataSet": true,
+          "resultingFileIndependentlyReviewed": true
+        }
+      }
+    }
+  ]
+}
