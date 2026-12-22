@@ -18,7 +18,7 @@ author_bio: "Daniel is the Director at Emet Capital with 10 years' experience in
 author_title: "Director, Emet Capital"
 author_name: "Daniel"
 metaTitle: "Private Credit for SME Borrowers in Australia"
-metaDescription: "Private credit for Australian SME borrowers: when it may replace banks, what lenders assess, ASIC's December 2026 fund consultation, and questions to ask a provider."
+metaDescription: "Private credit for Australian SME borrowers: when it may replace banks, what lenders assess, ASIC Attachment 8 to CS 77, and questions to ask a provider."
 primaryQuery: "private credit for sme borrowers australia"
 searchIntent: "informational"
 designatedServicePage: "/services/private-lending"
@@ -29,9 +29,9 @@ expiresAt: "2027-06-18T01:55:27.000Z"
 featuredImage: "/images/uploads/what-is-private-lending-australia.jpg"
 featuredImageAlt: "Glass commercial facade with structural columns in Sydney; representative property photograph."
 sources:
-  - label: "ASIC CS 77 Attachment 8: Summary of changes to regulatory guides"
+  - label: "Attachment 8 to CS 77: Summary of changes to regulatory guides"
     url: "https://download.asic.gov.au/media/ldubu5ht/attachment-8-to-cs77-published-14-december-2026.pdf"
-  - label: "ASIC REP 846: Private credit funds: Do investors know what they're getting?"
+  - label: "Report 846 | November 2026: Private credit funds: Do investors know what they're getting?"
     url: "https://download.asic.gov.au/media/d5chhc4g/rep846-published-10-november-2026.pdf"
 ---
 
@@ -197,11 +197,11 @@ Private credit can be faster and more flexible, but speed does not remove risk. 
 
 The main risk is using short-term private credit for a long-term structural problem. If the business cannot refinance, sell, collect debtors, or generate cash as planned, pressure may increase. Borrowers should also consider professional legal, accounting, and financial advice before committing to any facility.
 
-## What ASIC Proposed in December 2026
+## ASIC Attachment 8 to CS 77 (December 2026)
 
-On 14 December 2026, ASIC published consultation CS 77, Strengthening guidance following private credit fund surveillances. Comments close 16 March 2027. These are proposals under consultation. They are not finished rules, and they do not decide whether a given business loan is available.
+ASIC's [Attachment 8 to CS 77](https://download.asic.gov.au/media/ldubu5ht/attachment-8-to-cs77-published-14-december-2026.pdf) is titled "Attachment 8 to CS 77: Summary of changes to regulatory guides" and carries the date December 2026. It states: "This document summarises proposed changes to the following regulatory guides:" Those guides include disclosure for retail investors and risk management systems of fund operators. They are proposed changes and draft regulatory guides, not finished rules, and they do not decide whether a given business loan is available.
 
-The drafts are written for fund operators and for what investors are told, not as a new borrower-protection code for SME facilities. ASIC's [CS 77 Attachment 8](https://download.asic.gov.au/media/ldubu5ht/attachment-8-to-cs77-published-14-december-2026.pdf) summarises the draft guide changes. It states: "The proposed changes include updates to reflect our recent private credit surveillance findings," "Introduces new benchmark and key matter disclosures for conflicts of interest risk", and "Introduces a new benchmark and key matter disclosures for credit risk." [Report 846](https://download.asic.gov.au/media/d5chhc4g/rep846-published-10-november-2026.pdf) records poorer practices under the heading Complex structures and related-party arrangements. However, complex structures and arrangements can make it difficult for investors to understand how a fund is built. The reviews concluded that many investors lack the information they need to understand these funds and their risks.
+The drafts sit in the guides for fund operators and retail investors, not as a new borrower-protection code for SME facilities. Attachment 8 also states: "The proposed changes include updates to reflect our recent private credit surveillance findings," "Introduces new benchmark and key matter disclosures for conflicts of interest risk", and "Introduces a new benchmark and key matter disclosures for credit risk." [Report 846](https://download.asic.gov.au/media/d5chhc4g/rep846-published-10-november-2026.pdf) carries the label Report 846 | November 2026. It uses the heading Complex structures and related-party arrangements. However, complex structures and arrangements can make it difficult for investors to understand how economic returns generated from fund assets and lending activities are allocated between investors, fund operators, investment managers and their related parties. Report 846 also states: "We expect to consult on the proposed changes to a range of regulatory guidance in early 2027."
 
 A business borrower still needs to read the facility documents. If you are comparing [private lending arranged through a broker](/services/private-lending), useful questions include who the lender or fund is, which fees apply, what counts as default, how the security is valued, and how the loan ends if the planned exit is late. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, approve, or quote rates.
 
