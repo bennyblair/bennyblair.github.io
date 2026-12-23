@@ -1,15 +1,17 @@
 ---
 title: "Bridge Lending Australia for Commercial Property"
-description: "Bridge lending in Australia explained for commercial property borrowers, including when it fits, lender assessment, documents, risks, and exit planning."
+description: "How commercial bridge lending works in Australia, including who it fits, the exit evidence lenders require, total cost drivers, and when a short-term bridge is a poor fit."
 date: "2026-05-18"
 category: "Bridging Finance"
 slug: "bridge-lending-australia-commercial-property"
 keywords:
   - "bridge lending australia for commercial property"
-  - "commercial bridge lending"
-  - "bridge loans commercial property"
-  - "bridging finance Australia"
-readTime: "9 min read"
+  - "commercial bridging finance"
+  - "commercial bridging loans"
+  - "business bridging loan"
+  - "commercial mortgage bridging loan"
+  - "bridge finance"
+readTime: "10 min read"
 author: "Ben"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
@@ -17,10 +19,10 @@ author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' e
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
 metaTitle: "Bridge Lending Australia for Commercial Property"
-metaDescription: "Bridge lending in Australia explained for commercial property borrowers, including when it fits, lender assessment, documents, risks, and exit planning."
+metaDescription: "Commercial bridging finance for Australian property: who it fits, the exit evidence lenders require, total cost drivers, and when a short-term bridge is a poor fit."
 primaryQuery: "bridge lending australia for commercial property"
 searchIntent: "informational"
-designatedServicePage: "/services/bridging-finance"
+designatedServicePage: "/services/commercial-property-finance"
 contentRisk: "medium"
 reviewedBy: "OpenClaw independent reviewer"
 reviewedAt: "2026-11-10T20:30:52Z"
@@ -32,124 +34,134 @@ sources:
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Bridge lending in Australia for commercial property is short-term, business-purpose finance used to bridge a timing gap between one property or funding event and another. In plain terms, it can help a business borrower settle, refinance, complete a sale, or protect a transaction while a longer-term funding source is being finalised. Emet Capital arranges [commercial bridging loans](/services/bridging-finance) as a broker, not as the lender.
+Commercial bridging finance, also called bridge lending in Australia, is short-term, business-purpose funding used to cover a defined timing gap in a commercial property transaction. It may fit a business owner, investor or developer who has usable property security, a real settlement or refinance deadline, and a documented event that will repay the facility. Commercial bridging lenders require exit evidence, not a hope that a property will sell or a bank will later say yes: an exchanged sale, a refinance that has actually reached credit assessment, or another evidenced liquidity event.
 
-For commercial property borrowers, bridge lending is not just a faster loan. It is a temporary structure that needs a clear purpose, usable security, and a realistic exit. If the exit is weak, a bridge facility can quickly become stressful because the loan is designed for a defined transition period, not permanent working capital.
+Emet Capital is a commercial finance broker, not a lender. It does not fund loans, approve credit, or quote rates. It arranges commercial and business bridging finance through third-party lenders. It does not arrange caveat loans or consumer home loans. For a live commercial property file, start with [commercial property finance arranged through a broker](/services/commercial-property-finance). Where the need is a short-term bridge rather than a longer facility, use [commercial bridging finance arranged through a broker](/services/bridging-finance).
 
-Emet Capital helps business owners, investors, and developers compare bridge lending against [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide), [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [private lending](/resources/guides/what-is-private-lending-australia), and [second mortgages](/resources/guides/second-mortgages-for-business-guide). This guide explains when commercial bridge lending may fit, when it may not, and what lenders usually want to see before issuing terms.
-
-## Related In-Depth Guides
-
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)** — the main pillar guide for Australian bridging finance.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)** — how private and non-bank lenders assess business-purpose finance.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)** — timing, documents, and settlement pressure points.
-- **[Commercial Property Refinance After a Bank Decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia)** — options when a mainstream refinance has stalled.
-- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)** — when a second-ranking mortgage may be used instead of a full refinance.
+This page is general information for Australian business-purpose borrowing. It is not a buy-before-you-sell home loan guide. For the wider bridging system, including open and closed structures and peak debt, use the complete commercial bridging finance Australia guide listed below. If the need is ongoing commercial property debt rather than a timing gap, start with [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide).
 
 ## At a Glance
 
-| Question | Practical answer |
-|---|---|
-| What is it? | Short-term commercial finance used to bridge a timing gap. |
-| Who uses it? | Business owners, developers, and commercial property investors. |
-| Common purposes | Settlement gaps, refinance delays, sale timing, construction completion, or bank delays. |
-| Main assessment focus | Security value, title position, purpose, documents, and exit strategy. |
-| Main risk | The exit takes longer than expected or does not happen. |
-| Better fit when | The borrower has a defined commercial transaction and a credible repayment pathway. |
+- **What it is.** Short-term commercial finance used to bridge a timing gap between a current obligation and a later repayment event.
+- **Who it may fit.** Business owners, developers, and commercial property investors with usable security and a defined transaction.
+- **Common purposes.** Settlement gaps, refinance delays, sale timing, construction completion, or a bank process that will not meet the date.
+- **What lenders verify.** Security, title position, existing debt, business purpose, documents, timeline, and exit evidence.
+- **Main downside.** The planned exit takes longer than expected, or does not happen, while interest and fees continue.
+- **Better fit when.** The borrower can show a commercial deadline and a credible repayment pathway, including what happens if that pathway is late.
 
 ## Who This Guide Is For
 
-This guide is for Australian business borrowers, property investors, and developers who need short-term funding around a commercial property event. It is most relevant when timing is the issue, not when the borrower simply wants long-term debt.
+This guide is for Australian business borrowers, property investors, and developers who need short-term funding around a commercial property event. Timing is the issue. A wish for cheaper long-term debt is a different conversation.
 
-It may help if you are buying a commercial property before a sale completes, waiting on a refinance, dealing with a settlement shortfall, completing a project before sale, or trying to preserve a transaction after a bank process slows down. If your scenario involves an urgent property deadline, also compare the guidance in [fast commercial property loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia) and [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement).
+It may help if you are buying commercial premises before another sale completes, waiting on a refinance, dealing with a settlement shortfall, finishing works before a sale, or trying to hold a transaction together after a bank process slows down. If the deadline is a settlement date, also compare [fast commercial property loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia) and [settlement shortfall finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement).
 
-## What Is Bridge Lending for Commercial Property?
+A consumer-style purchase of a family home before the current home sells sits outside this guide and outside Emet Capital's work.
 
-Bridge lending for commercial property is temporary finance that fills a gap between the funding you need now and the funding or cash event expected later. The exit may be a property sale, commercial refinance, construction completion, incoming business funds, or another lender settlement.
+## What Lenders Mean by Commercial Bridging Finance
 
-A bridge lender usually asks a simple sequence of questions. What is the security? What is the purpose? What is the gap? What will repay the loan? What can go wrong before that repayment happens?
+A commercial bridging loan, commercial mortgage bridging loan, or business bridging loan in this setting is still a short-term facility against property. The purpose is a business or investment transaction, not household bridging. The lender assesses the business purpose as well as the asset. Repayment is meant to come from a commercial sale, refinance, project completion, or another documented cash event, not from the sale of a family home.
 
-This differs from a standard commercial mortgage, where the lender is normally assessing long-term serviceability and a multi-year facility. Bridge lending is more focused on the transaction path. If you need permanent commercial property debt, start with [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) or [commercial property refinancing](/services/refinancing-solutions) instead.
+That is different from a standard commercial mortgage. A term facility is usually underwritten on multi-year serviceability. Bridge lending is more focused on the transaction path: what must be paid now, what security supports it, and what evidenced event will clear the debt. Private or non-bank lenders may be compared where bank timing or policy will not meet the date. Check for loans from non-bank lenders as well as traditional banks.
 
-## When To Use Bridge Lending
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Ranking, speed of discussion, or a short advertised term does not make repayment optional.
 
-Bridge lending may suit a commercial borrower when there is a specific deadline and a credible event that will repay or replace the facility. The strongest bridge files are not vague cash-flow requests. They are tied to a clear property or business transaction.
+## When Commercial Bridge Lending Fits
 
-Common examples include a commercial purchase settling before an existing property sale, a refinance that is approved in principle but not ready for settlement, a development project needing completion funding before sale, or a borrower needing short-term capital while a bank works through documents.
+A bridge may suit a commercial borrower when there is a specific deadline and a credible event that will repay or replace the facility. The strongest files are tied to a clear property or business transaction. Vague cash-flow requests are a poor starting point.
 
-A bridge may also be considered where a borrower wants to avoid disturbing an existing facility for a short-term need. In that case, a broker may compare a bridge facility with a [second mortgage without refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia), depending on the security and urgency.
+Typical patterns include a commercial purchase settling before an existing property sale, a refinance that is in credit but not ready to settle, remaining works needed before a sale can complete, or a borrower who needs a short holding facility while a longer-term lender works through documents. The [commercial property settlement process](/resources/guides/commercial-property-settlement-process-finance-timeline) is often where those dates become real.
 
-## When Not To Use Bridge Lending
+A bridge may also be compared where the borrower wants to leave an existing first mortgage in place for a short need. In that case, a broker may weigh a bridge against a [second mortgage without refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia), depending on security, priority, and how the debt will be repaid.
 
-Bridge lending is usually a poor fit where there is no defined exit. If the plan is simply to borrow now and hope trading improves later, the structure may create more pressure rather than solve the problem.
+## When It Does Not Fit
 
-It may also be unsuitable where the security is hard to value, the title is disputed, the first mortgagee will not cooperate, the borrower cannot explain the source of repayment, or the facility would leave no room for delays. In those cases, a slower but more sustainable option may be safer.
+Bridge lending is usually a poor fit where there is no defined exit. Borrowing now and hoping trading improves later turns a timing product into a pressure product.
 
-For ongoing cash-flow pressure, compare [working capital loans for SMEs](/resources/guides/working-capital-loans-for-smes), [invoice finance](/resources/guides/invoice-finance-australia-complete-guide), or [business debt consolidation](/resources/guides/business-debt-consolidation-australia). A bridge facility should solve a timing gap, not disguise a permanent funding gap.
+It may also be unsuitable where the security is hard to value, title is disputed, existing mortgagees will not cooperate, the borrower cannot explain the source of repayment, or the facility would leave no room for delay. A slower, more sustainable option can be the clearer outcome.
 
-## What Lenders Assess
+For ongoing cash-flow pressure rather than a dated property event, compare [working capital loans for SMEs](/resources/guides/working-capital-loans-for-smes). A bridge should close a timing gap. It should not disguise a permanent funding gap. Where the right answer is a replacement term facility, use [commercial property refinancing](/services/refinancing-solutions).
 
-Commercial bridge lenders usually start with the property position. They consider asset type, location, valuation evidence, existing debt, title issues, settlement timing, and how easily the security could be refinanced or sold if the exit is delayed.
+## What Lenders Verify
 
-They also assess the borrower and purpose. A complete file explains who is borrowing, why the funds are needed, what documents support the transaction, and how repayment will occur. For commercial property, that may include a contract of sale, lease details, refinance correspondence, council or construction documents, payout figures, and solicitor details.
+Commercial bridge lenders usually start with the property. They look at asset type, location, valuation evidence, existing debt, interests on title, settlement timing, and how readily the security could be refinanced or sold if the exit is late.
 
-The exit strategy is central. A pending sale with exchanged contracts is different from an intended sale with no agent appointed. A refinance with credit approval is different from a general plan to apply. The more evidence behind the exit, the easier it is for a lender to assess the risk.
+They also assess the borrower and purpose. A complete file explains who is borrowing, why the funds are needed, what documents support the transaction, and how repayment will occur. For commercial property that may include a contract of sale, lease details, refinance correspondence, construction or council papers, payout figures, and solicitor details.
 
-## Practical Commercial Property Scenarios
+Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. Missing pieces delay assessment. They do not prove the file will fail.
 
-A commercial investor may use bridge lending where they have bought a warehouse and need to settle before their existing property sale completes. The bridge fills the timing gap and is repaid from the sale proceeds.
+## Exit Evidence Commercial Bridging Lenders Require
 
-A developer may use bridge lending where final works are needed before practical completion and sale. In that case, the lender will want to understand the remaining works, project budget, valuation, sale evidence, and likely delays. For construction-heavy files, compare [construction completion finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled) and [property development loans](/resources/guides/property-development-loans-complete-funding-guide).
+The exit strategy is the centre of the file. Lenders do not treat every repayment story as equal.
 
-A business owner may use a bridge where a bank refinance has slowed down but a commercial settlement cannot move. That is where a private or non-bank lender may provide a short-term facility while the borrower completes the long-form refinance process.
+An exchanged sale contract with a dated settlement is different from an intended sale with no agent appointed. A refinance with written credit assessment is different from a plan to apply later. Practical completion with sale evidence is different from unfinished works and an assumed buyer. The more the exit can be shown on paper today, the easier it is for a lender to assess the risk.
+
+Borrowers should also be able to explain the delayed-exit path: what happens if the sale, refinance, or completion is late, and how peak debt would still be repaid. Open versus closed labelling is a useful shorthand for how certain that exit is today. The related guides below cover that comparison and how to plan the repayment path before settlement pressure builds.
+
+## Total Cost Drivers
+
+Bridge lending can cost more than standard bank finance because the lender is taking timing, documentation, and security risk. There is no single rate, fee, or total cost for every commercial bridge. Compare the whole holding cost, not a headline rate.
+
+The usual drivers are interest over the expected term, whether that interest is paid or capitalised, establishment or line fees, valuation, legal and registration costs, and what the contract does if the exit is late. Capitalised interest can preserve cash flow while building a larger balance. Paid interest can cost less overall but needs liquidity during the term.
+
+Ask what is owed at the planned exit date and at a realistic delayed date. Then compare that path with the commercial cost of missing the transaction, or with waiting for a conventional facility if the date can actually move. A broker can help line those options up. It cannot promise which one a lender will offer.
+
+## Illustrative Scenarios
+
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees, or loan-size numbers. They are not case studies, not completed transactions, and not an indication that a similar file would be approved.
+
+**Illustrative scenario A: purchase before sale.** A company has exchanged on a warehouse and must settle before its existing commercial property sale completes. The bridge would cover the timing gap and be repaid from sale proceeds. A lender will still want title, existing debt, sale evidence, and a plan if that sale is late.
+
+**Illustrative scenario B: refinance that will not meet the date.** A business has a commercial settlement that cannot move, while a longer-term refinance is still in documents. A short-term private or non-bank facility may be compared as a holding structure. Indicative refinance progress is not the same as an approved take-out.
+
+**Illustrative scenario C: works before a sale.** A developer needs remaining works finished before practical completion and sale. The lender will want the remaining works, budget, valuation, sale evidence, and likely delays. If there is no dated repayment event, this is usually the wrong product.
 
 ## Documents To Prepare
 
-A strong bridge file is organised before the lender asks. At minimum, prepare the property address, title details, loan purpose, requested amount, required settlement date, current debt position, and exit plan.
+A usable bridge file is organised before the lender asks. At minimum, prepare the property address, title details, loan purpose, amount sought, required date, current debt position, and exit plan.
 
-Useful documents include contracts, leases, sale agency agreements, refinance emails, rates notices, financial summaries, identification, company documents, trust deeds where relevant, and solicitor or conveyancer contacts. If the file involves a business asset or operating business, include enough information to explain the commercial purpose without burying the lender in unnecessary paperwork.
+Useful documents include contracts, leases, sale agency agreements, refinance emails, rates notices, financial summaries, identification, company documents, trust deeds where relevant, and solicitor or conveyancer contacts. If an operating business sits behind the transaction, include enough information to explain the commercial purpose without burying the file.
 
-The aim is not to overwhelm the lender. The aim is to make the bridge logic obvious. A concise summary plus supporting evidence usually beats a scattered bundle of documents.
-
-## Risks To Manage Before Committing
-
-The biggest risk is exit slippage. Sales can delay, refinance approvals can change, valuations can come in lower than expected, and settlement documents can take longer than planned. A bridge facility should be structured with realistic timing, not best-case timing.
-
-Cost is another risk. Bridge lending can be more expensive than standard bank finance because the lender is taking timing, documentation, and security risk. Rather than focusing on a headline rate, compare the total cost over the expected holding period and ask what happens if the exit takes longer.
-
-Legal and priority issues also matter. Existing mortgages, caveats, lease interests, related-party ownership, trust structures, or incomplete development documents can all affect lender appetite. Get legal and accounting advice where the transaction has complexity.
+The commercial property due diligence finance checklist in the related guides below is a practical document list. The aim is to make the bridge logic obvious: a short summary plus supporting evidence usually beats a scattered bundle.
 
 ## Practical Summary
 
-Bridge lending in Australia for commercial property is short-term business-purpose finance used to cover a timing gap between a current funding need and a future repayment event. It may fit commercial borrowers with usable property security, a clear transaction purpose, and a credible exit such as a sale, refinance, or settlement. It may not fit borrowers with no defined repayment pathway, uncertain security, or ongoing cash-flow problems that need a permanent funding solution.
+Commercial bridge lending in Australia is short-term business-purpose finance used to cover a timing gap between a current funding need and a later repayment event. It may fit borrowers with usable property security, a clear commercial purpose, and documented exit evidence such as a sale, refinance, or settlement. It is a poor fit where repayment is only hoped for, the security is uncertain, or the real need is permanent working capital.
 
-When a commercial property timing gap has a defined purpose, usable security and a documented exit, [commercial bridging finance arranged through a broker](/services/bridging-finance) is the practical next step. Working with a broker on a bridge file means Emet Capital gathers the transaction facts, the security and the documented exit, compares suitable lenders, and presents terms for the borrower to decide. Emet Capital is a commercial finance broker, not a lender, and it does not fund loans or approve credit. It's a good idea to compare loan products from multiple lenders before applying; an enquiry starts a discussion about options, not an approval or a promised outcome.
+It's a good idea to compare loan products from multiple lenders before applying. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+
+Working with Emet Capital on a bridge file means gathering the transaction facts, the security, and the documented exit, then comparing suitable third-party lenders and presenting terms for the borrower to decide. Emet Capital is a commercial finance broker, not a lender, and it does not fund loans or approve credit. An enquiry starts a discussion about options, not an approval or a promised outcome. When the file is a commercial property timing gap, use [commercial bridging finance arranged through a broker](/services/bridging-finance). When the file is broader commercial property funding, use [commercial property finance arranged through a broker](/services/commercial-property-finance).
 
 ## Frequently Asked Questions
 
-### What is bridge lending for commercial property in Australia?
-Bridge lending for commercial property is short-term, business-purpose finance used to bridge a timing gap between a current commercial property funding need and a later repayment event, such as a sale, refinance, settlement, or project completion.
+### What is commercial bridging finance?
+
+Commercial bridging finance is short-term, business-purpose funding used to cover a defined gap between a current commercial property obligation and a later repayment event, such as a sale, refinance, settlement, or project completion. In Australia it is often called bridge lending. It is not a consumer home-loan bridge.
+
+### What are the downsides of a bridging loan?
+
+The main downsides are cost, time pressure, and exit slippage. Interest and fees can accrue quickly if a sale or refinance is late. Property offered as security is at risk if the loan is not repaid. A bridge can also hide a permanent funding problem if there was never a real repayment event.
+
+### What exit strategy do commercial bridging lenders require?
+
+They require a documented repayment event, not a general intention to sell or refinance later. Stronger evidence includes an exchanged sale, written refinance assessment, or another dated liquidity event, plus a plan for delay. Weaker evidence is an unlisted property or a refinance that has not been assessed.
+
+### What does Emet Capital do?
+
+Emet Capital is a commercial finance broker, not a lender. It arranges commercial and business bridging finance through third-party lenders. It does not fund loans, approve credit, or quote rates. It does not arrange caveat loans or consumer home loans. An enquiry starts a discussion about options, not an approval.
 
 ### Is bridge lending the same as bridging finance?
-Bridge lending and bridging finance are often used to describe the same broad idea: temporary finance between two events. In commercial property, the key issue is whether the borrower has suitable security, a clear purpose, and a credible exit strategy.
+
+The two phrases are usually used for the same idea: temporary finance between two events. For commercial property the test is the same either way. Suitable security, a clear business purpose, and credible exit evidence matter more than the label on the product.
 
 ### When might a business use commercial bridge lending?
-A business might use commercial bridge lending for a settlement gap, delayed refinance, pending property sale, construction completion issue, or urgent commercial property transaction where timing is critical and a longer-term lender cannot settle in time.
 
-### What does a bridge lender look at first?
-A bridge lender usually looks first at the security property, existing debt, requested amount, transaction purpose, timeline, and exit strategy. The lender wants to understand how the loan will be repaid or refinanced before the short-term facility expires.
-
-### What is the main risk of bridge lending?
-The main risk is that the expected exit does not happen on time. If a sale, refinance, or project completion is delayed, the borrower may face extra costs, extension pressure, or the need to find another funding solution quickly.
-
-### Can bridge lending be used after a bank delay?
-Bridge lending may be considered after a bank delay if the borrower has a genuine commercial deadline, suitable security, and a realistic plan to refinance or repay the facility. It should not be treated as a guaranteed replacement for bank approval.
+A business might use it for a settlement gap, a delayed refinance, a pending commercial property sale, remaining works before a sale, or another dated commercial transaction where a longer-term lender cannot settle in time. It is still subject to lender assessment and is not a substitute for bank approval.
 
 ## Related Guides
 
-- **[Open vs Closed Bridging Loan](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)** — understand how certainty of exit changes bridge structure.
-- **[Bridging Loan Exit Strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)** — plan repayment before settlement pressure builds.
-- **[Commercial Property Due Diligence Checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)** — check the documents lenders usually need.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** — compare speed, flexibility, and trade-offs.
+- [Bridging finance Australia complete property guide](/resources/guides/bridging-finance-australia-complete-property-guide)
+- [Bridging loan exit strategies](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)
+- [Open vs closed bridging loan](/resources/guides/open-vs-closed-bridging-loan-complete-comparison)
+- [Commercial property due diligence finance checklist](/resources/guides/commercial-property-due-diligence-finance-checklist)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker: it does not lend or fund loans, and it helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
