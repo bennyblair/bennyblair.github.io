@@ -36,7 +36,7 @@ sources:
 
 Commercial bridging finance, also called bridge lending in Australia, is short-term, business-purpose funding used to cover a defined timing gap in a commercial property transaction. It may fit a business owner, investor or developer who has usable property security, a real settlement or refinance deadline, and a documented event that will repay the facility. Commercial bridging lenders require exit evidence, not a hope that a property will sell or a bank will later say yes: an exchanged sale, a refinance that has actually reached credit assessment, or another evidenced liquidity event.
 
-Emet Capital is a commercial finance broker, not a lender. It does not fund loans, approve credit, or quote rates. It arranges commercial and business bridging finance through third-party lenders. It does not arrange caveat loans or consumer home loans. For a live commercial property file, start with [commercial property finance arranged through a broker](/services/commercial-property-finance). Where the need is a short-term bridge rather than a longer facility, use [commercial bridging finance arranged through a broker](/services/bridging-finance).
+Emet Capital is a commercial finance broker, not a lender. It does not fund loans, approve credit, or quote rates. It arranges commercial and business bridging finance through third-party lenders. It does not arrange caveat loans or consumer home loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). For a live commercial property file, start with [commercial property finance arranged through a broker](/services/commercial-property-finance). Where the need is a short-term bridge rather than a longer facility, use [commercial bridging finance arranged through a broker](/services/bridging-finance).
 
 This page is general information for Australian business-purpose borrowing. It is not a buy-before-you-sell home loan guide. For the wider bridging system, including open and closed structures and peak debt, use the complete commercial bridging finance Australia guide listed below. If the need is ongoing commercial property debt rather than a timing gap, start with [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide).
 
@@ -147,7 +147,7 @@ They require a documented repayment event, not a general intention to sell or re
 
 ### What does Emet Capital do?
 
-Emet Capital is a commercial finance broker, not a lender. It arranges commercial and business bridging finance through third-party lenders. It does not fund loans, approve credit, or quote rates. It does not arrange caveat loans or consumer home loans. An enquiry starts a discussion about options, not an approval.
+Emet Capital is a commercial finance broker, not a lender. It arranges commercial and business bridging finance through third-party lenders. It does not fund loans, approve credit, or quote rates. It does not arrange caveat loans or consumer home loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages). An enquiry starts a discussion about options, not an approval.
 
 ### Is bridge lending the same as bridging finance?
 
