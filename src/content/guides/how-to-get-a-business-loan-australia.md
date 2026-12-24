@@ -151,7 +151,7 @@ If the business is under severe creditor, tax, or legal pressure, it may need ac
 
 ### What does Emet Capital do?
 
-Emet Capital is a commercial finance broker for Australian business-purpose, property-secured finance. It is not a lender. It does not lend, fund, set rates, or approve credit. It helps eligible business owners, property investors, and developers compare options from third-party lenders and prepare the file. It does not arrange consumer home loans or caveat loans. The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+Emet Capital is a commercial finance broker for Australian business-purpose, property-secured finance. It is not a lender. It does not lend, fund, set rates, or approve credit. It helps eligible business owners, property investors, and developers compare options from third-party lenders and prepare the file. It does not arrange consumer home loans or caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
 
 ### How do you get a business loan in Australia?
 
