@@ -1,6 +1,6 @@
 ---
 title: "Commercial Property Loans Brisbane: Queensland Market Guide"
-description: "Commercial property loans in Brisbane for business owners and investors. Learn how lenders assess Brisbane assets, when to use bank or private funding, and what to prepare before you apply."
+description: "Commercial property loans in Brisbane and Queensland for business owners and investors. How lenders assess deposit, valuation, leases and precincts, and when bank, bridging or private funding may fit."
 date: "2026-04-23"
 category: "Property Finance"
 slug: "commercial-property-loans-brisbane-queensland-market-guide"
@@ -8,7 +8,9 @@ keywords:
   - "commercial property loan brisbane"
   - "commercial property finance brisbane"
   - "brisbane commercial property loans"
-readTime: "11 min read"
+  - "commercial loans brisbane"
+  - "commercial finance brisbane"
+readTime: "12 min read"
 author: "Daniel"
 author_links: [{"label":"Daniel bio","url":"/about/daniel"}]
 author_url: "/about/daniel"
@@ -16,7 +18,7 @@ author_bio: "Daniel is the Director at Emet Capital with 10 years' experience in
 author_title: "Director, Emet Capital"
 author_name: "Daniel"
 metaTitle: "Commercial Property Loans Brisbane: Queensland Market Guide"
-metaDescription: "How lenders assess commercial property loans in Brisbane and Queensland, when bank, bridging or private funding may fit, and what to prepare before you apply."
+metaDescription: "How Brisbane and Queensland lenders assess commercial property loans: deposit, valuation, leases, precincts, and bank, bridging or private funding."
 primaryQuery: "commercial property loan brisbane"
 searchIntent: "informational"
 designatedServicePage: "/services/commercial-property-finance"
@@ -29,125 +31,119 @@ featuredImageAlt: "Glass-fronted multi-storey commercial building with street tr
 sources:
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+  - label: "Queensland Revenue Office: Transfer duty"
+    url: "https://qro.qld.gov.au/duties/transfer-duty/"
+  - label: "Queensland Revenue Office: Land tax"
+    url: "https://qro.qld.gov.au/land-tax/"
 ---
 
-Commercial property loans in Brisbane are business-purpose loans secured against offices, warehouses, retail assets, mixed-use properties, and owner-occupied commercial premises across South East Queensland. In practice, Brisbane borrowers usually need to prove three things: the property makes sense, the business or investor can support the debt, and the exit plan is realistic if market conditions shift.
+Commercial property loans in Brisbane are business-purpose loans secured against offices, warehouses, retail assets, mixed-use properties, and owner-occupied commercial premises across South East Queensland. A Brisbane or Queensland file usually has to show three things together: the property is usable security, the business or lease can support the debt, and the exit is realistic if rents, occupancy, or sale timing change.
 
-That matters because Brisbane is no longer a secondary market in lenders' eyes. Industrial corridors, inner-ring mixed-use precincts, logistics assets, and owner-occupier properties in growth suburbs now attract stronger scrutiny around valuation, tenant quality, lease strength, and settlement timing. If you need [commercial property finance](/services/commercial-property-finance), understanding how Brisbane deals are assessed can save weeks of wasted lender conversations.
+That local overlay matters. Industrial corridors, inner-ring mixed-use precincts, logistics assets, and owner-occupier premises in growth suburbs are assessed on valuation method, tenant quality, lease remaining term, and settlement timing, not on a national slogan. Australia-wide structures sit in the [commercial property loans Australia guide](/resources/guides/commercial-property-loans-australia-complete-guide). For a live Brisbane or Queensland purchase, refinance, or equity discussion, start with [commercial property finance arranged through a broker](/services/commercial-property-finance). Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, or approve credit.
 
-## Related In-Depth Guides
-
-- **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: The national pillar guide covering structures, LVRs, and lender expectations.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Useful if your Brisbane deal is really a refinance or maturity problem.
-- **[Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)**: Relevant when settlement timing is tighter than a standard bank process.
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: Helps when a bank is too slow or too conservative for the scenario.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Explains how valuation risk affects Brisbane borrowing capacity.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Breaks down how lenders test repayment capacity.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it's a good idea to compare loan products from multiple lenders before applying. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Check for loans from non-bank lenders as well as traditional banks. A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses.
 
 ## At a Glance
 
-| Topic | Brisbane takeaway |
-|---|---|
-| Definition | Commercial property loans fund Brisbane business-purpose property purchases, refinances, and equity-backed strategies |
-| Who this is for | Business owners, investors, developers, and SMSFs buying or refinancing commercial assets |
-| Best fit | Owner-occupied purchases, investment acquisitions, refinance pressure, and structured growth plans |
-| Poor fit | Consumer property, speculative deals with no exit, or borrowers chasing unrealistic leverage |
-| Typical focus areas | Industrial, mixed-use, offices, retail strips, medical, and logistics-linked assets |
+- **What this page covers.** Bank, non-bank, and private commercial property loans for Brisbane and Queensland business owners and investors, including deposit and equity, valuation, leases, and precinct fit.
+- **Who it is for.** Borrowers buying or refinancing owner-occupied premises, industrial, retail, office, or mixed-use assets in Brisbane and the wider Queensland market.
+- **Who it is not for.** Consumer home loans, personal borrowing, or files with no documented business purpose and no exit.
+- **Deposit and cash.** There is no single Brisbane deposit figure. Plan for the share of price or valuation the lender will not fund, plus Queensland transfer duty on a purchase and other costs the written offer does not cover.
+- **Assessment focus.** Asset type and precinct, lease income and remaining term, valuation the lender will accept, borrower financials, and a refinance or sale path.
+- **Lender match.** Cleaner, well-documented files often suit a bank. Timing pressure, lease complexity, or policy exceptions more often sit with non-bank or private lenders.
 
 ## Who This Is For
 
-This guide is for Brisbane business owners buying premises, investors refinancing an existing asset, and experienced borrowers trying to line up debt with a realistic commercial strategy. It is also relevant if you are deciding whether a bank, non-bank, or private lender is the better fit for a time-sensitive Queensland transaction.
+This guide is for Brisbane and Queensland business owners buying premises, investors refinancing an existing commercial asset, and borrowers lining up debt with a real operating or investment plan. It is also for people deciding whether a bank, a non-bank, or a private lender is the better first conversation for a time-sensitive Queensland settlement.
 
-It is not a guide to residential mortgages, owner-occupier home lending, or personal borrowing. Emet Capital works with commercial borrowers only.
+It is not a guide to residential mortgages, owner-occupier home lending, or personal credit. Emet Capital works with commercial, business-purpose borrowers only.
 
-## When Commercial Property Loans Make Sense in Brisbane
+## Deposit, equity and Queensland cash to complete
 
-Commercial property loans make sense in Brisbane when you are financing a genuine business-purpose asset with a clear income story, operating rationale, or exit path. That can mean acquiring a warehouse in Richlands, refinancing an owner-occupied office in Milton, or purchasing a mixed-use asset in Fortitude Valley where the numbers and security stack up.
+There is no single deposit figure for a commercial property loan in Brisbane. For a purchase, the deposit is the part of the price the lender will not fund. [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) notes that loans vary a lot in the amount you can borrow, whether you need to provide security, and their costs and conditions. Ask each lender, in writing, whether it sizes the loan against purchase price or against the valuation it accepts, and what extra cash is needed if those two numbers differ. The [commercial property loan deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need) guide walks through that cash-to-complete logic without treating any percentage as a Brisbane rule.
 
-They make less sense when the deal depends on future assumptions that are still too soft. If the tenant is unconfirmed, the valuation is likely to be stretched, or the borrower is relying on a short-term fix without a credible refinance or sale plan, lenders will usually push back. In those scenarios, a short-term option like [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) or a more flexible [private lending](/resources/guides/what-is-private-lending-australia) structure may be the real conversation.
+The deposit is also not the whole cash requirement. [Queensland Revenue Office](https://qro.qld.gov.au/duties/transfer-duty/) describes transfer duty, formerly stamp duty, as a tax charged by the Queensland Government on certain transactions such as buying property, land or dutiable assets. The buyer, whether an individual, investor, business or foreign purchaser, is usually responsible for paying transfer duty. Duty can apply to commercial property as well as to homes and vacant land. Transfer duty is usually timed from the contract date, not settlement date, so the cash plan has to sit beside the finance timeline. This page does not quote duty rates.
 
-## How Brisbane Lenders Typically Assess a Deal
+Ongoing holding cost is a separate question. [Queensland land tax](https://qro.qld.gov.au/land-tax/) is a state tax on the value of freehold land you own in Queensland at midnight on 30 June each year. The total value QRO describes excludes your home and can include vacant land, investment properties, lots in a body corporate scheme and other privately owned properties, above a published threshold. Thresholds and rates change. Treat QRO as the source, not this guide.
 
-The first question is asset quality. Brisbane lenders usually segment deals by property type, location, and tenant profile. Prime industrial and logistics assets often get a warmer reception than specialised hospitality, secondary offices, or thinly leased mixed-use buildings.
+For a refinance, lenders look at remaining equity and the security position rather than a purchase deposit. Existing equity can support a new facility only if the valuation, leases, and serviceability still stack up.
 
-The second question is borrower strength. If the property is owner-occupied, lenders care about business cash flow, tax returns, BAS, and the ability to support repayments. If it is an investment asset, they focus more heavily on lease income, vacancy risk, WALE, tenant covenant, and the buffer between the proposed debt and realistic valuation.
+## What type of commercial property loan may fit in Queensland
 
-The third question is structure. A straightforward first mortgage against a well-located asset is easier than layered debt, trust complexity, short leases, or a refinance coming out of a stressed position. That is why many Brisbane borrowers start with the wrong lender set. They assume every lender prices risk the same way, but they do not.
+There is no single best loan type for commercial property in Queensland. The useful comparison is purpose, ranking, and timeline.
 
-## Brisbane Precincts That Commonly Attract Finance Interest
+A first mortgage purchase or refinance is the usual long-term path when the property, documents, and serviceability fit mainstream policy. Where existing first-ranking debt should stay in place, or equity needs to be released for a business purpose, [first and second mortgages arranged through a broker](/services/first-second-mortgages) is the structure discussion. Where settlement or refinance timing is tighter than a bank process, [bridging finance arranged through a broker](/services/bridging-finance) can be compared as a short-term holding facility with a defined exit. Where bank policy, lease complexity, or credit history pushes the file outside standard credit, [private lending arranged through a broker](/services/private-lending) may be the realistic lane.
 
-Brisbane CBD, South Brisbane, Newstead, and Fortitude Valley often generate mixed-use, office, and boutique commercial transactions where lease detail matters. In these precincts, lenders tend to scrutinise tenancy mix, strata issues, and the sustainability of rental assumptions.
+Emet Capital does not arrange caveat loans and does not treat caveat security as a product it places. Ranking, speed of discussion, or a short advertised term does not make repayment optional.
 
-Industrial corridors including Rocklea, Acacia Ridge, Richlands, Darra, Wacol, Eagle Farm, and Pinkenba remain attractive because lenders understand the asset class and can often get comfortable faster when the property has functional utility and clear occupier demand. For many borrowers, these locations support stronger outcomes than a more complicated fringe retail or niche commercial asset.
+## How Brisbane lenders typically assess a deal
 
-Outer growth areas like North Lakes, Logan, and parts of the Gold Coast corridor can still work, but the lender pool narrows when the property is more specialised, the market is thinner, or the tenant profile is weaker. In those cases, [commercial property valuation guidance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements) becomes especially important because the valuation can control the whole transaction.
+The first question is asset quality. Brisbane lenders usually segment files by property type, precinct, and how easily another occupier could use the space. Functional industrial and logistics assets in corridors such as Rocklea, Acacia Ridge, Richlands, Darra, Wacol, Eagle Farm, and Pinkenba often attract a wider lender pool than specialised hospitality, thinly leased secondary offices, or mixed-use buildings whose rental story depends on one unproven use.
 
-## Bank Versus Non-Bank for Brisbane Commercial Property
+The second question is income. Owner-occupied premises are tested against business cash flow, tax returns, BAS, and whether the property actually suits the operation. Investment assets are tested against lease income, vacancy risk, remaining lease term, tenant covenant, and the gap between proposed debt and a valuation the lender will accept. Inner precincts such as the Brisbane CBD, South Brisbane, Newstead, Fortitude Valley, and Milton tend to get extra scrutiny on tenancy mix, strata, and whether rent assumptions survive a new lease.
 
-Banks generally suit cleaner Brisbane deals. That usually means lower leverage, solid serviceability, strong documentation, and properties that fit mainstream policy. If the borrower is buying an owner-occupied warehouse or refinancing a well-leased investment property, a bank can be the cheapest long-term outcome.
+The third question is structure and exit. A straightforward first mortgage against a well-located, well-leased asset is easier than layered debt, short leases, trust complexity, or a refinance leaving a stressed facility. [Commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements) often controls borrowing capacity when the contract price and the lender's valuation diverge. [Commercial property loan serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow) is how lenders test whether the business or the leases can actually meet repayments. Outer growth areas such as North Lakes, Logan, and parts of the Gold Coast corridor can still work, but the lender pool narrows when the asset is specialised or the occupier market is thin.
 
-Non-banks and [private lenders](/services/private-lending) are more relevant when timing, lease complexity, borrower history, or asset type pushes the file outside standard policy. A bank decline does not automatically mean the deal is bad. It often means the structure needs a different credit lens. That is exactly why guides like [bank vs non-bank commercial lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved) and [commercial property refinance after a bank decline](/resources/guides/commercial-property-refinance-after-a-bank-decline-in-australia) matter in Brisbane.
+## Bank versus non-bank for Queensland commercial property
 
-## Common Brisbane Use Cases
+Banks generally suit cleaner Brisbane deals: lower leverage, solid serviceability, complete documents, and properties that fit published policy. An owner-occupied warehouse with a clear trading history, or an investment asset with durable leases, is the sort of file a bank can often take as a long-term facility.
 
-### Owner-occupier acquisition
+Non-bank and private lenders are more relevant when timing, lease shape, borrower history, or asset type sits outside that policy. A bank decline is often a policy mismatch, not proof that the property cannot be financed. [Bank versus non-bank commercial lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved) explains that split. Some brokers charge for their services, while others are free and get a commission from the lender. Ask what is billed to you, what the lender pays, and what happens if the file does not proceed. This page does not quote fees or rates.
 
-A business buying its own premises in Brisbane often wants certainty, manageable repayments, and enough flexibility to keep working capital intact. These loans are usually assessed against trading history, cash flow quality, and the long-term suitability of the property for operations.
+## How hard it is, and how long Brisbane files take
 
-### Investment property refinance
+Getting a commercial real estate loan in Brisbane is not a single difficulty score. Cleaner files (functional industrial, owner-occupied premises with real trading, or investment assets with strong leases) are usually easier to place than specialised uses, short remaining lease terms, or incomplete financials. Hardship comes from the file, not from a Brisbane postcode on its own.
 
-A borrower may need to refinance because a lender is rolling off, the current terms are poor, or equity needs to be restructured for the next acquisition. In that situation, [commercial property refinancing solutions](/services/refinancing-solutions) often become the core pathway rather than a fresh purchase loan.
+Timelines vary by lender and by how complete the pack is. A bank process typically needs valuation, legal due diligence, and credit sign-off before it can meet a contract date. If that date cannot move, a short-term [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide) structure is sometimes compared first, with longer-term debt as the exit. That only works when the take-out is defined. A refinance of an existing Brisbane asset, including a facility that is maturing, is often a [refinancing](/services/refinancing-solutions) discussion rather than a fresh purchase loan. No lender here is promising a number of days.
 
-### Short settlement or auction timing
+## Illustrative Queensland scenarios
 
-Some Brisbane deals are sound but still fail under standard timelines. If the asset must settle before a long-term lender can finish valuation and legal work, the borrower may need a staged approach using [bridging finance arranged through a broker](/services/bridging-finance) first and permanent debt second.
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees, or loan-size numbers. They are not case studies, not completed transactions, and not an indication that a similar file would be approved.
 
-### Growth or portfolio strategy
+**Illustrative scenario A: owner-occupied industrial refinance.** A transport operator in Wacol may need to replace an expiring facility on a warehouse it occupies and keep working capital intact before a contract expansion. Lenders will still want trading evidence, the property's functional use, and a clear refinance or sale path if the new term is short.
 
-Experienced borrowers sometimes use one asset to support a broader commercial move, especially where strong equity exists. That can include expansion, debt restructuring, or repositioning an underperforming property before longer-term finance is locked in.
+**Illustrative scenario B: tenanted commercial suite.** A medical investor in South Brisbane may have a solid lease profile on a suite where the valuation method still has to be agreed. Lease remaining term, tenant quality, and the basis of valuation can change how much a lender will consider, even when the building looks prime from the street.
 
-## What Documents Usually Matter Most
+**Illustrative scenario C: mixed-use settlement timing.** An investor buying a mixed-use asset in Fortitude Valley may have a contract date a mainstream bank cannot meet. A short-term bridge can be compared only if the longer-term refinance or sale exit is documented. Hoping the bank finishes in time is not an exit.
 
-Lenders usually want recent financials, tax returns, ATO position clarity, property details, lease schedules, rates notices, and a clean explanation of purpose. If the property is tenanted, rent roll detail and lease expiry dates matter more than many borrowers expect.
+These files differ. The same test applies: the asset, the borrower, and the exit have to tell the same story.
 
-If the deal is being refinanced, payout figures and the reason for the refinance matter as well. Where the previous lender relationship is under pressure, the file needs to be framed honestly and early. Brisbane lenders can work with complexity, but they rarely respond well to surprises.
+## Documents that usually matter
 
-## Local Scenario Examples
+Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. For Brisbane commercial property, lenders also usually want property details, lease schedules and expiry dates, rent roll where the asset is tenanted, rates notices, and a clean explanation of purpose.
 
-A transport operator in Wacol might refinance an owner-occupied warehouse to replace an expiring facility and free up working capital before a contract expansion. A medical investor in South Brisbane may need funding for a tenanted suite where the lease profile is solid but the valuation needs careful handling. An investor buying a mixed-use asset in Fortitude Valley may need a short-term bridge because the bank cannot meet a tight settlement.
+If the deal is a refinance, payout figures and the reason for the refinance belong in the first pack. Where the previous lender relationship is under pressure, say so early. Queensland lenders can work with complexity. They rarely work well with surprises.
 
-These are different deals, but the same principle applies. Commercial property lending works best when the asset, the borrower, and the exit all tell the same story.
+## Frequently Asked Questions
 
-## FAQs
+### What does Emet Capital do?
 
-### How are commercial property loans in Brisbane different from national lending rules?
+What Emet Capital does is act as a commercial finance broker, not a lender. It helps eligible Brisbane and Queensland business owners and commercial property investors compare third-party options for business-purpose property finance and prepare the file. It arranges discussions about commercial property finance, bridging finance, first and second mortgages, and private lending through lenders. It does not lend, fund, approve credit, or quote rates. It does not arrange consumer home loans or caveat loans. An enquiry starts a discussion about options, not an approval. For a live file, use [commercial property finance](/services/commercial-property-finance).
 
-The core credit principles are national, but Brisbane outcomes are shaped by local asset class demand, valuation confidence, and how lenders view specific precincts such as industrial corridors, CBD fringe markets, and mixed-use stock.
+### How much deposit do I need for a commercial property loan in Brisbane?
 
-### Can I get a commercial property loan in Brisbane if a bank has already declined me?
+There is no single deposit figure. For a purchase, plan for the share of price or accepted valuation the lender will not fund, plus Queensland transfer duty (the buyer is usually responsible) and other costs the written offer does not cover. Ask each lender in writing how it sizes the loan and what happens if valuation comes in below contract price.
 
-Potentially, yes. A bank decline often reflects policy fit rather than a dead transaction. Non-bank or private lenders may still consider the property, structure, and exit if the deal is commercially sensible.
+### What type of loan is best for commercial property in Queensland?
 
-### What Brisbane commercial assets are usually easiest to finance?
+There is no single best type. Match the facility to purpose and timing: a first mortgage for a straightforward purchase or refinance, a second mortgage when existing first-ranking debt should stay, bridging finance when the settlement date is tighter than a bank process, and private or non-bank credit when the file sits outside bank policy. Caveat loans are not a product Emet Capital arranges.
 
-Well-located owner-occupied premises, functional industrial property, and investment assets with strong leases usually attract the broadest lender interest. Specialised assets and weak lease profiles tend to narrow the lender pool.
+### How hard is it to get a commercial real estate loan in Brisbane?
 
-### Should I use bridging finance for a short Brisbane settlement?
+It depends on the asset, the income story, and the documents, not on a Brisbane label. Functional industrial, owner-occupied premises with trading evidence, and well-leased investment assets are usually easier to place than specialised uses or short leases. Incomplete financials and an undefined exit make any file harder. A bank decline does not automatically mean the transaction is dead.
 
-Sometimes. If the property is good but a mainstream lender cannot complete in time, bridging finance can create room to settle first and refinance properly later. It only works well when the exit is defined from the start.
+### How much will banks lend for commercial property in Queensland?
 
-### What is the main mistake Brisbane borrowers make?
+There is no published Brisbane or Queensland amount. Banks size commercial property debt against the valuation they accept, the lease or trading income, existing commitments, and their own policy. Ask for that basis in writing. Non-bank lenders may consider a different structure, not a promised higher figure. This page does not quote loan-to-value ratios, rates, or dollar limits.
 
-They often approach the wrong lender tier first. That can waste time, trigger unnecessary declines, and weaken negotiating leverage. Matching the file to the right lender profile early usually matters more than chasing the lowest headline rate.
+### Should I use bridging or private lending for a short Brisbane settlement?
 
-### Can commercial property loans help with refinancing an existing Brisbane asset?
-
-Yes, refinancing is one of the most common uses. Borrowers refinance to replace maturing debt, improve structure, release equity, or move away from an unsuitable lender.
+Sometimes. If the property is sound but a mainstream lender cannot complete before the contract date, a short-term bridge or a private facility can be compared, then refinanced if the take-out is real. It is a poor fit when the only plan is that a bank might say yes later. Define the exit before you compare those lenders.
 
 ## Related Guides
 
 - [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
-- [Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)
-- [Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)
+- [Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)
+- [What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund or approve loans. It helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser before making any financial decisions.
