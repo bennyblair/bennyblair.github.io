@@ -14,7 +14,7 @@
     "score": 90,
     "blockingFindings": [],
     "findings": [
-      "Writer-prepared substantive draft. Independent grok-4.7 review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
+      "Writer-prepared substantive draft after HOLD 80 on head d6b13756fb1215fd46dc63da8a3c161371d859db. Caveat mentions now route to first and second mortgages. Independent grok-4.7 re-review of the resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
     ]
   },
   "kind": "substantive",
@@ -24,11 +24,14 @@
       "pageId": "pg_1e8ce7854bee40e096c40e13637a7fb8",
       "path": "/resources/guides/commercial-property-loans-brisbane-queensland-market-guide",
       "beforeSha256": "230540566c0670e5224f859ee1ec9df811f6a1fcb1e9f131c2e81256f9bfd737",
-      "afterSha256": "6d2e31ad193a20e702f37241b76aabd91753f097ceed0e75a30bfbb17d1e966a",
-      "reason": "Existing-page repair of the Brisbane / Queensland commercial property loans owner URL (package commercial-property-loans-brisbane-20261225). Keep slug, URL and canonical path /resources/guides/commercial-property-loans-brisbane-queensland-market-guide, title, author Daniel, author_* fields including the existing 10 years bio wording, publication date 2026-04-23, designatedServicePage /services/commercial-property-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-11-10T20:30:00.000Z and expiresAt 2027-05-09T20:30:00.000Z. Registry pageId pg_1e8ce7854bee40e096c40e13637a7fb8, designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. AU GSC 26 Nov-23 Dec 2026: 2,317 impressions, 0 clicks, avg pos 28.1. Move Related In-Depth Guides off the top so the first H2 is answer-first At a Glance for Brisbane and Queensland commercial property borrowers. Differentiate Queensland intent (industrial, retail, office, mixed-use precincts; QRO transfer duty and land tax at high level) and route national enquiries to /services/commercial-property-finance and the Australia-wide commercial property loans guide. Add a plain What Emet Capital does FAQ covering broker not lender, no consumer home loans, and no caveat loans, plus PAA answers on deposits, loan types, bank versus non-bank assessment, how hard files are, how much banks lend, and short-settlement bridging or private structures, with no invented rates, LVRs or dollar figures. Label illustrative scenarios and keep them free of dollar figures. Link /services/commercial-property-finance twice (publication-contract max), plus /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. No em dashes or double-dash prose. No /services/caveat-loans. Declared sources live-checked HTTP 200: business.gov.au apply-for-a-business-loan, qro.qld.gov.au/duties/transfer-duty/, qro.qld.gov.au/land-tax/. ASIC and Moneysmart were not declared because datacenter GET returns Cloudflare HTTP 403. Manifest uses metadataReview rather than general-information-v1 so existing medium-risk reviewedBy/reviewedAt/expiresAt stay unchanged. Independent grok-4.7 review of writer head / guide sha256 6d2e31ad193a20e702f37241b76aabd91753f097ceed0e75a30bfbb17d1e966a (18802 bytes) is requested. Draft only. No human or professional approval. baseSha is current origin/main d521b797d64cebcfecd8b84e9e22535ecfcb191c. Writer https://cursor.com/agents/bc-08fa78d1-7df7-50cc-9d61-13874cc46563.",
+      "afterSha256": "1436be802c6369e0bbf2d16145cbf3320a6ed3237fe4ec27ae2303e023c3018f",
+      "reason": "Existing-page repair of the Brisbane / Queensland commercial property loans owner URL (package commercial-property-loans-brisbane-20261225). Keep slug, URL and canonical path /resources/guides/commercial-property-loans-brisbane-queensland-market-guide, title, author Daniel, author_* fields including the existing 10 years bio wording, publication date 2026-04-23, designatedServicePage /services/commercial-property-finance, contentRisk medium, reviewedBy OpenClaw independent reviewer, reviewedAt 2026-11-10T20:30:00.000Z and expiresAt 2027-05-09T20:30:00.000Z. Registry pageId pg_1e8ce7854bee40e096c40e13637a7fb8, designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged. AU GSC 26 Nov-23 Dec 2026: 2,317 impressions, 0 clicks, avg pos 28.1. Move Related In-Depth Guides off the top so the first H2 is answer-first At a Glance for Brisbane and Queensland commercial property borrowers. Differentiate Queensland intent (industrial, retail, office, mixed-use precincts; QRO transfer duty and land tax at high level) and route national enquiries to /services/commercial-property-finance and the Australia-wide commercial property loans guide. Add a plain What Emet Capital does FAQ covering broker not lender, no consumer home loans, and no caveat loans, plus PAA answers on deposits, loan types, bank versus non-bank assessment, how hard files are, how much banks lend, and short-settlement bridging or private structures, with no invented rates, LVRs or dollar figures. Label illustrative scenarios and keep them free of dollar figures. Link /services/commercial-property-finance twice (publication-contract max), plus /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. No em dashes or double-dash prose. No /services/caveat-loans. Declared sources live-checked HTTP 200: business.gov.au apply-for-a-business-loan, qro.qld.gov.au/duties/transfer-duty/, qro.qld.gov.au/land-tax/. ASIC and Moneysmart were not declared because datacenter GET returns Cloudflare HTTP 403. Manifest uses metadataReview rather than general-information-v1 so existing medium-risk reviewedBy/reviewedAt/expiresAt stay unchanged. HOLD 80 from independent grok-4.7 review https://cursor.com/agents/bc-0b7913d8: caveat mentions now route to /services/first-second-mortgages in the loan-type section and the What does Emet Capital do FAQ (publication-contract max two occurrences of that URL). The What type of loan is best FAQ uses the same routing sentence without a third href. QRO land tax wording uses certain threshold to match the declared QRO page. Independent grok-4.7 re-review of writer head / guide sha256 1436be802c6369e0bbf2d16145cbf3320a6ed3237fe4ec27ae2303e023c3018f (18912 bytes) is requested. Draft only. No human or professional approval. baseSha is current origin/main d521b797d64cebcfecd8b84e9e22535ecfcb191c. Writer https://cursor.com/agents/bc-08fa78d1-7df7-50cc-9d61-13874cc46563.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-08fa78d1-7df7-50cc-9d61-13874cc46563"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-0b7913d8"
         }
       ],
       "verification": [
@@ -51,6 +54,18 @@
         {
           "kind": "text-added",
           "value": "It does not arrange consumer home loans or caveat loans."
+        },
+        {
+          "kind": "text-added",
+          "value": "For property-secured business funding, see first and second mortgages"
+        },
+        {
+          "kind": "text-added",
+          "value": "Property-secured business funding is discussed through first and second mortgages"
+        },
+        {
+          "kind": "text-added",
+          "value": "above a certain threshold"
         },
         {
           "kind": "text-removed",

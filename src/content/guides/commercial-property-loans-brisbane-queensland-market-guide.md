@@ -64,7 +64,7 @@ There is no single deposit figure for a commercial property loan in Brisbane. Fo
 
 The deposit is also not the whole cash requirement. [Queensland Revenue Office](https://qro.qld.gov.au/duties/transfer-duty/) describes transfer duty, formerly stamp duty, as a tax charged by the Queensland Government on certain transactions such as buying property, land or dutiable assets. The buyer, whether an individual, investor, business or foreign purchaser, is usually responsible for paying transfer duty. Duty can apply to commercial property as well as to homes and vacant land. Transfer duty is usually timed from the contract date, not settlement date, so the cash plan has to sit beside the finance timeline. This page does not quote duty rates.
 
-Ongoing holding cost is a separate question. [Queensland land tax](https://qro.qld.gov.au/land-tax/) is a state tax on the value of freehold land you own in Queensland at midnight on 30 June each year. The total value QRO describes excludes your home and can include vacant land, investment properties, lots in a body corporate scheme and other privately owned properties, above a published threshold. Thresholds and rates change. Treat QRO as the source, not this guide.
+Ongoing holding cost is a separate question. [Queensland land tax](https://qro.qld.gov.au/land-tax/) is a state tax on the value of freehold land you own in Queensland at midnight on 30 June each year. The total value QRO describes excludes your home and can include vacant land, investment properties, lots in a body corporate scheme and other privately owned properties, above a certain threshold. Thresholds and rates change. Treat QRO as the source, not this guide.
 
 For a refinance, lenders look at remaining equity and the security position rather than a purchase deposit. Existing equity can support a new facility only if the valuation, leases, and serviceability still stack up.
 
@@ -72,9 +72,9 @@ For a refinance, lenders look at remaining equity and the security position rath
 
 There is no single best loan type for commercial property in Queensland. The useful comparison is purpose, ranking, and timeline.
 
-A first mortgage purchase or refinance is the usual long-term path when the property, documents, and serviceability fit mainstream policy. Where existing first-ranking debt should stay in place, or equity needs to be released for a business purpose, [first and second mortgages arranged through a broker](/services/first-second-mortgages) is the structure discussion. Where settlement or refinance timing is tighter than a bank process, [bridging finance arranged through a broker](/services/bridging-finance) can be compared as a short-term holding facility with a defined exit. Where bank policy, lease complexity, or credit history pushes the file outside standard credit, [private lending arranged through a broker](/services/private-lending) may be the realistic lane.
+A first mortgage purchase or refinance is the usual long-term path when the property, documents, and serviceability fit mainstream policy. Where existing first-ranking debt should stay in place, or equity needs to be released for a business purpose, first and second mortgages arranged through a broker is the structure discussion. Where settlement or refinance timing is tighter than a bank process, [bridging finance arranged through a broker](/services/bridging-finance) can be compared as a short-term holding facility with a defined exit. Where bank policy, lease complexity, or credit history pushes the file outside standard credit, [private lending arranged through a broker](/services/private-lending) may be the realistic lane.
 
-Emet Capital does not arrange caveat loans and does not treat caveat security as a product it places. Ranking, speed of discussion, or a short advertised term does not make repayment optional.
+Emet Capital does not arrange caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). Ranking, speed of discussion, or a short advertised term does not make repayment optional.
 
 ## How Brisbane lenders typically assess a deal
 
@@ -118,7 +118,7 @@ If the deal is a refinance, payout figures and the reason for the refinance belo
 
 ### What does Emet Capital do?
 
-What Emet Capital does is act as a commercial finance broker, not a lender. It helps eligible Brisbane and Queensland business owners and commercial property investors compare third-party options for business-purpose property finance and prepare the file. It arranges discussions about commercial property finance, bridging finance, first and second mortgages, and private lending through lenders. It does not lend, fund, approve credit, or quote rates. It does not arrange consumer home loans or caveat loans. An enquiry starts a discussion about options, not an approval. For a live file, use [commercial property finance](/services/commercial-property-finance).
+What Emet Capital does is act as a commercial finance broker, not a lender. It helps eligible Brisbane and Queensland business owners and commercial property investors compare third-party options for business-purpose property finance and prepare the file. It arranges discussions about commercial property finance, bridging finance, first and second mortgages, and private lending through lenders. It does not lend, fund, approve credit, or quote rates. It does not arrange consumer home loans or caveat loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages). An enquiry starts a discussion about options, not an approval. For a live file, use [commercial property finance](/services/commercial-property-finance).
 
 ### How much deposit do I need for a commercial property loan in Brisbane?
 
@@ -126,7 +126,7 @@ There is no single deposit figure. For a purchase, plan for the share of price o
 
 ### What type of loan is best for commercial property in Queensland?
 
-There is no single best type. Match the facility to purpose and timing: a first mortgage for a straightforward purchase or refinance, a second mortgage when existing first-ranking debt should stay, bridging finance when the settlement date is tighter than a bank process, and private or non-bank credit when the file sits outside bank policy. Caveat loans are not a product Emet Capital arranges.
+There is no single best type. Match the facility to purpose and timing: a first mortgage for a straightforward purchase or refinance, a second mortgage when existing first-ranking debt should stay, bridging finance when the settlement date is tighter than a bank process, and private or non-bank credit when the file sits outside bank policy. Caveat loans are not a product Emet Capital arranges. For property-secured business funding, see first and second mortgages.
 
 ### How hard is it to get a commercial real estate loan in Brisbane?
 
@@ -144,6 +144,5 @@ Sometimes. If the property is sound but a mainstream lender cannot complete befo
 
 - [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
 - [Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)
-- [What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund or approve loans. It helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser before making any financial decisions.
