@@ -52,13 +52,13 @@ A secured loan is backed up by collateral or security: something of value you ha
 | What lenders test | Asset utility, occupancy or trading story, serviceability, valuation evidence, and a realistic exit |
 | Deposit and cash | There is no single deposit figure. Add documented lender costs and WA transfer duty where it applies |
 | Tight dates | A short contract may need a bridge or private facility first, then a longer-term refinance |
-| What Emet Capital does | A commercial finance broker compares lenders. It does not lend, approve credit, or arrange caveat loans |
+| What Emet Capital does | A commercial finance broker compares lenders. It does not lend or approve credit |
 
 ## Who This Is For
 
 This guide is for Perth business owners buying premises, investors refinancing commercial assets, and borrowers comparing bank, non-bank, and private options for a WA property. It is especially useful if the file is commercially sound but not perfectly standard: short leases, specialised use, a recent credit event, or a settlement date a bank process may not meet.
 
-It is not for residential home lending, personal borrowing, or consumer property finance. Emet Capital deals with commercial, business-purpose borrowers only. It does not arrange consumer home loans or caveat loans.
+It is not for residential home lending, personal borrowing, or consumer property finance. Emet Capital deals with commercial, business-purpose borrowers only. It does not arrange consumer home loans.
 
 ## How Lenders Usually View Perth Commercial Assets
 
@@ -86,7 +86,7 @@ There is no single deposit figure for a commercial property loan in Perth or any
 
 The cash to complete is not only the unfunded share of the price. Budget for the set-up and third-party fees the written offer does not cover. In Western Australia, [transfer duty](https://www.wa.gov.au/organisation/department-of-treasury-and-finance/transfer-duty) can sit outside the loan amount. Transfer duty (formerly known as stamp duty) is imposed on certain transactions over property including transfers of real estate and certain business assets. The person liable to duty is generally the purchaser, transferee or acquirer. This page does not quote duty rates or calculate a bill. Check the current WA Treasury and Finance rules, and ask your solicitor which other costs apply to the contract.
 
-Where the need is to use equity already sitting in a Perth commercial (or, for a documented business purpose, residential) title without treating the request as a consumer home loan, [first and second mortgages arranged through a broker](/services/first-second-mortgages) is the service conversation. Offering property as security puts that property at risk if the agreed repayments are not made.
+Where the need is to use equity already sitting in a Perth commercial (or, for a documented business purpose, residential) title without treating the request as a consumer home loan, first and second mortgages arranged through a broker is the service conversation. Offering property as security puts that property at risk if the agreed repayments are not made.
 
 Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. For a Perth commercial file, add entity and ABN detail, rates notices, title and occupancy or lease schedules, current debt statements, and a plain-English purpose note. If the transaction is a refinance, payout figures and timing pressure should be explained up front.
 
@@ -94,7 +94,7 @@ Documentation requirements vary between loans, but you may need to provide proof
 
 Some WA contracts are commercially sound and still fail under a standard bank timetable. Valuation, legal work, and credit questions can run past the settlement date. In that case the live comparison is often a short-term [bridging finance](/services/bridging-finance) facility, then a refinance into a longer-term loan once the asset, documents, and exit are in order. The [bridging finance Australia complete property guide](/resources/guides/bridging-finance-australia-complete-property-guide) explains when that path is a poor fit: no defined repayment event, disputed title, or a hope that a later bank yes will appear.
 
-A bridge should connect to a documented refinance or sale. It should not replace a long-term plan. Emet Capital does not arrange caveat loans as a substitute for a timed commercial facility.
+A bridge should connect to a documented refinance or sale. It should not replace a long-term plan. Emet Capital does not arrange caveat loans as a substitute for a timed commercial facility. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages).
 
 ## Common Perth Use Cases
 
@@ -141,7 +141,7 @@ The details change. The rule stays the same. Perth commercial property finance w
 
 ### What does Emet Capital do?
 
-Emet Capital is a commercial finance broker, not a lender. What Emet Capital does is help eligible Perth and WA business owners, property investors, and developers compare business-purpose, property-secured finance and prepare the file. It arranges commercial property purchases and refinances through third-party lenders, plus bridging, private lending, and first or second mortgages where those structures fit. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans, personal credit, or caveat loans. The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+Emet Capital is a commercial finance broker, not a lender. What Emet Capital does is help eligible Perth and WA business owners, property investors, and developers compare business-purpose, property-secured finance and prepare the file. It arranges commercial property purchases and refinances through third-party lenders, plus bridging, private lending, and first or second mortgages where those structures fit. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans, personal credit, or caveat loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
 
 ### How much deposit do you need for a commercial property loan in Perth?
 

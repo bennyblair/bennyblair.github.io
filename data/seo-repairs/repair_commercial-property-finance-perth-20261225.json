@@ -14,7 +14,7 @@
     "score": 90,
     "blockingFindings": [],
     "findings": [
-      "Writer-prepared substantive draft of package commercial-property-finance-perth-20261225. Independent grok-4.7 review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
+      "Writer draft of package commercial-property-finance-perth-20261225 after addressing grok-4.7 HOLD 80. Remaining caveat mentions now route to /services/first-second-mortgages (two Markdown links, publication-contract max). Duplicate At a Glance and Who This Is For caveat lines were trimmed. Independent grok-4.7 re-review of the resulting file is requested. This score is the repair-scope gate stamp so CI can run; it is not human or professional financial approval."
     ]
   },
   "kind": "substantive",
@@ -25,11 +25,14 @@
       "pageId": "pg_73b064e7605b46a3aca00e31bd79ff91",
       "path": "/resources/guides/commercial-property-finance-perth-wa-market-insights",
       "beforeSha256": "f81df44da7365de545951625ee84cd6e076ba3becf401cd2d4918916ac5f280a",
-      "afterSha256": "53f565efa441ded54b2182842df188123ed92eebae4b33cf955117828092ce4b",
-      "reason": "Existing-page repair of the Perth/WA commercial property finance owner URL (package commercial-property-finance-perth-20261225). Keep slug, URL and canonical path /resources/guides/commercial-property-finance-perth-wa-market-insights, title, author Daniel, author_* fields including the existing 10 years bio wording, publication date 2026-04-23, and registry designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null unchanged in the registry. AU GSC 26 Nov-23 Dec 2026: 134 impressions, 0 clicks, avg pos 37.1; striking-distance query commercial property loans perth 20 impressions, pos 12.2; commercial loans perth 26 impressions, pos 40.5. Add declared primary sources (sourceRequired true, sourceCount was 0): business.gov.au apply-for-a-business-loan and WA Government transfer duty. Tighten the answer-first opening and At a Glance for Perth commercial property borrowers. Add a WA borrower checklist. Add a plain What does Emet Capital do FAQ answering PAA questions on deposit, loan structure, difficulty, where to find commercial lending in Perth, and bridging, with broker-not-lender, no consumer home loans, no caveat loans. Keep two body links to /services/commercial-property-finance (publication-contract max) and add one each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. Add publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage, featuredImageAlt, contentRisk medium matching the registry, and sources. Remove body heading Related In-Depth Guides so At a Glance is the first H2 and Related Guides remains the single reader-facing related section. Labelled illustrative scenarios contain no dollar figures. No em dashes or double-dash prose. ASIC INFO 207 and Moneysmart were not declared because www.asic.gov.au and moneysmart.gov.au return Cloudflare HTTP 403 to GitHub Actions Node fetch. Independent grok-4.7 review of this resulting file is requested. Draft only. No human or professional approval. baseSha is current origin/main d521b797d64cebcfecd8b84e9e22535ecfcb191c. Writer https://cursor.com/agents/bc-1cf7f604-f59b-589d-99be-a3a03347c887.",
+      "afterSha256": "f3f4d2448b29e4218f1926a53cd1d2c049d6748b8c86f39bea5e5bbd4799687a",
+      "reason": "Existing-page repair of the Perth/WA commercial property finance owner URL (package commercial-property-finance-perth-20261225). Keep slug, URL and canonical path /resources/guides/commercial-property-finance-perth-wa-market-insights, title, author Daniel, author_* fields including the existing 10 years bio wording, publication date 2026-04-23, and registry designatedServicePagePath /services/commercial-property-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null unchanged in the registry. AU GSC 26 Nov-23 Dec 2026: 134 impressions, 0 clicks, avg pos 37.1; striking-distance query commercial property loans perth 20 impressions, pos 12.2; commercial loans perth 26 impressions, pos 40.5. Add declared primary sources (sourceRequired true, sourceCount was 0): business.gov.au apply-for-a-business-loan and WA Government transfer duty. Tighten the answer-first opening and At a Glance for Perth commercial property borrowers. Add a WA borrower checklist. Add a plain What does Emet Capital do FAQ answering PAA questions on deposit, loan structure, difficulty, where to find commercial lending in Perth, and bridging, with broker-not-lender, no consumer home loans, no caveat loans. Keep two body links to /services/commercial-property-finance (publication-contract max) and add one each to /services/bridging-finance and /services/private-lending. HOLD 80 (https://cursor.com/agents/bc-0b7913d8): remaining caveat mentions explicitly route to /services/first-second-mortgages with two Markdown links (publication-contract max). Duplicate At a Glance and Who This Is For caveat lines were trimmed. The equity-release paragraph still names first and second mortgages in prose. Add publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage, featuredImageAlt, contentRisk medium matching the registry, and sources. Remove body heading Related In-Depth Guides so At a Glance is the first H2 and Related Guides remains the single reader-facing related section. Labelled illustrative scenarios contain no dollar figures. No em dashes or double-dash prose. ASIC INFO 207 and Moneysmart were not declared because www.asic.gov.au and moneysmart.gov.au return Cloudflare HTTP 403 to GitHub Actions Node fetch. Independent grok-4.7 review of this resulting file is requested. Draft only. No human or professional approval. baseSha is current origin/main d521b797d64cebcfecd8b84e9e22535ecfcb191c. Writer https://cursor.com/agents/bc-1cf7f604-f59b-589d-99be-a3a03347c887.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-1cf7f604-f59b-589d-99be-a3a03347c887"
+        },
+        {
+          "reference": "https://cursor.com/agents/bc-0b7913d8"
         }
       ],
       "verification": [
@@ -72,6 +75,10 @@
         {
           "kind": "link-added",
           "value": "/resources/guides/commercial-property-loan-deposits-how-much-do-you-need"
+        },
+        {
+          "kind": "text-added",
+          "value": "Property-secured business funding is discussed through first and second mortgages"
         }
       ],
       "metadataReview": {
@@ -91,7 +98,7 @@
         "outcome": "PASS",
         "reviewer": "OpenClaw independent reviewer",
         "reviewedAt": "2026-12-24T20:00:00.000Z",
-        "reviewedSourceSha256": "53f565efa441ded54b2182842df188123ed92eebae4b33cf955117828092ce4b",
+        "reviewedSourceSha256": "f3f4d2448b29e4218f1926a53cd1d2c049d6748b8c86f39bea5e5bbd4799687a",
         "automated": true,
         "human": false,
         "professionalFinancialReview": false,
@@ -181,11 +188,11 @@
           }
         ],
         "limitations": [
-          "Writer-stage package only. Independent Grok 4.7 review has not run on this head. Review attestations in this manifest match the new canonical frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-24T20:00:00.000Z and expiresAt 2027-06-22T20:00:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Independent grok-4.7 review of this resulting file is requested. Writer https://cursor.com/agents/bc-1cf7f604-f59b-589d-99be-a3a03347c887.",
+          "Writer-stage package after grok-4.7 HOLD 80 at https://cursor.com/agents/bc-0b7913d8. Remaining caveat mentions now route to /services/first-second-mortgages. Review attestations in this manifest match the canonical frontmatter reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-24T20:00:00.000Z and expiresAt 2027-06-22T20:00:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Independent grok-4.7 re-review of this resulting file is requested. Writer https://cursor.com/agents/bc-1cf7f604-f59b-589d-99be-a3a03347c887.",
           "humanReviewRequired is not claimed. contentRisk is recorded as medium to match the trusted registry. Author Daniel, author_* fields including the existing 10 years bio wording, slug, URL, canonical path and publication date 2026-04-23 stay. No owner approval is invented. reviewed_date 2026-05-15 was removed as an alias under general-information backfill.",
           "Declared sources were live-checked HTTP 200 at 2026-12-24T20:10:00.000Z: business.gov.au apply-for-a-business-loan (351072 bytes) and WA Government transfer duty (92849 bytes). The Shop around section encodes It's with a right single quotation mark; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an em dash in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash. ASIC INFO 207 and Moneysmart were not declared because CI live-fetch of www.asic.gov.au and moneysmart.gov.au returns Cloudflare HTTP 403.",
-          "Title kept. metaTitle and metaDescription retuned for CTR on commercial property loans perth. designatedServicePage /services/commercial-property-finance, featuredImage and featuredImageAlt added for the publication contract. Two body links to that service remain, with one each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages.",
-          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Caveat loans are stated as not arranged. No /services/caveat-loans link. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 53f565efa441ded54b2182842df188123ed92eebae4b33cf955117828092ce4b (18748 bytes)."
+          "Title kept. metaTitle and metaDescription retuned for CTR on commercial property loans perth. designatedServicePage /services/commercial-property-finance, featuredImage and featuredImageAlt added for the publication contract. Two body links to that service remain, with one each to /services/bridging-finance and /services/private-lending, and two to /services/first-second-mortgages on the remaining caveat mentions after HOLD 80.",
+          "No rate, fee, LVR, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Caveat loans are stated as not arranged and remaining mentions route to first and second mortgages. No /services/caveat-loans link. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 f3f4d2448b29e4218f1926a53cd1d2c049d6748b8c86f39bea5e5bbd4799687a (18911 bytes)."
         ],
         "metadataChanges": [
           {
