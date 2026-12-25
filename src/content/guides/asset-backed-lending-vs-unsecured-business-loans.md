@@ -27,19 +27,17 @@ metaDescription: "Compare asset-backed and unsecured business loans in Australia
 sources:
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
-  - label: "RBA: Recent developments in small business economic and financial conditions (November 2026)"
-    url: "https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+  - label: "business.gov.au: Seeking finance"
+    url: "https://business.gov.au/finance/seeking-finance"
 ---
 
 Asset-backed lending uses identifiable business assets as security. Unsecured business loans rely more on cash flow, trading history, credit strength, and guarantees. For Australian SME owners, the useful question is which structure fits the assets, timing, risk, and purpose in front of you, not which product is universally better.
 
 [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) sets out the security distinction in plain terms. A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. An unsecured loan doesn't put any of your assets at risk. Instead, the lender will usually look at your business's financial health to make sure you can pay off the loan. Directors may still give guarantees on an unsecured facility, so unsecured does not mean risk-free.
 
-Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+[business.gov.au](https://business.gov.au/finance/seeking-finance) puts it plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
 Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live commercial comparison, start with [business finance arranged through a broker](/services/business-finance). An enquiry starts a discussion about options, not an approval or a promised outcome.
-
-The [Reserve Bank of Australia](https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html) notes that small businesses continue to report that the requirement to provide residential property or other physical assets as collateral is a key challenge to accessing finance. Almost half of small business credit outstanding is secured by residential property and a similar amount is secured by other assets (such as vehicles and equipment). And while access to unsecured credit had improved, these facilities still attract higher interest rates reflecting the increased financial risk borne by the lender.
 
 ## At a Glance
 
@@ -117,7 +115,7 @@ The fastest path is usually the one with the cleanest evidence. Documentation re
 
 Start with the funding purpose, then test whether repayment sits on cash flow, on an asset, or on both. If the business has valuable, identifiable assets and the request is larger or more structured, an asset-backed path is usually the first comparison. If the amount is modest, revenue is stable, and the borrower wants to avoid registering security over specific assets, an unsecured path may be simpler.
 
-Then check lender type. The RBA has pointed to the continued growth of specialist non-bank SME lenders and an increase in broker activity for business loans, particularly for SME loans, likely supporting lender competition and helping to match borrowers with lenders that can provide suitable finance. A bank, non-bank, or private lender may all consider a file. The better match is the lender whose policy fits the asset, cash flow, timing, and exit.
+Then check lender type. Check for loans from non-bank lenders as well as traditional banks. A bank, non-bank, or private lender may all consider a file. The better match is the lender whose policy fits the asset, cash flow, timing, and exit.
 
 Price still matters, but structure fit usually matters first. Before comparing offers, ask what is supporting repayment, whether the need is short-term or structural, whether assets have clear value and ownership, whether security would create operational risk, and whether the amount is realistic for unsecured cash-flow lending.
 
