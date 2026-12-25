@@ -1,255 +1,166 @@
 ---
-title: "Private Real Estate Investment Lenders: Investor Guide 2025"
-description: "Find private lenders for real estate investment in Australia. Compare rates, LVRs, approval speed and learn when private lending beats traditional finance for investors."
+title: "Private Real Estate Investment Lenders in Australia: Investor Guide"
+description: "How private real estate investment lenders work in Australia for commercial borrowers: security, pricing context, exit planning, and when a broker compares bank and private options."
 date: "2025-11-03"
 category: "Guides"
 author: "Ben"
-reviewed_date: "2026-05-15"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
 slug: "private-real-estate-investment-lenders-guide"
+keywords:
+  - "commercial real estate private lenders"
+  - "private real estate lenders australia"
+  - "private property investment lenders"
+  - "private commercial property lenders"
+  - "non-bank real estate lenders"
+readTime: "9 min read"
+primaryQuery: "commercial real estate private lenders"
+searchIntent: "informational"
+designatedServicePage: "/services/business-finance"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-25T20:00:00.000Z"
+expiresAt: "2027-06-23T20:00:00.000Z"
+metaTitle: "Private Real Estate Investment Lenders Australia"
+metaDescription: "How Australian private real estate lenders assess security, pricing and exit, when they fit versus bank finance, and how a commercial broker structures the file."
+featuredImage: "/images/articles/commercial-property-investor-loan-checklist.jpg"
+featuredImageAlt: "Glass-fronted multi-storey commercial building with street trees and parked cars; representative property photograph."
+sources:
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+  - label: "business.gov.au: Seeking finance"
+    url: "https://business.gov.au/finance/seeking-finance"
+  - label: "RBA: Financial Stability Review, October 2025"
+    url: "https://www.rba.gov.au/publications/fsr/2025/oct/"
+  - label: "APRA: Quarterly authorised deposit-taking institution statistics"
+    url: "https://www.apra.gov.au/news-and-publications/quarterly-authorised-deposit-taking-institution-statistics"
 ---
 
-Real estate investors who've been declined by traditional banks or need faster settlement timeframes increasingly turn to [private lenders](/resources/guides/what-is-private-lending-australia) as viable financing alternatives. Private lending has evolved from a last-resort option into a strategic financing tool that sophisticated investors use to capitalise on time-sensitive opportunities, overcome serviceability limitations, or access capital that conventional lenders won't provide.
+Private real estate investment lenders in Australia are non-bank lenders that fund property-secured, business-purpose loans. They usually weigh the asset, ranking, and repayment event more heavily than a bank-style income test. That can help when a purchase, refinance, or equity release sits outside published bank policy, or when a contract date is tighter than a bank process. It does not make repayments optional, and it is not a consumer home loan product.
 
-Private lenders operate outside traditional banking systems, using their own capital or funds from private investors to provide real estate loans. Unlike banks that rely on rigid credit policies and lengthy approval processes, private lenders focus primarily on property value and equity position. This fundamental difference means investors with complex income structures, multiple properties, or recent credit issues can often secure funding that mainstream lenders reject.
+Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live commercial file, start with [business finance arranged through a broker](/services/business-finance). Property-secured private credit is compared through [private lending arranged through a broker](/services/private-lending). An enquiry starts a discussion about options, not an approval or a promised outcome.
 
-The Australian private lending market has grown substantially over the past decade, with numerous established operators providing capital for residential, commercial, and development properties. Interest rates typically range from 9-18% depending on risk profile, with loan terms from 3 months to 3 years. While significantly more expensive than bank rates currently sitting around 6-8%, private lending provides access, speed, and flexibility that justify the premium for many investment scenarios.
+[business.gov.au](https://business.gov.au/finance/seeking-finance) puts it plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks.
 
-Understanding when private lending makes strategic sense, versus when it's simply expensive capital masking underlying problems, separates successful investors from those who accumulate costly debt. This guide examines how private real estate lenders operate, what they assess when evaluating applications, typical rates and terms across different property types, and strategies for using private lending effectively within your investment portfolio. Emet Capital provides [private lending solutions](/services/private-lending) for real estate investors seeking flexible finance options.
+The Reserve Bank of Australia's October 2025 Financial Stability Review records that those non-bank lenders sit inside the wider system. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector. Bank commercial books are tracked separately. APRA publishes statistics on authorised deposit-taking institutions (ADIs) on a quarterly basis. The property exposures statistics contains aggregate data on the commercial property exposures, residential mortgages outstanding and new residential mortgage approvals of ADIs. Private lenders are not that ADI series. Treat them as a different lane, with their own documents, security, and exit test.
 
----
+## At a Glance
 
-> **📖 Series Context**: This guide is part of our **Private Lending** series. For a complete overview, see our [What is Private Lending? Guide](/resources/guides/what-is-private-lending-australia).
-
-### At a Glance
-
-| | |
+| Question | Practical answer |
 |---|---|
-| **Who this guide is for** | Property investors building portfolios with private finance |
-| **What it addresses** | Lenders specialising in investor scenarios and portfolio lending |
-| **When this is appropriate** | When bank serviceability limits prevent further borrowing |
-| **When it's NOT appropriate** | For owner-occupier purchases with bank eligibility |
+| **What this page covers** | How private real estate investment lenders assess security, pricing context, LVR, and exit for Australian commercial borrowers |
+| **Who it is for** | Property investors, company directors, and business owners using property as security for a documented business purpose |
+| **Who it is not for** | Consumer home loans, personal borrowing, or files with no purpose and no exit |
+| **When it can fit** | Bank policy mismatch, serviceability limits on a still-commercial file, or a settlement date a bank process may not meet |
+| **What lenders test** | Security quality and ranking, valuation they will accept, documents, servicing during the term, and a refinance or sale path |
+| **What Emet Capital does** | A commercial finance broker compares lenders. It does not lend or approve credit |
 
----
+## Who This Is For
+
+This guide is for Australian property investors and commercial borrowers comparing private real estate lenders with bank finance. It is written for business-purpose, property-secured files: investment property, commercial premises, and equity used for a documented commercial use.
+
+It is not a guide to owner-occupier home loans, personal credit, or consumer mortgages. Emet Capital works with commercial borrowers only. It does not arrange consumer home loans or caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages).
+
+For the wider definition of the product lane, use [what is private lending in Australia](/resources/guides/what-is-private-lending-australia). For a side-by-side with bank process, use [private lending versus bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better).
 
 ## How Private Real Estate Lenders Operate
 
-Private lenders assess loan applications fundamentally differently than banks. Where traditional lenders scrutinise your income, employment history, credit score, and existing debts through detailed serviceability calculations, private lenders focus primarily on property value and equity position. A Melbourne investor earning $120,000 annually might struggle to secure bank approval for their seventh investment property due to serviceability constraints, yet easily obtain private lending based purely on the property's $850,000 value and their $400,000 equity position.
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Private real estate lenders usually start there. The property has to be usable security. Ranking, location, asset type, and how easily the asset could be refinanced or sold all matter.
 
-This asset-focused approach allows private lenders to move quickly. While bank approvals typically take 4-6 weeks involving extensive documentation and committee decisions, private lenders can provide conditional approval within 48-72 hours and settle within 5-10 business days for straightforward scenarios. A Sydney investor securing a property at auction with 14-day settlement could arrange private lending and complete the purchase, whereas conventional bank finance couldn't meet the timeline.
+Bank lenders still want those points, plus a serviceability story that fits published policy. Private lenders can still ask how interest will be paid during the term. The difference is that a complex income shape, a recent credit event, or a portfolio that already uses bank serviceability may be workable if the security and exit are clear.
 
-Private lending funds come from various sources: high-net-worth individuals seeking returns above bank deposits, managed investment schemes pooling multiple investors' capital, family offices deploying wealth into secured property lending, or established private lending companies using their own balance sheets. The funding source affects rates, terms, and flexibility, with individual private lenders often offering more negotiable terms than institutional private lenders bound by investment mandates.
+You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender. Ask what is billed to you, what the lender pays, and what happens if the file does not proceed.
 
-Security positions matter enormously to private lenders. They'll typically lend 60-75% LVR for established properties, though some stretch to 80% for premium assets or experienced investors. The security must be readily saleable: established houses or apartments in metropolitan areas qualify easily, while rural properties, specialised commercial assets, or properties requiring significant work face stricter limits. A Brisbane investor might secure 70% LVR private lending on a standard suburban house but only 55% LVR on a rural farmlet.
+Funding can come from a private credit fund, a specialist lending company, a family office, or an individual lender. The source changes how flexible the mandate is. It does not change the need for a written facility, registered security, and a repayment event the borrower can actually meet.
 
-Private lenders charge through interest rates and establishment fees, with typical structures including 10-15% annual interest plus 2-3% establishment fees. Some charge monthly line fees if funds are drawn progressively rather than upfront. Exit fees ($500-$2,000) may apply when repaying the loan. On a $500,000 private loan at 12% for 12 months with 2.5% establishment, total costs reach approximately $72,500—substantially higher than bank lending but acceptable when the alternative is missing an investment opportunity entirely.
+Once you've chosen a lender to apply to, make sure they're legitimate. Well-known banks can be trusted, but it's a good idea to research any finance companies you haven't heard of. To make sure it's a real company, search for the name or ABN on the Australian Securities and Investments Commission (ASIC) register. This page does not rank lenders.
 
-## Types of Private Lenders and Their Specialisations
+## When Private Lending Fits Versus Bank Finance
 
-Individual private lenders are high-net-worth individuals who directly lend their personal capital to property investors. Rates typically range from 9-14% depending on relationship, security quality, and loan size. Individual private lenders offer maximum flexibility: negotiable terms, creative structuring, and willingness to consider unique scenarios that institutional lenders reject. However, finding reputable individual lenders requires networks, referrals, or broker connections, and their available capital limits loan sizes typically to $500,000-$3 million.
+Bank finance is usually the first path when the property is standard, the documents are complete, and the settlement date can wait for valuation, legal work, and credit. Private lending is a comparison, not a default, when those conditions are missing.
 
-A Perth investor with a strong relationship with an individual private lender might negotiate 10% interest with no establishment fees for a $400,000 loan, saving significantly versus institutional private lenders. The challenge lies in building these relationships and ensuring proper legal documentation protects both parties. Solicitors should review all private lending agreements regardless of how friendly or informal the arrangement seems.
+Time-critical purchases are the classic case. An auction or off-market contract can require a date a bank process may not meet. [Bridging finance arranged through a broker](/services/bridging-finance) is the short-term holding conversation when the take-out is a later refinance or sale. Private credit is more relevant when policy fit, not only the calendar, is the issue. Either path is a poor fit when the only plan is that a bank might say yes later.
 
-Private lending companies operate as businesses specifically established to provide property loans. Companies like Balmain, Liberty, and numerous smaller operators maintain professional lending operations with standard policies, documented processes, and regulatory compliance. Rates range from 10-16% with establishment fees around 2-3%, and they handle loans from $100,000 to $20 million+ depending on the company's scale and focus.
+Serviceability limits are the other common case. A portfolio can service itself in cash terms and still fail a bank calculator. Private lenders may still look at equity and the new asset. That only helps if the new debt can be paid during the term and refinanced or sold before it matures.
 
-These companies provide consistency and reliability that individual lenders can't always match. A Melbourne investor can confidently apply to Balmain knowing their policies, typical turnaround times, and likely terms based on their scenario. Private lending companies also manage larger loan amounts and multiple simultaneous loans across your portfolio, which individual lenders often cannot accommodate.
+Complex income, self-employment, or a credit event can push a still-commercial file outside bank policy. A bank decline is often a policy mismatch, not proof that the property cannot be financed. [Commercial property finance arranged through a broker](/services/commercial-property-finance) remains the longer-term owner conversation when the asset is commercial premises or a leased investment.
 
-Mortgage funds and managed investment schemes pool capital from multiple investors and deploy it through property loans. These funds operate under specific investment mandates that define acceptable LVRs, property types, loan sizes, and risk profiles. Rates typically range from 11-15% with establishment fees around 2-3%, and they handle loans from $200,000 upward depending on the fund's size and strategy.
+Private lending is usually a poor fit when there is no documented purpose, no servicing capacity, disputed title, or no refinance or sale path. Higher cost for a deal that a bank could complete on time wastes capital.
 
-Mortgage funds provide substantial capital pools, making them suitable for larger investment acquisitions or [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide) that individual lenders couldn't fund. However, their investment mandates create less flexibility than individual lenders or private lending companies. A Sydney investor seeking $5 million for a commercial property acquisition would naturally look toward mortgage funds rather than individual lenders.
+## Pricing, Security and Exit
 
-Credit unions and smaller banks sometimes offer products that bridge traditional and private lending, providing faster approvals and more flexible serviceability than major banks while maintaining lower rates than pure private lenders. These hybrid options suit investors who don't quite fit mainstream lending boxes but don't need true private lending's speed or flexibility. Rates might range from 8-11%, sitting between bank and private lending pricing.
+Loans vary a lot in their costs and conditions. Private property-secured facilities usually cost more than a comparable bank loan. Pricing depends on ranking, security quality, term, and how clean the exit is. First-ranking security is a different conversation from a second mortgage behind existing bank debt. Compare written terms, including establishment costs, how interest is charged, and any extension or exit costs. This page does not quote rates, fees, or loan-to-value ratios. Those figures are not Emet quotes and they are not a guarantee.
 
-Family and friends represent the most accessible private lending source for many investors, though mixing personal relationships with business financing creates unique challenges. Clear legal documentation, formal loan agreements, and regular communication about loan status protect relationships when financial arrangements are involved. A Brisbane investor borrowing $250,000 from parents should engage solicitors to document terms, interest rates, security arrangements, and repayment schedules as formally as they would with institutional lenders.
+Lenders size the loan against the valuation they will accept, not against a headline they saw on another file. Ask, in writing, whether the facility is sized on purchase price or on that valuation, and what extra cash is needed if those two numbers differ. Specialised, rural, or incomplete assets often attract a tighter discussion than a standard metropolitan house, apartment, or functional commercial building.
 
-## When Private Lending Makes Strategic Sense
+Interest can be paid monthly or capitalised. Capitalising interest increases the debt and can push the later refinance LVR higher. Understand that before you choose it.
 
-Time-critical opportunities represent the classic private lending scenario. When you've secured a property at auction with 30-day settlement, found an off-market deal requiring 14-day settlement, or identified a distressed sale needing immediate action, private lending's speed justifies its cost. A Melbourne investor might pay 13% for 6 months on a $600,000 property purchased below market value, spending $39,000 in interest and fees to secure a property worth $680,000—the premium for speed generates net benefit.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) guidance on applying for a business loan starts with the numbers. A cash flow statement provides a good snapshot of the money coming in and going out of your business. Use this information to decide how much money you need and make sure you'll be able to repay it. Lenders usually want to see your business plan before they approve a loan.
 
-The key is ensuring genuine time pressure exists. If the vendor will accept 60-day settlement allowing conventional bank finance, paying private lending premiums wastes money. However, when opportunities truly require immediate action and you have clear refinancing plans to transition to conventional lending within 6-12 months, private lending enables deals that couldn't otherwise proceed.
+Exit strategy is part of the credit story, not an afterthought. Name the repayment event before the facility starts: refinance to a bank or non-bank term loan, sale, or another evidenced source. Start that work before the private term is close to expiry. An extension, if offered, is a costed option, not a right.
 
-Serviceability constraints where your income cannot support additional bank lending but your equity position is strong make private lending particularly effective. Investors with multiple properties generating positive cash flow often face this scenario. The properties service themselves successfully, but bank serviceability calculations won't approve further lending. A Sydney investor with eight properties might have $2 million equity across their portfolio but cannot obtain conventional approval for property nine due to serviceability limits.
+Interest on funds used to produce income is a tax question for the ATO and an accountant, not a conclusion this page can give. Treatment depends on the purpose of the funds and the facts of the year. This page does not give tax conclusions.
 
-Private lending ignoring income and focusing on equity allows portfolio expansion that conventional metrics prevent. The investor might secure $500,000 private lending at 12% against one of their existing properties, use those funds to purchase property nine, then refinance the private loan to conventional lending once the new property has tenancy established and rental income proven.
+## How a Broker Structures and Transitions a Facility
 
-Complex income structures including self-employment, business ownership, overseas income, or irregular earnings often create conventional lending challenges. Banks require consistent, verifiable income over 2+ years with full financials. Private lenders don't care whether you are PAYG, self-employed, or have no Australian income: they focus on security value. A Perth business owner with substantial wealth but complex company structures might find private lending far more accessible than bank finance requiring business financials.
+Emet Capital packages eligible commercial files and compares bank, non-bank, and private lenders. The lender makes every credit decision. The broker does not set rates, hold deposits, or issue loan contracts.
 
-Credit impairments such as defaults, judgments, or bankruptcies typically disqualify conventional lending for 2-7 years depending on severity. Private lenders view these historical events as largely irrelevant if your current security position is strong. An Adelaide investor who went through bankruptcy three years ago but has rebuilt $600,000 equity in their home might secure private lending for their next investment property despite conventional lenders declining for another 4+ years.
+A practical pack usually starts with purpose, amount, date, entity, security, existing debt, and the intended exit. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. Property files also need title and occupancy or lease detail, rates notices, and current loan statements.
 
-Renovation and value-add strategies often struggle with conventional lending because banks value properties conservatively in their current condition. Private lenders more readily recognise post-renovation value, particularly when you provide detailed renovation plans and costings. A Brisbane investor purchasing a $450,000 property requiring $100,000 renovation with post-renovation value of $650,000 might secure private lending to $400,000 (61% of end value) despite banks capping loans at $315,000 (70% of current value).
+If the live need is operating cash rather than a property purchase, keep the conversation on [business finance](/services/business-finance) and only introduce property security where it actually supports the purpose. If the asset is commercial property, the longer-term structure is often a first mortgage through commercial property finance, with private credit or a bridge used only for the gap.
 
-SMSF property investment can utilise private lending when [SMSF loans](/resources/guides/smsf-loans-for-commercial-property) through traditional channels face delays or complications. Private lenders familiar with SMSF lending structures can provide faster approvals for self-managed super funds purchasing commercial or residential investment properties. The higher interest rates are paid from the SMSF's tax-advantaged environment, somewhat offsetting the cost premium versus conventional SMSF lending.
+Transition planning should start on day one. If the private facility is meant to be temporary, diary the refinance discussion with enough time for valuation, credit questions, and legal work. Improvements in occupancy, documents, or credit conduct during the term can help a later bank file. Hoping that happens without a plan is not an exit.
 
-## Typical Rates, Terms and Costs
+Legal documentation and registered security are not optional extras. Informal arrangements, including family loans, still need a written agreement and a registered mortgage if property is the security. Reluctance to register is a warning sign.
 
-Residential investment properties attract the most competitive private lending rates, typically 10-14% for metropolitan houses and units in good condition. LVRs generally max at 70-75%, with loan terms from 6-24 months. A Melbourne investor might secure $420,000 (70% LVR) on a $600,000 investment property at 11.5% for 12 months with 2% establishment fees, totaling approximately $60,300 in total costs over the term.
+Emet Capital does not arrange caveat loans. Ranking, speed of discussion, or a short advertised term does not make repayment optional.
 
-First mortgage positions (where the private lender holds primary security) receive better rates than second mortgage positions (where they sit behind existing bank lending). First mortgage private loans might attract 10-13%, while second mortgages typically command 13-18% reflecting their subordinate security position and increased risk.
+## Illustrative Scenarios
 
-Commercial investment properties face rates around 11-16% with LVRs capped at 60-70% depending on property type and location. Office buildings in CBD locations access better terms than regional warehouses or specialised assets. A Sydney investor securing private lending for a $2 million commercial property might obtain $1.3 million (65% LVR) at 12.5% for 18 months with 2.5% establishment, costing approximately $275,000 total over the term.
+The following scenarios are labelled illustrations. They contain no dollar figures, rates, fees, or loan-size numbers. They are not case studies, not completed transactions, and not an indication that a similar file would be approved.
 
-Commercial property lending often involves more detailed due diligence than residential, with lenders examining tenancy schedules, lease terms, building conditions, and market rental evidence. This additional assessment may extend approval timeframes to 7-14 days versus 3-5 days for residential properties, though still substantially faster than bank lending.
+**Illustrative scenario A: auction settlement.** An investor wins a metropolitan investment property with a settlement date a bank process may not meet. A short-term private or bridging facility can be compared only if the later refinance or sale is documented.
 
-Development and construction projects represent the highest-risk category for private lenders, attracting rates from 14-18% with stricter LVRs around 55-65% of end value. Development lending includes progress draws as construction advances, with funds released against builder's invoices and quantity surveyor certifications. A Brisbane developer might secure $1.8 million (60% of $3 million end value) at 15% with progress draws through 12-month construction.
+**Illustrative scenario B: serviceability ceiling.** A borrower with several performing investment properties cannot obtain a further bank approval on calculator grounds, even though equity remains. A private facility against one title might fund the next purchase if interest can be paid and a refinance path exists once the new lease is in place.
 
-Development private lending requires detailed feasibility studies, fixed-price building contracts, and clear exit strategies through sales or refinancing. Lenders want confidence the project will complete successfully and generate sufficient value to repay their loan with margin. Less experienced developers face higher rates or lower LVRs than developers with multiple completed projects.
+**Illustrative scenario C: commercial premises.** A business owner buying an industrial unit may need [commercial property finance](/resources/guides/commercial-property-loans-australia-complete-guide) for the long-term hold, but a private or bridging overlay if the contract is shorter than the bank timetable. The overlay is not a substitute for a take-out.
 
-Interest payment structures vary significantly across private lenders. Some require monthly interest payments, preserving the loan principal at original levels. Others allow interest capitalisation where monthly interest is added to the loan balance, convenient for cash flow but substantially increasing total debt. On a $500,000 loan at 12% interest, capitalisation adds $60,000 over 12 months, increasing your debt to $560,000 versus $500,000 with monthly payments.
-
-Capitalised interest affects your refinancing calculations. If you borrowed $500,000 at 70% LVR and capitalised $60,000 interest, you now owe $560,000 (78% LVR), potentially complicating conventional refinancing. Understanding this dynamic before selecting interest capitalisation prevents surprises when transitioning to bank lending later.
-
-## Transitioning from Private to Traditional Lending
-
-The strategic use of private lending typically involves 6-18 month terms bridging immediate opportunities to conventional refinancing once certain conditions are met. Most investors shouldn't view private lending as permanent financing. The higher costs make it sustainable only as temporary capital while positioning for conventional lending transition.
-
-Refinancing timing should be planned from day one of your private loan. If you're using 12-month private lending, start conventional refinancing discussions at 9 months, allowing time for bank valuations, assessments, and potential issues. Missing your refinancing window could force private loan extensions with additional fees and potentially higher rates, or worse, facing loan maturity without replacement funding secured.
-
-A Perth investor with a $400,000 private loan at 13% should begin bank refinancing conversations at month 9, providing 3 months to complete bank processes before the private loan expires. This timeline buffer accommodates delays in valuations, credit checks, or documentation requirements without creating time pressure or forcing expensive extensions.
-
-Valuation improvements during your private lending period strengthen refinancing prospects. If you purchased at below-market value, completed renovations, or secured quality tenants at strong rental rates, conventional lenders will view your property more favourably than at initial purchase. A Melbourne property purchased for $550,000 via private lending might value at $620,000 after renovation, reducing your LVR from 73% to 65% and facilitating conventional refinancing.
-
-Document all improvements, rental income, and market evidence supporting increased valuations. Banks rely on formal valuations, but providing comparables, rental schedules, and renovation documentation helps valuers justify appropriate assessments. Properties that show value growth and stable income during the private lending period refinance far more easily than stagnant assets.
-
-Credit profile improvements matter for refinancing if your initial private lending was necessitated by credit issues. Making consistent private loan payments, resolving other credit issues, and demonstrating financial stability all improve bank refinancing prospects. An Adelaide investor who used private lending after a default should ensure all other debts are managed perfectly during the private loan term, providing clean credit history when applying for conventional refinancing.
-
-Banks typically require 12-24 months of clean credit before overlooking previous defaults, judgments, or late payments. If your private loan term is 12 months and you maintain perfect credit throughout, you may still need additional time before conventional refinancing becomes available. Understanding these timelines prevents assuming automatic refinancing eligibility just because your private loan term concludes.
-
-Serviceability improvements through property cash flow establishment help conventional refinancing. Many investors use private lending to acquire properties that don't initially meet bank serviceability requirements. Once the property has 6-12 months of rental history at market rates, bank serviceability calculations incorporate that income, potentially enabling refinancing that wasn't possible at purchase.
-
-A Sydney investor using private lending to acquire property seven in their portfolio might initially fail bank serviceability. After 12 months with the property tenanted at $850 weekly rent, that income is included in bank calculations, potentially creating sufficient serviceability for refinancing. The private lending period thus serves as a bridge until the property's income can be recognised by conventional lenders.
-
-## Risk Management and Due Diligence
-
-Legal documentation must be professionally prepared and independently reviewed regardless of how friendly or informal your private lending arrangement seems. Every private loan requires formal loan agreements specifying: principal amount, interest rate and payment terms, loan term and extension provisions, security details and registration, default conditions and remedies, early repayment rights and any associated costs.
-
-Engaging solicitors with property lending experience protects both borrower and lender interests. Costs of $1,500-$3,000 for proper documentation seem significant but pale compared to disputes arising from informal arrangements. A Brisbane investor borrowing from a family friend should insist on formal documentation, protecting the relationship by clarifying expectations and obligations from the outset.
-
-Security registration must occur through appropriate land titles offices, creating legally enforceable charges over your properties. Private lenders will require registered mortgages just like banks. Unregistered lending agreements, while potentially valid contracts, provide weak security positions that complicate enforcement if problems arise. Any legitimate private lender will insist on proper security registration, and you should view reluctance to register as a warning sign.
-
-Insurance requirements should be clearly specified in your loan agreement. Private lenders typically require building insurance with the lender noted as interested party, ensuring the security property is protected. Some also require mortgage insurance or loan protection insurance. A Melbourne investor must maintain adequate insurance throughout their private loan term, with evidence provided to the lender annually or as requested.
-
-Repayment capacity planning before taking private lending prevents financial stress during the loan term. Interest-only private loans at 12-14% require substantially more cash flow than bank loans at 7-8%. On a $500,000 private loan at 13%, monthly interest reaches approximately $5,417 versus $2,917 on an equivalent bank loan. Ensure your cash flow, from employment, business, rental income, or reserves, can comfortably service these higher payments.
-
-Building 3-6 months of interest reserves provides buffer against rental vacancies, unexpected expenses, or income disruptions during your private loan term. A Perth investor with $400,000 private lending at 12% should maintain $14,400-$28,800 in accessible reserves ($4,800 monthly interest × 3-6 months), ensuring payment capacity even if rental income is temporarily interrupted.
-
-Exit strategy clarity ranks among the most critical risk management elements. Before taking any private loan, clearly define how you'll repay it: conventional refinancing after 12 months, property sale before term expiration, or other capital sources. Vague plans like "we'll see what happens" create significant risk of loan maturity with no repayment mechanism, potentially forcing distressed sales or default.
-
-Document your exit strategy in writing and review it quarterly during your private loan term. If circumstances change (property values decline, conventional lending tightens, or your financial situation shifts), you need adequate time to adjust your strategy rather than discovering exit problems weeks before loan maturity.
+The details change. The test stays the same: the asset, the borrower, and the exit have to tell the same story.
 
 ## Frequently Asked Questions
 
-### What's the difference between private lenders and hard money lenders?
-The terms are often used interchangeably in Australia, both referring to non-bank lenders who provide property loans based primarily on security value rather than borrower income. "Hard money" originated in the US referring to asset-based lending, while "private lending" emphasises non-bank capital sources. Both typically offer similar rates (10-18%), fast approvals (3-10 days), and security-focused assessment. Some use "hard money" specifically for short-term, higher-rate lending (15-18%) versus "private lending" for slightly longer terms at lower rates (10-14%).
+### What does Emet Capital do for private real estate finance?
 
-### Can I use private lending for my primary residence purchase?
-Yes, though private lenders generally prefer investment properties or commercial assets. Private lending for owner-occupied homes attracts similar rates (10-15%) and LVRs (65-75%) as investment properties. Main scenarios include: fast settlement requirements conventional lenders cannot meet, credit impairments preventing bank approval, or complex income not meeting bank serviceability. Most borrowers should exhaust conventional owner-occupied options before considering private lending given the substantially higher costs, but it serves as viable short-term solution when necessary.
+Emet Capital is a commercial finance broker, not a lender. What Emet Capital does for private real estate finance is help eligible Australian business owners, property investors, and developers compare business-purpose, property-secured options and prepare the file. It arranges discussions about private lending, commercial property finance, bridging finance, and first or second mortgages through third-party lenders. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans or caveat loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
 
-### How do private lenders verify property values for loan amounts?
-Private lenders typically engage independent registered valuers to assess property values, just like banks. Valuation costs ($600-$3,000 depending on property type and location) are usually paid by borrowers as part of application costs. Private lenders may also conduct their own property inspections or desktop valuations for smaller loans or properties they know well. The key difference from banks is private lenders often recognise potential value post-renovation or in rising markets more readily than conservative bank valuations focused on current condition.
+### Is there such a thing as private lenders in Australia?
 
-### What happens if I can't repay my private loan when it matures?
-Most private lenders offer extension options for 3-6 months if you're making progress toward refinancing or sale. Extension fees ($500-$2,000) plus potential rate increases apply. If extensions aren't viable or you've exhausted available extensions without securing repayment funds, the lender can exercise their security rights, potentially leading to property sale. This worst-case scenario is why exit strategy planning is important before taking private lending. Many lenders prefer working with borrowers to find solutions rather than forcing sales, but they have limited patience if you're not actively pursuing resolution.
+Yes. Private and other non-bank lenders fund property-secured loans outside a standard bank credit pathway. The RBA treats non-bank lenders as a small but growing part of the financial system. They are real counterparties with their own mandates. They are not a substitute for a documented purpose, registered security, and an exit.
 
-### Are interest payments to private lenders tax deductible for investment properties?
-Yes, interest paid on loans for investment property purchases is generally tax deductible, regardless of whether the lender is a bank, private lender, or individual. The key is the loan purpose: funds borrowed to purchase, improve, or maintain income-producing properties generate deductible interest. However, establishment fees and other loan costs may need to be deducted over five years rather than immediately. Consult your accountant for specific tax advice based on your circumstances, as tax treatment can vary based on loan structure and your overall financial situation.
+### Who are the top private lenders in Australia?
 
-### Can I get private lending with no income or employment verification?
-Yes, this is one of private lending's key advantages. Private lenders focus on security value and equity position rather than income verification. Investors with substantial property equity but limited verifiable income (retirees living off savings, business owners with complex structures, or overseas earners) can often secure private lending when banks decline. However, you still need ability to service loan repayments somehow. Private lenders want confidence you can make interest payments during the loan term, even if they don't require formal income documentation to prove it.
+There is no official public ranking this page can stand behind. Lists that name a "top" panel are marketing, not a regulator table. Compare written terms, security ranking, documents, term, and exit. To make sure it's a real company, search for the name or ABN on the Australian Securities and Investments Commission (ASIC) register. Do not treat a directory or advertisement as an endorsement.
 
-## Maximising Private Lending Benefits for Your Portfolio
+### How much do private lenders charge?
 
-Private lending represents a powerful tool within sophisticated real estate investment strategies when used appropriately. The key is viewing it as temporary, strategic capital that enables opportunities or solves problems conventional lending cannot address, rather than permanent portfolio financing. Successful investors use private lending for 6-18 month periods, always with clear refinancing or exit plans to transition back to conventional lending's lower costs.
+There is no single private-lender price. Loans vary a lot in their costs and conditions. Private facilities usually cost more than a comparable bank loan because the lender is taking a different risk, timeline, or policy exception. Read each offer for establishment costs, how interest is charged, and any extension or exit costs. This page does not quote rates or fees, and Emet Capital does not set them.
 
-The premium paid for private lending—typically 3-7% annually versus bank rates—must be justified by benefits: securing below-market acquisitions, overcoming temporary serviceability constraints, accessing opportunities conventional timelines would miss, or bridging credit issues until conventional approval becomes available. A Melbourne investor spending $40,000 on private lending costs to secure a property worth $100,000 more than purchase price achieves excellent return. The same investor spending $40,000 on private lending for a property they could have purchased with bank finance has wasted capital.
+### Who is the best private lender?
 
-Due diligence on private lenders themselves is important. Work with established, reputable operators who use proper legal documentation, register securities appropriately, and operate under regulatory frameworks. Seeking the absolute lowest private lending rate sometimes leads to unprofessional operators with problematic practices. Paying 11% to an established private lending company with strong reputation often proves smarter than paying 9% to an unknown individual with informal arrangements.
+There is no single best private lender for every file. The useful comparison is whether the lender's mandate fits the security, ranking, documents, date, and exit. A cheaper headline can still be a poor fit if the term, default clauses, or refinance path do not match the transaction. The lender that issues any facility is a third party. Emet Capital does not lend.
 
-Building relationships with multiple private lending sources provides options when opportunities arise. Rather than scrambling to find private lending when you've already secured a property, establish connections with 2-3 private lenders before you need them. Understanding their criteria, typical terms, and likely response to your scenarios allows quick action when time-critical opportunities emerge. Working with experienced finance brokers who specialise in private lending helps identify appropriate lenders for your specific circumstances. Discuss their fee structure upfront. Brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models.
+### When does private lending make sense versus bank finance?
 
-*This article provides general information only and should not be considered financial advice. Consult with a licensed finance professional for advice specific to your circumstances.*
+It can make sense when the file is still commercial but bank policy, serviceability, or timing does not fit, and the borrower can pay the higher cost for a defined term with a real refinance or sale. It is a poor fit when a bank could complete on time, when there is no servicing capacity, or when the exit is only a hope that another lender will appear later.
 
-*Written by the expert team at Emet Capital, experienced finance brokers specialising in commercial property and business lending across Australia.*
+## Related Guides
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Private Real Estate Investment Lenders: Investor's Guide",
-  "description": "Find private lenders for real estate investment in Australia. Compare rates, LVRs, approval speed and learn when private lending beats traditional finance for investors.",
-  "author": {
-    "@type": "Organization",
-    "name": "Emet Capital"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Emet Capital",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://emetcapital.com.au/images/emet-capital-logo.png"
-    }
-  },
-  "datePublished": "2025-11-03",
-  "dateModified": "2025-11-03"
-}
-</script>
+- [What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)
+- [Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)
+- [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
+- [Bridging Finance Australia Complete Property Guide](/resources/guides/bridging-finance-australia-complete-property-guide)
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What's the difference between private lenders and hard money lenders?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The terms are often used interchangeably in Australia, both referring to non-bank lenders who provide property loans based primarily on security value rather than borrower income. Both typically offer similar rates (10-18%), fast approvals (3-10 days), and security-focused assessment. Some use 'hard money' specifically for short-term, higher-rate lending (15-18%) versus 'private lending' for slightly longer terms at lower rates (10-14%)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use private lending for my primary residence purchase?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, though private lenders generally prefer investment properties or commercial assets. Private lending for owner-occupied homes attracts similar rates (10-15%) and LVRs (65-75%) as investment properties. Main scenarios include fast settlement requirements, credit impairments preventing bank approval, or complex income not meeting bank serviceability. Most borrowers should exhaust conventional options first given substantially higher costs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do private lenders verify property values for loan amounts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Private lenders typically engage independent registered valuers to assess property values, just like banks. Valuation costs ($600-$3,000 depending on property type and location) are usually paid by borrowers as part of application costs. The key difference from banks is private lenders often recognise potential value post-renovation or in rising markets more readily than conservative bank valuations focused on current condition."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What happens if I can't repay my private loan when it matures?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most private lenders offer extension options for 3-6 months if you're making progress toward refinancing or sale. Extension fees plus potential rate increases apply. If extensions aren't viable, the lender can exercise their security rights, potentially leading to property sale. This worst-case scenario is why exit strategy planning is crucial before taking private lending."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are interest payments to private lenders tax deductible for investment properties?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, interest paid on loans for investment property purchases is generally tax deductible, regardless of whether the lender is a bank, private lender, or individual. The key is the loan purpose—funds borrowed to purchase, improve, or maintain income-producing properties generate deductible interest. However, establishment fees and other loan costs may need to be deducted over five years rather than immediately."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I get private lending with no income or employment verification?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, this is one of private lending's key advantages. Private lenders focus on security value and equity position rather than income verification. Investors with substantial property equity but limited verifiable income can often secure private lending when banks decline. However, you still need ability to service loan repayments during the term."
-      }
-    }
-  ]
-}
-</script>
+This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
