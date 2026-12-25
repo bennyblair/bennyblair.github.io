@@ -72,7 +72,7 @@ A secured loan is backed up by collateral or security: something of value you ha
 
 Bank lenders still want those points, plus a serviceability story that fits published policy. Private lenders can still ask how interest will be paid during the term. The difference is that a complex income shape, a recent credit event, or a portfolio that already uses bank serviceability may be workable if the security and exit are clear.
 
-You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender. Ask what is billed to you, what the lender pays, and what happens if the file does not proceed.
+You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Discuss their fee structure upfront. Brokers may receive commission from lenders, charge fees directly to clients, or use a combination of both models.
 
 Funding can come from a private credit fund, a specialist lending company, a family office, or an individual lender. The source changes how flexible the mandate is. It does not change the need for a written facility, registered security, and a repayment event the borrower can actually meet.
 
@@ -116,7 +116,7 @@ Transition planning should start on day one. If the private facility is meant to
 
 Legal documentation and registered security are not optional extras. Informal arrangements, including family loans, still need a written agreement and a registered mortgage if property is the security. Reluctance to register is a warning sign.
 
-Emet Capital does not arrange caveat loans. Ranking, speed of discussion, or a short advertised term does not make repayment optional.
+Ranking, speed of discussion, or a short advertised term does not make repayment optional.
 
 ## Illustrative Scenarios
 
