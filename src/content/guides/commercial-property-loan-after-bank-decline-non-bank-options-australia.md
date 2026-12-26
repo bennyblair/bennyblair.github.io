@@ -60,7 +60,7 @@ Non-bank lenders are a small but growing part of the Australian financial system
 
 ## Who This Is For
 
-This guide is for commercial property investors, business owners buying premises, developers, and SME borrowers whose bank application has been declined, delayed, reduced, or made conditional in a way that no longer solves the transaction. It is not for personal home loans, retail consumer credit, or owner-occupier residential mortgage advice. Emet Capital works with commercial, business-purpose borrowers only. It does not arrange consumer home loans, personal credit, or caveat loans.
+This guide is for commercial property investors, business owners buying premises, developers, and SME borrowers whose bank application has been declined, delayed, reduced, or made conditional in a way that no longer solves the transaction. It is not for personal home loans, retail consumer credit, or owner-occupier residential mortgage advice. Emet Capital works with commercial, business-purpose borrowers only. It does not arrange consumer home loans, personal credit, or caveat loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages).
 
 ## Why Banks Decline Commercial Property Loans
 
@@ -126,7 +126,7 @@ A bridge is transitional debt. It is strongest when the exit is visible. Compare
 
 ### Second mortgage or layered security
 
-A second mortgage may be considered where there is an existing first mortgage, usable equity, and a business-purpose funding need, including where a bank will not increase the first. Consent, ranking, equity buffer, and exit all matter. Property-secured business funding of this kind is discussed through [first and second mortgages](/services/first-second-mortgages).
+A second mortgage may be considered where there is an existing first mortgage, usable equity, and a business-purpose funding need, including where a bank will not increase the first. Consent, ranking, equity buffer, and exit all matter.
 
 ## When To Use a Non-Bank Path
 
@@ -148,7 +148,7 @@ The following scenarios are labelled illustrations. They are not client results 
 
 ### What does Emet Capital do when a bank declines a commercial property loan?
 
-Emet Capital is a commercial finance broker, not a lender. What Emet Capital does is help eligible Australian business owners, property investors, and developers diagnose the bank decline, rebuild the file, and compare business-purpose, property-secured options from third-party lenders. That comparison can include [commercial property finance](/services/commercial-property-finance), [private lending](/services/private-lending), [bridging finance](/services/bridging-finance), and [first and second mortgages](/services/first-second-mortgages) where those structures fit. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans, personal credit, or caveat loans. The lender makes every credit decision.
+Emet Capital is a commercial finance broker, not a lender. What Emet Capital does is help eligible Australian business owners, property investors, and developers diagnose the bank decline, rebuild the file, and compare business-purpose, property-secured options from third-party lenders. That comparison can include [commercial property finance](/services/commercial-property-finance), [private lending](/services/private-lending), and [bridging finance](/services/bridging-finance) where those structures fit. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans, personal credit, or caveat loans. Property-secured business funding is discussed through [first and second mortgages](/services/first-second-mortgages). The lender makes every credit decision.
 
 ### Why did the bank decline my commercial property loan?
 
