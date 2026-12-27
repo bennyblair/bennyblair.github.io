@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "prop_5ac3efef526241c6a16906d66ff7778b",
+  "pageId": "pg_76cf5c55296c4486bb9b7c55a8c05141",
+  "path": "/resources/guides/capitalised-interest-private-commercial-lending-australia",
+  "sourcePath": "src/content/guides/capitalised-interest-private-commercial-lending-australia.md",
+  "status": "approved",
+  "risk": "R2",
+  "problem": "Commercial borrowers with usable property equity but weak current cash flow need a dedicated owner page for how capitalised (rolled-up) and prepaid interest work in Australian private commercial lending, including net proceeds, LVR headroom, compounding versus a retained reserve, and exit risk. No existing guide owns that query. General information only; Emet is a broker and does not lend or fund.",
+  "targeting": {
+    "primaryQuery": "capitalised interest commercial loan",
+    "intent": "commercial-investigation",
+    "audience": "Australian business-purpose commercial property owners and borrowers considering capitalised or prepaid interest on a private or bridging facility",
+    "country": "AU"
+  },
+  "uniqueValue": [
+    "Broker-written explainer of capitalised versus prepaid versus monthly interest-only structures in Australian private commercial lending, covering facility sizing, LVR headroom, net proceeds, compounding and exit risk, without rates, dollar amounts, lender names or consumer home-loan framing."
+  ],
+  "evidence": [
+    {
+      "type": "cannibalisation_distinct_owner",
+      "summary": "Verified 0 existing guides in src/content/guides/ own capitalised interest or prepaid interest as the primary query. Related pages remain owners of their own queries: bridging-finance-australia-complete-property-guide (commercial bridging finance Australia), what-is-private-lending-australia (what is private lending for Australian businesses), private-lending-mortgage (private lending mortgage), commercial-interest-only-period-ending-refinance-australia (commercial interest only expiry loan review documents), mezzanine-finance-australia-complete-guide (mezzanine finance Australia). This page does not take those queries.",
+      "checkedAt": "2026-12-27T21:00:00.000Z"
+    },
+    {
+      "type": "openseo-keyword-metrics",
+      "summary": "OpenSEO AU keyword metrics (locationCode 2036, 28 Dec 2026): capitalised interest 320/mo KD 0; interest capitalisation 320/mo KD 0; capitalised interest loan 10/mo commercial intent; prepaid interest loan 10/mo commercial intent. Distinct unowned commercial-investigation demand.",
+      "checkedAt": "2026-12-27T21:00:00.000Z",
+      "reference": "OpenSEO AU keyword metrics supplied in brief capitalised-interest-commercial-lending-20261228"
+    },
+    {
+      "type": "current-search-results",
+      "summary": "Live AU Mobile SERP depth 10 on 28 Dec 2026 for capitalised interest and interest capitalisation shows AI Overviews plus Innovate Funding ranking 4 with a 2026 Australian capitalised-interest guide, alongside canstar.com.au, revenue.nsw.gov.au (Mortgage: capitalised interest) and cornwalls.com.au (Default Interest and Capitalising Interest). Zero other commercial private-lending broker guides rank on page 1. This page stays business-purpose and does not copy competitor rates, LVRs or lender lists.",
+      "checkedAt": "2026-12-27T21:00:00.000Z",
+      "url": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/duties/dut027"
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/duties/dut027",
+      "summary": "Revenue NSW DUT 027 records that it is common in construction loan agreements for a lender to provide a facility for a particular principal sum on which interest is agreed to be capitalised for a specified period; records the High Court in Bank of New South Wales v Brown that debiting unpaid interest does not convert those sums into capital and they retain their character as interest; and treats capitalisation as an additional advance only where an express agreement converts the interest obligation into repayment of an additional advance. The ruling was issued for NSW mortgage duty and is effective to 1 July 2016."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+      "summary": "ASIC INFO 207 records that commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business, such as supplies, machinery or premises; that commercial loans have the lowest level of legal protection; and that disputes may concern fees, repayment arrangements, valuations, consequences of default and other terms."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/deductions/deductions-for-other-operating-expenses",
+      "summary": "The ATO lists interest on money borrowed for producing assessable income or purchasing income-producing assets among general business operating expenses. The article does not treat that listing as a conclusion about any named facility."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+      "summary": "business.gov.au says to work out the maximum repayment you can afford, whether you need the money upfront or only as you draw, and what assets you can offer as collateral; to talk to an accountant or business adviser if you need help understanding how much you can borrow; that a secured loan is backed by collateral such as property and that if you do not repay the loan the lender can take the security; that documentation requirements vary between loans; and to compare loan products from multiple lenders before applying and read the terms."
+    },
+    {
+      "type": "primary_source_claim",
+      "url": "https://business.gov.au/finance/funding/choose-your-funding",
+      "summary": "business.gov.au records that non-bank lenders are finance companies that do not have a banking licence and often have more flexible loan criteria than traditional banks, and that business loan brokers do not provide any funding themselves; they work with you and a group of lenders to find a loan that suits your needs."
+    }
+  ],
+  "internalLinks": {
+    "from": [],
+    "to": [
+      "/services/private-lending",
+      "/services/bridging-finance",
+      "/services/first-second-mortgages",
+      "/services/commercial-property-finance",
+      "/resources/guides/what-is-private-lending-australia",
+      "/resources/guides/bridging-finance-australia-complete-property-guide",
+      "/resources/guides/private-lending-mortgage",
+      "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path"
+    ]
+  },
+  "measurement": {
+    "primaryOutcome": "Relevant Australian organic visits to this guide that continue to /services/private-lending, /services/bridging-finance or /services/first-second-mortgages and a business-purpose enquiry where attribution is available.",
+    "successRule": "Review at 28, 56 and 90 days: inspect GSC impressions and position for capitalised interest commercial loan, capitalised interest and interest capitalisation, service-page transitions and available qualified opportunities. Missing lead data stays unavailable.",
+    "exitRule": "Investigate consolidation only if actual query or intent overlap with an existing owner is demonstrated; low traffic alone is not a removal rule.",
+    "reviewDays": [
+      28,
+      56,
+      90
+    ],
+    "firstReviewAt": "2027-01-25T00:00:00.000Z"
+  },
+  "score": {
+    "components": {
+      "commercialFit": 24,
+      "demonstratedDemand": 16,
+      "top20Probability": 10,
+      "conversionPotential": 13,
+      "evidenceAuthority": 9,
+      "differentiation": 9,
+      "internalLinkFit": 5
+    },
+    "penalties": {
+      "cannibalisation": 0,
+      "templatedLocation": 0,
+      "unsupportedClaim": 0,
+      "noBusinessPath": 0
+    },
+    "total": 86,
+    "reviewer": "Grok 4.6 writer editorial review",
+    "reviewedAt": "2026-12-27T21:00:00.000Z",
+    "rationale": {
+      "commercialFit": "Core private commercial and bridging enquiry with an existing designated service owner at /services/private-lending and contextual paths to bridging finance and first and second mortgages.",
+      "demonstratedDemand": "OpenSEO AU 320/mo KD 0 for capitalised interest and 320/mo KD 0 for interest capitalisation, plus commercial-intent head terms. Demand is shown without a current owner URL on this site.",
+      "top20Probability": "Editorial judgement only. Live AU mobile SERP has a competing broker guide at position 4 and government/legal results; keyword difficulty 0 is not a rank forecast.",
+      "conversionPotential": "A capitalised-interest commercial file can continue to the private-lending, bridging-finance or first-second-mortgages service enquiry; no conversion forecast.",
+      "evidenceAuthority": "Five live primary sources (Revenue NSW DUT 027, ASIC INFO 207, ATO operating-expense deductions, business.gov.au apply-for-a-business-loan and choose-your-funding) support the claims actually made.",
+      "differentiation": "Neutral broker explainer of capitalised versus prepaid versus monthly interest-only, not a restatement of the bridging, private-lending definition, private-lending-mortgage, interest-only-expiry or mezzanine owners.",
+      "internalLinkFit": "Existing private-lending, bridging-finance, first-second-mortgage and commercial-property-finance service pages, plus distinct supporting guides, can receive contextual links without changing query ownership."
+    },
+    "sourceSha256": "932c33b222d967c3f2f0cbe2cc7880274d9ed0a7cfa03c4619c66a853e9fe57c"
+  },
+  "approval": {
+    "automated": true,
+    "approvedBy": "seo-policy-bot",
+    "approvedAt": "2026-12-27T21:00:00.000Z",
+    "policyId": "daily-content-automerge",
+    "policyVersion": "2026-09-27.1",
+    "policyChecksum": "bba5ac5994c7a69c6ee7d1e058ade10f0857f3f08b6ed034abbb454f0c77c644",
+    "basis": "Due reviewed low-risk R2 package with eligibility review, article quality review of at least 85, and live primary-source revalidation under the current single-publisher policy. Independent grok-4.7 page review remains PENDING."
+  },
+  "eligibilityReview": {
+    "commercialFit": true,
+    "intentOwnerChecked": true,
+    "permissionChecked": true,
+    "evidenceReady": true,
+    "professionalReviewRequired": false,
+    "checkedAt": "2026-12-27T21:00:00.000Z",
+    "blockingFindings": []
+  },
+  "qualityReview": {
+    "promptVersion": "article-quality-v1",
+    "evaluatorModel": "grok-4.6",
+    "reviewedAt": "2026-12-27T21:00:00.000Z",
+    "dimensions": {
+      "intentCoverage": 92,
+      "informationGain": 88,
+      "specificity": 90,
+      "evidence": 90,
+      "readability": 90,
+      "repetition": 86,
+      "compliance": 94,
+      "aiAnswerUsefulness": 90
+    },
+    "overallScore": 90,
+    "blockingFindings": [],
+    "sourceClaimMap": [
+      {
+        "claim": "Revenue NSW's ruling on mortgage capitalised interest records that it is common, in construction loan agreements, for a lender to provide a facility for a stated principal sum on which interest is agreed to be capitalised for a specified period.",
+        "sourceUrl": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/duties/dut027",
+        "assessment": "Direct DUT 027 preamble wording. Cited as a description of capitalised interest, not as current duty advice.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of Revenue NSW DUT 027 (HTTP 200)"
+      },
+      {
+        "claim": "The same ruling records the High Court decision in Bank of New South Wales v Brown: debiting unpaid interest does not, by itself, convert those sums into capital. They retain their character as interest even if they later become capitalised by arrangement.",
+        "sourceUrl": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/duties/dut027",
+        "assessment": "Direct DUT 027 record of Bank of NSW v Brown. No conclusion is drawn about a named facility.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of Revenue NSW DUT 027 (HTTP 200)"
+      },
+      {
+        "claim": "Capitalisation is treated as an additional \"advance\" in that ruling only where an express agreement converts the interest obligation into repayment of an additional advance.",
+        "sourceUrl": "https://www.revenue.nsw.gov.au/help-centre/resources-library/rulings/duties/dut027",
+        "assessment": "Direct DUT 027 ruling test for when capitalised interest is an advance. Readers are pointed to the signed documents and a solicitor.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of Revenue NSW DUT 027 (HTTP 200)"
+      },
+      {
+        "claim": "ASIC's page on disputes about commercial loans records that commercial loans are provided to companies and business owners to fund the running of a business and the purchase of goods or services used in the business, such as supplies, machinery or premises.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 wording used as a purpose test, not as a product name.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of ASIC INFO 207 (page content confirmed)"
+      },
+      {
+        "claim": "ASIC records that disputes about commercial loans often arise if the borrower gets into difficulty making repayments, and may concern fees, repayment arrangements, valuations, consequences of default and other terms. Commercial loans have a lower level of legal protection than consumer loans.",
+        "sourceUrl": "https://www.asic.gov.au/about-asic/contact-us/reporting-misconduct-to-asic/disputes-about-commercial-loans",
+        "assessment": "Direct INFO 207 dispute and protection-level wording. No named firm is accused.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of ASIC INFO 207 (page content confirmed)"
+      },
+      {
+        "claim": "The ATO lists interest on money borrowed for producing assessable income or purchasing income-producing assets among general business operating expenses.",
+        "sourceUrl": "https://www.ato.gov.au/businesses-and-organisations/income-deductions-and-concessions/income-and-deductions-for-business/deductions/deductions-for-other-operating-expenses",
+        "assessment": "Direct ATO operating-expense listing. The article tells readers to speak with an accountant and does not give a deduction conclusion.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live fetch of the ATO operating-expenses page (page content confirmed)"
+      },
+      {
+        "claim": "business.gov.au says to work out the maximum repayment you can afford, whether you need the money upfront or only as you draw, and what assets you can offer as collateral. Talk to an accountant or business adviser if you need help understanding how much you can borrow.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct apply-for-a-business-loan wording. No amount is quoted.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au records that a secured loan is backed by collateral such as property, and that if you do not repay the loan the lender can take the security. It also says documentation requirements vary between loans.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct secured-loan and paperwork wording. No pack is treated as an approval.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au also says to compare loan products from multiple lenders before applying, and to read terms for charges, rates, amounts, terms, security and other conditions.",
+        "sourceUrl": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
+        "assessment": "Direct comparison wording. Supports the broker-fit and document-read sections.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au apply-for-a-business-loan page"
+      },
+      {
+        "claim": "business.gov.au's funding page records that non-bank lenders are finance companies that do not have a banking licence and often have more flexible loan criteria than traditional banks.",
+        "sourceUrl": "https://business.gov.au/finance/funding/choose-your-funding",
+        "assessment": "Direct choose-your-funding wording. Flexibility is not treated as a promise.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au choose-your-funding page"
+      },
+      {
+        "claim": "business.gov.au records that business loan brokers do not provide funding themselves; they work with you and a group of lenders to find a loan that suits your needs.",
+        "sourceUrl": "https://business.gov.au/finance/funding/choose-your-funding",
+        "assessment": "Direct broker wording. Emet is not described as a lender.",
+        "sourceType": "primary",
+        "checkedAt": "2026-12-27T21:00:00.000Z",
+        "verificationMethod": "Live HTTP 200 fetch of the business.gov.au choose-your-funding page"
+      }
+    ],
+    "reviewer": "Grok 4.6 writer editorial review",
+    "automated": true,
+    "isHumanFinancialReview": false,
+    "sourceSha256": "932c33b222d967c3f2f0cbe2cc7880274d9ed0a7cfa03c4619c66a853e9fe57c"
+  }
+}
