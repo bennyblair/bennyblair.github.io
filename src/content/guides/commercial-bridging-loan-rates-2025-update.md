@@ -34,25 +34,23 @@ sources:
     url: "https://www.apra.gov.au/news-and-publications/quarterly-authorised-deposit-taking-institution-statistics"
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
-  - label: "business.gov.au: Seeking finance"
-    url: "https://business.gov.au/finance/seeking-finance"
 ---
 
 Commercial bridging loan rates in Australia are the pricing terms on short-term, business-purpose property finance used to cover a timing gap. They are not a single published number, and they are not the Reserve Bank cash rate. A borrower comparing a commercial bridge should look at leverage, security quality, exit certainty, lender type, and fees together, not at a headline rate in isolation.
 
 Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live commercial bridging file, start with [commercial bridging finance arranged through a broker](/services/bridging-finance). An enquiry starts a discussion about options, not an approval. This page does not quote rates, fees, or loan-to-value ratios.
 
-The Reserve Bank of Australia publishes the cash rate target. Monetary policy decisions involve setting a target for the cash rate. The cash rate is the interest rate on unsecured overnight loans between banks. It is a near risk-free overnight benchmark between banks. It is not a commercial bridging loan rate, and it is not a consumer home-loan comparison rate.
+The Reserve Bank of Australia publishes the cash rate target. Monetary policy decisions involve setting a target for the cash rate. The cash rate is the interest rate on unsecured overnight loans between banks. It is the (near) risk-free benchmark rate (RFR) for the Australian dollar. It is not a commercial bridging loan rate, and it is not a consumer home-loan comparison rate.
 
-The Reserve Bank's statistical tables index records: This page lists statistical tables for a range of economic and financial data produced by the Reserve Bank of Australia and other organisations. Those tables include Lending and Credit Aggregates, Lending to Business, Indicator Lending Rates, and Business Lending Rates. They are system-level series. They are not a quote for a commercial bridging facility on a specific asset.
+The Reserve Bank of Australia statistical tables index lists statistical tables for a range of economic and financial data produced by the Reserve Bank of Australia and other organisations. Those tables include Lending and Credit Aggregates, Lending to Business, Indicator Lending Rates, and Business Lending Rates. They are system-level series. They are not a quote for a commercial bridging facility on a specific asset.
 
 APRA publishes statistics on authorised deposit-taking institutions (ADIs) on a quarterly basis. The property exposures statistics contains aggregate data on the commercial property exposures, residential mortgages outstanding and new residential mortgage approvals of ADIs. A private or specialist commercial bridge is not that ADI series.
 
-[business.gov.au](https://business.gov.au/finance/seeking-finance) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+The Australian Government guidance [Apply for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
-A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Loans vary a lot in their costs and conditions, including the amount, term, interest expression, and set-up costs and ongoing fees. Ranking, pricing, and timing still depend on the asset, the entity, the documented purpose, and the incoming lender's own process.
+A secured loan is backed up by collateral or security: something of value you have, such as property or business inventory. If you don't repay the loan, the lender can take the security to cover their losses. Loans vary a lot in their costs and conditions, including the amount, term, interest expression, and set-up costs and ongoing fees. Ranking, pricing, and timing still depend on the asset, the entity, the documented purpose, and the incoming lender's own process.
 
-Non-bank lending activity in Australia has supported favourable business credit conditions over recent years. Non-bank lenders have provided an alternative source of financing for businesses in Australia. That is a system observation. It is not a promise that a non-bank will price or approve a particular bridge.
+The October 2026 Reserve Bank of Australia Financial Stability Review records that non-bank lending activity in Australia has supported favourable business credit conditions over recent years. Non-bank lenders have provided an alternative source of financing for businesses in Australia. That is a system observation. It is not a promise that a non-bank will price or approve a particular bridge.
 
 ## At a Glance
 
@@ -167,7 +165,7 @@ Before drawing the loan, ask what happens if the sale slips, the refinance takes
 
 ### Review the whole capital structure
 
-Some borrowers use bridging finance when the better long-term answer is actually [commercial property refinancing](/services/refinancing-solutions) or another property-backed structure. Bridge pricing makes more sense when it is part of an overall funding sequence. Lenders usually want to see your business plan before they approve a loan. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information.
+Some borrowers use bridging finance when the better long-term answer is actually [commercial property refinancing](/services/refinancing-solutions) or another property-backed structure. Bridge pricing makes more sense when it is part of an overall funding sequence. Lenders usually want to see your business plan before they approve a loan. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements (if available), financial forecasts, lease agreements, and your personal financial information.
 
 A cash flow statement provides a good snapshot of the money coming in and going out of your business. Use this information to decide how much money you need and make sure you'll be able to repay it.
 
