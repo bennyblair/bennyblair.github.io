@@ -39,7 +39,7 @@ sources:
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Commercial property LVR is the loan-to-value ratio a lender uses to compare proposed debt with the commercial property value it accepts for finance, not the purchase price alone. APRA's practice guide uses this definition. The ratio of the amount of the loan outstanding to the value of the property securing the loan. If the accepted valuation is below the contract price, the same loan request sits at a higher LVR against that valuation.
+Commercial property LVR is the loan-to-value ratio a lender uses to compare proposed debt with the commercial property value it accepts for finance. APRA's practice guide defines loan-to-valuation ratio (LVR) as follows. The ratio of the amount of the loan outstanding to the value of the property securing the loan. In lending practice, that accepted value is usually a valuation, not the purchase price alone. If the accepted valuation is below the contract price, the same loan request sits at a higher LVR against that valuation.
 
 LVR influences loan size, lender appetite, conditions, and how much equity a borrower needs to contribute. It is not the whole borrowing decision. This page does not quote rates, fees, or loan-to-value ratios.
 
@@ -75,11 +75,9 @@ That is why commercial borrowers should read LVR alongside [commercial property 
 
 Lenders care about LVR because it shows how much equity buffer sits between the lender and a poor outcome. Lower leverage gives more room if the property value softens, the lease profile weakens, or the asset takes longer to sell.
 
-For authorised deposit-taking institutions, APRA's capital treatment is one reason appetite can look conservative. Prudential practice guides (PPGs) provide guidance on APRA's view of sound practice in particular areas. PPGs frequently discuss legal requirements from legislation, regulations, or APRA's prudential standards, but do not themselves create enforceable requirements. They are not a published borrower rule and they do not guarantee a commercial LVR.
+For authorised deposit-taking institutions, APRA's capital treatment is one reason appetite can look conservative. Those documents are prudential practice guides. Prudential practice guides (PPGs) provide guidance on APRA's view of sound practice in particular areas. PPGs frequently discuss legal requirements from legislation, regulations, or APRA's prudential standards, but do not themselves create enforceable requirements. They are not a published borrower rule and they do not guarantee a commercial LVR.
 
-Risk weights for property exposures are determined based on the type of loan - residential property, commercial property or land acquisition, development and construction (ADC). Commercial property is segmented as either loans that are 'dependent' or 'not dependent' on property cash flows. APRA expects the primary source of cash flows for commercial property 'dependent' on property cash flows would generally be lease or rental payments, or the sale of the property. An example of a commercial property 'not dependent' on property cash flows would be a small- and medium-size enterprise (SME) loan that is secured by commercial property, but is serviced using business revenue.
-
-Owner-occupied premises are often read that second way. A leased investment is often read the first way. Higher leverage can still be workable when lease income, borrower conduct, purpose, and exit support the request.
+Under that guide the classification is stated this way. Risk weights for property exposures are determined based on the type of loan - residential property, commercial property or land acquisition, development and construction (ADC), and whether the exposure is classified as either a standard or non-standard loan. Commercial property is segmented as either loans that are 'dependent' or 'not dependent' on property cash flows. For a leased investment, APRA expects the primary source of cash flows for commercial property 'dependent' on property cash flows would generally be lease or rental payments, or the sale of the property. An example of a commercial property 'not dependent' on property cash flows would be a small- and medium-size enterprise (SME) loan that is secured by commercial property, but is serviced using business revenue. Owner-occupied premises are often read that second way. A leased investment is often read the first way. Higher leverage can still be workable when lease income, borrower conduct, purpose, and exit support the request.
 
 ## How Bank, Non-Bank, And Private Lenders Treat Leverage
 
@@ -99,11 +97,11 @@ Industrial, office, retail, mixed-use, specialised facilities, and development-r
 
 ### Lease strength, occupancy, and WALE
 
-A well-leased property with credible tenants usually gives more comfort than a vacant, partly vacant, or near-expiry lease asset. In making this determination, an ADI is required under APS 112 to assess the tenancy profile relative to the maturity of the loan. If the property is leased by multiple lessees, an ADI's assessment may consider whether the weighted average lease expiry (WALE) sufficiently exceeds loan maturity. Non-bank and private lenders are not bound by that ADI guide, but they still test occupancy, tenant quality, and expiry.
+A well-leased property with credible tenants usually gives more comfort than a vacant, partly vacant, or near-expiry lease asset. That occupancy test is a credit question for every lender. For ADIs, APRA's guide is narrower. In determining whether a commercial property 'dependent' on property cash flows would be categorised as standard or non-standard, an ADI must assess whether there is a positive determination that the borrower can meet their repayment obligations. In making this determination, an ADI is required under APS 112 to assess the tenancy profile relative to the maturity of the loan. If the property is leased by multiple lessees, an ADI's assessment may consider whether the weighted average lease expiry (WALE) sufficiently exceeds loan maturity. Non-bank and private lenders are not bound by that ADI classification, but they still test occupancy, tenant quality, and expiry.
 
 ### Valuation versus purchase price
 
-The accepted valuation sits at the centre of the ratio. If the valuation is lower than expected, the LVR increases even if the requested loan amount has not changed. Where a residential or commercial property loan is secured by multiple properties, an ADI must use the aggregate value of the mortgaged properties for the purpose of calculating LVR. Cross-collateralisation is not a shortcut. A prudent ADI would follow an approach whereby: if the loans are economically and legally cross-collateralised, the loans would be aggregated and the properties would be aggregated in calculating the LVR.
+The accepted valuation sits at the centre of the ratio. If the valuation is lower than expected, the LVR increases even if the requested loan amount has not changed. APRA's guide to ADIs is about capital treatment of security, not a published borrower cap. Where a residential or commercial property loan is secured by multiple properties, an ADI must use the aggregate value of the mortgaged properties for the purpose of calculating LVR. Cross-collateralisation is not a shortcut around that arithmetic. A prudent ADI would follow an approach whereby: if the loans are economically and legally cross-collateralised, the loans would be aggregated and the properties would be aggregated in calculating the LVR.
 
 ### Borrower profile, security ranking, and extra security
 
@@ -125,7 +123,7 @@ Emet Capital does not arrange caveat loans. Where extra ranking is the conversat
 
 ## Practical Scenarios
 
-The following scenario is a labelled illustration. It is not a client result or case study, and it carries no dollar figures.
+The following scenarios are labelled illustrations. They are not client results or case studies, and they carry no dollar figures.
 
 ### Scenario 1: Investor with strong lease income
 
