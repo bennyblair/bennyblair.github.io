@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://emetcapital.com.au",
-  "generatedAt": "2026-12-20T01:45:00.000Z",
+  "generatedAt": "2026-12-27T21:00:00.000Z",
   "bootstrap": {
     "capturedAt": "2026-08-06T00:00:00.000Z",
     "baselineCommit": "2cd594074c5495220c77f1c016569852fe527bd3",
@@ -5443,6 +5443,49 @@
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
       ]
+    },
+    {
+      "pageId": "pg_76cf5c55296c4486bb9b7c55a8c05141",
+      "path": "/resources/guides/capitalised-interest-private-commercial-lending-australia",
+      "sourcePath": "src/content/guides/capitalised-interest-private-commercial-lending-australia.md",
+      "pageType": "guide",
+      "indexability": "indexable",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "targeting": {
+        "primaryQuery": "capitalised interest commercial loan",
+        "intent": "commercial-investigation",
+        "designatedServicePagePath": "/services/private-lending",
+        "designatedServicePageId": "pg_2fae09425aeb436a998243dcccca43df",
+        "serviceOwnershipException": null,
+        "country": "AU"
+      },
+      "governance": {
+        "contentRisk": "low",
+        "maxAutomatedChangeRisk": "R1",
+        "contentOwner": "seo-content",
+        "reviewOwner": "seo-content-review",
+        "sourceRequired": false,
+        "sourceCount": 5,
+        "reviewEveryDays": 365,
+        "reviewedBy": "PENDING",
+        "reviewedAt": "2026-12-27T21:00:00.000Z",
+        "expiresAt": "2027-03-27T21:00:00.000Z"
+      },
+      "lifecycle": {
+        "state": "observing",
+        "decision": "none",
+        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "protectedUntil": null,
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
+      },
+      "measurement": {
+        "primaryOutcome": "nonbrand_click_and_service_assist",
+        "successRuleId": "sr_supporting_demand_v1",
+        "exitRuleId": "er_low_value_overlap_v1"
+      },
+      "programIds": []
     },
     {
       "pageId": "pg_cd622d0fefac47a2bf5ffdfdfb5896c4",
@@ -23382,5 +23425,5 @@
       "programIds": []
     }
   ],
-  "checksum": "7fbc40a3c6edfd4b17aaf0ddcde031916090c02779b61814cc0dd3c1e76bf592"
+  "checksum": "8f48ec8c84af3173e72b8901315cc45ba5a645f0567561a777b4606c3fc3ff25"
 }
