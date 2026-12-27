@@ -1,206 +1,180 @@
 ---
 title: "Commercial Property LVR Explained: Maximise Your Borrowing"
-description: "A practical guide to commercial property LVR in Australia, including how lenders calculate it, what affects maximum leverage, and how borrowers can improve structure without treating LVR as the only metric. Informational only."
+description: "A practical Australian guide to commercial property LVR: how lenders calculate it against accepted valuation, why leverage caps differ, and when extra security or a second mortgage may help. Informational only."
 date: "2026-04-03"
 category: "Property Finance"
 slug: "commercial-property-lvr-explained-maximise-your-borrowing"
 keywords:
   - "commercial property LVR"
   - "commercial property loan LVR"
-  - "maximise your borrowing commercial property"
+  - "high LVR commercial property"
+  - "commercial loans high LVR Australia"
   - "commercial property leverage australia"
 readTime: "11 min read"
 author: "Ben"
-reviewed_date: "2026-05-15"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
+primaryQuery: "commercial property LVR"
+searchIntent: "informational"
+designatedServicePage: "/services/commercial-property-finance"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-27T20:30:00.000Z"
+expiresAt: "2027-06-25T20:30:00.000Z"
+metaTitle: "Commercial Property LVR in Australia Explained"
+metaDescription: "How lenders calculate commercial property LVR against accepted valuation, why high-LVR caps differ, and when a second mortgage may close a gap."
+featuredImage: "/images/commercial-property-valuation-for-finance-lender-requirements.jpg"
+featuredImageAlt: "Australian commercial building facade used as a representative property photograph, not a client asset."
+sources:
+  - label: "APRA: APG 112 Capital Adequacy: Standardised Approach to Credit Risk"
+    url: "https://www.apra.gov.au/practice-guides/apg-112"
+  - label: "APRA: Quarterly authorised deposit-taking institution statistics"
+    url: "https://www.apra.gov.au/news-and-publications/quarterly-authorised-deposit-taking-institution-statistics"
+  - label: "RBA: Financial Stability Review, October 2025"
+    url: "https://www.rba.gov.au/publications/fsr/2025/oct/"
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Commercial property LVR is the loan-to-value ratio a lender uses to compare proposed debt against the commercial property value it accepts for finance. In simple terms, it shows how much of the property value is being funded by debt and how much equity buffer remains in the deal. To see where LVR fits in a full application, read about [commercial property loans arranged through a broker](/services/commercial-property-finance).
+Commercial property LVR is the loan-to-value ratio a lender uses to compare proposed debt with the commercial property value it accepts for finance. APRA's practice guide defines loan-to-valuation ratio (LVR) as follows. The ratio of the amount of the loan outstanding to the value of the property securing the loan. In lending practice, that accepted value is usually a valuation, not the purchase price alone. If the accepted valuation is below the contract price, the same loan request sits at a higher LVR against that valuation.
 
-LVR matters because it influences loan size, lender appetite, pricing, conditions, and the amount of equity a borrower needs to contribute. But LVR is not the whole borrowing decision. A higher ratio can look attractive at settlement while making the facility harder to refinance, service, or exit later.
+LVR influences loan size, lender appetite, conditions, and how much equity a borrower needs to contribute. It is not the whole borrowing decision. This page does not quote rates, fees, or loan-to-value ratios.
 
-At Emet Capital, we treat LVR as one part of a broader commercial property funding structure. The useful question is not only “what is the maximum LVR?” It is “what leverage level keeps this commercial property deal financeable now and sensible later?”
+Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live purchase, refinance, or equity release against commercial property, start with [commercial property finance arranged through a broker](/services/commercial-property-finance). An enquiry starts a discussion about options, not an approval.
 
-### Related In-Depth Guides
-
-- **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The foundation guide for lender appetite, loan structures, and commercial property funding.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Important because borrowing capacity is never only about the security value.
-- **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Useful for understanding how lenders arrive at the value behind the ratio.
-- **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: Helpful if you are mapping the equity contribution needed for a purchase.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when leverage needs to work not only at settlement but at refinance too.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: Useful when a higher-LVR scenario pushes the file outside mainstream bank appetite.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
 ## At a Glance
 
 | Question | Practical answer |
 |---|---|
-| What is commercial property LVR? | Commercial property LVR is the percentage of accepted property value funded by debt. |
+| What is commercial property LVR? | The percentage of accepted property value funded by debt, using the valuation the lender accepts, not purchase price alone. |
 | Why does it matter? | It affects loan size, lender choice, equity contribution, risk buffer, and refinance flexibility. |
-| Is maximum LVR the same as borrowing capacity? | No. LVR measures security coverage, while borrowing capacity also depends on serviceability, income, lease strength, borrower profile, and exit strategy. |
-| When can a higher LVR make sense? | It may suit a strong asset with clear income support, clean documentation, and a credible repayment or refinance path. |
-| When can a lower LVR be better? | A lower LVR can protect refinance options, reduce structure pressure, and make the facility easier for lenders to assess. |
+| Is maximum LVR the same as borrowing capacity? | No. LVR measures security coverage. Borrowing capacity also depends on serviceability, income, lease strength, borrower profile, and exit strategy. |
+| Why do lender caps differ? | Bank, non-bank, and private lenders assess asset class, occupancy, WALE, valuation quality, and ranking differently. There is no single published cap. |
+| When can extra security help? | When a senior lender's LVR sits below the funds needed, a second mortgage or other acceptable security may close the gap. |
 
 ## Who This Guide Is For
 
-This guide is for Australian business owners, property investors, developers, and commercial borrowers assessing how much debt a commercial property may support.
+This guide is for Australian business owners, property investors, developers, and commercial borrowers assessing how much debt a commercial property may support. It is relevant for purchase, refinance, equity release, or a restructure against commercial property.
 
-It is relevant if you are buying, refinancing, releasing equity from, or restructuring debt against commercial property. It is also useful if you are comparing lender types after discovering that the practical LVR is lower than the headline number you expected.
+This is not personal financial advice. It is general information for eligible commercial borrowers. It is not written for consumer home loans or personal credit.
 
-This is not personal financial advice. It is general information for eligible commercial borrowers who need to understand how lenders think about leverage, security, and risk.
+## What Commercial Property LVR Means
 
-## What Does Commercial Property LVR Actually Mean?
+Commercial property LVR means the loan amount divided by the property value the lender accepts. A borrower may focus on purchase price; the lender works from a valuation it accepts for credit purposes and decides which debt, security, and lease income sit inside the ratio.
 
-Commercial property LVR means the loan amount divided by the property value accepted by the lender. If a lender accepts a commercial property value of $2 million and the proposed facility is $1.2 million, the LVR is 60%.
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Ranking, pricing, and timing still depend on the asset, the entity, the documented purpose, and the lender's own process.
 
-The calculation looks simple, but the real lending decision is more complex. A borrower may focus on the purchase price or their own view of value, while the lender works from a valuation it accepts for credit purposes. The lender also decides which debt sits inside the ratio and whether other security, guarantees, lease income, or exit conditions affect appetite.
+That is why commercial borrowers should read LVR alongside [commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements) and [commercial property loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide). The ratio is useful. It is not an isolated promise of borrowing capacity.
 
-That is why commercial borrowers should read LVR alongside **[commercial property valuation requirements](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** and **[commercial property loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**. The ratio is useful, but it is not an isolated promise of borrowing capacity.
+## Why Lenders Care About LVR
 
-## Why Do Lenders Care About LVR?
+Lenders care about LVR because it shows how much equity buffer sits between the lender and a poor outcome. Lower leverage gives more room if the property value softens, the lease profile weakens, or the asset takes longer to sell.
 
-Lenders care about LVR because it shows how much equity buffer sits between the lender and a poor outcome. Lower leverage gives the lender more room if the property value softens, the lease profile weakens, or the asset takes longer to sell.
+For authorised deposit-taking institutions, APRA's capital treatment is one reason appetite can look conservative. Those documents are prudential practice guides. Prudential practice guides (PPGs) provide guidance on APRA's view of sound practice in particular areas. PPGs frequently discuss legal requirements from legislation, regulations, or APRA's prudential standards, but do not themselves create enforceable requirements. They are not a published borrower rule and they do not guarantee a commercial LVR.
 
-Higher leverage can still be workable. It usually needs support from other parts of the file, such as strong lease income, clean borrower conduct, a clear business purpose, or a credible refinance path. If those parts are weak, the lender may cap the LVR even when the property looks valuable.
+Under that guide the classification is stated this way. Risk weights for property exposures are determined based on the type of loan - residential property, commercial property or land acquisition, development and construction (ADC), and whether the exposure is classified as either a standard or non-standard loan. Commercial property is segmented as either loans that are 'dependent' or 'not dependent' on property cash flows. For a leased investment, APRA expects the primary source of cash flows for commercial property 'dependent' on property cash flows would generally be lease or rental payments, or the sale of the property. An example of a commercial property 'not dependent' on property cash flows would be a small- and medium-size enterprise (SME) loan that is secured by commercial property, but is serviced using business revenue. Owner-occupied premises are often read that second way. A leased investment is often read the first way. Higher leverage can still be workable when lease income, borrower conduct, purpose, and exit support the request.
 
-For borrowers, this means the LVR discussion is really a risk discussion. The lender is asking whether the property, income, borrower, and exit strategy make the proposed debt amount commercially sensible.
+## How Bank, Non-Bank, And Private Lenders Treat Leverage
 
-## When Should You Use Maximum LVR Versus A More Conservative Structure?
+The same property can receive different leverage responses because credit policy and risk appetite vary. Loans vary a lot in their costs and conditions. Bank, non-bank, and private lenders are not interchangeable, and a high-LVR search result is not an offer.
 
-Maximum LVR may suit a borrower who needs to preserve cash for a specific commercial purpose and has a strong property, clear income support, and a credible repayment plan. In that scenario, a higher ratio may help complete the transaction without weakening the wider business position.
+The Reserve Bank of Australia's October 2025 Financial Stability Review records that non-bank lenders sit inside the wider system. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector. APRA publishes statistics on authorised deposit-taking institutions (ADIs) on a quarterly basis. The property exposures statistics contains aggregate data on the commercial property exposures, residential mortgages outstanding and new residential mortgage approvals of ADIs. A private or non-bank facility is not that ADI series. Treat it as a different lane, with its own documents, security, and exit test.
 
-A more conservative LVR may be better when refinance flexibility matters, lease income is uncertain, the property is specialised, or the borrower expects to return to mainstream bank funding later. Lower leverage can make the next step easier because the file has more equity buffer and fewer pressure points.
+A bank may prefer a cleaner asset and more equity buffer. A non-bank lender may still assess a file outside a major-bank policy box, without treating leverage as unlimited. Private lending may be compared when timing, documents, or policy is the obstacle, subject to lender assessment. Eligible files are compared through [private lending arranged through a broker](/services/private-lending).
 
-The decision is not “high LVR good, low LVR bad.” The decision is whether the leverage level supports the commercial outcome without creating a fragile structure. A slightly smaller loan can sometimes be the stronger finance outcome if it keeps the deal fundable beyond the immediate settlement.
+## What Affects Maximum Commercial Property LVR
 
-## How Is Commercial Property LVR Different From Serviceability?
+Maximum commercial property LVR is shaped by the lender's view of the property, borrower, income support, and exit path. There is no single typical ratio that every Australian lender uses.
 
-LVR measures debt against property value. Serviceability measures whether the borrower, tenant income, or business cash flow can support the debt.
+### Property type and asset class
 
-A commercial property might support a certain LVR from a security perspective but fail a lender’s serviceability assessment. The reverse can also happen. A borrower may have strong income support, but the property value or asset type may not support the requested leverage.
+Industrial, office, retail, mixed-use, specialised facilities, and development-related security are not assessed in the same way. A marketable property with broad buyer demand is usually easier to support than a niche asset with limited resale depth. Development and construction security sits in a different APRA category from completed commercial property.
 
-This distinction matters because borrowers often ask, “How much can I borrow?” when the answer depends on both security and income. **[Commercial property loan serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)** should be reviewed alongside LVR before relying on any borrowing estimate.
+### Lease strength, occupancy, and WALE
 
-## What Affects Maximum Commercial Property LVR?
+A well-leased property with credible tenants usually gives more comfort than a vacant, partly vacant, or near-expiry lease asset. That occupancy test is a credit question for every lender. For ADIs, APRA's guide is narrower. In determining whether a commercial property 'dependent' on property cash flows would be categorised as standard or non-standard, an ADI must assess whether there is a positive determination that the borrower can meet their repayment obligations. In making this determination, an ADI is required under APS 112 to assess the tenancy profile relative to the maturity of the loan. If the property is leased by multiple lessees, an ADI's assessment may consider whether the weighted average lease expiry (WALE) sufficiently exceeds loan maturity. Non-bank and private lenders are not bound by that ADI classification, but they still test occupancy, tenant quality, and expiry.
 
-Maximum commercial property LVR is shaped by the lender’s view of the property, borrower, income support, and exit path. The same property may receive different leverage responses from different lenders because credit policy and risk appetite vary.
+### Valuation versus purchase price
 
-### Property type
+The accepted valuation sits at the centre of the ratio. If the valuation is lower than expected, the LVR increases even if the requested loan amount has not changed. APRA's guide to ADIs is about capital treatment of security, not a published borrower cap. Where a residential or commercial property loan is secured by multiple properties, an ADI must use the aggregate value of the mortgaged properties for the purpose of calculating LVR. Cross-collateralisation is not a shortcut around that arithmetic. A prudent ADI would follow an approach whereby: if the loans are economically and legally cross-collateralised, the loans would be aggregated and the properties would be aggregated in calculating the LVR.
 
-Industrial, office, retail, mixed-use, specialised facilities, and development-related security are not assessed in the same way. A marketable property with broad buyer demand is usually easier to support than a niche asset with limited resale depth.
+### Borrower profile, security ranking, and extra security
 
-### Lease strength and occupancy
-
-A well-leased property with credible tenants usually gives lenders more comfort than a vacant, partially vacant, or near-expiry lease asset. Income support matters because the lender wants to see how the property contributes to repayment strength.
-
-### Valuation quality
-
-The accepted valuation sits at the centre of the ratio. If the valuation is lower than expected, the LVR increases immediately even if the requested loan amount has not changed.
-
-That is why **[commercial property valuation for finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)** is essential reading before modelling leverage assumptions too aggressively.
-
-### Borrower profile and use of funds
-
-A clean purchase or refinance may be easier to assess than a cash-out request with multiple moving parts. Lenders want to understand why the funds are needed, how they will be used, and how the structure improves the borrower’s commercial position.
+A clean purchase or refinance may be easier to assess than a cash-out request with several moving parts. Lenders want to understand why the funds are needed, how they will be used, and how the structure improves the borrower's commercial position. First-ranking security, second-ranking security, and additional property are assessed as a stack, not as separate slogans.
 
 ### Exit clarity
 
-LVR becomes more sensitive when the exit is weak. If the deal relies on one optimistic refinance scenario, the lender may reduce leverage or require a stronger structure. This is where **[commercial property refinancing solutions](/services/refinancing-solutions)** and **[bridging finance in Australia](/resources/guides/bridging-finance-australia-complete-property-guide)** can become relevant comparison points.
+LVR becomes more sensitive when the exit is weak. If the deal relies on one optimistic refinance scenario, the lender may reduce leverage or require a stronger structure. [Commercial property loan serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow) should be reviewed alongside LVR before relying on any borrowing estimate.
 
-## How Can Borrowers Improve Commercial Property LVR Outcomes?
+## How Deposit, Equity, And Additional Security Fit Together
 
-Borrowers improve LVR outcomes by making the file easier for a lender to understand. The cleaner the property story, borrower structure, documentation, and exit plan, the easier it is for a lender to assess leverage.
+For buyers, LVR and deposit are two sides of the same structure: lower leverage usually means more equity at settlement. [Commercial property loan deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need) covers the borrower-cash side. For refinances, the same idea appears as equity buffer: whether the accepted value supports existing debt, new debt, costs, and any cash-out request.
 
-### Improve the property story
+## When A Senior Lender's LVR Falls Short
 
-Strong leases, realistic valuation expectations, clear title position, accurate property information, and a coherent use of funds all help. A lender should not need to guess why the property supports the requested debt.
+A senior lender may support a purchase or refinance at a leverage level that still leaves a funding gap. That gap is not automatically filled by stretching the first mortgage. Extra security, a second mortgage, or a short-term bridging facility may be compared if the total ranking, serviceability, and exit still work.
 
-### Reduce avoidable complexity
-
-Messy borrower structures, unresolved title issues, unclear cash-out requests, or incomplete supporting documents can reduce appetite. Even when the property is acceptable, poor presentation can make the proposed LVR look riskier than it needs to be.
-
-### Match the lender to the deal
-
-Some borrowers waste time trying to force a specialist file into mainstream bank settings. Others assume only private lenders will consider the deal when a bank or non-bank lender may still be workable.
-
-A better approach is to compare lender categories honestly. **[Private lending vs bank lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)** is useful when lender appetite is shaping the real LVR conversation.
-
-## How Do Deposit, Equity, And LVR Fit Together?
-
-For commercial property buyers, LVR and deposit are two sides of the same structure. If the lender is comfortable with lower leverage, the borrower needs to contribute more equity. If the lender accepts higher leverage, the borrower may contribute less equity but may face tighter scrutiny elsewhere.
-
-This is why **[commercial property loan deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)** is a practical companion to this guide. The LVR explains the lender’s debt side of the equation. The deposit explains what the borrower must bring to settlement.
-
-For refinances, the same concept appears as equity buffer rather than deposit. The question becomes whether the property value supports the existing debt, new debt, costs, and any cash-out request without leaving the lender uncomfortable.
-
-## What Usually Happens In High-LVR Commercial Property Deals?
-
-High-LVR commercial property deals usually attract more scrutiny. Lenders may look more closely at lease income, valuation assumptions, borrower conduct, exit strategy, facility term, and refinance risk.
-
-The trade-off is not only pricing. A higher-LVR structure may reduce lender choice, add conditions, or make the borrower more exposed if the refinance market changes. In some files, the highest available LVR is not the best structure.
-
-For example, a borrower buying a commercial property may find one lender willing to consider more leverage but with tighter conditions and narrower refinance flexibility. Another lender may support a slightly lower LVR with a cleaner structure and more realistic exit assumptions. The second option may create a stronger commercial outcome even if it requires more equity at the start.
+Emet Capital does not arrange caveat loans. Where extra ranking is the conversation, it arranges commercial [first and second mortgages](/services/first-second-mortgages) where the file is eligible. Bridging may be relevant where the issue is timing rather than long-term viability: a sale waiting to settle, a lease being renewed, or a gap between a bank decision and a later facility. Short-dated commercial files are compared through [bridging finance arranged through a broker](/services/bridging-finance).
 
 ## Practical Scenarios
 
+The following scenarios are labelled illustrations. They are not client results or case studies, and they carry no dollar figures.
+
 ### Scenario 1: Investor with strong lease income
 
-A commercial property investor is buying a well-leased industrial asset with clear rental income and a straightforward ownership structure. The property story is clean, so the LVR conversation may focus on valuation, lease quality, borrower position, and long-term refinance options.
+A commercial property investor is buying a well-leased industrial asset with a straightforward ownership structure. The LVR conversation may focus on valuation versus contract price, occupancy, WALE, and refinance options.
 
-### Scenario 2: Business owner buying an owner-operated commercial premises
+### Scenario 2: Business owner buying owner-operated premises
 
-A business owner wants to buy premises for commercial use and preserve cash for fit-out, stock, or operating needs. A higher LVR may be attractive, but the lender still needs to understand business cash flow, use of funds, and how the facility remains sustainable.
+A business owner wants to buy premises for commercial use and preserve cash for fit-out, stock, or operating needs. A higher LVR may look attractive, but the lender still needs to understand business cash flow, use of funds, and how the facility remains sustainable if rent from a related-party lease is given little weight.
 
 ### Scenario 3: Refinance under timing pressure
 
-A borrower has a maturing facility and needs to refinance quickly. The property has value, but the lease profile is short and documentation is incomplete. In this case, a lower LVR or short-term specialist structure may be more realistic than waiting for a mainstream lender to accept a stretched position.
+A borrower has a maturing facility and needs to refinance. The property has value, but the lease profile is short and the senior lender's LVR sits below the amount needed to repay the outgoing facility. In this case, a lower first-mortgage LVR plus a second mortgage, or a short-term specialist structure, may be more realistic than waiting for a mainstream lender to accept a stretched first-ranking position.
 
 ## How Emet Capital Helps
 
-Emet Capital helps eligible commercial borrowers compare commercial property loan structures across bank, non-bank, private lending, refinance, and bridging pathways. The goal is not to chase the biggest loan number in isolation. The goal is to match the leverage level to the property, borrower, timing, and exit strategy.
-
-For some borrowers, that may mean a mainstream commercial property loan. For others, it may involve **[commercial property refinancing](/services/refinancing-solutions)**, a **[second mortgage](/resources/guides/second-mortgages-for-business-guide)**, or short-term private lending while a cleaner long-term solution is prepared.
+Emet Capital helps eligible commercial borrowers compare bank, non-bank, private lending, first and second mortgage, refinance, and bridging structures. The aim is to match leverage to the property, borrower, timing, and exit, not to chase the largest loan number. Ready-to-act files are packaged through [commercial property finance](/services/commercial-property-finance). The lender still makes every credit decision.
 
 ## Practical Summary
 
-Commercial property LVR is the percentage of accepted commercial property value funded by debt. Lenders use LVR to assess security risk, but borrowing capacity also depends on serviceability, lease strength, borrower profile, valuation, loan purpose, and exit strategy. Maximum LVR is not always the strongest outcome. A sustainable commercial property finance structure balances leverage with refinance flexibility, repayment capacity, and lender appetite.
+Commercial property LVR is the percentage of accepted commercial property value funded by debt. Borrowing capacity also depends on serviceability, occupancy, WALE, valuation, purpose, and exit. Maximum LVR is not always the strongest outcome.
 
 ## FAQ
 
-### What is a good commercial property LVR?
+### What does Emet Capital do for commercial borrowers assessing LVR?
 
-A good commercial property LVR is one that fits the asset, borrower, lender appetite, and exit strategy while keeping the deal financeable. There is no single best ratio because different properties, borrowers, and lenders carry different risk profiles.
+Emet Capital is a commercial finance broker, not a lender. It helps eligible Australian business owners, property investors, and developers understand how lenders calculate commercial LVR against accepted valuation, compare business-purpose property-secured options, and prepare the file. High-LVR structures do not automatically require extra security, but a second mortgage or additional property may be compared when a senior lender's LVR falls short. Where the file fits, it also compares [private lending](/services/private-lending), [bridging finance](/services/bridging-finance), and first or second mortgages. It does not lend, fund, set rates, or approve credit. It does not arrange consumer home loans or caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+
+### How is commercial property LVR calculated?
+
+Commercial property LVR is calculated as the loan amount divided by the property value the lender accepts. That accepted value usually comes from a valuation, not from purchase price alone. Other debt, additional security, and ranking can change which amounts sit inside the ratio.
+
+### What is a typical loan-to-value ratio for commercial property?
+
+There is no single typical ratio. Bank, non-bank, and private lenders set different leverage appetite by asset class, occupancy, WALE, valuation, borrower profile, and exit. A lower LVR is not automatically good or bad. It means more equity buffer for the lender and usually more cash from the borrower.
 
 ### Does a higher LVR always mean a better commercial property loan?
 
-No. A higher LVR may reduce the borrower’s upfront equity contribution, but it can also reduce lender choice, increase scrutiny, and make refinancing harder later. The best structure is the one that supports the commercial objective without creating avoidable risk.
+No. A higher LVR may reduce the borrower's upfront equity contribution, but it can also reduce lender choice, increase scrutiny, and make refinancing harder later. The better structure is the one that supports the commercial objective without creating avoidable risk.
 
-### Is commercial property LVR the same as serviceability?
+### Can extra security or a second mortgage close an LVR gap?
 
-No. LVR measures debt against accepted property value. Serviceability measures whether rent, business income, or borrower cash flow can support the debt. Lenders usually need both the security position and the income story to make sense.
+Sometimes. If a senior lender will not fund the full amount against one property, extra security or a second mortgage may be compared, provided the total ranking, serviceability, and exit remain workable. It is not a way to hide a weak asset or an unclear repayment path. Approval is never automatic.
 
 ### Why can different lenders offer different LVRs on the same commercial property?
 
-Different lenders use different credit policies, valuation approaches, asset preferences, lease requirements, borrower criteria, and risk settings. The same property can receive different LVR responses depending on the lender and the wider structure.
-
-### Can private lenders support higher commercial property LVRs?
-
-Private lenders may have more flexible assessment methods in some commercial property scenarios. That does not mean a higher LVR is automatically suitable. The borrower still needs a clear commercial purpose, acceptable security, and a credible exit strategy.
-
-### What should borrowers look at besides LVR?
-
-Borrowers should also look at valuation assumptions, serviceability, lease strength, lender type, facility term, fees, documentation requirements, refinance options, and the practical exit path. LVR is important, but it is only one part of the structure.
+Different lenders use different credit policies, valuation approaches, asset preferences, lease requirements, borrower criteria, and risk settings. Bank capital treatment, non-bank policy, and private-credit appetite are not the same. The same property can receive different LVR responses depending on the lender and the wider structure.
 
 ## Related Guides
 
 - **[Commercial Property Loans in Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: The core guide for understanding commercial property finance structures.
-- **[Commercial Property Loan Serviceability](/resources/guides/commercial-property-loan-serviceability-how-much-can-you-borrow)**: Essential if borrowing capacity is constrained by income support, not just value.
 - **[Commercial Property Valuation for Finance](/resources/guides/commercial-property-valuation-for-finance-lender-requirements)**: Important when leverage assumptions depend on valuation outcomes.
 - **[Commercial Property Loan Deposits](/resources/guides/commercial-property-loan-deposits-how-much-do-you-need)**: Useful for working out the borrower equity side of the structure.
-- **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: Relevant when the LVR needs to work at refinance, not just settlement.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: A strong comparison if lender appetite is driving the real decision.
 
-This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
+This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
