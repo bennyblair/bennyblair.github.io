@@ -70,7 +70,9 @@ Commercial lenders commonly work through the file in a sequence. The order can c
 3. **Lease covenant or business trading cash flow.** For an investment, the tenant and lease story. For owner-occupied premises, the operating business that will service the debt.
 4. **Leverage and interest cover.** How much debt sits against accepted value, and whether income or exit cover looks workable. Those are assessment factors, not published caps.
 
-The Reserve Bank of Australia's October 2025 Financial Stability Review records that non-bank lenders sit inside the wider system. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector. Loans vary a lot in their costs and conditions. Bank, non-bank, and private credit appetite are not interchangeable.
+The Reserve Bank of Australia's October 2025 Financial Stability Review records that non-bank lenders sit inside the wider system. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector.
+
+As business.gov.au notes, loans vary a lot in their costs and conditions. Bank, non-bank, and private credit appetite are not interchangeable.
 
 A stable owner-occupier with clean financials may fit a mainstream lender. A borrower with a settlement deadline, unusual property, or incomplete financials may need a more flexible commercial lender. Eligible files outside bank policy can be compared through [private lending arranged through a broker](/services/private-lending).
 
@@ -84,7 +86,7 @@ For a leased asset, tenancy depth matters. In determining whether a commercial p
 
 ## Full Doc, Low Doc, and Lease Doc Documents
 
-A prepared file improves lender confidence because it reduces uncertainty. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. Lenders usually want to see your business plan before they approve a loan.
+A prepared file improves lender confidence because it reduces uncertainty. [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) describes the application paperwork this way. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements (if available), financial forecasts, lease agreements, and your personal financial information. Lenders usually want to see your business plan before they approve a loan.
 
 A cash flow statement provides a good snapshot of the money coming in and going out of your business. Most commercial property files also add entity extracts, tax returns, BAS, bank statements, existing loan statements, title and rates details, valuation evidence, proof of deposit or equity source, and a short written purpose and exit.
 
@@ -94,7 +96,7 @@ A cash flow statement provides a good snapshot of the money coming in and going 
 
 **Lease documentation** is the extra pack for income-producing property: lease schedules, tenant details, expiry dates, options, incentives, arrears, and outgoings. A vacant or near-expiry lease is not an automatic decline, but it changes the assessment.
 
-A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. Ranking, valuation, and existing debt still decide whether that security is enough.
+business.gov.au describes security this way. A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don't repay the loan, the lender can take the security to cover their losses. Ranking, valuation, and existing debt still decide whether that security is enough.
 
 Useful supporting items also include details of any arrears, tax debt, disputes, or caveats that may affect the file. Those are title and conduct facts, not a product type. Emet Capital does not arrange caveat loans.
 
