@@ -32,21 +32,19 @@ featuredImageAlt: "Stylised illustration of stacked shipping containers linked t
 sources:
   - label: "Export Finance Australia"
     url: "https://www.exportfinance.gov.au/"
-  - label: "business.gov.au: Funding"
-    url: "https://business.gov.au/finance/funding"
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
   - label: "RBA: Financial Stability Review, October 2025"
     url: "https://www.rba.gov.au/publications/fsr/2025/oct/"
 ---
 
-Trade finance for businesses with bad credit is still possible in Australia, but the conversation changes. Instead of treating a bureau score as the whole file, trade financiers usually look at the shipment, the margin, the supplier, the buyers, recent bank and tax conduct, and whether repayment is tied to the trade cycle. [business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) describes that cycle in plain terms. Trade finance helps you manage cash flow when buying or selling goods, especially when there's a gap between paying suppliers and getting paid by customers. For example, you could borrow money to buy the supplies you need to fulfil an order. You pay it back when the customer pays for the delivered order. Trade finance is most useful for importers and exporters.
+Trade finance for businesses with bad credit is still possible in Australia, but the conversation changes. Instead of treating a bureau score as the whole file, trade financiers usually look at the shipment, the margin, the supplier, the buyers, recent bank and tax conduct, and whether repayment is tied to the trade cycle. [business.gov.au's guide to applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) describes that cycle in plain terms. Trade finance helps you manage cash flow when buying or selling goods, especially when there's a gap between paying suppliers and getting paid by customers. For example, you could borrow money to buy the supplies you need to fulfil an order. You pay it back when the customer pays for the delivered order. Trade finance is most useful for importers and exporters.
 
-If you need [trade finance](/services/trade-finance) to fund imports, supplier payments, or inventory, a bruised credit file does not automatically end the discussion. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. An enquiry starts a discussion about options, not an approval.
+If you need [trade finance](/services/trade-finance) to fund imports, supplier payments, or inventory, a bruised credit file does not automatically end the discussion. Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. An enquiry starts a discussion about options, not an approval. As that same guide notes: Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks.
 
-[business.gov.au](https://business.gov.au/finance/funding) sets funding in a wider frame. Learn about the different ways to fund your business including loans, grants and crowdfunding. Compare the different ways to fund your business, including debt and equity finance. Applying for a business loan involves a lot more than just filling out a form. Find out how to prepare and improve your chances of success. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+Export Finance Australia is a government export-finance agency, not Emet Capital, and this page does not present its facilities as a product Emet arranges. [Export Finance Australia](https://www.exportfinance.gov.au/) supports Australian exports and overseas infrastructure development with flexible finance solutions. Commercial import and wholesale facilities sit in a different lane, often with specialist or non-bank funders.
 
-Export Finance Australia is a government export-finance agency, not Emet Capital, and this page does not present its facilities as a product Emet arranges. Our finance enables exporters and investors to secure global opportunities, expand into new markets and diversify their international presence. Boost cash flow to finance against invoices or purchase orders. Commercial import and wholesale facilities sit in a different lane, often with specialist or non-bank funders. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector. While conditions remain challenging for some businesses, most appear to be resilient. Exporters and their suppliers would be particularly affected by a large trade shock involving one of Australia's major trading partners.
+The Reserve Bank of Australia's October 2025 Financial Stability Review records that non-bank lenders sit inside the wider system. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector. The same review states that exporters and their suppliers would be particularly affected by a large trade shock involving one of Australia's major trading partners.
 
 ## At a Glance
 
@@ -61,7 +59,7 @@ Export Finance Australia is a government export-finance agency, not Emet Capital
 
 ## Who This Is For
 
-This page is for Australian importers, wholesalers, distributors, and other commercial borrowers who need supplier or inventory funding and know the credit file is not spotless. That often means tax arrears now under control, previous defaults, a judgment that can be explained, or a temporary cash-flow disruption.
+This page is for Australian importers, wholesalers, and distributors who need supplier or inventory funding and know the credit file is not spotless. That often means tax arrears now under control, previous defaults, an explained judgment, or a temporary cash-flow disruption.
 
 It is not for consumer credit, personal loans, or owner-occupier home lending. If the need is not tied to a shipment, purchase order, supplier payment, or inventory cycle, start with [working capital loans for SMEs](/resources/guides/working-capital-loans-for-smes).
 
@@ -69,9 +67,9 @@ It is not for consumer credit, personal loans, or owner-occupier home lending. I
 
 Bad credit on a trade-finance file is not one number. Financiers read the events on the company file and, where directors give guarantees, on the directors' files as well.
 
-Unpaid defaults usually weigh more than paid defaults. A paid default still appears, but it is easier to explain when the cause is closed and recent conduct is clean. Court judgments and enforcement action are harder if they are current. Insolvency events, director bans, and unpaid super sit at the severe end. Tax debt and ATO arrangements are treated as current commercial pressure. A cluster of recent credit enquiries can also hurt, because it can look like the business is shopping a weak file rather than presenting one complete pack.
+Unpaid defaults usually weigh more than paid defaults. A paid default still appears, but it is easier to explain when the cause is closed and recent conduct is clean. Court judgments and enforcement action are harder if they are current. Insolvency events, director bans, and unpaid super sit at the severe end. Tax debt and ATO arrangements are treated as current commercial pressure. A cluster of recent credit enquiries can also hurt, because it can look like shopping a weak file rather than presenting one pack.
 
-At Emet Capital, we usually see the file improve when the event is dated, explained, and no longer repeating. Hiding an event is worse than naming it. This page does not quote bureau scores, waiting periods, or a rule that a particular event always fails.
+A file is usually easier to discuss when the event is dated, explained, and no longer repeating. Hiding an event is worse than naming it. Those weightings are general commercial credit-assessment context, not a published rule from Export Finance Australia, business.gov.au, or the Reserve Bank of Australia.
 
 ## Director Credit Versus Company Credit
 
@@ -81,39 +79,39 @@ A director guarantee does not repair a weak transaction. It can let the financie
 
 ## What Financiers Assess Besides the Score
 
-Credit still matters, but on a workable trade file it sits beside the commercial evidence.
+Credit still matters, but on a workable trade file it sits beside commercial evidence.
 
 ### Gross margin and shipment economics
 
-The first commercial question is whether the trade still makes sense after funding costs, freight, GST, duties, and overheads. If the margin is too thin, there is no room for delay, damage, or slower collections.
+The first commercial question is whether the trade still makes sense after funding costs, freight, GST, duties, and overheads. If the margin is too thin, there is no room for delay or slower collections.
 
-A cash flow statement provides a good snapshot of the money coming in and going out of your business. Use this information to decide how much money you need and make sure you'll be able to repay it.
+As [business.gov.au's guide to applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) notes, a cash flow statement provides a good snapshot of the money coming in and going out of your business. Use this information to decide how much money you need and make sure you'll be able to repay it.
 
 ### Buyer quality and collections
 
-Confirmed orders from credible customers help. The financier wants to know who ultimately pays, what terms apply, and whether collections follow a stable invoicing pattern. Repeat buyers with a payment history are easier to assess than a one-off order with no trail.
+Confirmed orders from credible customers help. The financier wants to know who ultimately pays, what terms apply, and whether collections follow a stable pattern. Repeat buyers with a payment history are easier to assess than a one-off order with no trail.
 
 ### Supplier reliability
 
-A dependable overseas supplier with a trading history is easier to fund than a new factory with no track record. Financiers look at shipment reliability, Incoterms, prior orders, lead times, defects, and concentration. Good supplier relationships can partly offset bad credit because they reduce execution risk.
+A dependable overseas supplier with a trading history is easier to fund than a new factory with no track record. Financiers look at shipment reliability, Incoterms, prior orders, lead times, defects, and concentration. Good supplier relationships can partly offset bad credit by reducing execution risk.
 
 ### Stock liquidity and cash conversion
 
-Trade finance is more workable when inventory moves in a predictable window. Map transit time, storage, invoicing, and customer payment. If stock sits for a long period while the facility is built for a short cycle, the file gets harder no matter how the credit score looks.
+Trade finance is more workable when inventory moves in a predictable window. Map transit time, storage, invoicing, and customer payment. If stock sits for a long period while the facility is built for a short cycle, the file gets harder.
 
 ### Recent bank and tax conduct
 
-Recent dishonours, overdraft excesses, unpaid BAS, or an undocumented ATO balance often weigh more than an old default. Current conduct tells the financier whether the problem is historic or still running through the accounts.
+Recent dishonours, overdraft excesses, unpaid BAS, or an undocumented ATO balance often weigh more than an old default. Current conduct shows whether the problem is historic or still running through the accounts.
 
 ## What Often Changes on a Credit-Impaired Facility
 
 A bruised file does not always mean no facility. It more often means the structure changes.
 
-Limits may be smaller on the first draw, with room to scale after the cycle performs. A cash contribution, supplier deposit, or retention may be required so the financier is not funding the whole invoice. Extra security, a director guarantee, or a charge over stock and receivables is more common than on a clean-score line. Loans vary a lot in their costs and conditions. This page does not quote interest rates, fee percentages, or approval times. Those adjustments are not a published rule. They are how specialist funders often treat a file they can see but cannot ignore.
+Limits may be smaller on the first draw, with room to scale after the cycle performs. A cash contribution, supplier deposit, or retention may be required so the financier is not funding the whole invoice. Extra security, a director guarantee, or a charge over stock and receivables is more common than on a clean-score line. As business.gov.au notes, loans vary a lot in their costs and conditions, including the amount, term, interest expression, and set-up costs and ongoing fees. This page does not quote interest rates, fee percentages, or approval times. Those adjustments are not a published rule. They are how specialist funders often treat a file they can see but cannot ignore.
 
 ## When Trade Finance Can Still Work
 
-Trade finance can still make sense when the business is trading, the credit issue is explainable, and the next cycle has a visible exit. Workable patterns include a wholesaler whose missed payments sat in a temporary stock squeeze, an importer with legacy defaults or an ATO arrangement whose current orders and margins are healthy, and a distributor funding a repeat order for an established buyer. A bank decline on scoring or policy is not the same as a finding that the trade itself is unsound.
+Trade finance can still make sense when the business is trading, the credit issue is explainable, and the next cycle has a visible exit. Workable patterns include a wholesaler whose missed payments sat in a temporary stock squeeze, an importer with legacy defaults whose current orders and margins are healthy, and a distributor funding a repeat order for an established buyer. A bank decline on scoring or policy is not the same as a finding that the trade itself is unsound.
 
 ## When Trade Finance Usually Does Not Work
 
@@ -125,7 +123,7 @@ Red flags include no clear repayment source after the goods are funded, unproven
 
 ### Invoice or debtor finance
 
-Invoice finance lets you borrow money against invoices you've sent that haven't been paid yet. It can help you manage your cash flow until those invoices are paid. That path fits when the goods are already sold and the gap is collections, not supplier payment. Some importers use trade finance to pay the supplier and then [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) or [debtor finance](/resources/guides/debtor-finance-supply-chain-finance-australia) once invoices are raised, so the exit is the receivable rather than unsold stock.
+As [business.gov.au's guide to applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) explains, invoice finance lets you borrow money against invoices you've sent that haven't been paid yet. It can help you manage your cash flow until those invoices are paid. That path fits when the goods are already sold and the gap is collections, not supplier payment. Some importers use trade finance to pay the supplier and then [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) or [debtor finance](/resources/guides/debtor-finance-supply-chain-finance-australia) once invoices are raised, so the exit is the receivable rather than unsold stock.
 
 ### Supplier terms
 
@@ -133,7 +131,7 @@ Longer supplier terms, staged deposits, or a letter of credit can reduce how muc
 
 ### Property-secured private lending or a first or second mortgage
 
-Where the business can offer commercial or investment property as security, the assessment can shift toward the asset, ranking, and exit rather than the bureau score alone. A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses. For that path, compare [private lending](/services/private-lending) and [first and second mortgages](/services/first-second-mortgages). Extra asset support can also sit beside a trade line through [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance). Emet Capital does not arrange caveat loans.
+Where the business can offer commercial or investment property as security, the assessment can shift toward the asset, ranking, and exit rather than the bureau score alone. As business.gov.au explains, a secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don't repay the loan, the lender can take the security to cover their losses. For that path, compare [private lending](/services/private-lending) and [first and second mortgages](/services/first-second-mortgages). Extra asset support can also sit beside a trade line through [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance). Emet Capital does not arrange caveat loans.
 
 The wider import and export product set is covered in [trade finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports). Use that guide for instrument choice, and this page for credit-impaired files.
 
@@ -152,19 +150,19 @@ Arrive with a complete pack rather than a score debate.
 
 The following scenario is a labelled illustration. It is not a client result and it does not use dollar figures.
 
-An importer of hospitality packaging needed to pay an overseas supplier before a seasonal delivery window closed. The director's file showed old defaults from a cash-flow squeeze the prior year, so the major bank declined the request. The business still had repeat orders from established venue groups, gross margins that left room for freight, duty and delay, and a long supplier relationship.
+An importer of hospitality packaging needed to pay an overseas supplier before a seasonal delivery window closed. The director's file showed old defaults from a cash-flow squeeze the prior year, so the major bank declined. The business still had repeat orders from established venue groups, margins that left room for freight, duty and delay, and a long supplier relationship.
 
-A specialist financier looked past the score and focused on the trade cycle: supplier payment, transit, inventory release, and expected customer collections over the following weeks. Because buyer demand and repayment visibility were credible, the file remained discussable even though the credit record was bruised.
+A specialist financier looked past the score and focused on the trade cycle: supplier payment, transit, inventory release, and expected customer collections. Because buyer demand and repayment visibility were credible, the file remained discussable even though the credit record was bruised.
 
 ## How Emet Capital Helps
 
-Emet Capital helps eligible importers, wholesalers, and distributors package trade-finance scenarios for lender assessment. Ready-to-discuss files go through [trade finance arranged through a broker](/services/trade-finance). The lender still makes every credit decision.
+Emet Capital helps eligible importers, wholesalers, and distributors package trade-finance scenarios for lender assessment. Ready-to-discuss files go through [trade finance arranged through a broker](/services/trade-finance). The lender still makes every credit decision. [business.gov.au's guide to applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) says you can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
 ## Frequently Asked Questions
 
 ### What does Emet Capital do for businesses seeking trade finance with bad credit?
 
-Emet Capital is a commercial finance broker, not a lender. It helps eligible Australian importers, wholesalers, distributors, and other business-purpose borrowers compare trade-finance options from third-party lenders and prepare the file. It does not lend, fund, set rates, or approve credit. It does not arrange consumer loans, personal-purpose lending, or caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). Where the file is asset-led rather than shipment-led, it may also compare [private lending](/services/private-lending). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+Emet Capital is a commercial finance broker, not a lender. It helps eligible Australian importers, wholesalers, distributors, and other business-purpose borrowers compare trade-finance options from third-party lenders and prepare the file. It does not lend, fund, set rates, or approve credit. It does not arrange consumer loans, personal-purpose lending, or caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). Where the file is asset-led rather than shipment-led, it may also compare [private lending](/services/private-lending). The lender makes every credit decision.
 
 ### Can you get trade finance with bad credit in Australia?
 
@@ -172,7 +170,7 @@ Yes, potentially. Trade financiers may still assess a business with imperfect cr
 
 ### What matters more than the credit score in trade finance?
 
-The most important factors are usually transaction quality, gross margin, stock turn, buyer quality, supplier reliability, recent bank and tax conduct, and visibility of the exit. Credit still matters, but it often sits beside those commercial factors rather than replacing them.
+The most important factors are usually transaction quality, gross margin, stock turn, buyer quality, supplier reliability, recent bank and tax conduct, and visibility of the exit. Credit still matters, but it often sits beside those commercial factors.
 
 ### Do director credit files matter if the company file looks clean?
 
