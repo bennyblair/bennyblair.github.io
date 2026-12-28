@@ -90,7 +90,7 @@ A cash flow statement provides a good snapshot of the money coming in and going 
 
 **Full documentation** usually means the lender tests serviceability from financial statements, tax returns, and trading evidence. The property still matters, but the income file carries more of the story.
 
-**Low-doc and no-doc** commercial loans are still documented. The difference is that the lender relies more on property security, ranking, borrower conduct, and a credible exit than on a complete tax-return servicing model. That is the editorial priority for this page: those files are assessed on the asset and the exit, not on the absence of paperwork. For the alternative-doc pathway, see [low doc and no doc commercial loans](/resources/guides/low-doc-no-doc-commercial-loans-complete-alternative-guide).
+**Low-doc and no-doc** commercial loans are still documented. The difference is that the lender relies more on property security, ranking, borrower conduct, and a credible exit than on a complete tax-return servicing model. That is the editorial priority for this page: those files are assessed on the asset and the exit, not on the absence of paperwork. For the alternative-doc pathway, see [no doc ABN loans](/resources/guides/no-doc-abn-loans).
 
 **Lease documentation** is the extra pack for income-producing property: lease schedules, tenant details, expiry dates, options, incentives, arrears, and outgoings. A vacant or near-expiry lease is not an automatic decline, but it changes the assessment.
 
@@ -162,7 +162,7 @@ A bank decline does not automatically close every path. The next step is to iden
 
 - [Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)
 - [Commercial Property LVR Explained](/resources/guides/commercial-property-lvr-explained-maximise-your-borrowing)
-- [Low Doc and No Doc Commercial Loans](/resources/guides/low-doc-no-doc-commercial-loans-complete-alternative-guide)
+- [Low Doc Business Finance](/resources/guides/low-doc-business-finance)
 - [Owner-occupier commercial loans](/resources/guides/owner-occupier-commercial-loans-buy-your-business-premises)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
