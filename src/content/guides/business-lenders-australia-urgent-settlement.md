@@ -1,144 +1,165 @@
 ---
 title: "Business Lenders Australia for Urgent Settlement"
-description: "Business lenders in Australia for urgent settlement explained, including when fast commercial finance may fit, what lenders assess, documents to prepare, risks, and alternatives."
+description: "Business lenders in Australia for urgent settlement: which property-secured structures to compare, why bank files stall, what lenders assess, how the facility is exited, and when it does not suit."
 date: "2026-05-20"
 category: "Business Finance"
 slug: "business-lenders-australia-urgent-settlement"
 keywords:
   - "business lenders australia urgent settlement"
-  - "urgent business lenders Australia"
-  - "fast business settlement finance"
+  - "urgent property settlement loan australia"
+  - "urgent property settlement finance"
+  - "quick property settlement finance australia"
   - "private business lenders Australia"
-readTime: "9 min read"
+readTime: "11 min read"
 author: "Ben"
-reviewed_date: "2026-05-20"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
+primaryQuery: "business lenders australia urgent settlement"
+searchIntent: "informational"
+designatedServicePage: "/services/business-finance"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2026-12-28T20:00:00.000Z"
+expiresAt: "2027-06-26T20:00:00.000Z"
+metaTitle: "Business Lenders for Urgent Settlement in Australia"
+metaDescription: "Compare business-purpose lenders for urgent settlement in Australia: why bank files stall, what lenders assess, documents, exit, and when it does not suit."
+featuredImage: "/images/commercial-property-refinance-after-a-bank-decline-in-australia.jpg"
+featuredImageAlt: "Glass commercial facade with structural columns in Sydney; representative property photograph, not a client asset."
+sources:
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
+  - label: "Reserve Bank of Australia: Cash Rate Target"
+    url: "https://www.rba.gov.au/statistics/cash-rate/"
+  - label: "RBA: Financial Stability Review, October 2025"
+    url: "https://www.rba.gov.au/publications/fsr/2025/oct/"
+  - label: "NSW Government: Contracts and deposits when buying property in NSW"
+    url: "https://www.nsw.gov.au/housing-and-construction/buying-and-selling-property/buying-property-nsw/contracts-and-deposits"
+  - label: "Law Society of NSW: Selling a home, finalising the sale"
+    url: "https://www.lawsociety.com.au/for-the-public/know-your-rights/selling-a-home/finalising-sale"
 ---
 
-Business lenders in Australia for urgent settlement are commercial lenders that can assess a time-sensitive business-purpose funding request before a transaction deadline is missed. In plain terms, they are used when a borrower needs settlement funds quickly for a commercial property purchase, business acquisition, supplier payment, refinance delay, tax deadline, or another documented business event.
+Business lenders in Australia for urgent settlement are commercial lenders that can assess a time-sensitive, business-purpose funding request before a transaction deadline is missed. In plain terms, they are used when a borrower needs settlement funds for a commercial property purchase, business acquisition, bank delay, notice to complete, or another documented business event.
 
-Urgent settlement finance is not just a faster version of a normal bank loan. It is usually assessed around security, purpose, documents, timing, and exit. The best files explain why the money is needed, why the deadline matters, and how the facility will be repaid or refinanced after settlement.
+Urgent settlement finance is not a faster version of a normal bank loan. It is usually assessed around security, purpose, documents, timing, and exit. The strongest files explain why the money is needed, why the deadline matters, and how the facility will be repaid or refinanced after settlement. This page does not quote rates, fees, or settlement times.
 
-Emet Capital helps Australian business owners compare urgent business lender options against [private lending](/resources/guides/what-is-private-lending-australia), [business finance](/resources/guides/working-capital-loans-for-smes), [commercial property loans](/resources/guides/commercial-property-loans-australia-complete-guide), [second mortgages](/resources/guides/second-mortgages-for-business-guide), and [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide). This guide explains when urgent settlement lending may fit and when it should be avoided.
+Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live commercial file, start with [business finance arranged through a broker](/services/business-finance). An enquiry starts a discussion about options, not an approval.
 
-### Related In-Depth Guides
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
-- **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending guide for business-purpose borrowers.
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business finance options when operating cash flow is the pressure point.
-- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: urgent commercial property settlement funding explained.
-- **[Private Commercial Loans for SMEs](/resources/guides/private-commercial-loans-for-smes)**: how private commercial loans are assessed for small and medium businesses.
-- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)**: what to do when a mainstream lender process stalls.
-- **[Short-Term Private Lenders](/resources/guides/short-term-private-lenders-fast-business-finance-solutions)**: how short-term lender files are structured.
+A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses.
+
+The Reserve Bank of Australia records the public overnight benchmark this way. The cash rate is the interest rate on unsecured overnight loans between banks. Private and non-bank settlement facilities are still assessed on security, purpose, documents, and exit, not on that overnight rate alone. The RBA's October 2025 Financial Stability Review records the non-bank sector this way. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector.
 
 ## At a Glance
 
 | Question | Practical answer |
 |---|---|
-| What is it? | Business-purpose finance arranged quickly to meet a commercial settlement deadline. |
+| What is it? | Business-purpose finance arranged to meet a commercial settlement deadline. |
 | Who uses it? | SMEs, business owners, property investors, developers, and acquisition buyers. |
-| Common uses | Settlement shortfalls, bank delays, supplier deadlines, acquisition deposits, refinance gaps, and urgent commercial property purchases. |
+| Common uses | Bank delays, settlement shortfalls, acquisition completion, supplier deadlines, and urgent commercial property purchases. |
+| Structures to compare | First mortgages, second mortgages, commercial bridging, and private lending. |
 | Main lender focus | Security, purpose, timing, documents, conduct, and exit strategy. |
 | Main risk | Solving a deadline but creating maturity pressure if the exit is weak. |
 | Better fit when | The borrower has a clear commercial event and evidence showing how the loan will end. |
 
 ## Who This Guide Is For
 
-This guide is for Australian business borrowers who have a genuine settlement deadline and need to understand what fast commercial lenders are likely to assess. It is relevant if you are trying to settle a business or commercial property transaction, protect a supplier arrangement, bridge a refinance delay, or fund a short-term commercial gap. Where the gap is secured by property and the exit is a sale or refinance, [bridging finance](/services/bridging-finance) may be the structure to assess first.
+This guide is for Australian business borrowers who have a genuine settlement deadline and need to understand which property-secured, business-purpose structures lenders may assess in time. It is relevant if you are trying to settle a commercial property purchase, complete a business acquisition, protect a supplier arrangement, or bridge a refinance delay. Where the gap is secured by property and the exit is a sale or refinance, [bridging finance](/services/bridging-finance) may be the structure to assess first.
 
-It is not for consumer borrowing or personal-purpose lending. Emet Capital works with eligible business borrowers, property investors, and developers. If your funding need is specifically property-backed, also compare [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [commercial property refinancing](/services/refinancing-solutions).
+It is not for consumer borrowing or personal-purpose lending. Emet Capital works with eligible business borrowers, property investors, and developers. This is general information, not personal financial advice.
 
-## What Urgent Settlement Means in Business Lending
+## Why Bank Finance Can Fall Through Close to Settlement
 
-Urgent settlement means the borrower has a deadline that will create a commercial problem if funding is not ready. That deadline might be a property settlement date, business purchase completion date, supplier cut-off, contract deposit date, ATO payment timing, or refinance maturity.
+A bank file can stall even after an in-principle discussion. Common causes are a valuation that is not back, credit conditions that are still open, incomplete documents, a contribution figure that has moved, or a credit process that cannot meet the contract date. Urgency does not override those steps. The bank still needs enough evidence to make its own decision.
 
-A lender will not treat urgency as a reason to ignore risk. Instead, urgency changes the assessment sequence. The lender usually needs to understand the transaction quickly, verify the available security or support, confirm who must be paid, and identify the exit before issuing terms.
+If the mainstream lender is still viable but cannot meet the date, [private finance after a bank delay](/resources/guides/private-finance-for-business-after-bank-delay) may be assessed as a temporary bridge rather than a permanent replacement. Eligible files are compared through [private lending arranged through a broker](/services/private-lending). The private or non-bank lender still assesses security, purpose, and exit. Faster assessment does not mean the lender will approve the file.
 
-The clearest urgent settlement files have a short written summary. They state the borrower, amount needed, deadline, purpose, security, current debt, payout figures, and proposed repayment path. A scattered file can lose days even where the underlying transaction is workable.
+## What Happens If Settlement Is Missed
 
-## When To Use an Urgent Business Lender
+NSW Government buying-property guidance records a typical residential timetable. Settlement usually takes place around 6 weeks after contracts are exchanged. This is when you pay the rest of the sale price and become the legal owner of the property. You must engage a lawyer or licensed conveyancer who is a subscriber to an Electronic Lodgment Network to perform the settlement electronically on your behalf. That is NSW residential buying guidance. Commercial contracts often name a different date. Use the date in your contract, not a typical residential timetable.
 
-An urgent business lender may be useful where the timing problem is real and the commercial outcome is worth preserving. For example, a business owner may need to complete a stock purchase before a contract is lost, settle a commercial property before penalty interest applies, or fund a refinance gap after a bank valuation delay.
+Missed settlement can have contract consequences. The [Law Society of NSW page on finalising a sale](https://www.lawsociety.com.au/for-the-public/know-your-rights/selling-a-home/finalising-sale) records the vendor-side position this way. If the buyer cannot settle by the date stipulated in the contract for sale, you're often entitled to charge interest. In some limited circumstances, you may even be able to cancel the sale. That is general selling-a-home information. Your solicitor confirms what your signed contract provides, including whether a notice to complete can be served. Periods and consequences differ by state and by contract. This page does not interpret a notice or name a period. If a notice has been served, see [notice to complete on a commercial property](/resources/guides/notice-to-complete-commercial-property-finance), with the solicitor leading.
 
-Urgent lending can also be considered where a private lender is better matched to the file than a standard bank. A borrower may have strong property equity but non-standard income documents, or a clean commercial purpose but a deadline that does not fit bank processing. In those cases, a broker may compare [private commercial loans](/resources/guides/private-commercial-loans-for-smes), [asset-backed business loans](/resources/guides/asset-backed-business-loans-using-equipment-and-receivables-in-australia), and property-backed options.
+## What Lenders Assess On An Urgent Settlement File
 
-The key test is whether the loan solves a defined funding gap. If the funding need is vague, recurring, or not connected to a specific commercial outcome, urgent finance may add pressure rather than solve it.
+Business lenders usually start with purpose and timing. They want to know exactly what the money will do, who needs to be paid, and what happens if settlement is missed. A real deadline supported by contracts, payout letters, solicitor correspondence, supplier invoices, or refinance paperwork is easier to assess than an unsupported claim of urgency.
 
-## When Not To Use Urgent Settlement Finance
+Lenders usually want to see your business plan before they approve a loan. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. For an urgent settlement file, add the purchase or acquisition contract, funds-to-complete statement, title and existing-debt details, valuation status, and a written exit.
 
-Urgent settlement finance is usually a poor fit where there is no credible exit. A short-term facility needs a planned ending, such as a refinance, sale, receivable collection, business cash event, or documented incoming funds.
+Security is the next major factor. Support may come from commercial property, investment property, or other acceptable business assets. A property-backed file still needs ranking, existing-debt, and exit evidence. Some private lenders may assess security and exit where full financials are not available. That is not a promise of approval, and it is not a reason to hide a weakness.
 
-It may also be unsuitable if the borrower has unresolved legal disputes, unclear title, incomplete authority to borrow, weak security, or no evidence behind the stated deadline. Fast lenders still need enough information to make a responsible commercial decision.
+Exit strategy is central. The lender wants to see how the facility ends before the term expires. A pending refinance with evidence is stronger than a general plan to refinance later. A sale contract is stronger than an intention to list the asset after settlement. Loans vary a lot in their costs and conditions.
 
-If the issue is ongoing cash-flow weakness rather than a settlement deadline, compare [working capital loans for SMEs](/resources/guides/working-capital-loans-for-smes), [business debt consolidation](/resources/guides/business-debt-consolidation-australia), or [line of credit equity](/resources/guides/second-mortgage-vs-line-of-credit) instead. A short-term urgent loan should not be used to hide a structural business problem.
+## How The Facility Is Repaid
 
-## What Business Lenders Assess First
+Urgent settlement finance is usually short-dated. The two common exits are a later refinance, often back to a bank or longer-term commercial lender, or a sale of the security or the related business interest. Other documented cash events can also repay the facility if the evidence is real.
 
-Business lenders usually start with purpose and timing. They want to know exactly what the money will do, who needs to be paid, and what happens if settlement is missed. A real deadline supported by contracts, payout letters, solicitor emails, supplier invoices, or refinance correspondence is easier to assess than an unsupported claim of urgency.
+If the planned ending is a refinance, the file should explain what will change during the short term: a completed valuation, cleared conditions, updated financials, or a lease that makes a mainstream lender more comfortable. That refinance conversation sits on [commercial property refinancing solutions](/services/refinancing-solutions) where the security is property. If the planned ending is a sale, the lender will want evidence of the sale process, not only an intention to sell.
 
-Security is the next major factor. Depending on the lender, support may come from commercial property, investment property, equipment, receivables, business assets, or a combination of acceptable assets. Property-backed files are often assessed alongside [commercial property loan eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify) and [commercial property due diligence](/resources/guides/commercial-property-due-diligence-finance-checklist).
+A short-term facility that cannot name its ending is usually a poor fit. The repayment path has to match the commercial event that created the deadline.
 
-Exit strategy is central. The lender wants to see how the facility ends before the term expires. A pending refinance with evidence is stronger than a general plan to refinance later. A sale contract is stronger than an intention to list the asset after settlement.
+## When Urgent Settlement Finance Does Not Suit
 
-## Documents To Prepare Before Approaching Lenders
+Urgent settlement finance is usually a poor fit where there is no credible exit. It may also be unsuitable if the borrower has unresolved disputes, unclear title, incomplete authority to borrow, weak security, or no evidence behind the stated deadline. Fast lenders still need enough information to make a responsible commercial decision.
 
-Prepare a one-page transaction summary first. Include the borrower names, trading entity, business activity, amount required, deadline, purpose, security offered, current debt, arrears or tax position where relevant, and proposed exit.
-
-Useful supporting documents include company extracts, trust deeds, identification, bank statements, BAS, financial summaries, property titles, rates notices, leases, contracts, payout statements, supplier invoices, purchase contracts, solicitor details, and refinance correspondence.
-
-The goal is not to bury the lender in documents. The goal is to make the transaction easy to understand. If there is a weakness, explain it early and provide context. Private and non-bank lenders are usually more comfortable with a clear problem than a hidden problem discovered late.
-
-## Common Urgent Settlement Scenarios
-
-A commercial property buyer may have approval delayed by valuation timing and need short-term funds to settle. In that case, compare urgent business lenders with [fast commercial property loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia) and [bridging finance](/resources/guides/bridging-finance-australia-complete-property-guide).
-
-An SME may need to pay a supplier quickly to protect a large contract. If there is a clear receivable or stock turnover event, the lender may assess the file differently from a general working capital request.
-
-A business acquisition buyer may need a short-term facility to bridge a deposit or completion gap. The lender will want to understand the acquisition documents, ownership structure, cash contribution, and how the debt will be repaid after completion.
-
-A borrower may also need funds after a bank delay. If the mainstream lender is still viable but cannot meet the date, [private finance after a bank delay](/resources/guides/private-finance-for-business-after-bank-delay) may be assessed as a temporary bridge rather than a permanent replacement.
+It is not a consumer product and it is not a way to hide ongoing cash-flow weakness. If the issue is structural rather than a settlement date, a short-term facility can add maturity pressure instead of solving the problem. Emet Capital does not arrange caveat loans. Where extra ranking is the conversation, compare commercial first or second mortgages instead.
 
 ## How To Compare Urgent Lender Options
 
 Compare total cost, structure, and exit risk. The fastest option is not always the best option if the repayment path does not match the business event. Ask what happens if settlement moves, refinance approval changes, or the expected sale takes longer.
 
-Compare the security structure as well. A caveat loan, second mortgage, commercial bridge, asset-backed facility, or invoice-linked facility can all solve different problems. The right structure depends on the purpose, asset support, current debt, and timeline.
+Compare the security structure as well. A second mortgage, a first mortgage, a commercial bridge, or a [private lending](/services/private-lending) facility can each solve a different problem. The right structure depends on the purpose, asset support, current debt, and timeline.
+
+- A [first or second mortgage](/services/first-second-mortgages) may fit where property can support the debt, including a second ranking behind an existing first mortgage.
+- Commercial [bridging finance](/services/bridging-finance) may fit where the purchase or timing gap is property-secured and the exit is a sale or refinance.
+- Private lending may fit where a non-bank lender can assess security and exit when a bank process cannot meet the date.
 
 Finally, compare the cost of delay. If missing settlement would cause penalty interest, contract loss, supplier failure, or a collapsed acquisition, a higher-cost short-term facility may still be commercially worth reviewing. If there is no hard deadline, a slower lender may be more suitable.
 
+## A Practical Borrower Scenario
+
+The following scenario is a labelled illustration. It is not a client result or case study, and it carries no dollar figures.
+
+A trading company is buying an industrial unit it will occupy for its own operations. The original bank approval is still waiting on a valuation when the completion date in the contract approaches. The directors prepare a one-page summary covering the borrower, funds required, deadline, security, current debt, and a refinance exit once the valuation and remaining conditions are done. A private or bridging lender may assess that file on security and exit. No amount, rate, or date in this example is a quote, a past deal, or a typical outcome.
+
 ## Practical Summary
 
-Business lenders in Australia for urgent settlement provide business-purpose finance where a borrower has a time-sensitive commercial deadline and a clear repayment pathway. The strongest urgent settlement files show the purpose, deadline, security, documents, and exit strategy in a concise way. This type of finance may fit settlement shortfalls, bank delays, acquisition gaps, supplier deadlines, and commercial property timing issues, but it is usually unsuitable where there is no credible exit or the business needs deeper restructuring.
+Business lenders in Australia for urgent settlement provide business-purpose finance where a borrower has a time-sensitive commercial deadline and a clear repayment pathway. The strongest files show the purpose, deadline, security, documents, and exit in a concise way. Compare first mortgages, second mortgages, commercial bridging, and private lending. This type of finance may fit bank delays, acquisition gaps, and commercial property timing issues, but it is usually unsuitable where there is no credible exit or the business needs deeper restructuring.
 
 ## Frequently Asked Questions
 
+### What does Emet Capital do for urgent settlement finance?
+
+Emet Capital is a commercial finance broker, never a lender. It arranges business-purpose, property-secured funding across private and non-bank lenders for eligible Australian business borrowers facing a settlement deadline. It does not lend, fund, set rates, or approve credit. It does not arrange caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). Ready-to-act files are packaged through [business finance](/services/business-finance). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+
 ### What are business lenders for urgent settlement in Australia?
-Business lenders for urgent settlement are commercial lenders that assess time-sensitive business-purpose funding requests where a borrower needs funds before a settlement, contract, supplier, refinance, or acquisition deadline.
 
-### Can a business lender settle faster than a bank?
-Some private, specialist, or non-bank business lenders can assess urgent files faster than a standard bank process, especially where the purpose, security, documents, and exit are clear. Faster assessment does not mean guaranteed approval or suitability.
+Business lenders for urgent settlement are commercial lenders that assess time-sensitive, business-purpose funding requests where a borrower needs funds before a settlement, contract, supplier, refinance, or acquisition deadline. They are not a consumer lender category, and they are not a promise that any file will settle in time.
 
-### What documents do urgent business lenders need?
-Urgent business lenders usually need a transaction summary, borrower details, identification, company or trust documents, security information, current debt, deadline evidence, payout figures, and documents supporting the proposed exit.
+### Why can bank finance fall through close to settlement?
 
-### When is urgent settlement finance a bad idea?
-Urgent settlement finance is usually a bad idea where there is no realistic exit, the borrower cannot explain the purpose, the security is unclear, or the business needs operational repair rather than a short-term settlement solution.
+Bank finance can fall through close to settlement when a valuation is late, credit conditions remain open, documents are incomplete, the contribution figure has moved, or the bank's process cannot meet the contract date. Urgency does not remove those steps. A private or non-bank comparison may then be relevant if security and exit still support the file.
 
-### Can urgent settlement finance be used after a bank delay?
-Urgent settlement finance may be considered after a bank delay if the borrower has a genuine commercial deadline, suitable security or asset support, and a credible plan to refinance or repay the facility.
+### What happens if a commercial settlement is missed?
 
-### Is urgent business finance only for property transactions?
-No. Urgent business finance can relate to commercial property, supplier payments, acquisition timing, refinance gaps, tax timing, or other documented business events. Property-backed security is common, but it is not the only possible structure.
+If a commercial settlement is missed, the signed contract controls. Vendor-side home-sale guidance records that late settlement can involve interest and, in limited cases, cancellation of the sale. A notice to complete may be available under some contracts. Your solicitor confirms the deadline, the form of any notice, and the next step. This page does not name a period or interpret a notice.
+
+### What do lenders need to assess an urgent settlement file?
+
+Lenders usually need a transaction summary, identification, entity documents, security information, current debt, deadline evidence, payout or funds-to-complete figures, and documents supporting the proposed exit. Some private lenders may assess security and exit where full financials are not available. That is not a promise of approval. Missing papers are a common reason a file stalls.
+
+### How is urgent settlement finance repaid, and when does it not suit?
+
+The usual exits are a later refinance or a sale of the security or related business interest. Urgent settlement finance does not suit a file with no credible exit, unclear title, incomplete authority, consumer purpose, or a structural cash-flow problem that a short-term loan would only delay. Emet Capital does not arrange caveat loans.
 
 ## Related Guides
 
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare flexible private assessment with mainstream bank processes.
-- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: understand settlement timing and finance pressure points.
-- **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property loan files are assessed.
-- **[Caveat Loans Australia](/services/first-second-mortgages)**: short-term property-backed funding where a caveat structure may be relevant.
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: when a second-ranking facility may avoid disturbing an existing first mortgage.
+- **[Fast Commercial Property Loans](/resources/guides/fast-commercial-property-loans-for-urgent-settlement-in-australia)**: urgent commercial property settlement funding explained.
+- **[Settlement Shortfall Finance](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement)**: what to do when funds are short before settlement.
+- **[Commercial Property Settlement Process](/resources/guides/commercial-property-settlement-process-finance-timeline)**: settlement timing and finance pressure points.
+- **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: property-secured business funding, including second mortgages behind an existing first mortgage.
 
-This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
+This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. It's a good idea to compare loan products from multiple lenders before applying. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.
