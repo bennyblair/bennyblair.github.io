@@ -31,8 +31,6 @@ featuredImageAlt: "Glass commercial facade with structural columns in Sydney; re
 sources:
   - label: "business.gov.au: Apply for a business loan"
     url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
-  - label: "Reserve Bank of Australia: Cash Rate Target"
-    url: "https://www.rba.gov.au/statistics/cash-rate/"
   - label: "RBA: Financial Stability Review, October 2025"
     url: "https://www.rba.gov.au/publications/fsr/2025/oct/"
   - label: "NSW Government: Contracts and deposits when buying property in NSW"
@@ -47,11 +45,11 @@ Urgent settlement finance is not a faster version of a normal bank loan. It is u
 
 Emet Capital is a commercial finance broker, not a lender. It does not lend, fund, set rates, or approve credit. For a live commercial file, start with [business finance arranged through a broker](/services/business-finance). An enquiry starts a discussion about options, not an approval.
 
-[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) puts the application task plainly. Applying for a business loan involves a lot more than just filling out a form. An urgent settlement file still needs a complete pack, a named deadline, and a lender that can assess that scenario. It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks.
 
-A secured loan is backed up by collateral or security: something of value you have, such as property. If you don't repay the loan, the lender can take the security to cover their losses.
+You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender.
 
-The Reserve Bank of Australia records the public overnight benchmark this way. The cash rate is the interest rate on unsecured overnight loans between banks. Private and non-bank settlement facilities are still assessed on security, purpose, documents, and exit, not on that overnight rate alone. The RBA's October 2025 Financial Stability Review records the non-bank sector this way. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector.
+A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don't repay the loan, the lender can take the security to cover their losses. Ranking, purpose, and exit still decide whether a private or non-bank facility can meet a settlement date. The RBA's October 2025 Financial Stability Review records the non-bank sector this way. Non-bank lenders are a small but growing part of the Australian financial system and so it is important to keep monitoring the changes occurring in that sector.
 
 ## At a Glance
 
@@ -75,7 +73,7 @@ It is not for consumer borrowing or personal-purpose lending. Emet Capital works
 
 A bank file can stall even after an in-principle discussion. Common causes are a valuation that is not back, credit conditions that are still open, incomplete documents, a contribution figure that has moved, or a credit process that cannot meet the contract date. Urgency does not override those steps. The bank still needs enough evidence to make its own decision.
 
-If the mainstream lender is still viable but cannot meet the date, [private finance after a bank delay](/resources/guides/private-finance-for-business-after-bank-delay) may be assessed as a temporary bridge rather than a permanent replacement. Eligible files are compared through [private lending arranged through a broker](/services/private-lending). The private or non-bank lender still assesses security, purpose, and exit. Faster assessment does not mean the lender will approve the file.
+If the mainstream lender is still viable but cannot meet the date, private finance after a bank delay may be assessed as a temporary bridge rather than a permanent replacement. Eligible files are compared through [private lending arranged through a broker](/services/private-lending). The private or non-bank lender still assesses security, purpose, and exit. Faster assessment does not mean the lender will approve the file.
 
 ## What Happens If Settlement Is Missed
 
@@ -87,7 +85,7 @@ Missed settlement can have contract consequences. The [Law Society of NSW page o
 
 Business lenders usually start with purpose and timing. They want to know exactly what the money will do, who needs to be paid, and what happens if settlement is missed. A real deadline supported by contracts, payout letters, solicitor correspondence, supplier invoices, or refinance paperwork is easier to assess than an unsupported claim of urgency.
 
-Lenders usually want to see your business plan before they approve a loan. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information. For an urgent settlement file, add the purchase or acquisition contract, funds-to-complete statement, title and existing-debt details, valuation status, and a written exit.
+Lenders usually want to see your business plan before they approve a loan. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements (if available), financial forecasts, lease agreements, and your personal financial information. For an urgent settlement file, add the purchase or acquisition contract, funds-to-complete statement, title and existing-debt details, valuation status, and a written exit.
 
 Security is the next major factor. Support may come from commercial property, investment property, or other acceptable business assets. A property-backed file still needs ranking, existing-debt, and exit evidence. Some private lenders may assess security and exit where full financials are not available. That is not a promise of approval, and it is not a reason to hide a weakness.
 
@@ -105,7 +103,7 @@ A short-term facility that cannot name its ending is usually a poor fit. The rep
 
 Urgent settlement finance is usually a poor fit where there is no credible exit. It may also be unsuitable if the borrower has unresolved disputes, unclear title, incomplete authority to borrow, weak security, or no evidence behind the stated deadline. Fast lenders still need enough information to make a responsible commercial decision.
 
-It is not a consumer product and it is not a way to hide ongoing cash-flow weakness. If the issue is structural rather than a settlement date, a short-term facility can add maturity pressure instead of solving the problem. Emet Capital does not arrange caveat loans. Where extra ranking is the conversation, compare commercial first or second mortgages instead.
+It is not a consumer product and it is not a way to hide ongoing cash-flow weakness. If the issue is structural rather than a settlement date, a short-term facility can add maturity pressure instead of solving the problem. Emet Capital does not arrange caveat loans. Where extra ranking is the conversation, compare [commercial first or second mortgages](/services/first-second-mortgages) instead.
 
 ## How To Compare Urgent Lender Options
 
@@ -133,7 +131,7 @@ Business lenders in Australia for urgent settlement provide business-purpose fin
 
 ### What does Emet Capital do for urgent settlement finance?
 
-Emet Capital is a commercial finance broker, never a lender. It arranges business-purpose, property-secured funding across private and non-bank lenders for eligible Australian business borrowers facing a settlement deadline. It does not lend, fund, set rates, or approve credit. It does not arrange caveat loans. For property-secured business funding, see [first and second mortgages](/services/first-second-mortgages). Ready-to-act files are packaged through [business finance](/services/business-finance). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
+Emet Capital is a commercial finance broker, never a lender. It arranges business-purpose, property-secured funding across private and non-bank lenders for eligible Australian business borrowers facing a settlement deadline. It does not lend, fund, set rates, or approve credit. It does not arrange caveat loans. For property-secured business funding, compare commercial first and second mortgages. Ready-to-act files are packaged through [business finance](/services/business-finance). The lender makes every credit decision. An enquiry starts a discussion about options, not an approval.
 
 ### What are business lenders for urgent settlement in Australia?
 
@@ -153,7 +151,7 @@ Lenders usually need a transaction summary, identification, entity documents, se
 
 ### How is urgent settlement finance repaid, and when does it not suit?
 
-The usual exits are a later refinance or a sale of the security or related business interest. Urgent settlement finance does not suit a file with no credible exit, unclear title, incomplete authority, consumer purpose, or a structural cash-flow problem that a short-term loan would only delay. Emet Capital does not arrange caveat loans.
+The usual exits are a later refinance or a sale of the security or related business interest. Urgent settlement finance does not suit a file with no credible exit, unclear title, incomplete authority, consumer purpose, or a structural cash-flow problem that a short-term loan would only delay. Emet Capital does not arrange caveat loans; for property-secured business funding, compare commercial first and second mortgages.
 
 ## Related Guides
 

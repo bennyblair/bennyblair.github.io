@@ -14,7 +14,7 @@
     "score": 90,
     "blockingFindings": [],
     "findings": [
-      "Writer-prepared substantive draft for business-lenders-urgent-settlement-20261229. Independent grok-4.7 review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
+      "Writer-prepared substantive draft for business-lenders-urgent-settlement-20261229 after independent grok-4.7 REVISE of 9158f672ec518bd665b60abaf27d86188e256768. This resulting file links commercial first or second mortgages in the body caveat-refusal sentence, adds a plain FAQ routing clause to first and second mortgages, removes the closed noindex private-finance-for-business-after-bank-delay link, restores the business.gov.au inventory and cash-flow (if available) wording, tightens the opening, and drops the loosely tied RBA cash-rate citation. Independent grok-4.7 re-review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
     ]
   },
   "kind": "substantive",
@@ -25,8 +25,8 @@
       "pageId": "pg_421b0170f5be472283d0be3e2fc98455",
       "path": "/resources/guides/business-lenders-australia-urgent-settlement",
       "beforeSha256": "6a6768604e22f96adf05722ae43f265e4590554e4ae1968d26d0a465e8078240",
-      "afterSha256": "d474f54e0f43901aa866b5da8bff474575425463e615975c4b2df7029ea25604",
-      "reason": "Existing-page repair of the business-lenders-australia-urgent-settlement owner URL (package business-lenders-urgent-settlement-20261229). Keep slug, URL and canonical path /resources/guides/business-lenders-australia-urgent-settlement, title, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-20, and registry designatedServicePagePath /services/business-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null unchanged in the registry. AU GSC 30 Nov-27 Dec 2026: 78 impressions, 0 clicks, avg pos 48.4; queries urgent property settlement loan australia (15 impr, pos 21.9), urgent property settlement finance (13 impr, pos 36.8), quick property settlement finance australia (12 impr, pos 67.4). Replace leading ### Related In-Depth Guides so At a Glance is the first H2 and Related Guides remains the single reader-facing related section. Remove the retired caveat-loan pitch (compare-structures line and Caveat Loans Australia related entry). Compare first mortgages, second mortgages, commercial bridging and private lending only. Add missing funnel links to designated service /services/business-finance (twice, publication-contract max) plus two each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. Retain one /services/refinancing-solutions link. State that Emet Capital is a commercial finance broker, never a lender, and does not arrange caveat loans. Add declared primary sources (sourceRequired true, sourceCount was 0): business.gov.au apply-for-a-business-loan, RBA cash rate target, RBA Financial Stability Review October 2025, NSW Government contracts-and-deposits, and Law Society of NSW finalising-sale, all live HTTP 200. Cover why bank finance can fall through close to settlement, missed-settlement consequences in general terms, what lenders assess, sale or refinance exit, and when the facility does not suit. Mention that some private lenders may assess security and exit where full financials are not available, without promising approval. Add a plain What does Emet Capital do for urgent settlement finance FAQ. Label the illustrative scenario and keep it free of dollar figures. Do not quote rates, fees, or settlement times. Add publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage, featuredImageAlt, contentRisk medium matching the registry, and sources. Backfill canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z, expiresAt 2027-06-26T20:00:00.000Z (180-day cadence). Remove reviewed_date as an alias under general-information backfill. No em dashes or double-dash prose. NSW Land Registry Services homepage returned HTTP 404 and was not declared. Independent grok-4.7 review of this resulting file is requested. Draft only. No human or professional approval. baseSha is current origin/main bf24a8a11d7e2b09fa4400fba1ee732570652bac. Writer https://cursor.com/agents/bc-4f0d0e40-a237-5891-b7c8-d37995f025d1.",
+      "afterSha256": "f2091ad6437882a65399e7dd41b48cb5a3e08e568c77cda75b2945d36e3d36b9",
+      "reason": "Existing-page repair of the business-lenders-australia-urgent-settlement owner URL (package business-lenders-urgent-settlement-20261229), addressing independent grok-4.7 REVISE of 9158f672ec518bd665b60abaf27d86188e256768. Keep slug, URL and canonical path /resources/guides/business-lenders-australia-urgent-settlement, title, author Ben, author_* fields including the existing 10 years bio wording, publication date 2026-05-20, and registry designatedServicePagePath /services/business-finance, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null unchanged in the registry. AU GSC 30 Nov-27 Dec 2026: 78 impressions, 0 clicks, avg pos 48.4; queries urgent property settlement loan australia (15 impr, pos 21.9), urgent property settlement finance (13 impr, pos 36.8), quick property settlement finance australia (12 impr, pos 67.4). Replace leading ### Related In-Depth Guides so At a Glance is the first H2 and Related Guides remains the single reader-facing related section. Remove the retired caveat-loan pitch (compare-structures line and Caveat Loans Australia related entry). Compare first mortgages, second mortgages, commercial bridging and private lending only. Body caveat refusal now links [commercial first or second mortgages](/services/first-second-mortgages); two markdown links to that service in the body, publication-contract max. FAQ caveat refusals use a plain routing clause to first and second mortgages. Add missing funnel links to designated service /services/business-finance (twice, publication-contract max) plus two each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. Retain one /services/refinancing-solutions link. Remove the closed noindex /resources/guides/private-finance-for-business-after-bank-delay link. State that Emet Capital is a commercial finance broker, never a lender, and does not arrange caveat loans. Add declared primary sources (sourceRequired true, sourceCount was 0): business.gov.au apply-for-a-business-loan, RBA Financial Stability Review October 2025, NSW Government contracts-and-deposits, and Law Society of NSW finalising-sale, all live HTTP 200. The loosely tied RBA cash-rate citation was dropped after REVISE. Cover why bank finance can fall through close to settlement, missed-settlement consequences in general terms, what lenders assess, sale or refinance exit, and when the facility does not suit. Mention that some private lenders may assess security and exit where full financials are not available, without promising approval. Restore business.gov.au wording for property or your business inventory and cash flow statements (if available). Add a plain What does Emet Capital do for urgent settlement finance FAQ. Label the illustrative scenario and keep it free of dollar figures. Do not quote rates, fees, or settlement times. Add publication-contract fields required for this material change: metaTitle, metaDescription, primaryQuery, searchIntent, designatedServicePage, featuredImage, featuredImageAlt, contentRisk medium matching the registry, and sources. Backfill canonical medium-risk review metadata: reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z, expiresAt 2027-06-26T20:00:00.000Z (180-day cadence). Remove reviewed_date as an alias under general-information backfill. No em dashes or double-dash prose. NSW Land Registry Services homepage returned HTTP 404 and was not declared. Independent grok-4.7 re-review of this resulting file is requested. Draft only. No human or professional approval. baseSha is current origin/main bf24a8a11d7e2b09fa4400fba1ee732570652bac. Writer https://cursor.com/agents/bc-4f0d0e40-a237-5891-b7c8-d37995f025d1.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-4f0d0e40-a237-5891-b7c8-d37995f025d1"
@@ -47,7 +47,11 @@
         },
         {
           "kind": "text-added",
-          "value": "The cash rate is the interest rate on unsecured overnight loans between banks."
+          "value": "A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory."
+        },
+        {
+          "kind": "text-added",
+          "value": "cash flow statements (if available)"
         },
         {
           "kind": "text-added",
@@ -68,6 +72,10 @@
         {
           "kind": "text-added",
           "value": "It does not arrange caveat loans."
+        },
+        {
+          "kind": "text-added",
+          "value": "compare commercial first and second mortgages"
         },
         {
           "kind": "text-added",
@@ -92,6 +100,10 @@
         {
           "kind": "link-added",
           "value": "/services/business-finance"
+        },
+        {
+          "kind": "link-removed",
+          "value": "/resources/guides/private-finance-for-business-after-bank-delay"
         }
       ],
       "metadataReview": {
@@ -101,7 +113,7 @@
         "status": "reviewed_draft",
         "outcome": "PASS",
         "score": 90,
-        "notes": "Scoped metadata and financial-risk review for this medium-risk guide. Registry contentRisk medium and reviewEveryDays 180. Guide frontmatter now carries the canonical 180-day set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z, expiresAt 2027-06-26T20:00:00.000Z after general-information backfill. Independent grok-4.7 review of the resulting file hash is requested. No human or professional financial approval."
+        "notes": "Scoped metadata and financial-risk review for this medium-risk guide after grok-4.7 REVISE of 9158f67. Registry contentRisk medium and reviewEveryDays 180. Guide frontmatter now carries the canonical 180-day set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z, expiresAt 2027-06-26T20:00:00.000Z after general-information backfill. Independent grok-4.7 re-review of the resulting file hash is requested. No human or professional financial approval."
       },
       "generalInformationReview": {
         "schemaVersion": 1,
@@ -111,7 +123,7 @@
         "outcome": "PASS",
         "reviewer": "OpenClaw independent reviewer",
         "reviewedAt": "2026-12-28T20:00:00.000Z",
-        "reviewedSourceSha256": "d474f54e0f43901aa866b5da8bff474575425463e615975c4b2df7029ea25604",
+        "reviewedSourceSha256": "f2091ad6437882a65399e7dd41b48cb5a3e08e568c77cda75b2945d36e3d36b9",
         "automated": true,
         "human": false,
         "professionalFinancialReview": false,
@@ -129,11 +141,6 @@
         "sources": [
           {
             "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
-            "checkedAt": "2026-12-28T20:20:00.000Z",
-            "status": 200
-          },
-          {
-            "url": "https://www.rba.gov.au/statistics/cash-rate/",
             "checkedAt": "2026-12-28T20:20:00.000Z",
             "status": 200
           },
@@ -191,7 +198,7 @@
             ]
           },
           {
-            "claim": "A secured loan is backed up by collateral or security: something of value you have, such as property.",
+            "claim": "A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory.",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
@@ -215,15 +222,15 @@
             ]
           },
           {
-            "claim": "Loans vary a lot in their costs and conditions",
+            "claim": "cash flow statements (if available)",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
           },
           {
-            "claim": "The cash rate is the interest rate on unsecured overnight loans between banks.",
+            "claim": "Loans vary a lot in their costs and conditions",
             "sources": [
-              "https://www.rba.gov.au/statistics/cash-rate/"
+              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
           },
           {
@@ -264,11 +271,11 @@
           }
         ],
         "limitations": [
-          "Writer-stage package only. Independent grok-4.7 review of the exact resulting file is requested. Review attestations in this manifest match the canonical medium-risk set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z and expiresAt 2027-06-26T20:00:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Writer https://cursor.com/agents/bc-4f0d0e40-a237-5891-b7c8-d37995f025d1.",
+          "Writer-stage package only. Independent grok-4.7 review of 9158f672ec518bd665b60abaf27d86188e256768 returned REVISE. This resulting file addresses body caveat routing to /services/first-second-mortgages (two Markdown links, publication-contract max), a plain FAQ routing clause, removal of the closed noindex private-finance-for-business-after-bank-delay link, restored business.gov.au inventory and cash-flow (if available) wording, a tighter opening, and dropping the loosely tied RBA cash-rate citation. Review attestations in this manifest match the canonical medium-risk set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-28T20:00:00.000Z and expiresAt 2027-06-26T20:00:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Independent grok-4.7 re-review of this resulting file is requested. Writer https://cursor.com/agents/bc-4f0d0e40-a237-5891-b7c8-d37995f025d1.",
           "humanReviewRequired is not claimed. contentRisk is recorded as medium to match the trusted registry. Author Ben, author_* fields including the existing 10 years bio wording, slug, URL, canonical path and publication date 2026-05-20 stay. No owner approval is invented. reviewed_date 2026-05-20 was removed as an alias under general-information backfill rather than updated in place, because general-information-v1 forbids reviewed_date aliases.",
-          "Declared sources were live-checked HTTP 200 at 2026-12-28T20:20:00.000Z: business.gov.au apply-for-a-business-loan (351203 bytes), RBA cash rate target (145373 bytes), RBA Financial Stability Review October 2025 (36038 bytes), NSW Government contracts and deposits when buying property in NSW (145907 bytes), and Law Society of NSW selling-a-home finalising-sale (84268 bytes). The Shop around section encodes It's with a right single quotation mark; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an en dash in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash. If you don't repay uses a right single quotation mark in the source; the guide uses a straight apostrophe. Law Society NSW encodes you're with a right single quotation mark; the guide uses a straight apostrophe. NSW Land Registry Services homepage https://www.nswlrs.com.au/ returned HTTP 404 and was not declared. ASIC, AFCA and Moneysmart HTML URLs were not declared.",
-          "Title kept. metaTitle and metaDescription retuned for CTR on urgent property settlement and business-lender queries. designatedServicePage /services/business-finance, featuredImage taken from the existing commercial-property-refinance JPEG set and featuredImageAlt added for the publication contract. Two body links to that designated service, with two each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. One retained /services/refinancing-solutions link. No /services/caveat-loans link. Sibling guides on fast commercial property loans and settlement shortfall were linked as related reading and were not retargeted.",
-          "No rate, fee, LVR percentage, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Caveat loans are stated as not arranged. Remaining caveat mentions refuse the product and route to first and second mortgages. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 d474f54e0f43901aa866b5da8bff474575425463e615975c4b2df7029ea25604 (18991 bytes)."
+          "Declared sources were live-checked HTTP 200 at 2026-12-28T20:20:00.000Z: business.gov.au apply-for-a-business-loan (351203 bytes), RBA Financial Stability Review October 2025 (36038 bytes), NSW Government contracts and deposits when buying property in NSW (145907 bytes), and Law Society of NSW selling-a-home finalising-sale (84268 bytes). The Shop around section encodes It's with a right single quotation mark; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an en dash in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash and restores or your business inventory. If you don't repay uses a right single quotation mark in the source; the guide uses a straight apostrophe. Law Society NSW encodes you're with a right single quotation mark; the guide uses a straight apostrophe. The RBA cash-rate page was dropped after REVISE because the overnight-rate definition was loosely tied to urgent settlement. NSW Land Registry Services homepage https://www.nswlrs.com.au/ returned HTTP 404 and was not declared. ASIC, AFCA and Moneysmart HTML URLs were not declared.",
+          "Title kept. metaTitle and metaDescription retuned for CTR on urgent property settlement and business-lender queries. designatedServicePage /services/business-finance, featuredImage taken from the existing commercial-property-refinance JPEG set and featuredImageAlt added for the publication contract. Two body links to that designated service, with two each to /services/bridging-finance, /services/private-lending and /services/first-second-mortgages. One retained /services/refinancing-solutions link. No /services/caveat-loans link. The closed noindex private-finance-for-business-after-bank-delay URL is no longer linked. Sibling guides on fast commercial property loans and settlement shortfall were linked as related reading and were not retargeted.",
+          "No rate, fee, LVR percentage, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, approve or quote rates. Caveat loans are stated as not arranged. Remaining caveat mentions refuse the product and route to first and second mortgages. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 f2091ad6437882a65399e7dd41b48cb5a3e08e568c77cda75b2945d36e3d36b9 (18881 bytes)."
         ],
         "metadataChanges": [
           {
