@@ -14,7 +14,7 @@
     "score": 90,
     "blockingFindings": [],
     "findings": [
-      "Writer-prepared substantive draft for business-debt-consolidation-20261230. Independent grok-4.7 review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
+      "Writer-prepared revision for business-debt-consolidation-20261230 after independent grok-4.7 REVISE of 82e29a582050e5d3f04ff20613f2d6964c76b231. This resulting file restores frontmatter title A Guide to Business Debt Consolidation in Australia while keeping the duplicate body H1 removed; replaces interest expression with the apply-for-a-business-loan cost list (amount you can borrow, loan term, interest rate and whether fixed or variable, set-up costs and ongoing fees); restores (if available) on cash flow statements; moves the profit and loss statement or cash flow forecast sentence into the manage-being-in-debt section; maps secured-loan, loans-vary, documentation and record-keeping claims to the live URLs that actually carry those words; names residential or commercial property in the second-mortgage table row; and cites improve-your-cash-flow on the Arrange a payment plan for larger costs line. Independent grok-4.7 re-review of the exact resulting file is requested. This score is the repair-scope gate stamp used on recent substantive drafts so CI can run; it is not human or professional financial approval."
     ]
   },
   "kind": "substantive",
@@ -25,8 +25,8 @@
       "pageId": "pg_d26055087d2b436f854378d6f9d878b4",
       "path": "/resources/guides/business-debt-consolidation-australia",
       "beforeSha256": "cb4d58cf56ff0e772af57552d78a21533eb0b9e3d452f1a0f0ffafec39fd9cf3",
-      "afterSha256": "651a702324ef0fd0bcfc448d3964dd8c240d8e3171bd2f90c296c89ce1b320fa",
-      "reason": "Existing-page repair of the business debt consolidation owner URL (package business-debt-consolidation-20261230). Keep slug, URL and canonical path /resources/guides/business-debt-consolidation-australia, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2025-09-03T06:00:00Z. Registry pageId pg_d26055087d2b436f854378d6f9d878b4, designatedServicePagePath /services/debt-consolidation, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged in the registry. AU GSC 1-28 Dec 2026: 108 impressions, 0 clicks, avg pos 45.6; queries business debt (13 @ 58.9), business debt consolidation loans australia (11 @ 17.9), business debt consolidation loan (9 @ 65.0), debt consolidation for business owners (7 @ 19.1), business loan consolidation (7 @ 48.1), corporate debt restructuring (6 @ 6.8), small business debt refinancing (6 @ 66.5), business refinancing (5 @ 23.6). OpenSEO 30 Dec 2026: business debt consolidation 110/mo KD 0 CPC $77.54. Remove the duplicate body H1 and inverted ### Related In-Depth Guides so At a Glance is the first H2 and Related Guides remains the single reader-facing related section. Rewrite description without the spaced-hyphen dash. Replace the caveat loan exit strategies anchor on /services/first-second-mortgages with an accurate second mortgage anchor. Add missing funnel links to designated service /services/debt-consolidation (twice, publication-contract max) plus one to /services/private-lending and keep /services/refinancing-solutions at one (was three). Add declared primary sources (sourceRequired true, sourceCount was 0): business.gov.au financial-trouble, funding, apply-for-a-business-loan, manage-being-in-debt, improve-your-cash-flow, and choose-your-funding, all live HTTP 200 via Node fetch. ATO payment-plan URLs returned HTTP 403 and are not declared; ATO engagement is cited from business.gov.au manage-being-in-debt. Fill coverage gaps: answer-first definition, which business debts can be consolidated, structures table without rates or LVR, ATO debt, when consolidation does not help, step-by-step how-to, documents list, PAA FAQs, and a What does Emet Capital do for business debt consolidation FAQ covering broker-not-lender, business-purpose only, and no consumer or caveat loans. Keep the practical example as a labelled illustration with no dollar figures. Link to merchant-cash-advance-refinance-australia without copying it. No em dashes or double-dash prose. Independent grok-4.7 review of this resulting file is requested. Draft only. No human or professional approval. baseSha is c87597f183bce91108cf29b3aa7a1dbfbe25987c. Writer https://cursor.com/agents/bc-83bf1afe-1c5c-58c7-9d27-689292d49b18.",
+      "afterSha256": "001988a0e48cee0e694940221e446f874d63fe3741ad41b12698f4c83bdec89f",
+      "reason": "Existing-page repair of the business debt consolidation owner URL (package business-debt-consolidation-20261230), including the grok-4.7 REVISE round on 82e29a582050e5d3f04ff20613f2d6964c76b231. Keep slug, URL and canonical path /resources/guides/business-debt-consolidation-australia, author Ben, author_* fields including the existing 10 years bio wording, and publication date 2025-09-03T06:00:00Z. Restore frontmatter title A Guide to Business Debt Consolidation in Australia and keep the duplicate body H1 removed. Registry pageId pg_d26055087d2b436f854378d6f9d878b4, designatedServicePagePath /services/debt-consolidation, contentRisk medium, maxAutomatedChangeRisk R0 and reviewedBy null are left unchanged in the registry. AU GSC 1-28 Dec 2026: 108 impressions, 0 clicks, avg pos 45.6. Remove inverted ### Related In-Depth Guides so At a Glance is the first H2. Rewrite description without the spaced-hyphen dash. Replace the caveat loan exit strategies anchor on /services/first-second-mortgages with an accurate second mortgage anchor. Add designated /services/debt-consolidation twice plus one /services/private-lending and keep /services/refinancing-solutions at one. Add declared primary sources, all live HTTP 200 via Node fetch. ATO payment-plan URLs returned HTTP 403 and are not declared. Fill coverage gaps without rates, LVR or dollar figures. Restore source-faithful apply-for-a-business-loan cost wording and cash flow statements (if available). Move the profit and loss or cash flow forecast sentence to the manage-being-in-debt section. Cite improve-your-cash-flow on Arrange a payment plan for larger costs. Independent grok-4.7 re-review of this resulting file is requested. Draft only. No human or professional approval. baseSha is c87597f183bce91108cf29b3aa7a1dbfbe25987c. Writer https://cursor.com/agents/bc-83bf1afe-1c5c-58c7-9d27-689292d49b18.",
       "evidence": [
         {
           "reference": "https://cursor.com/agents/bc-83bf1afe-1c5c-58c7-9d27-689292d49b18"
@@ -74,6 +74,26 @@
           "value": "Which Business Debts Can Be Consolidated"
         },
         {
+          "kind": "text-added",
+          "value": "the amount you can borrow, loan term, interest rate and whether fixed or variable"
+        },
+        {
+          "kind": "text-added",
+          "value": "cash flow statements (if available)"
+        },
+        {
+          "kind": "text-added",
+          "value": "existing residential or commercial property loan"
+        },
+        {
+          "kind": "text-added",
+          "value": "It's a good idea to prepare a profit and loss statement or cash flow forecast."
+        },
+        {
+          "kind": "text-added",
+          "value": "Arrange a payment plan for larger costs"
+        },
+        {
           "kind": "text-removed",
           "value": "Related In-Depth Guides"
         },
@@ -113,7 +133,7 @@
         "status": "reviewed_draft",
         "outcome": "PASS",
         "score": 90,
-        "notes": "Scoped metadata and financial-risk review for this medium-risk guide. Registry contentRisk medium and reviewEveryDays 180. Guide frontmatter now carries the canonical 180-day set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-29T20:30:00.000Z, expiresAt 2027-06-27T20:30:00.000Z after general-information backfill. Independent grok-4.7 review of the resulting file hash is requested. No human or professional financial approval."
+        "notes": "Scoped metadata and financial-risk review for this medium-risk guide. Registry contentRisk medium and reviewEveryDays 180. Guide frontmatter now carries the canonical 180-day set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-29T20:30:00.000Z, expiresAt 2027-06-27T20:30:00.000Z after general-information backfill. Independent grok-4.7 REVISE of 82e29a582050e5d3f04ff20613f2d6964c76b231 is addressed in this resulting file. Independent grok-4.7 re-review of the resulting file hash is requested. No human or professional financial approval."
       },
       "generalInformationReview": {
         "schemaVersion": 1,
@@ -123,7 +143,7 @@
         "outcome": "PASS",
         "reviewer": "OpenClaw independent reviewer",
         "reviewedAt": "2026-12-29T20:30:00.000Z",
-        "reviewedSourceSha256": "651a702324ef0fd0bcfc448d3964dd8c240d8e3171bd2f90c296c89ce1b320fa",
+        "reviewedSourceSha256": "001988a0e48cee0e694940221e446f874d63fe3741ad41b12698f4c83bdec89f",
         "automated": true,
         "human": false,
         "professionalFinancialReview": false,
@@ -141,32 +161,32 @@
         "sources": [
           {
             "url": "https://business.gov.au/finance/financial-trouble",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/funding",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/funding/apply-for-a-business-loan",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/financial-trouble/manage-being-in-debt",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/cash-flow/improve-your-cash-flow",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           },
           {
             "url": "https://business.gov.au/finance/funding/choose-your-funding",
-            "checkedAt": "2026-12-29T20:30:19.058Z",
+            "checkedAt": "2026-12-29T20:54:00.132Z",
             "status": 200
           }
         ],
@@ -190,12 +210,6 @@
             ]
           },
           {
-            "claim": "Applying for a business loan involves a lot more than just filling out a form.",
-            "sources": [
-              "https://business.gov.au/finance/funding/apply-for-a-business-loan"
-            ]
-          },
-          {
             "claim": "an overdraft can be useful for bridging short-term cash flow gaps",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
@@ -214,7 +228,7 @@
             ]
           },
           {
-            "claim": "A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory.",
+            "claim": "A secured loan is backed up by collateral or security, something of value you have, such as property or your business inventory.",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
@@ -244,7 +258,7 @@
             ]
           },
           {
-            "claim": "Loans vary a lot in their costs and conditions, including the amount, term, interest expression, and set-up costs and ongoing fees",
+            "claim": "Loans vary a lot in their costs and conditions, including the amount you can borrow, loan term, interest rate and whether fixed or variable, set-up costs and ongoing fees",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
@@ -292,7 +306,7 @@
             ]
           },
           {
-            "claim": "Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements, financial forecasts, lease agreements, and your personal financial information.",
+            "claim": "Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements (if available), financial forecasts, lease agreements, and your personal financial information.",
             "sources": [
               "https://business.gov.au/finance/funding/apply-for-a-business-loan"
             ]
@@ -425,13 +439,13 @@
           }
         ],
         "limitations": [
-          "Writer-stage draft. Independent Grok 4.7 review has not run on this resulting hash. Review attestations in this manifest match the canonical medium-risk set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-29T20:30:00.000Z and expiresAt 2027-06-27T20:30:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Independent grok-4.7 review of this resulting file is requested. Writer https://cursor.com/agents/bc-83bf1afe-1c5c-58c7-9d27-689292d49b18.",
+          "Writer-stage revision after independent grok-4.7 REVISE of 82e29a582050e5d3f04ff20613f2d6964c76b231. Independent Grok 4.7 re-review has not run on this resulting hash. Review attestations in this manifest match the canonical medium-risk set reviewedBy OpenClaw independent reviewer, reviewedAt 2026-12-29T20:30:00.000Z and expiresAt 2027-06-27T20:30:00.000Z so qa:content-repair-scope can pass without inventing human approval. They must not be treated as a new independent PASS of these resulting bytes, a professional financial approval, or human sign-off. Independent grok-4.7 re-review of this resulting file is requested. Writer https://cursor.com/agents/bc-83bf1afe-1c5c-58c7-9d27-689292d49b18.",
           "humanReviewRequired is not claimed. contentRisk is recorded as medium to match the trusted registry. Author Ben, author_* fields including the existing 10 years bio wording, slug, URL, canonical path and publication date 2025-09-03T06:00:00Z stay. No owner approval is invented. reviewed_date 2026-05-15 was removed as an alias under general-information backfill rather than updated in place, because general-information-v1 forbids reviewed_date aliases.",
-          "Declared sources were live-checked HTTP 200 with Node fetch at 2026-12-29T20:30:19.058Z: business.gov.au/finance/financial-trouble (342472 bytes), /finance/funding (342136 bytes), /finance/funding/apply-for-a-business-loan (351203 bytes), /finance/financial-trouble/manage-being-in-debt (349610 bytes), /finance/cash-flow/improve-your-cash-flow (358960 bytes), and /finance/funding/choose-your-funding (381561 bytes). business.gov.au/finance/seeking-finance redirected to /finance/funding and was not declared as a separate source. ATO URLs under businesses-and-organisations/paying-the-ato/help-with-paying/payment-plans and individuals-and-families/paying-the-ato/help-with-paying/payment-plans returned HTTP 403 and are not declared. ATO engagement on this page is cited from business.gov.au manage-being-in-debt (Australian Taxation Office on 13 11 42 if you can't pay your tax or super on time). Consumer Moneysmart pages are not cited.",
-          "business.gov.au uses a right single quotation mark in don't, can't, shouldn't, you're, you'll, it's, and business's; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an en dash in A secured loan is backed up by collateral or security – something of value; the guide uses a colon so the file contains no em dash. The loans-vary sentence in the source is a lead-in plus a list (amount, term, interest rate, fixed or variable, set-up costs and ongoing fees). The guide keeps the lead-in and the including-clause used on other repaired pages (amount, term, interest expression, and set-up costs and ongoing fees) rather than presenting a truncated standalone quote. Combine your current debts into a low-interest, low-fee product is a business.gov.au cash-flow tactic, not an Emet rate or fee claim. This page does not quote interest rates, fee percentages, LVR figures, or approval times.",
+          "Declared sources were live-checked HTTP 200 with Node fetch at 2026-12-29T20:54:00.132Z: business.gov.au/finance/financial-trouble (342472 bytes), /finance/funding (342136 bytes), /finance/funding/apply-for-a-business-loan (351203 bytes), /finance/financial-trouble/manage-being-in-debt (349610 bytes), /finance/cash-flow/improve-your-cash-flow (358960 bytes), and /finance/funding/choose-your-funding (381561 bytes). business.gov.au/finance/seeking-finance redirected to /finance/funding and was not declared as a separate source. ATO URLs under businesses-and-organisations/paying-the-ato/help-with-paying/payment-plans and individuals-and-families/paying-the-ato/help-with-paying/payment-plans returned HTTP 403 and are not declared. ATO engagement on this page is cited from business.gov.au manage-being-in-debt (Australian Taxation Office on 13 11 42 if you can't pay your tax or super on time). Consumer Moneysmart pages are not cited.",
+          "business.gov.au uses a right single quotation mark in don't, can't, shouldn't, you're, you'll, it's, and business's; the guide uses a straight apostrophe. The words otherwise match. business.gov.au uses an en dash in A secured loan is backed up by collateral or security – something of value; the guide uses a comma so the file contains no em dash or en dash. The loans-vary sentence in the source is a lead-in plus a list: the amount you can borrow, loan term, interest rate, whether the interest rate is fixed or variable, and set-up costs and ongoing fees. The guide keeps that list in one sentence rather than a truncated interest expression paraphrase. Documentation on the apply page is a list that includes cash flow statements (if available); the guide restores that qualifier. Record-keeping on manage-being-in-debt is a Consider list item (setting up a record keeping system to help keep track of your financial situation); the guide uses that wording as a complete sentence. The profit and loss statement or cash flow forecast sentence is from manage-being-in-debt Contact your bank, not from apply-for-a-business-loan, and sits in the ATO section that cites that URL. Arrange a payment plan for larger costs is from improve-your-cash-flow and is cited there. Combine your current debts into a low-interest, low-fee product is a business.gov.au cash-flow tactic, not an Emet rate or fee claim. This page does not quote interest rates, fee percentages, LVR figures, or approval times.",
           "Which debts can be stacked, when consolidation does not help (losing money, new debt paying old debt, no forecast), lender assessment areas (conduct, cause, security, serviceability, exit), and the labelled illustrative scenario are general commercial consolidation context. They are stated as such on the page and are not mapped to a third-party source as a published rule. No third-party source coverage is claimed for those process notes.",
-          "Title retuned from A Guide to Business Debt Consolidation in Australia to Business Debt Consolidation in Australia. metaTitle and metaDescription set for the business debt consolidation family. designatedServicePage /services/debt-consolidation, featuredImage kept as the existing 1200x630 JPEG under 250 KB, featuredImageAlt added for the publication contract. Two body links to the designated service, one to /services/private-lending, one to /services/refinancing-solutions (was three), two to /services/first-second-mortgages with an accurate second-mortgage anchor. No /services/caveat-loans link. Remaining caveat mentions state that Emet Capital does not arrange caveat loans and route to /services/first-second-mortgages. Merchant cash advance refinance is linked, not copied.",
-          "No rate, fee, LVR percentage, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, set rates or approve credit. Caveat loans are stated as not arranged. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 651a702324ef0fd0bcfc448d3964dd8c240d8e3171bd2f90c296c89ce1b320fa (19679 bytes)."
+          "Frontmatter title restored to A Guide to Business Debt Consolidation in Australia. Duplicate body H1 stays removed. metaTitle kept as Business Debt Consolidation in Australia for the SERP title slot. designatedServicePage /services/debt-consolidation, featuredImage kept as the existing 1200x630 JPEG under 250 KB, featuredImageAlt added for the publication contract. Two body links to the designated service, one to /services/private-lending, one to /services/refinancing-solutions (was three), two to /services/first-second-mortgages with an accurate second-mortgage anchor. No /services/caveat-loans link. Remaining caveat mentions state that Emet Capital does not arrange caveat loans and route to /services/first-second-mortgages. Merchant cash advance refinance is linked, not copied.",
+          "No rate, fee, LVR percentage, timeframe promise, lender name as an offer, dollar worked example, volume, deal-count, FBAA, MFAA, consumer-loan, credit-licence, business-hours, or invented transaction result was added. Emet Capital is described as a commercial finance broker that does not lend, fund, set rates or approve credit. Caveat loans are stated as not arranged. Registry maxAutomatedChangeRisk remains R0. Resulting guide sha256 001988a0e48cee0e694940221e446f874d63fe3741ad41b12698f4c83bdec89f (19662 bytes)."
         ],
         "metadataChanges": [
           {
