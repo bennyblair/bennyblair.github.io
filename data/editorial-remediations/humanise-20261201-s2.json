@@ -17,12 +17,18 @@
     {
       "sourcePath": "src/content/guides/bas-debt-finance-for-australian-businesses.md",
       "beforeSha256": "83d1d6aeae4cc4c0147987bd9a8ce7e497e1fa423b010853e49545821bc4fce1",
-      "afterSha256": "590b6e61e2763d9e3200ac8542ad31ed7bc232d595b8abfe04288231f0b72fe6"
+      "afterSha256": "590b6e61e2763d9e3200ac8542ad31ed7bc232d595b8abfe04288231f0b72fe6",
+      "successorSha256": [
+        "12a75c47dcf0cb7f9fac6242f8f1b5dede9313cc08be7fed0ffeac641f9dd40b"
+      ]
     },
     {
       "sourcePath": "src/content/guides/business-acquisition-finance-australia.md",
       "beforeSha256": "58f4930b891741c0182c46cf8d92235027d20657e5fc2be51bb8ff26ca628637",
-      "afterSha256": "dea3a2436864ad4e7cdfb7432b354d82e584a1b8623cd66cff5b04e0e7c5a3a3"
+      "afterSha256": "dea3a2436864ad4e7cdfb7432b354d82e584a1b8623cd66cff5b04e0e7c5a3a3",
+      "successorSha256": [
+        "bb4d0b8c00bd923e3650866959d4e4a1ade608173f997f5a4e9b487729ca3ea0"
+      ]
     },
     {
       "sourcePath": "src/content/guides/business-lenders-australia-urgent-settlement.md",
@@ -37,7 +43,10 @@
     {
       "sourcePath": "src/content/guides/commercial-mortgage-broker-regional-property-finance.md",
       "beforeSha256": "8a3abb46f18f18a0c0ddd173f0039dbed2a5a7e88831a04cd9bf8fc0f36a8dce",
-      "afterSha256": "c740da23b6df835ce6270594f221d21449aea3a2909f97a58cf8d2a70abf27c2"
+      "afterSha256": "c740da23b6df835ce6270594f221d21449aea3a2909f97a58cf8d2a70abf27c2",
+      "successorSha256": [
+        "b5f92a425a65f84e1b5490ea2912f8480c75ed341b810d3f912093fa8027b39f"
+      ]
     },
     {
       "sourcePath": "src/content/guides/commercial-property-investor-loan-checklist.md",
@@ -57,7 +66,10 @@
     {
       "sourcePath": "src/content/guides/construction-finance-australia-complete-guide.md",
       "beforeSha256": "3faf8ad5ee42f27537f9da796f8b8f9003d37d9b2120ba5bc78ed273e1f709b2",
-      "afterSha256": "8c653550b9c0b766ae872e36849e9b364bb2a6c5de82d82b36c1f29f4e196c53"
+      "afterSha256": "8c653550b9c0b766ae872e36849e9b364bb2a6c5de82d82b36c1f29f4e196c53",
+      "successorSha256": [
+        "b086f32fff693e30ca10371bf3f4f6c4848bfe106309ded8b5a49f2ee2b71bda"
+      ]
     },
     {
       "sourcePath": "src/content/guides/cross-collateralised-commercial-property-refinance-australia.md",
@@ -77,7 +89,10 @@
     {
       "sourcePath": "src/content/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow.md",
       "beforeSha256": "af54ea3f05c9a1b09a441ae49ddcc725f92457c8d45dd2515081e54ef947d5dd",
-      "afterSha256": "510112dd0fb4023a6df5b46cd9c7bebc5a209c8c7310d4fc37dd2da9ff183a90"
+      "afterSha256": "510112dd0fb4023a6df5b46cd9c7bebc5a209c8c7310d4fc37dd2da9ff183a90",
+      "successorSha256": [
+        "d2baa1b32bc220df3157bcc820486c30bfe1e61c4f102b70a5f4e8504b2b1b3f"
+      ]
     },
     {
       "sourcePath": "src/content/guides/medical-fitout-finance-in-australia-funding-clinics-dental-practices-and-specialist-rooms.md",
@@ -92,37 +107,58 @@
     {
       "sourcePath": "src/content/guides/ppsr-security-for-business-loans-what-borrowers-need-to-know.md",
       "beforeSha256": "111d678d776e247642e193e4215dc62a445d6f40263775a1a0f63c03e517941f",
-      "afterSha256": "5d62dc4d5efc5f660eb0e8a25820ce937e36ca8199c245142f85090564e5b70e"
+      "afterSha256": "5d62dc4d5efc5f660eb0e8a25820ce937e36ca8199c245142f85090564e5b70e",
+      "successorSha256": [
+        "2dcdf8a041510b08e2f4f369ebc647fabcc960536ac46e261ebecb802ba5396b"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-commercial-loans-for-smes.md",
       "beforeSha256": "6061182c48d37430fe5ef35b0aa795f4a5d32de10ed6c314354b87022f675c89",
-      "afterSha256": "dab4904438799d64b68b2f41b7fe699096316790dc82d1063748ca2475ec9993"
+      "afterSha256": "dab4904438799d64b68b2f41b7fe699096316790dc82d1063748ca2475ec9993",
+      "successorSha256": [
+        "6400464ae7b201e30552728df0f6238a1f7b86cf645a90b298753e98c4345b40"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md",
       "beforeSha256": "0503398b5b53a8087d5a0916729c5e5e4cfc152703b42bfc56c6207ad430896f",
-      "afterSha256": "6bb90027de26f5359d6a4c7cda1a9e660d3e8dd75e8d67bc15f18f1e7171f61d"
+      "afterSha256": "6bb90027de26f5359d6a4c7cda1a9e660d3e8dd75e8d67bc15f18f1e7171f61d",
+      "successorSha256": [
+        "5c7c0f42d469c140daca3f62e912f023d8b42dcecc0224e8963d4b64afbeebed"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-mortgage-lending-commercial-borrowers.md",
       "beforeSha256": "458c5e588bcf44f5c16f2f12fcaa2f895b6a9cf382f4c1a81aa0e71076841790",
-      "afterSha256": "aaabd0a9dbd5f26addb87770b635af29ed4d202c7441b00952311730398e846c"
+      "afterSha256": "aaabd0a9dbd5f26addb87770b635af29ed4d202c7441b00952311730398e846c",
+      "successorSha256": [
+        "e5e17d0ae1198c857cf0b638ff9a5e5ccd241b23d42380d18e3ac5cc50fd5e91"
+      ]
     },
     {
       "sourcePath": "src/content/guides/progress-claim-finance-for-stalled-fitouts-and-construction-projects-in-australia.md",
       "beforeSha256": "6a05e00e00c74309890de831d2afab751231da6782e4f16664748b7ee17bddee",
-      "afterSha256": "468260efad3bb71b9da2e6f0640e9143a06b1a9fbc7e729184fd08429cf17462"
+      "afterSha256": "468260efad3bb71b9da2e6f0640e9143a06b1a9fbc7e729184fd08429cf17462",
+      "successorSha256": [
+        "0ba50c5b35125eba6e87c8b37c88cbef31dd86dbde817fae9cc15de9f58320e6"
+      ]
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-application-checklist-australia.md",
       "beforeSha256": "827b71596aa267772eda8b36ce1624e182ff263b648c667006505a88ad31bf57",
-      "afterSha256": "def44dab270c4bc3feeae8f3dd50ace314bdcda6047e4d0f3c5a8c56e1873f52"
+      "afterSha256": "def44dab270c4bc3feeae8f3dd50ace314bdcda6047e4d0f3c5a8c56e1873f52",
+      "successorSha256": [
+        "64e9c9c99510328a9396744c30708f215f34284e787080ec646105288d3620a7"
+      ]
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-business-loan-bank-consent-delay-australia.md",
       "beforeSha256": "56c1ab2e873d480fd91c8f7e25f810a02c1acf2d5012ae1f91bd1c10ea21341e",
-      "afterSha256": "6a02f0c225e6de051709eaa1d2aba2d09b4941a3072678a1f4ff09ab0a266a17"
+      "afterSha256": "6a02f0c225e6de051709eaa1d2aba2d09b4941a3072678a1f4ff09ab0a266a17",
+      "successorSha256": [
+        "8f12ee6be669467e0098d24634ebafd9977694620a1aa8ed4090aabea2f818eb"
+      ]
     },
     {
       "sourcePath": "src/content/guides/trade-finance-for-businesses-with-bad-credit-in-australia.md",
@@ -142,7 +178,10 @@
     {
       "sourcePath": "src/content/guides/working-capital-finance-government-contracts-australia.md",
       "beforeSha256": "146d9157967ad8ee7a18ac202417b175057759ff4e61a6125328a4eb69000211",
-      "afterSha256": "0d6fb024ea1dc8cd8ede1b2b6559937b3f610ad467a222ef73f6ceb4b9ea4dda"
+      "afterSha256": "0d6fb024ea1dc8cd8ede1b2b6559937b3f610ad467a222ef73f6ceb4b9ea4dda",
+      "successorSha256": [
+        "9acdd76d9a97e90310d941a8719a94764eb2da28b2db1d920abbf76bf417e32d"
+      ]
     },
     {
       "sourcePath": "src/content/guides/debtor-finance-vs-trade-finance-in-australia.md",
@@ -157,7 +196,10 @@
     {
       "sourcePath": "src/content/guides/mezzanine-finance-australia-complete-guide.md",
       "beforeSha256": "de0b27add3fe1be638688c945244731f31e977a149cba38292ba4b81c0581240",
-      "afterSha256": "5c71a69318b0cbdd149de933dd635a4a8073fd8ce44c2f7b221afff00155a233"
+      "afterSha256": "5c71a69318b0cbdd149de933dd635a4a8073fd8ce44c2f7b221afff00155a233",
+      "successorSha256": [
+        "75e6cc3b3a6954a786d1143f63ca3a215450f9bea7d02928ba27b89e5b0dd73e"
+      ]
     },
     {
       "sourcePath": "src/content/guides/office-property-loans-financing-commercial-workspace.md",
@@ -167,7 +209,10 @@
     {
       "sourcePath": "src/content/guides/private-mortgage-lenders-australia-directory.md",
       "beforeSha256": "036d3122a2b518d32748f9c6e9a579c2ada2ab5370ed56e8fc718064e63d3944",
-      "afterSha256": "78d1e45f1da103226c3edd7fe650558520e956bba23e2637ba705e1d18418432"
+      "afterSha256": "78d1e45f1da103226c3edd7fe650558520e956bba23e2637ba705e1d18418432",
+      "successorSha256": [
+        "f0b831f90ed5b415dde4c412755459460465f267e2c89923961696ae9c68a0b4"
+      ]
     },
     {
       "sourcePath": "src/content/guides/property-development-loans-complete-funding-guide.md",
