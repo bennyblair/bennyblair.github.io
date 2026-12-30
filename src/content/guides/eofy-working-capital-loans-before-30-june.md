@@ -27,9 +27,9 @@ The practical question is not simply “can we get funding before EOFY?” It is
 
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main guide to short-term business cash-flow funding.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: useful when EOFY pressure comes from several repayment obligations.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: compare payment arrangements with finance for tax timing gaps.
-- **[Supplier Deposit Finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia)**: relevant when stock or import deposits are the main cash-flow issue.
-- **[Payroll Tax Debt Finance](/resources/guides/payroll-tax-debt-finance-australia)**: covers state payroll tax arrears and payment-arrangement considerations.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: compare payment arrangements with finance for tax timing gaps.
+- **[Supplier Deposit Finance](/services/working-capital)**: relevant when stock or import deposits are the main cash-flow issue.
+- **[Payroll Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: covers state payroll tax arrears and payment-arrangement considerations.
 - **[Asset-Backed Lending and Asset Finance](/resources/guides/asset-backed-lending-and-asset-finance)**: compare property, equipment, receivables, and other security-backed structures.
 
 ## At a Glance
@@ -103,7 +103,7 @@ There is no single “EOFY loan” product that suits every business. The right 
 | Secured business loan | Larger amount, property or asset security, and clear exit. | Security increases consequences if repayment fails. |
 | Payment arrangement | Tax authority or supplier is willing to structure time. | May not solve broader cash-flow stress. |
 
-For equipment purchases, compare this guide with [equipment finance and leasing](/resources/guides/equipment-finance-and-leasing-australia). For tax-driven timing pressure, read [ATO payment plan vs business finance](/resources/guides/ato-payment-plan-vs-business-finance-australia) before assuming finance is the right first move.
+For equipment purchases, compare this guide with [equipment finance and leasing](/resources/guides/equipment-finance-and-leasing-australia). For tax-driven timing pressure, read [ATO payment plan vs business finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) before assuming finance is the right first move.
 
 ## Broker File Example: EOFY Cash-Flow Gap
 

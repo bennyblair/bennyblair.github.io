@@ -3,7 +3,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { HUMANISE_ALLOWED_WORD_SET } from "./humanise-allowed-words.mjs";
-import { isInternalLinkOnlyChange } from "./content-change-policy.mjs";
+import { isExactNoindexFrontmatterChange, isInternalLinkOnlyChange } from "./content-change-policy.mjs";
 
 export const HUMANISE_PACKAGE_ID = "humanise-20261201";
 export const HUMANISE_SCHEMA_VERSION = 1;
@@ -290,7 +290,12 @@ export function isHumaniseFileSupersededByContentRepair(currentHash, file = {}, 
 export function isHumaniseFileLinkOnlySuccessor(contents, file = {}, options = {}) {
   const appliedContents = options.appliedContents;
   if (typeof appliedContents !== "string") return false;
-  if (!isInternalLinkOnlyChange(appliedContents, contents)) return false;
+  if (
+    !isInternalLinkOnlyChange(appliedContents, contents)
+    && !isExactNoindexFrontmatterChange(appliedContents, contents)
+  ) {
+    return false;
+  }
   const { appliedContents: _ignored, ...baseOptions } = options;
   const baseState = classifyHumaniseFileBytes(appliedContents, file, baseOptions);
   return baseState === "applied" || baseState === "pending" || baseState === "superseded";

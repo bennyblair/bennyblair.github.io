@@ -122,7 +122,7 @@ Covenants are not just administrative details. A covenant breach can give a lend
 
 For small business borrowers, the most practical covenants are often simple conduct conditions. These may include keeping tax lodgements current, maintaining insurance, providing management accounts, and not creating new security without consent.
 
-A borrower using finance to clear tax arrears should compare the terms with the [ATO payment plan vs business finance](/resources/guides/ato-payment-plan-vs-business-finance-australia) framework before deciding whether external debt actually improves the position.
+A borrower using finance to clear tax arrears should compare the terms with the [ATO payment plan vs business finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) framework before deciding whether external debt actually improves the position.
 
 ## When To Use a Short-Term Business Loan
 

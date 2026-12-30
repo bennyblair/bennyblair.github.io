@@ -42,7 +42,7 @@ A BAS debt can become urgent because GST, PAYG withholding, and other activity s
 
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating cash flow.
 - **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: broader finance context for ATO liabilities.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: comparing payment arrangements and external funding.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: comparing payment arrangements and external funding.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring multiple business debts.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender appetite when timing is compressed.
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: property-backed funding behind an existing mortgage.
@@ -70,7 +70,7 @@ BAS debt finance can make sense where the business is commercially viable but ti
 
 The lender will usually want to see that finance improves the position rather than simply delaying a bigger problem. A clean file explains how the debt arose, what changed, what the business can afford, and how the facility will be repaid.
 
-If the issue is broader ATO pressure, compare [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) and [ATO payment plan vs business finance](/resources/guides/ato-payment-plan-vs-business-finance-australia). If the issue is ordinary working capital, start with [working capital loans](/resources/guides/working-capital-loans-for-smes).
+If the issue is broader ATO pressure, compare [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) and [ATO payment plan vs business finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners). If the issue is ordinary working capital, start with [working capital loans](/resources/guides/working-capital-loans-for-smes).
 
 ## When It Is Usually A Poor Fit
 
@@ -78,7 +78,7 @@ BAS debt finance is usually a poor fit when the business has not lodged activity
 
 It is also risky where the borrower is under director penalty pressure, has legal demands, or faces insolvency concerns. Those situations need professional advice. Finance may form part of a plan, but it should not replace advice from an accountant, solicitor, or insolvency specialist.
 
-Where multiple debts are already stacked together, read [business debt consolidation](/resources/guides/business-debt-consolidation-australia) before adding a short-term facility. For payroll-related tax pressure, see [payroll tax debt finance](/resources/guides/payroll-tax-debt-finance-australia).
+Where multiple debts are already stacked together, read [business debt consolidation](/resources/guides/business-debt-consolidation-australia) before adding a short-term facility. For payroll-related tax pressure, see [payroll tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners).
 
 ## How Lenders Assess A BAS Debt File
 
@@ -155,12 +155,12 @@ Before seeking terms, prepare the file around the ATO position and the future ca
 6. Confirm whether security is available through property, receivables, equipment, or other assets.
 7. Map how future BAS obligations will be met after the facility starts.
 
-If the business has already had bank issues, read [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) before sending the same weak file to another lender.
+If the business has already had bank issues, read [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) before sending the same weak file to another lender.
 
 ## Related Guides
 
 - **[ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: broader tax-debt funding context.
-- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)**: comparison of payment plans and external funding.
+- **[ATO Payment Plan vs Business Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)**: comparison of payment plans and external funding.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: cash-flow finance for trading businesses.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: consolidating multiple business obligations.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: lender-pathway comparison for non-standard files.
@@ -192,6 +192,6 @@ Emet Capital helps eligible business borrowers package the ATO and cash-flow sto
 
 ## Related decision guides
 
-- [ATO tax-debt disclosure and credit reporting](/resources/guides/ato-tax-debt-disclosure-credit-reporting-finance-australia)
+- [ATO tax-debt disclosure and credit reporting](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

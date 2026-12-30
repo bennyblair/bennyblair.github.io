@@ -79,7 +79,7 @@ Lenders usually assess the contract evidence, receivables quality, borrower cond
 | Security | Whether receivables, equipment, property, or other assets support the facility. |
 | Exit strategy | Retention release, project receipts, refinance, asset sale, or operating cash flow. |
 
-A clean file explains the retention story before the lender asks. If the file involves a stalled project, read [construction completion finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled) for the additional evidence lenders may require.
+A clean file explains the retention story before the lender asks. If the file involves a stalled project, read [construction completion finance](/resources/guides/construction-finance-australia-complete-guide) for the additional evidence lenders may require.
 
 ## Finance Options Builders May Compare
 
@@ -147,7 +147,7 @@ If the pressure relates to a broader cash-flow stack, compare [line of credit, w
 
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: operating cash-flow funding for commercial borrowers.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding linked to receivables.
-- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)**: funding context for stalled or incomplete projects.
+- **[Construction Completion Finance](/resources/guides/construction-finance-australia-complete-guide)**: funding context for stalled or incomplete projects.
 - **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring pressure from multiple obligations.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing lender pathways where timing and documents matter.
 

@@ -1145,6 +1145,24 @@ test("classifyHumaniseFileBytes returns applied, pending, or drift from recorded
   assert.equal(classifyHumaniseFileBytes(after, { sourcePath: GUIDE }, isolated), "unknown");
 });
 
+test("exact noindex successor of afterSha256 is link-only, not unmanifested drift", () => {
+  const { after, otherAfter } = appliedFixture();
+  const file = hashedFile(GUIDE, sourceWith(APPLIED_FROM), after);
+  const noindexed = after.replace(
+    "---\n",
+    "---\nnoindex: true\nindexingReason: \"pruned-low-value-20261230\"\n",
+  );
+  assert.equal(
+    classifyHumaniseFileBytes(noindexed, file, { contentRepairs: [], appliedContents: after }),
+    "link-only",
+  );
+  assert.equal(classifyHumaniseFileBytes(noindexed, file, { contentRepairs: [] }), "drift");
+  assert.equal(
+    classifyHumaniseFileBytes(noindexed, file, { contentRepairs: [], appliedContents: otherAfter }),
+    "drift",
+  );
+});
+
 test("destination-only successor of afterSha256 is link-only, not unmanifested drift", () => {
   const { data, after, otherAfter, pairsByPath } = appliedFixture();
   const applied = `${after}See the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide).\n`;

@@ -28,7 +28,7 @@ A private commercial loan is not a shortcut around a weak business case. The str
 - **[What Is Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: the main private lending pillar guide for business borrowers.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: business finance options for operating cash-flow needs.
 - **[Commercial Property Loans Australia Complete Guide](/resources/guides/commercial-property-loans-australia-complete-guide)**: how commercial property-backed facilities are assessed.
-- **[Private Finance After a Bank Delay](/resources/guides/private-finance-for-business-after-bank-delay)**: what to do when mainstream approval timing slips.
+- **[Private Finance After a Bank Delay](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia)**: what to do when mainstream approval timing slips.
 - **[Private Credit for SME Borrowers](/resources/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance)**: when private credit may replace bank finance.
 - **[Low Doc Business Finance](/resources/guides/low-doc-business-finance)**: when documentation-light business finance may be considered.
 
@@ -77,7 +77,7 @@ For permanent cash-flow needs, compare [business debt consolidation](/resources/
 
 Private commercial lenders usually start with the purpose. They want to know why the money is needed, why the timing matters, and what commercial result the funding supports. A vague request for cash is harder to place than a specific request tied to a contract, settlement, refinance, or business event.
 
-Security is also central. Depending on the lender, support may come from commercial property, investment property, business assets, equipment, receivables, or another acceptable source. Property-backed files may be assessed alongside [commercial property loan eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify) and [private mortgage lending](/resources/guides/private-finance-for-business-after-bank-delay) style structures.
+Security is also central. Depending on the lender, support may come from commercial property, investment property, business assets, equipment, receivables, or another acceptable source. Property-backed files may be assessed alongside [commercial property loan eligibility](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify) and [private mortgage lending](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) style structures.
 
 Exit strategy matters as much as security. A lender wants to see how the facility will end. That exit might be a bank refinance, property sale, receivable collection, stock turnover, asset sale, business sale, or documented incoming funds.
 
@@ -93,9 +93,9 @@ The file does not need to be perfect, but it must be coherent. If there is a wea
 
 An SME may need funding to pay a supplier before a large customer invoice is collected. If the receivable is credible and timing is clear, a private commercial loan or [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) may be assessed.
 
-A business owner may need short-term funds while a commercial refinance is delayed. In that case, the broker may compare a private commercial loan, [commercial loan refinance](/resources/guides/commercial-loan-refinance), or a [second mortgage without refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia).
+A business owner may need short-term funds while a commercial refinance is delayed. In that case, the broker may compare a private commercial loan, [commercial loan refinance](/resources/guides/commercial-loan-refinance), or a [second mortgage without refinancing](/resources/guides/second-mortgages-for-business-guide).
 
-A developer or contractor may need capital to finish a project before final payment. The right structure depends on contracts, progress claims, security, and exit. For construction timing issues, compare [progress claim finance](/resources/guides/progress-claim-finance-for-stalled-fitouts-and-construction-projects-in-australia) and [construction completion finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled).
+A developer or contractor may need capital to finish a project before final payment. The right structure depends on contracts, progress claims, security, and exit. For construction timing issues, compare [progress claim finance](/resources/guides/progress-claim-finance-for-stalled-fitouts-and-construction-projects-in-australia) and [construction completion finance](/resources/guides/construction-finance-australia-complete-guide).
 
 ## How To Compare Private Commercial Loan Options
 

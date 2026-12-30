@@ -69,7 +69,7 @@ Documents let the credit team see those facts. Typical items include identity an
 
 ## How to compare private lenders
 
-[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide) covers lender fit, security, timing and exit.
+[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/services/private-lending) covers lender fit, security, timing and exit.
 
 Total cost is interest, establishment charges, legal and valuation costs, ongoing charges, and what the documents say happens on default or late payment. Ask for those items in writing.
 

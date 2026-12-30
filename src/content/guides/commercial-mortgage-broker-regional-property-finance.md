@@ -26,7 +26,7 @@ This guide is for commercial borrowers, business owners, investors, and develope
 ### Related In-Depth Guides
 
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: the main hub for commercial property finance.
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: how to assess broker capability.
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: how to assess broker capability.
 - **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: broker selection questions and red flags.
 - **[Bank vs Non-Bank Commercial Lending](/resources/guides/bank-vs-non-bank-commercial-lending-in-australia-which-borrowers-get-approved)**: why lender type matters.
 - **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: when private capital may support complex files.
@@ -137,7 +137,7 @@ A commercial mortgage broker can help a regional borrower organise the property,
 ## Related Guides
 
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**
 - **[How to Find the Best Commercial Mortgage Broker](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**

@@ -78,7 +78,7 @@ A common example is loan maturity. If an existing commercial property facility i
 
 Another scenario is a property that needs to stabilise before a mainstream lender will support it. A borrower might be re-tenanting a warehouse, completing make-good works, resolving arrears, or waiting for updated financials. In that window, [re-tenant then refinance strategies](/resources/guides/re-tenant-then-refinance-commercial-property-finance) can be more realistic than forcing a bank application too early.
 
-Private credit can also help after a bank decline. A decline does not always mean the asset is unfinanceable. It may mean the bank does not like the tenant risk, reporting gap, loan size, borrower history, or urgency. A broker can test whether [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) or a refinance pathway is more appropriate.
+Private credit can also help after a bank decline. A decline does not always mean the asset is unfinanceable. It may mean the bank does not like the tenant risk, reporting gap, loan size, borrower history, or urgency. A broker can test whether [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) or a refinance pathway is more appropriate.
 
 ## When Private Credit Refinance Is Usually Not the Right Tool
 

@@ -35,6 +35,8 @@ metaTitle: "Working Capital Finance for Government Contracts in Australia"
 metaDescription: "Learn how Australian businesses can fund government contract mobilisation, labour, materials and milestone payment gaps, and what lenders assess."
 featuredImage: "/images/articles/working-capital-finance-government-contracts-australia.jpg"
 featuredImageAlt: "Monochrome repeating architectural pattern illustrating staged government contract cash flow"
+noindex: true
+indexingReason: "pruned-low-value-20261230"
 ---
 
 Working capital finance for a government contract in Australia is business-purpose funding used to cover the cash gap between winning or starting a public-sector contract and receiving payment. It can fund mobilisation costs such as labour, materials, equipment hire, insurance, subcontractors and supplier deposits, depending on the facility and lender assessment.

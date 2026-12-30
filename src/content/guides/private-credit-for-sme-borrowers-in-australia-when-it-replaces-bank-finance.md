@@ -150,7 +150,7 @@ For businesses funding stock or import cycles, guides on [inventory finance](/re
 
 Private credit may be considered where a business needs to stabilise ATO arrears, creditor pressure, or enforcement risk. It should be approached carefully because refinancing tax debt only makes sense if the business can meet future obligations.
 
-For more detail, see [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners), [ATO GIC refinancing](/resources/guides/ato-gic-is-no-longer-deductible-should-businesses-refinance-tax-debt), and [caveat loan emergency business funding](/services/first-second-mortgages).
+For more detail, see [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners), [ATO GIC refinancing](/resources/guides/ato-tax-debt-finance-for-australian-business-owners), and [caveat loan emergency business funding](/services/first-second-mortgages).
 
 ### Business acquisitions and partner buyouts
 

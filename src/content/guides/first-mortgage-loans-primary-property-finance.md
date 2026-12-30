@@ -68,7 +68,7 @@ There is no universal rate, fee or loan-size figure for any of these channels. D
 
 A first mortgage business loan is the senior facility. A second mortgage sits behind an existing first mortgage and is generally repaid from enforcement or sale proceeds only after the first lender's secured claim and relevant costs. Use a new or refinanced first mortgage when the senior facility itself should change. Use a second mortgage when the existing first should stay, the need is defined, and usable equity and cash flow can support the extra debt.
 
-That ranking comparison is owned by [first mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences). For equity release without replacing the first facility, read [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [second mortgage without refinancing your first mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia). Emet Capital can help compare those structures on the same file; it does not lend either of them.
+That ranking comparison is owned by [first mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences). For equity release without replacing the first facility, read [second mortgages for business](/resources/guides/second-mortgages-for-business-guide) and [second mortgage without refinancing your first mortgage](/resources/guides/second-mortgages-for-business-guide). Emet Capital can help compare those structures on the same file; it does not lend either of them.
 
 ## Illustrative Scenarios
 
@@ -122,7 +122,7 @@ Prepare security details, entity and ABN information, a clear purpose of funds, 
 
 - [First mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)
 - [Second mortgages for business](/resources/guides/second-mortgages-for-business-guide)
-- [Second mortgage without refinancing your first mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)
+- [Second mortgage without refinancing your first mortgage](/resources/guides/second-mortgages-for-business-guide)
 - [Commercial property loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)
 - [What is private lending in Australia](/resources/guides/what-is-private-lending-australia)
 

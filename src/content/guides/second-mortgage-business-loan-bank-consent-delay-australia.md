@@ -49,7 +49,7 @@ Consent requirements are lender-specific, document-specific and can also be affe
 - **[How To Get a Business Loan in Australia](/resources/guides/how-to-get-a-business-loan-australia)**: an overview of commercial funding preparation and assessment.
 - **First Mortgagee Consent Delay: Caveat Loan vs Second Mortgage**: a focused comparison of two possible structures when timing becomes critical.
 - **[Priority Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: how ranking and enforcement arrangements can affect documentation.
-- **[Second Mortgage Without Refinancing the First Mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: why borrowers may want to preserve an existing senior facility.
+- **[Second Mortgage Without Refinancing the First Mortgage](/resources/guides/second-mortgages-for-business-guide)**: why borrowers may want to preserve an existing senior facility.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: differences in commercial assessment and process.
 
 ## At a Glance
@@ -118,7 +118,7 @@ The amount, purpose, security value, first mortgage balance and exit should be c
 8. a supported exit; and
 9. solicitor details and outstanding conditions.
 
-The [second mortgage lender document checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files) provides a deeper broker-side view of file preparation.
+The [second mortgage lender document checklist](/resources/guides/second-mortgage-application-checklist-australia) provides a deeper broker-side view of file preparation.
 
 ### 4. Work Backwards From the Real Deadline
 

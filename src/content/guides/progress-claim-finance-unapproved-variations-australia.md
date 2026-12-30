@@ -34,7 +34,7 @@ This guide explains how progress claim finance may be assessed when variations a
 - **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: property and project funding structures for construction scenarios
 - **[Construction Retention Finance](/resources/guides/construction-retention-finance-for-builders-australia)**: funding pressure caused by retained contract amounts
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-backed funding where invoices are issued and debtor quality is clear
-- **[Commercial Property Loan Covenant Breach](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)**: how finance pressure and lender conditions can interact
+- **[Commercial Property Loan Covenant Breach](/services/refinancing-solutions)**: how finance pressure and lender conditions can interact
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**: how private credit may assess non-standard commercial scenarios
 
 ## At a Glance

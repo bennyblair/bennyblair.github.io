@@ -81,7 +81,7 @@ On a Brisbane homewares file that usually means:
 - A shipment-level cash map: deposit, balance, freight, duty, GST, warehouse, then customer receipt.
 - Open orders, goods in transit, and stock already landed but unsold.
 - Aged debtors and any history of claims, returns or slow payers.
-- Warehouse lease and the ability to receive containers without demurrage stacking up. See [container demurrage finance](/resources/guides/container-demurrage-finance-australian-importers) if the pressure is storage and detention rather than the purchase itself.
+- Warehouse lease and the ability to receive containers without demurrage stacking up. See [container demurrage finance](/services/trade-finance) if the pressure is storage and detention rather than the purchase itself.
 - Security that exists: inventory, debtors, a general security agreement, guarantees, or other business-use property. A leased warehouse is not the same as owned freehold.
 - An exit that is the customer receipt or a contracted sale, not a hope that the next range "lands well".
 
@@ -101,7 +101,7 @@ business.gov.au lists trade finance beside loans, lines of credit, overdrafts an
 | Invoice or [debtor finance](/resources/guides/debtor-finance-supply-chain-finance-australia) | Goods are delivered and invoices are collectable | The cash is still sitting with the factory or on the water |
 | [Inventory finance](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow) | Stock is landed, titled, and turning | The stock is unsold seasonal remainder with no realistic outlet |
 | [Working capital](/services/working-capital) line or overdraft | Small repeating gaps around an otherwise funded cycle | The gap is a full container programme that will max the line on day one |
-| [Supplier deposit finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia) | The binding problem is the deposit on a large order | The deposit is small and the real gap is freight, duty and debtors |
+| [Supplier deposit finance](/services/working-capital) | The binding problem is the deposit on a large order | The deposit is small and the real gap is freight, duty and debtors |
 
 A letter of credit is a bank instrument. Emet Capital does not issue one. A broker can still compare lenders that arrange trade facilities which use letters of credit, collections, or straight import funding. The issuing bank, the advising bank and the lender on a cash facility may not be the same party.
 

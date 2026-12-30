@@ -276,6 +276,6 @@ When the timing gap is genuine and the repayment event is documented, Emet Capit
 
 ## Related decision guides
 
-- [Bridging loan exit strategy: broker take](/resources/guides/bridging-loan-exit-strategy-broker-take)
+- [Bridging loan exit strategy: broker take](/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker: it does not lend or fund loans, and it helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

@@ -31,7 +31,7 @@ This guide explains what to prepare before applying for a [second mortgage for b
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: the main guide to business-purpose second mortgages in Australia.
 - **[Getting a Second Mortgage](/services/first-second-mortgages)**: how the process usually works from enquiry to settlement.
-- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: a broker-side view of the documents lenders commonly ask for.
+- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: a broker-side view of the documents lenders commonly ask for.
 - **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: how priority, risk, and lender assessment differ.
 - **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property lending context.
@@ -99,7 +99,7 @@ A second mortgage lender will usually want to know how the facility will be repa
 
 The stronger the exit, the easier the file is to understand. “We will refinance later” is not enough unless there is a credible refinance pathway, likely timing, and evidence that the borrower can meet the target lender's requirements.
 
-Where the borrower is recovering from a bank delay, the second mortgage should be compared with [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) and [commercial property refinancing](/services/refinancing-solutions). The structure should match the exit, not just the immediate pressure.
+Where the borrower is recovering from a bank delay, the second mortgage should be compared with [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) and [commercial property refinancing](/services/refinancing-solutions). The structure should match the exit, not just the immediate pressure.
 
 ## Step 6: Include Financials, But Keep Them Relevant
 
@@ -141,7 +141,7 @@ Use this practical list before sending a second mortgage enquiry:
 ## Related Guides
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: start here for the full structure overview.
-- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: document detail from broker files.
+- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: document detail from broker files.
 - **Getting a Second Mortgage**: process steps and timing considerations.
 - **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: understand lender priority before applying.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare whether replacing debt is cleaner than adding debt.

@@ -42,7 +42,7 @@ The best structure depends on what is being funded, whether the borrower is open
 - **[Equipment Finance and Leasing Australia](/resources/guides/equipment-finance-and-leasing-australia)**: fund plant, vehicles, and business equipment used in the fit-out.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: manage pre-opening and early trading cash-flow pressure.
 - **[Business Acquisition Finance Australia](/resources/guides/business-acquisition-finance-australia)**: compare finance when buying an existing franchise site.
-- **[Franchise Acquisition Finance in Australia](/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business)**: review funding issues for established franchise purchases.
+- **[Franchise Acquisition Finance in Australia](/resources/guides/business-acquisition-finance-australia)**: review funding issues for established franchise purchases.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: understand property and lease considerations in commercial lending.
 - **[Private Lending Australia](/resources/guides/what-is-private-lending-australia)**: compare non-bank options when timing or documents are outside bank settings.
 
@@ -121,7 +121,7 @@ This is most relevant where the fit-out is part of a larger commercial transacti
 
 If the borrower is buying an existing franchise site, the funding question is broader than fit-out costs. The price may include goodwill, equipment, stock, training, licence transfer fees, and working capital. The buyer may also need funds for refurbishment required by the franchisor after completion.
 
-In that case, read [business acquisition finance](/resources/guides/business-acquisition-finance-australia) and [franchise acquisition finance](/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business). Lenders will usually want to see historical financials for the site, lease assignment, franchisor consent, sale contract, equipment list, and buyer experience.
+In that case, read [business acquisition finance](/resources/guides/business-acquisition-finance-australia) and [franchise acquisition finance](/resources/guides/business-acquisition-finance-australia). Lenders will usually want to see historical financials for the site, lease assignment, franchisor consent, sale contract, equipment list, and buyer experience.
 
 A purchase of an existing site can be easier to assess than a greenfield opening because there is trading history. It can also be more complex if the numbers are messy, the lease is short, or the required refurbishment is not included in the acquisition budget.
 
@@ -158,7 +158,7 @@ The biggest fit-out finance mistake is funding the build but not the launch. A s
 
 A sensible opening budget separates fixed fit-out costs from variable working capital. It also includes a contingency for contractor delays, council approvals, equipment delivery, defects, and slower first-month revenue. If the forecast only works when everything goes perfectly, the funding structure is probably too tight.
 
-Businesses importing equipment or stock should also compare [trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports), [purchase order finance vs trade finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia), and [inventory finance](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow).
+Businesses importing equipment or stock should also compare [trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports), [purchase order finance vs trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports), and [inventory finance](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow).
 
 ## How Emet Capital Would Compare the Options
 

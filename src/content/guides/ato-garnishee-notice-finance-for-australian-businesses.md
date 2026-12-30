@@ -243,7 +243,7 @@ In other words, the question is not just whether finance is available. It is whe
 ## Related Guides
 
 - [ATO Tax Debt Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)
-- [ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)
+- [ATO Payment Plan vs Business Finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners)
 - [Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)
 - [Commercial Refinancing Solutions](/services/refinancing-solutions)
 

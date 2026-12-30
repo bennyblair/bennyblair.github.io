@@ -28,7 +28,7 @@ This guide explains how progress-claim delays create cash flow pressure, when fu
 ### Related In-Depth Guides
 
 - **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: The main guide to funding construction and development projects.
-- **[Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)**: Funding pathways when a project has stalled before completion.
+- **[Construction Completion Finance](/resources/guides/construction-finance-australia-complete-guide)**: Funding pathways when a project has stalled before completion.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Short-term cash flow funding for operating businesses.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: Using receivables to support working capital.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: Property-backed commercial lending structures.
@@ -112,7 +112,7 @@ The borrower still needs a clear use of funds, security position and exit. Compa
 
 ### Construction or Completion Finance
 
-If the issue is tied to a stalled project rather than a single delayed claim, the borrower may need a broader [construction completion finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled) assessment. That means checking the remaining cost to complete, project value, existing debt, security, builder status and realistic completion pathway.
+If the issue is tied to a stalled project rather than a single delayed claim, the borrower may need a broader [construction completion finance](/resources/guides/construction-finance-australia-complete-guide) assessment. That means checking the remaining cost to complete, project value, existing debt, security, builder status and realistic completion pathway.
 
 For development projects, the broader [construction finance](/resources/guides/construction-finance-australia-complete-guide) framework is usually more relevant than a narrow receivables solution.
 
@@ -192,9 +192,9 @@ No. Approval depends on the borrower, claim quality, payer, contract terms, disp
 ## Related Guides
 
 - [Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)
-- [Construction Completion Finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled)
+- [Construction Completion Finance](/resources/guides/construction-finance-australia-complete-guide)
 - [Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)
 - [Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)
-- [Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)
+- [Purchase Order Finance vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

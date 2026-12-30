@@ -14,6 +14,8 @@ author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
 slug: "loss-carry-back-business-finance-australia-2026"
 keywords: ["loss carry back business finance Australia 2026", "tax refund cash flow finance", "business finance tax loss", "working capital after tax loss"]
+noindex: true
+indexingReason: "pruned-low-value-20261230"
 ---
 
 # Loss Carry-Back and Business Finance: Cash Flow Planning After 2026 Tax Changes
