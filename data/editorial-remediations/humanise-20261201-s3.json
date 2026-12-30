@@ -7,12 +7,18 @@
     {
       "sourcePath": "src/content/guides/anti-dumping-duty-trade-finance-australia.md",
       "beforeSha256": "8c6fd3024d8e45174a2b71e6c984723efe22e596480bb60b964cca2c5dbdccc8",
-      "afterSha256": "186b7f6c4db0b6c8ffebada11d5cc325b5c45d157139a5e4df59aace7ed746f8"
+      "afterSha256": "186b7f6c4db0b6c8ffebada11d5cc325b5c45d157139a5e4df59aace7ed746f8",
+      "successorSha256": [
+        "878a5194fb6382bd6a44630ceb997b917d22134ee3e73eb73c6d3a84fc720f41"
+      ]
     },
     {
       "sourcePath": "src/content/guides/ato-tax-debt-finance-for-australian-business-owners.md",
       "beforeSha256": "3eb24a87b4f691ec8abf15098d60e30b32b389ece8ea47d3acf3c10e7c79612a",
-      "afterSha256": "9ce17560f6d7cf5d83da21dc3751ced488113c25a384dd2371a1101e8f18ca32"
+      "afterSha256": "9ce17560f6d7cf5d83da21dc3751ced488113c25a384dd2371a1101e8f18ca32",
+      "successorSha256": [
+        "b1ef5b0acd7674aa2568882dac4edd6424b6131b88134257ba8a742c67eed160"
+      ]
     },
     {
       "sourcePath": "src/content/guides/business-acquisition-finance-retiring-owner-succession.md",
@@ -47,7 +53,10 @@
     {
       "sourcePath": "src/content/guides/commercial-bridging-finance-compressed-settlement-case-study.md",
       "beforeSha256": "7d0e5c60ae9277223f59718f3710c8f50f00079a9e1c1a4bbca12776fd9ffbed",
-      "afterSha256": "0292e6f752be6a8de2b4807e45d5875a4b0e99b375b05f5634997b5dc8c67e1d"
+      "afterSha256": "0292e6f752be6a8de2b4807e45d5875a4b0e99b375b05f5634997b5dc8c67e1d",
+      "successorSha256": [
+        "8e9161fe259fa7e165998d3ee2a895887f5743d0f3642334d6604b98c7f6c938"
+      ]
     },
     {
       "sourcePath": "src/content/guides/commercial-bridging-loans-for-property-auctions-expert-guide.md",
@@ -102,7 +111,10 @@
     {
       "sourcePath": "src/content/guides/eofy-working-capital-loans-before-30-june.md",
       "beforeSha256": "5092cd4ae338ef94dc567c1ff71fe892a73751cf79c4da7484df9906813fbe35",
-      "afterSha256": "0eb49c2e20182f3e575284e8dd4d1e6e7bbae76245638cc58441013e05c17286"
+      "afterSha256": "0eb49c2e20182f3e575284e8dd4d1e6e7bbae76245638cc58441013e05c17286",
+      "successorSha256": [
+        "c9aad807524b8202b41a342d7e16e64c0c6e403ea79267ba1ede7188abe5ae96"
+      ]
     },
     {
       "sourcePath": "src/content/guides/equipment-finance-balloon-payment-refinance-australia.md",
@@ -122,12 +134,18 @@
     {
       "sourcePath": "src/content/guides/franchise-fit-out-finance-australia.md",
       "beforeSha256": "e15e26652f41b2cc7f799378667774156d24b1f4b10368a751cd59692391f241",
-      "afterSha256": "07142971977f64c98ff708434a077d0386bbc2b7e6951bb714cd12a2b419d4cb"
+      "afterSha256": "07142971977f64c98ff708434a077d0386bbc2b7e6951bb714cd12a2b419d4cb",
+      "successorSha256": [
+        "abe320c7429be56012399baa80c347fb360f9c1c5c3b334132fc9d758f0c35b8"
+      ]
     },
     {
       "sourcePath": "src/content/guides/import-gst-and-customs-duty-finance-for-australian-businesses.md",
       "beforeSha256": "d624b993f9f267f1e4577ce717c005081a8450b56e3f79dc6f39396ae83f6d5e",
-      "afterSha256": "8681f1f25f085969df92af745936ca5a92032dc1614caf7f8f29389e43c5c371"
+      "afterSha256": "8681f1f25f085969df92af745936ca5a92032dc1614caf7f8f29389e43c5c371",
+      "successorSha256": [
+        "31a5ae18c0837f4965ed22856b811a4f3404f10abf95807d0661d7af1a21ef12"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-commercial-loans-after-bank-decline.md",
@@ -147,7 +165,10 @@
     {
       "sourcePath": "src/content/guides/progress-claim-finance-unapproved-variations-australia.md",
       "beforeSha256": "5d16393d16d434c1397bfd1c142e333c1bb3cd459bf981cb411762000d5c0a2c",
-      "afterSha256": "29cbcb594e7eb5cf6cb82a10ebf0df8bcdc778e458b22cfeb9d5290ce369f424"
+      "afterSha256": "29cbcb594e7eb5cf6cb82a10ebf0df8bcdc778e458b22cfeb9d5290ce369f424",
+      "successorSha256": [
+        "868aec83b1c0e11c96e4adce4f05827a9d0be80763a074178c4341aa1a2f9559"
+      ]
     },
     {
       "sourcePath": "src/content/guides/re-tenant-then-refinance-commercial-property-finance.md",

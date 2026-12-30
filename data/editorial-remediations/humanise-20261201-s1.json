@@ -17,7 +17,10 @@
     {
       "sourcePath": "src/content/guides/business-line-of-credit-australia.md",
       "beforeSha256": "695a6d4ee683c87b05cc1524228a47adaa4ec43edbc0f2aefa9a3d65bd16c8ac",
-      "afterSha256": "beaaaa4b65d383a57f6829a48dcadc276a6d9427bb9cede0c4d959b035234a31"
+      "afterSha256": "beaaaa4b65d383a57f6829a48dcadc276a6d9427bb9cede0c4d959b035234a31",
+      "successorSha256": [
+        "325bc809868d83dcfac650c24d115af16caa61aea003e0e3b7ddc8f1974e4ec8"
+      ]
     },
     {
       "sourcePath": "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md",
@@ -27,7 +30,10 @@
     {
       "sourcePath": "src/content/guides/business-loan-terms-explained-australia.md",
       "beforeSha256": "764b739d2b51c812981f7fceb4a65c5b8083866f8021f11efb046999b468d897",
-      "afterSha256": "826dbc14638208d4317c0fd4ad1a7a25274920be7cd5eaf9008225c394d1da4e"
+      "afterSha256": "826dbc14638208d4317c0fd4ad1a7a25274920be7cd5eaf9008225c394d1da4e",
+      "successorSha256": [
+        "dde7fb3304afdbaed19fa4979901365304a84844e3db76055b20db9229d2d406"
+      ]
     },
     {
       "sourcePath": "src/content/guides/business-loans-secured-by-residential-property-in-australia.md",
@@ -62,7 +68,10 @@
     {
       "sourcePath": "src/content/guides/construction-retention-finance-for-builders-australia.md",
       "beforeSha256": "bc74f5ba727c343bdc45490a8f786926289f4b2a61f09078b14d2f58aa46f225",
-      "afterSha256": "1b4844fb61455c8b0032d6220e99bab89791556f33bb5373a4efd2c7fe3af75b"
+      "afterSha256": "1b4844fb61455c8b0032d6220e99bab89791556f33bb5373a4efd2c7fe3af75b",
+      "successorSha256": [
+        "ea952d999d0ea9e27be4062e29ce9f9da2c4840afcfdfaee063becc6a93ab6d1"
+      ]
     },
     {
       "sourcePath": "src/content/guides/equipment-finance-and-leasing-australia.md",
@@ -72,12 +81,18 @@
     {
       "sourcePath": "src/content/guides/first-mortgage-loans-primary-property-finance.md",
       "beforeSha256": "7d50473944453d4b264410640b2d4cb73d3935f2c9a17695bfe6a7c335676a9f",
-      "afterSha256": "491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10"
+      "afterSha256": "491ef95c2895f13f2569a020aceb469610ad83955cbb27650d4f683e64520e10",
+      "successorSha256": [
+        "c2bcbf661f2fc818a5b36c2f8757c6a66e3c474508c9e01cc03b42e5acac947e"
+      ]
     },
     {
       "sourcePath": "src/content/guides/first-mortgage-vs-second-mortgage-key-differences.md",
       "beforeSha256": "1862ebd0ecff196820b1a9f2a51005884bfa76a442d25f2c8bdc17a913620f3c",
-      "afterSha256": "48f36fbb8a597fb5c0d9fd5ffffa5072a1d657be7d144e126151d4c1f25559f8"
+      "afterSha256": "48f36fbb8a597fb5c0d9fd5ffffa5072a1d657be7d144e126151d4c1f25559f8",
+      "successorSha256": [
+        "3c6bf7fe79fef2c748dce503fdfb1aefd3beef85d3224434ac6cb7880b93a7d9"
+      ]
     },
     {
       "sourcePath": "src/content/guides/gst-loan-for-commercial-property-settlement-in-australia.md",
@@ -112,17 +127,26 @@
     {
       "sourcePath": "src/content/guides/private-credit-refinance-commercial-property-australia.md",
       "beforeSha256": "af0b3168cb3b9733955c8d4e5d80d5902ebe5bd0f87ce614d54ac618ec349f8d",
-      "afterSha256": "af59d1ca690a44f880234bcd658634b7262f43d9afdb44430c592f21de020f2b"
+      "afterSha256": "af59d1ca690a44f880234bcd658634b7262f43d9afdb44430c592f21de020f2b",
+      "successorSha256": [
+        "56352661a3b200165100b99ba2207c7c048aa916bd6334814310929237153eae"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-debt-australia.md",
       "beforeSha256": "b4053d11c9bd10748a025b11262f684557467d8664757e064cce300cf9567726",
-      "afterSha256": "86a404bc04218dd7376475e7254b39db126632dbdf64d176837c8a79b0d4ddd0"
+      "afterSha256": "86a404bc04218dd7376475e7254b39db126632dbdf64d176837c8a79b0d4ddd0",
+      "successorSha256": [
+        "cc4fdc84361f357b820988df8e4ebf57f4705e295a112b185fb45a426cb0bc92"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-debt-vs-private-lending-australia.md",
       "beforeSha256": "dfcc6313bcd06715ac6db15b9a3e9988b9915817ab2c91817e65ffda9e281581",
-      "afterSha256": "ab76a2be42979d0dd643f49d04667288f57d524333af9599c8b8483c61a85e5b"
+      "afterSha256": "ab76a2be42979d0dd643f49d04667288f57d524333af9599c8b8483c61a85e5b",
+      "successorSha256": [
+        "fbd65b6a1147448522cb8e55847e8f05df30a82f38b626f1cdef67fe6fc06420"
+      ]
     },
     {
       "sourcePath": "src/content/guides/private-lending-mortgage.md",
@@ -147,17 +171,26 @@
     {
       "sourcePath": "src/content/guides/second-mortgage-consent-refused-australia.md",
       "beforeSha256": "c0035bb167c99c5841331bdace9c94a7a13ae7e20770589cc391389938db3889",
-      "afterSha256": "48af383aaa62fddef9b4db27005c304e8b8971e428ffe5f2bd5b7fce2012ae05"
+      "afterSha256": "48af383aaa62fddef9b4db27005c304e8b8971e428ffe5f2bd5b7fce2012ae05",
+      "successorSha256": [
+        "e4b0cb363c01fa02e49b3508c0b93cd5fa8319fea03480317ff274fb79d4b1bc"
+      ]
     },
     {
       "sourcePath": "src/content/guides/second-mortgage-loan-equity-access-strategies.md",
       "beforeSha256": "a214244963103db06ef6307f0533908e3e742d911bf0b7d83ae9608e9682baa3",
-      "afterSha256": "5f8118dcebcd5d01cd522335ade61c69982bb46636417aba134ec971d1de4452"
+      "afterSha256": "5f8118dcebcd5d01cd522335ade61c69982bb46636417aba134ec971d1de4452",
+      "successorSha256": [
+        "2cea8aaf25fb9dbb39bf597b46fe02a995e2677d0689ceb23c4c57c55e4a6188"
+      ]
     },
     {
       "sourcePath": "src/content/guides/secured-vs-unsecured-business-loans-australia.md",
       "beforeSha256": "3834498c536205bd34ceaf56381334d99c4e0f37e2bf57d918264bdb64b96c47",
-      "afterSha256": "fb5a97886eaf45c3e0aae8ce2dbfaa43e859ae14aaf4de14aa40297c30eaf052"
+      "afterSha256": "fb5a97886eaf45c3e0aae8ce2dbfaa43e859ae14aaf4de14aa40297c30eaf052",
+      "successorSha256": [
+        "a2ba8f1bb304cbe2398e0bd8fecc6e1f3545fe134b96a77fc6dcb39b106b1576"
+      ]
     },
     {
       "sourcePath": "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md",
@@ -177,7 +210,10 @@
     {
       "sourcePath": "src/content/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports.md",
       "beforeSha256": "7bf4465ce06de97419758bd53988df4978793b3518c82f19265e56f677fdf3cb",
-      "afterSha256": "e905dd0ba89b0d0a4ba54a912c049e16dc9548a980cfce6ff5157aa6a67a2c8c"
+      "afterSha256": "e905dd0ba89b0d0a4ba54a912c049e16dc9548a980cfce6ff5157aa6a67a2c8c",
+      "successorSha256": [
+        "9af653bb9f34c61051b2a7bc7f7e0a3cbf353f6b2f6ff55a0accb5a81319f34d"
+      ]
     },
     {
       "sourcePath": "src/content/guides/understanding-secondary-mortgage-markets-australia.md",
@@ -187,7 +223,10 @@
     {
       "sourcePath": "src/content/guides/unsecured-business-loans-australia.md",
       "beforeSha256": "42cd2d2701108a0ee061b982e92c87fab22d74ae2ce5fd26b8ad479a805ea9e4",
-      "afterSha256": "444db493b3d90aa1c3bdf5ec13b08564df41feddd9a962a1e1835bf856a06b6e"
+      "afterSha256": "444db493b3d90aa1c3bdf5ec13b08564df41feddd9a962a1e1835bf856a06b6e",
+      "successorSha256": [
+        "b4182dc893c34d083c4811720e60513cf587b10353b9d210e1dcff55b6d7888e"
+      ]
     },
     {
       "sourcePath": "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md",
@@ -202,12 +241,18 @@
     {
       "sourcePath": "src/content/guides/when-commercial-bridging-finance-makes-sense-in-australia-and-when-it-does-not.md",
       "beforeSha256": "c2afbf3fd99a15fd1d85f826b9d0db595865a1c755e853c7026688877e800046",
-      "afterSha256": "13c23ceccbf919ca51d552c409eae48c6fd47bd9bfd74eb751eb67930529c53b"
+      "afterSha256": "13c23ceccbf919ca51d552c409eae48c6fd47bd9bfd74eb751eb67930529c53b",
+      "successorSha256": [
+        "bf07f5913f0e78e53f601ec94c67c76181920ef71ed494eb3b788bf0613efe2a"
+      ]
     },
     {
       "sourcePath": "src/content/guides/working-capital-loans-for-smes.md",
       "beforeSha256": "f63a4574fe87ff1635fa1ca2c0bccab476b633bacdcc9c675fbb60b23a81123c",
-      "afterSha256": "89091494a9256bb1258f588de8dbd33e955e0d160246ea65f2a026a840541c05"
+      "afterSha256": "89091494a9256bb1258f588de8dbd33e955e0d160246ea65f2a026a840541c05",
+      "successorSha256": [
+        "a9d8dac660c01b5ac08e4be107967c25bb076222d11464b796be38c6921238af"
+      ]
     }
   ],
   "lines": [

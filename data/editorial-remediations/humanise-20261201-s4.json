@@ -57,7 +57,10 @@
     {
       "sourcePath": "src/content/guides/construction-cost-overrun-finance-property-developers-australia.md",
       "beforeSha256": "cb21f8b70ff3b16aabbbfa048b72a92bd63044a21e0287d1a5f3e0f3f9ef9e41",
-      "afterSha256": "11c2254d9ad497d9e409459c667756b4e86f9685e6508257e1150f60125d15e7"
+      "afterSha256": "11c2254d9ad497d9e409459c667756b4e86f9685e6508257e1150f60125d15e7",
+      "successorSha256": [
+        "9a3d81b8f3c41ed0868c981ac1c0f267f94ce9adf3df5e25442dbdaafef805c1"
+      ]
     },
     {
       "sourcePath": "src/content/guides/container-demurrage-finance-australian-importers.md",
@@ -82,12 +85,18 @@
     {
       "sourcePath": "src/content/guides/loss-carry-back-business-finance-australia-2026.md",
       "beforeSha256": "b1381a97baa08292a337d5ffbaba8313a2be80f7de0fef44fc0006bb1ff25cde",
-      "afterSha256": "cea2d24fc3e1257ba695be8b75f8f420c070325a98de5a049a4ca848cc1f958f"
+      "afterSha256": "cea2d24fc3e1257ba695be8b75f8f420c070325a98de5a049a4ca848cc1f958f",
+      "successorSha256": [
+        "3fa3f4a248a4b79a872361550c5d2f0fb2db6386c0bf77889e420663c3040347"
+      ]
     },
     {
       "sourcePath": "src/content/guides/owner-occupier-commercial-loans-buy-your-business-premises.md",
       "beforeSha256": "1d56b682f41420248ea320665c48edce1772e569a2abf2fd6ccd36b8322c13f2",
-      "afterSha256": "34b07367a13a51164ce36cacf5600c094a763f5bba324190ee81eb32691be195"
+      "afterSha256": "34b07367a13a51164ce36cacf5600c094a763f5bba324190ee81eb32691be195",
+      "successorSha256": [
+        "f21d7a2a9ddcf1008bea4aeca10cc8137efd170d32a045c1a96453d559f57358"
+      ]
     },
     {
       "sourcePath": "src/content/guides/partial-discharge-bridging-finance-australia.md",
@@ -142,7 +151,10 @@
     {
       "sourcePath": "src/content/guides/used-equipment-finance-second-hand-machinery-private-sales-australia.md",
       "beforeSha256": "df24701327a682c1e2cd73f0e00c0332f29291746d0aff7abbce79d67bfa8aa3",
-      "afterSha256": "003a544381fbef9da36d10bf08ec349f32dc3ec6b615edd624fd463e6f48f174"
+      "afterSha256": "003a544381fbef9da36d10bf08ec349f32dc3ec6b615edd624fd463e6f48f174",
+      "successorSha256": [
+        "2af9704f31c46111d236848b8291d86f4688bd5d33526fdba4bdb3115a1c9031"
+      ]
     }
   ],
   "lines": [

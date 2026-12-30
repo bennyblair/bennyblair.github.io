@@ -1237,6 +1237,56 @@ test("destination-only successor of afterSha256 is link-only, not unmanifested d
   );
 });
 
+test("recorded successorSha256 of afterSha256 is superseded on main, not unmanifested drift", () => {
+  const { data, after, otherAfter, pairsByPath } = appliedFixture();
+  const destOnly = `${after}See the [caveat loans Australia guide](/services/first-second-mortgages).\n`;
+  const droppedTo = sourceWith("A later destination-only snapshot without the applied to line.");
+  const file = {
+    ...data.files[0],
+    successorSha256: [sha256Utf8(destOnly)],
+  };
+  const droppedFile = {
+    ...data.files[0],
+    successorSha256: [sha256Utf8(droppedTo)],
+  };
+  const dataWithSuccessor = { ...data, files: [file, data.files[1]] };
+  const dataDroppedTo = {
+    ...data,
+    files: [droppedFile, data.files[1]],
+  };
+  const contents = new Map([
+    [GUIDE, destOnly],
+    [OTHER, otherAfter],
+  ]);
+  const droppedContents = new Map([
+    [GUIDE, droppedTo],
+    [OTHER, otherAfter],
+  ]);
+
+  assert.equal(classifyHumaniseFileBytes(destOnly, file, { contentRepairs: [] }), "superseded");
+  assert.equal(classifyHumaniseFileBytes(`${destOnly}x`, file, { contentRepairs: [] }), "drift");
+  assert.equal(
+    classifyHumaniseFileBytes(destOnly, data.files[0], { contentRepairs: [] }),
+    "drift",
+  );
+  assert.deepEqual(
+    validateHumaniseRemediation(dataWithSuccessor, {
+      readFile: (sourcePath: string) => contents.get(sourcePath) as string,
+      contentRepairs: [],
+    }),
+    [],
+  );
+  assert.deepEqual(isolatedCheck(dataWithSuccessor, contents, contents, [], pairsByPath), []);
+  assert.deepEqual(isolatedCheck(dataDroppedTo, droppedContents, droppedContents, [], pairsByPath), []);
+  assert.match(
+    validateHumaniseRemediation(
+      { ...data, files: [{ ...data.files[0], successorSha256: "not-a-hash" }, data.files[1]] },
+      { readFile: (sourcePath: string) => contents.get(sourcePath) as string, contentRepairs: [] },
+    ).join("\n"),
+    /successorSha256/,
+  );
+});
+
 test("validateHumaniseRemediation accepts an already-applied file whose bytes hash to afterSha256", () => {
   const { data, after } = appliedFixture();
   const single = batch([pair("edited", APPLIED_FROM, APPLIED_TO)], {
