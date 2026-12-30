@@ -41,7 +41,7 @@ The fastest way to make a serviceability file easier to assess is to separate in
 | Debt commitments | Clear facility schedule and repayment profile | Undisclosed tax debt, equipment finance, overdrafts, or director loans |
 | Buffer | Conservative assumptions and retained liquidity | No allowance for vacancy, rate movement, fitout, or settlement costs |
 
-For owner-occupiers, the companion [owner-occupier commercial loans guide](/resources/guides/owner-occupier-commercial-loans-buy-your-business-premises) explains why the business must support the property strategy. For newer businesses, the [first commercial premises loan guide](/resources/guides/commercial-property-loans-for-startups-first-time-buyers) shows what can replace a longer trading history.
+For owner-occupiers, the companion [owner-occupier commercial loans guide](/resources/guides/owner-occupier-commercial-loans-buy-your-business-premises) explains why the business must support the property strategy. For newer businesses, the [first commercial premises loan guide](/resources/guides/commercial-property-loans-australia-complete-guide) shows what can replace a longer trading history.
 
 ### Related In-Depth Guides
 

@@ -120,7 +120,7 @@ A second mortgage is a specific structure where the new lender registers behind 
 
 A second mortgage may be useful when the borrower wants to preserve an existing first mortgage and access additional equity. A first-ranking private mortgage may be cleaner when the existing debt is being refinanced entirely or when the new lender needs first priority to support the facility.
 
-The decision depends on existing lender consent, total leverage, title position, cost, urgency, and whether the current first mortgage should stay in place. For more detail, see [second mortgage without refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia) and [first mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences).
+The decision depends on existing lender consent, total leverage, title position, cost, urgency, and whether the current first mortgage should stay in place. For more detail, see [second mortgage without refinancing](/resources/guides/second-mortgages-for-business-guide) and [first mortgage vs second mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences).
 
 ## Compare the Total Borrowing Cost
 
@@ -208,7 +208,7 @@ Prepare property details, existing debt statements, business bank statements, en
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: relevant where another lender already holds first mortgage security.
 - **[Bridging Finance Australia](/resources/guides/bridging-finance-australia-complete-property-guide)**: useful when the issue is a short-term timing gap.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare private mortgage lending with refinance pathways.
-- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/commercial-property-finance-broker-selection-checklist)**: prepare questions before selecting a broker or lender path.
+- **[Commercial Property Finance Broker Selection Checklist](/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide)**: prepare questions before selecting a broker or lender path.
 
 ## Disclaimer
 

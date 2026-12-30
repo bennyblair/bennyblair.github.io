@@ -29,9 +29,9 @@ Emet Capital looks at foreign exchange timing as part of the trade cycle: when t
 ### Related In-Depth Guides
 
 - **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**, the main pillar guide for import and export funding.
-- **[Letters of Credit vs Trade Finance](/resources/guides/letters-of-credit-vs-trade-finance-australian-importers)**, for importers comparing payment risk tools with funding facilities.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**, for businesses funding confirmed customer orders.
-- **[Supplier Deposit Finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia)**, for large upfront supplier payments.
+- **[Letters of Credit vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**, for importers comparing payment risk tools with funding facilities.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**, for businesses funding confirmed customer orders.
+- **[Supplier Deposit Finance](/services/working-capital)**, for large upfront supplier payments.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**, for broader cash-flow pressure across the business.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**, for funding after Australian customers have been invoiced.
 
@@ -73,7 +73,7 @@ A typical importer cash-flow timeline has five pressure points.
 
 First, the supplier quote is agreed, often in foreign currency. Second, the deposit is paid before production or allocation. Third, the balance is due before shipment, document release, or arrival. Fourth, the goods land and may require customs clearance, freight, warehousing, and insurance costs. Fifth, the importer sells the goods and waits for customer payment.
 
-Each stage can create a different finance need. [Supplier deposit finance](/resources/guides/supplier-deposit-finance-for-large-orders-australia) may help at the first cash-out stage. Trade finance may help fund the supplier balance or goods in transit. [Invoice finance](/resources/guides/invoice-finance-australia-complete-guide) may help after the goods are sold and invoiced.
+Each stage can create a different finance need. [Supplier deposit finance](/services/working-capital) may help at the first cash-out stage. Trade finance may help fund the supplier balance or goods in transit. [Invoice finance](/resources/guides/invoice-finance-australia-complete-guide) may help after the goods are sold and invoiced.
 
 ## When To Use Trade Finance for FX Timing
 
@@ -88,7 +88,7 @@ It may fit when:
 - seasonal purchasing creates a short-term stock build
 - Australian customer payment terms extend beyond delivery
 
-Where customer orders are already confirmed, compare [purchase order finance vs trade finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia). Where invoices have already been issued, [debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia) may be the cleaner structure.
+Where customer orders are already confirmed, compare [purchase order finance vs trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports). Where invoices have already been issued, [debtor finance and supply chain finance](/resources/guides/debtor-finance-supply-chain-finance-australia) may be the cleaner structure.
 
 ## When Not To Use Trade Finance
 
@@ -133,7 +133,7 @@ When the file is urgent or does not fit a standard bank process, [private lendin
 ## Related Guides
 
 - **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**, for broader trade finance options.
-- **[Letters of Credit vs Trade Finance](/resources/guides/letters-of-credit-vs-trade-finance-australian-importers)**, for payment assurance versus funding comparisons.
+- **[Letters of Credit vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**, for payment assurance versus funding comparisons.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**, for non-import-specific cash-flow funding.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**, if the business has already invoiced customers.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**, where property-backed business funding is part of the capital stack.

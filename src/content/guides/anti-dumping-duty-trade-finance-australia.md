@@ -51,8 +51,8 @@ This guide explains the funding workflow from Emet Capital's position as a broke
 ## Related In-Depth Guides
 
 - **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: the core importer funding guide.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compares supplier-stage and broader trade facilities.
-- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)**: separates customs programmes and finance.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: compares supplier-stage and broader trade facilities.
+- **[Tradex, Import GST and Trade Finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses)**: separates customs programmes and finance.
 - **[Foreign Exchange Timing for Importers](/resources/guides/foreign-exchange-timing-trade-finance-importers-australia)**: maps currency settlement into landed cost.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: general operating liquidity options.
 - **[Secured Business Loans Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)**: security and business-purpose borrowing.
@@ -194,7 +194,7 @@ It may not be suitable when:
 - the business is using new debt to conceal recurring losses; or
 - the importer expects finance to replace customs, tax or legal advice.
 
-Where a duty surprise has already created broader distress, the importer may need a full operational and creditor plan rather than one more shipment facility. The [business turnaround finance guide](/resources/guides/business-turnaround-finance-australia) explains that distinction.
+Where a duty surprise has already created broader distress, the importer may need a full operational and creditor plan rather than one more shipment facility. The [business turnaround finance guide](/resources/guides/working-capital-loans-for-smes) explains that distinction.
 
 ## A Practical Importer Workflow
 
@@ -236,8 +236,8 @@ Useful documents include purchase orders, supplier invoices, shipping records, c
 ## Related Guides
 
 - **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: supplier-to-customer trade-cycle funding.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: choosing a transaction structure.
-- **[Tradex, Import GST and Trade Finance](/resources/guides/tradex-scheme-import-gst-trade-finance-australian-importers)**: keeping government schemes separate from lending.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: choosing a transaction structure.
+- **[Tradex, Import GST and Trade Finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses)**: keeping government schemes separate from lending.
 - **[Business Line of Credit Australia](/resources/guides/business-line-of-credit-australia)**: revolving working capital for recurring gaps.
 - **[What Is Private Lending?](/resources/guides/what-is-private-lending-australia)**: the private lending pillar and commercial assessment.
 

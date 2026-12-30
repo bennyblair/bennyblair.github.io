@@ -35,7 +35,7 @@ sources:
 
 > **Direct answer:** A working capital loan funds the timing gap between paying operating costs and collecting customer cash. The right structure depends on the cash-conversion cycle: invoices may suit receivables finance, purchase orders may suit trade finance, recurring fluctuations may suit a line, and a one-off need may suit a term loan. Debt should not fund ongoing losses without a turnaround plan.
 
-This page owns product selection for operating cash flow. For combining existing debts, use the [business debt consolidation guide](/resources/guides/business-debt-consolidation-australia). For import and order funding, compare [purchase-order and trade finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia).
+This page owns product selection for operating cash flow. For combining existing debts, use the [business debt consolidation guide](/resources/guides/business-debt-consolidation-australia). For import and order funding, compare [purchase-order and trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports).
 
 ## Map the cash-conversion cycle first
 

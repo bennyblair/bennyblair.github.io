@@ -75,7 +75,7 @@ The third difference is documentation. Some private debt facilities can be insti
 
 ## Where the Terms Overlap
 
-Private debt and private lending overlap heavily in commercial property finance. A private debt fund may provide a [commercial bridge loan](/resources/guides/bridge-lending-australia-commercial-property), a [second mortgage](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia), or a [commercial property refinance](/services/refinancing-solutions). The borrower experiences that as private lending, while the fund reports it as private debt.
+Private debt and private lending overlap heavily in commercial property finance. A private debt fund may provide a [commercial bridge loan](/resources/guides/bridge-lending-australia-commercial-property), a [second mortgage](/resources/guides/second-mortgages-for-business-guide), or a [commercial property refinance](/services/refinancing-solutions). The borrower experiences that as private lending, while the fund reports it as private debt.
 
 They also overlap in SME finance. A business may use private credit to cover a supplier deadline, fund stock, complete a fitout, refinance a bank delay, or bridge a receivable. Depending on the lender, the facility may be described as private debt, SME private credit, asset-backed lending, or private commercial finance.
 
@@ -99,7 +99,7 @@ Exit strategy is central. A lender wants to see how the loan will be repaid or r
 
 ## Common Borrower Scenarios
 
-A commercial property investor may be offered a private debt facility to complete a purchase while a bank refinance is delayed. In borrower language, that may simply feel like [private finance after a bank delay](/resources/guides/private-finance-for-business-after-bank-delay).
+A commercial property investor may be offered a private debt facility to complete a purchase while a bank refinance is delayed. In borrower language, that may simply feel like [private finance after a bank delay](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia).
 
 A developer may use private debt for construction completion when a project needs final funding before sales can settle. That file may require more institutional documentation than a basic private loan because the lender must understand works, costs, valuations, presales, and completion risk.
 

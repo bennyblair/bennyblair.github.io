@@ -41,7 +41,7 @@ If you were looking for a broad "second mortgage Australia" guide, this is now t
 
 ## Related In-Depth Guides
 
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: when keeping the first mortgage in place may be useful.
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgages-for-business-guide)**: when keeping the first mortgage in place may be useful.
 - **[Subordination Agreements in Second Mortgages](/resources/guides/priority-agreements-in-second-mortgages-what-they-mean)**: how lender priority can affect second mortgage structures.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property finance context.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender type changes speed, flexibility and assessment.

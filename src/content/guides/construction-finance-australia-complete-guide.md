@@ -37,7 +37,7 @@ Explore our specialist construction & development finance guides for specific sc
 - **[Commercial Development Finance](/resources/guides/commercial-property-development-finance)**: Commercial development funding
 - **[Commercial Land Loans](/resources/guides/commercial-property-development-finance)**: Financing land acquisition for development
 - **[Commercial Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: Complete guide to commercial property lending
-- **[Loans for Startups](/resources/guides/commercial-property-loans-for-startups-first-time-buyers)**: First-time commercial buyers guide
+- **[Loans for Startups](/resources/guides/commercial-property-loans-australia-complete-guide)**: First-time commercial buyers guide
 - **[Loans for Immigrants/Expats](/resources/guides/commercial-property-loans-for-immigrants-expats-australia)**: Options for non-residents
 - **[Loan Eligibility Guide](/resources/guides/commercial-property-loan-eligibility-what-you-need-to-qualify)**: Qualification requirements explained
 - **[Retail Property Loans](/resources/guides/commercial-property-loans-australia-complete-guide)**: Financing retail and shop fronts

@@ -141,7 +141,7 @@ A prospective bridge would need to reconcile:
 
 The resulting figure is not automatically the appropriate facility amount. The lender must also calculate peak debt, which is the highest projected balance after applicable interest, fees, and approved advances have been included.
 
-Borrowers can use the [bridging loan repayment calculator](/resources/guides/bridging-loan-repayment-calculator) as an educational modelling tool, but actual costs and calculations must come from the proposed facility documents.
+Borrowers can use the [bridging loan repayment calculator](/resources/tools/bridging-loan-calculator) as an educational modelling tool, but actual costs and calculations must come from the proposed facility documents.
 
 ## The Exit Was the Main Credit Decision
 
@@ -259,9 +259,9 @@ A borrower should not rely on a bridge where the acquisition is unaffordable, th
 
 ## Related Guides
 
-- **[Pre-Settlement Finance for Commercial Property](/resources/guides/pre-settlement-finance-commercial-property-purchases-australia)**: prepare for a funding gap before the contractual deadline becomes critical.
+- **[Pre-Settlement Finance for Commercial Property](/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement)**: prepare for a funding gap before the contractual deadline becomes critical.
 - **[Commercial Bridging Loans for Property Auctions](/resources/guides/commercial-bridging-loans-for-property-auctions-expert-guide)**: assess another fixed-deadline commercial purchase scenario.
-- **[Bridging Loan After a Bank Delay](/resources/guides/bridging-loan-bank-delay-australia)**: review the evidence needed when mainstream funding is running late.
+- **[Bridging Loan After a Bank Delay](/resources/guides/bridging-finance-australia-complete-property-guide)**: review the evidence needed when mainstream funding is running late.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare lender pathways, trade-offs and documentation expectations.
 
 ## Important Disclaimer

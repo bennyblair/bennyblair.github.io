@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://emetcapital.com.au",
-  "generatedAt": "2026-12-27T21:00:00.000Z",
+  "generatedAt": "2026-12-30T01:16:36.887Z",
   "bootstrap": {
     "capturedAt": "2026-08-06T00:00:00.000Z",
     "baselineCommit": "2cd594074c5495220c77f1c016569852fe527bd3",
@@ -1577,10 +1577,10 @@
       "lifecycle": {
         "state": "observing",
         "decision": "none",
-        "reviewAt": "2026-11-08T00:00:00.000Z",
+        "reviewAt": "2027-02-02T00:00:00.000Z",
         "protectedUntil": null,
-        "lastMaterialChangeId": "chg_agent_readiness_20261008",
-        "lastMaterialChangeAt": "2026-10-08T00:00:00.000Z"
+        "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
+        "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -2100,45 +2100,43 @@
     {
       "pageId": "pg_2356885a2e9b4417874ad1a4cbf947a8",
       "path": "/resources/case-studies/adelaide-cbd-asset-backed-lending",
-      "sourcePath": "src/content/case-studies/adelaide-cbd-asset-backed-lending.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_d3b14b2fbfc947bfb7c33661319a7e2b",
       "redirectToPath": "/services/asset-backed-lending",
       "targeting": {
-        "primaryQuery": "Adelaide CBD Property Portfolio: $3.8M Asset Backed Lending Facility",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/asset-backed-lending",
-        "designatedServicePageId": "pg_d3b14b2fbfc947bfb7c33661319a7e2b",
-        "serviceOwnershipException": null,
+        "primaryQuery": "adelaide cbd asset backed lending legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2147,45 +2145,43 @@
     {
       "pageId": "pg_8ccad2da23c5477d990bebf8b6b3375f",
       "path": "/resources/case-studies/adelaide-cbd-office-complex",
-      "sourcePath": "src/content/case-studies/adelaide-cbd-office-complex.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
       "redirectToPath": "/services/commercial-property-finance",
       "targeting": {
-        "primaryQuery": "commercial property loan Adelaide",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/commercial-property-finance",
-        "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
-        "serviceOwnershipException": null,
+        "primaryQuery": "adelaide cbd office complex legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2197,8 +2193,8 @@
       "sourcePath": "src/content/case-studies/brisbane-fortitude-valley-trade-finance.md",
       "pageType": "case-study",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "trade finance Brisbane",
         "intent": "commercial investigation",
@@ -2213,11 +2209,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-30T20:07:53Z",
+        "expiresAt": "2027-02-28T20:07:53Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -2237,31 +2233,29 @@
     {
       "pageId": "pg_c6d4d7a52e4d4906a5ba7405d5e22941",
       "path": "/resources/case-studies/case-study-bridging-loan-won-the-property-auction",
-      "sourcePath": "src/content/case-studies/case-study-bridging-loan-won-the-property-auction.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
       "redirectToPath": "/services/bridging-finance",
       "targeting": {
-        "primaryQuery": "bridging loan for auction",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/bridging-finance",
-        "designatedServicePageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
-        "serviceOwnershipException": null,
+        "primaryQuery": "case study bridging loan won the property auction legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-13",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2273,40 +2267,38 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_7b5397e30cb04edfa6889bca71006ba6",
       "path": "/resources/case-studies/case-study-second-mortgage-saved-this-business-50k",
-      "sourcePath": "src/content/case-studies/case-study-second-mortgage-saved-this-business-50k.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
       "redirectToPath": "/services/debt-consolidation",
       "targeting": {
-        "primaryQuery": "second mortgage for debt consolidation",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/debt-consolidation",
-        "designatedServicePageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
-        "serviceOwnershipException": null,
+        "primaryQuery": "case study second mortgage saved this business 50k legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2318,40 +2310,38 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_70129c74e5bb4ab98eab1bbd617a8086",
       "path": "/resources/case-studies/fortitude-valley-hotel-project",
-      "sourcePath": "src/content/case-studies/fortitude-valley-hotel-project.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
       "redirectToPath": "/services/commercial-property-development",
       "targeting": {
-        "primaryQuery": "development finance Brisbane",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/commercial-property-development",
-        "designatedServicePageId": "pg_c4de73bf90c1481d86f00d30b1788273",
-        "serviceOwnershipException": null,
+        "primaryQuery": "fortitude valley hotel project legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2363,40 +2353,38 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_9a7886a63b7641218bb8508557b1785e",
       "path": "/resources/case-studies/gold-coast-surfers-second-mortgage",
-      "sourcePath": "src/content/case-studies/gold-coast-surfers-second-mortgage.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
       "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "second mortgage Gold Coast",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "gold coast surfers second mortgage legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2408,40 +2396,38 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_14b3b20a9fe44b938cc027a9c4e5f199",
       "path": "/resources/case-studies/melbourne-collingwood-refinancing",
-      "sourcePath": "src/content/case-studies/melbourne-collingwood-refinancing.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
       "redirectToPath": "/services/refinancing-solutions",
       "targeting": {
-        "primaryQuery": "Collingwood Hospitality Group: $2.1M Refinancing Saves $185K Annually",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/refinancing-solutions",
-        "designatedServicePageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
-        "serviceOwnershipException": null,
+        "primaryQuery": "melbourne collingwood refinancing legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2453,54 +2439,52 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_790c72f7411448c790277627df505cc1",
       "path": "/resources/case-studies/melbourne-richmond-asset-finance",
-      "sourcePath": "src/content/case-studies/melbourne-richmond-asset-finance.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_49c9349f78d04e0aa55ce40723df11db",
       "redirectToPath": "/services/asset-finance",
       "targeting": {
-        "primaryQuery": "Richmond Manufacturing: $850K Asset Finance for Production Equipment",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/asset-finance",
-        "designatedServicePageId": "pg_49c9349f78d04e0aa55ce40723df11db",
-        "serviceOwnershipException": null,
+        "primaryQuery": "melbourne richmond asset finance legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2512,8 +2496,8 @@
       "sourcePath": "src/content/case-studies/newcastle-hamilton-working-capital.md",
       "pageType": "case-study",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "working capital finance Newcastle",
         "intent": "commercial investigation",
@@ -2528,11 +2512,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 5,
         "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-30T20:07:53Z",
+        "expiresAt": "2027-02-28T20:07:53Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -2552,31 +2536,29 @@
     {
       "pageId": "pg_4be18227a8864fd59e0972b3e9a2ce9f",
       "path": "/resources/case-studies/newcastle-junction-smsf-lending",
-      "sourcePath": "src/content/case-studies/newcastle-junction-smsf-lending.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_65a227e5d92746f4bef44328118dcd58",
       "redirectToPath": "/services/smsf-lending",
       "targeting": {
-        "primaryQuery": "SMSF lending Newcastle",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/smsf-lending",
-        "designatedServicePageId": "pg_65a227e5d92746f4bef44328118dcd58",
-        "serviceOwnershipException": null,
+        "primaryQuery": "newcastle junction smsf lending legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2588,54 +2570,52 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_cdd7cac78b824d4e8ceae794c608626f",
       "path": "/resources/case-studies/newcastle-merewether-equipment-finance",
-      "sourcePath": "src/content/case-studies/newcastle-merewether-equipment-finance.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
       "redirectToPath": "/services/equipment-finance",
       "targeting": {
-        "primaryQuery": "equipment finance Newcastle",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/equipment-finance",
-        "designatedServicePageId": "pg_45577d7ee96849d2aecfc9892522e81a",
-        "serviceOwnershipException": null,
+        "primaryQuery": "newcastle merewether equipment finance legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2644,45 +2624,43 @@
     {
       "pageId": "pg_65d76ced02ca4c96a268e44cf52b9d36",
       "path": "/resources/case-studies/newcastle-wickham-business-acquisition",
-      "sourcePath": "src/content/case-studies/newcastle-wickham-business-acquisition.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_796e54e4ad01447a9f2032938f91b04b",
       "redirectToPath": "/services/business-acquisition",
       "targeting": {
-        "primaryQuery": "business acquisition finance Newcastle",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-acquisition",
-        "designatedServicePageId": "pg_796e54e4ad01447a9f2032938f91b04b",
-        "serviceOwnershipException": null,
+        "primaryQuery": "newcastle wickham business acquisition legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2691,31 +2669,29 @@
     {
       "pageId": "pg_60c24e293af047048b39cb650c1e7474",
       "path": "/resources/case-studies/parramatta-mixed-use-development",
-      "sourcePath": "src/content/case-studies/parramatta-mixed-use-development.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
       "redirectToPath": "/services/bridging-finance",
       "targeting": {
-        "primaryQuery": "bridging finance Parramatta",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/bridging-finance",
-        "designatedServicePageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
-        "serviceOwnershipException": null,
+        "primaryQuery": "parramatta mixed use development legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2727,54 +2703,52 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_ff42a7d149154922a37c3e91286c6586",
       "path": "/resources/case-studies/perth-business-group-debt-consolidation",
-      "sourcePath": "src/content/case-studies/perth-business-group-debt-consolidation.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
       "redirectToPath": "/services/debt-consolidation",
       "targeting": {
-        "primaryQuery": "Perth Business Group: $4.2M Debt Consolidation Saves $195K Annually",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/debt-consolidation",
-        "designatedServicePageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
-        "serviceOwnershipException": null,
+        "primaryQuery": "perth business group debt consolidation legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2783,45 +2757,43 @@
     {
       "pageId": "pg_a4fa7c359f7d4e5face0a53b8503bd08",
       "path": "/resources/case-studies/perth-fremantle-first-mortgage",
-      "sourcePath": "src/content/case-studies/perth-fremantle-first-mortgage.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
       "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "first mortgage Perth",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "perth fremantle first mortgage legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2830,45 +2802,43 @@
     {
       "pageId": "pg_52a106a94eaa401fb8fab2a7ef5579b7",
       "path": "/resources/case-studies/rose-bay-property-development-bridging-loan",
-      "sourcePath": "src/content/case-studies/rose-bay-property-development-bridging-loan.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
       "redirectToPath": "/services/commercial-property-development",
       "targeting": {
-        "primaryQuery": "Rose Bay",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/commercial-property-development",
-        "designatedServicePageId": "pg_c4de73bf90c1481d86f00d30b1788273",
-        "serviceOwnershipException": null,
+        "primaryQuery": "rose bay property development bridging loan legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2877,31 +2847,29 @@
     {
       "pageId": "pg_7fbd2ac4e14d4f7e9112d7a301fdc808",
       "path": "/resources/case-studies/second-mortgage-working-capital-case-study",
-      "sourcePath": "src/content/case-studies/second-mortgage-working-capital-case-study.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
       "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "second mortgage working capital case study",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "second mortgage working capital case study legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-29",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -2913,54 +2881,52 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
     {
       "pageId": "pg_97e898bf65894393b1771461799f017d",
       "path": "/resources/case-studies/south-yarra-apartment-development",
-      "sourcePath": "src/content/case-studies/south-yarra-apartment-development.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_c4de73bf90c1481d86f00d30b1788273",
       "redirectToPath": "/services/commercial-property-development",
       "targeting": {
-        "primaryQuery": "development finance Melbourne",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/commercial-property-development",
-        "designatedServicePageId": "pg_c4de73bf90c1481d86f00d30b1788273",
-        "serviceOwnershipException": null,
+        "primaryQuery": "south yarra apartment development legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": null,
+        "reviewAt": "9999-12-31T23:59:59.000Z",
         "protectedUntil": "9999-12-31T23:59:59.000Z",
         "lastMaterialChangeId": "chg_pr_154",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -2969,31 +2935,29 @@
     {
       "pageId": "pg_41608830e500470ca70f5def7250456f",
       "path": "/resources/case-studies/surry-hills-commercial-acquisition",
-      "sourcePath": "src/content/case-studies/surry-hills-commercial-acquisition.md",
-      "pageType": "case-study",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
       "indexability": "redirected",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
       "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
-        "primaryQuery": "caveat loan Sydney",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "surry hills commercial acquisition legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 90,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
@@ -3005,9 +2969,9 @@
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -3400,8 +3364,8 @@
       "sourcePath": "src/content/guides/asset-backed-lending-vs-unsecured-business-loans.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "asset-backed lending vs unsecured business loans",
         "intent": "informational",
@@ -3416,11 +3380,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-25T12:00:00.000Z",
+        "expiresAt": "2027-06-23T12:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -3440,43 +3404,43 @@
     {
       "pageId": "pg_45ddfb9caba5422baf2d2d664cbfb32b",
       "path": "/resources/guides/ato-debt-eofy-cash-flow-finance-gic-deductibility-change-australia",
-      "sourcePath": "src/content/guides/ato-debt-eofy-cash-flow-finance-gic-deductibility-change-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c35ca95664c44e3787091c5ae98f3578",
+      "redirectToPath": "/resources/guides/ato-tax-debt-finance-for-australian-business-owners",
       "targeting": {
-        "primaryQuery": "ATO debt business finance GIC deductibility change Australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/working-capital",
-        "designatedServicePageId": "pg_cdc22adf500d4db8aa6380ff6b39c265",
-        "serviceOwnershipException": null,
+        "primaryQuery": "ato debt eofy cash flow finance gic deductibility change australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-07-09",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -3571,43 +3535,43 @@
     {
       "pageId": "pg_28c83be2d0204a1db8dcf2fbaedcb086",
       "path": "/resources/guides/ato-payment-plan-refused-business-finance-options-australia",
-      "sourcePath": "src/content/guides/ato-payment-plan-refused-business-finance-options-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c35ca95664c44e3787091c5ae98f3578",
+      "redirectToPath": "/resources/guides/ato-tax-debt-finance-for-australian-business-owners",
       "targeting": {
-        "primaryQuery": "ATO payment plan refused business finance Australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "ato payment plan refused business finance options australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-21",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -3659,43 +3623,43 @@
     {
       "pageId": "pg_49d591ef096c4a3c859642681ec21c05",
       "path": "/resources/guides/ato-tax-debt-disclosure-credit-reporting-finance-australia",
-      "sourcePath": "src/content/guides/ato-tax-debt-disclosure-credit-reporting-finance-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_c35ca95664c44e3787091c5ae98f3578",
+      "redirectToPath": "/resources/guides/ato-tax-debt-finance-for-australian-business-owners",
       "targeting": {
-        "primaryQuery": "ATO tax debt disclosure credit reporting finance",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "ato tax debt disclosure credit reporting finance australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-07-22",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_165",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -3840,8 +3804,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_d8a5d337fbe24b78942d00a534d874f3",
-      "redirectToPath": "/resources/guides/bank-exit-finance-commercial-borrowers-australia",
+      "redirectToPageId": "pg_66e23d2a0edc41b587bf0c9122d693a2",
+      "redirectToPath": "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia",
       "targeting": {
         "primaryQuery": "bank exit finance commercial awareness australia legacy route",
         "intent": "redirect",
@@ -3878,43 +3842,43 @@
     {
       "pageId": "pg_d8a5d337fbe24b78942d00a534d874f3",
       "path": "/resources/guides/bank-exit-finance-commercial-borrowers-australia",
-      "sourcePath": "src/content/guides/bank-exit-finance-commercial-borrowers-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_66e23d2a0edc41b587bf0c9122d693a2",
+      "redirectToPath": "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia",
       "targeting": {
-        "primaryQuery": "bank exit finance Australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/refinancing-solutions",
-        "designatedServicePageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
-        "serviceOwnershipException": null,
+        "primaryQuery": "bank exit finance commercial borrowers australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-08-01",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -4026,19 +3990,19 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 3,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO content audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-14T20:43:48Z",
+        "expiresAt": "2027-01-12T20:43:48Z"
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-10-05T00:00:00+10:00",
         "protectedUntil": "2026-10-05T00:00:00+10:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "lastMaterialChangeId": "chg_content_review_2026_10_14T20_43_48Z",
+        "lastMaterialChangeAt": "2026-10-14T20:43:48Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -4055,8 +4019,8 @@
       "sourcePath": "src/content/guides/bridge-lending-australia-commercial-property.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "bridge lending australia for commercial property",
         "intent": "informational",
@@ -4071,11 +4035,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-18",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-10T20:30:52Z",
+        "expiresAt": "2027-05-09T20:30:52Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -4188,8 +4152,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_01c3e9ffcfe640b0937e24746f139b60",
-      "redirectToPath": "/resources/guides/bridging-loan-exit-strategy-broker-take",
+      "redirectToPageId": "pg_1693eded97314eee9d60f88ebfa3a565",
+      "redirectToPath": "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path",
       "targeting": {
         "primaryQuery": "bridging finance borrower mistakes broker take legacy route",
         "intent": "redirect",
@@ -4533,43 +4497,43 @@
     {
       "pageId": "pg_01c3e9ffcfe640b0937e24746f139b60",
       "path": "/resources/guides/bridging-loan-exit-strategy-broker-take",
-      "sourcePath": "src/content/guides/bridging-loan-exit-strategy-broker-take.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_1693eded97314eee9d60f88ebfa3a565",
+      "redirectToPath": "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path",
       "targeting": {
-        "primaryQuery": "bridging loan exit strategy broker take",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/bridging-finance",
-        "designatedServicePageId": "pg_1096ce3b9c1a409eac15928d824f5b24",
-        "serviceOwnershipException": null,
+        "primaryQuery": "bridging loan exit strategy broker take legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-29",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_165",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -4796,10 +4760,10 @@
       "sourcePath": "src/content/guides/business-debt-consolidation-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "A Guide to Business Debt Consolidation in Australia",
+        "primaryQuery": "business debt consolidation",
         "intent": "informational",
         "designatedServicePagePath": "/services/debt-consolidation",
         "designatedServicePageId": "pg_b3ed13c3a3d44d52be92d607624da2ca",
@@ -4812,11 +4776,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 6,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-29T20:30:00.000Z",
+        "expiresAt": "2027-06-27T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -4836,43 +4800,43 @@
     {
       "pageId": "pg_b149d0191b524d6e85faf1360a567693",
       "path": "/resources/guides/business-lenders-australia-comparison-broker-commentary",
-      "sourcePath": "src/content/guides/business-lenders-australia-comparison-broker-commentary.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_687585f3aab64287b0d9bd0e6ed6788e",
+      "redirectToPath": "/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide",
       "targeting": {
-        "primaryQuery": "business lenders australia comparison broker commentary",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "business lenders australia comparison broker commentary legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-04",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -4882,8 +4846,8 @@
       "sourcePath": "src/content/guides/business-lenders-australia-urgent-settlement.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "business lenders australia urgent settlement",
         "intent": "informational",
@@ -4898,11 +4862,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-20",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-28T20:00:00.000Z",
+        "expiresAt": "2027-06-26T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -4925,8 +4889,8 @@
       "sourcePath": "src/content/guides/business-line-of-credit-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "business line of credit",
         "intent": "informational",
@@ -4941,11 +4905,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-05",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-19T20:39:23.727Z",
+        "expiresAt": "2027-05-18T20:39:23.727Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -5054,8 +5018,8 @@
       "sourcePath": "src/content/guides/business-loan-requirements-australia-commercial-borrowers.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "business loan requirements",
         "intent": "informational",
@@ -5070,11 +5034,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-12",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-19T20:37:14.098Z",
+        "expiresAt": "2027-05-18T20:37:14.098Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -5097,8 +5061,8 @@
       "sourcePath": "src/content/guides/business-loan-terms-explained-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "business loan term",
         "intent": "informational",
@@ -5113,11 +5077,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-13",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-19T20:38:32.482Z",
+        "expiresAt": "2027-05-18T20:38:32.482Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -5186,8 +5150,8 @@
       "sourcePath": "src/content/guides/business-loans-secured-by-residential-property-in-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "business loan secured by residential property",
         "intent": "informational",
@@ -5202,11 +5166,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-29T19:30:00.000Z",
+        "expiresAt": "2027-06-27T19:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -5606,10 +5570,10 @@
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": "2026-10-05T00:00:00+10:00",
-        "protectedUntil": "2026-10-05T00:00:00+10:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "reviewAt": "2026-09-02T00:00:00+10:00",
+        "protectedUntil": "2026-09-02T00:00:00+10:00",
+        "lastMaterialChangeId": "chg_commit_c18cbee",
+        "lastMaterialChangeAt": "2026-08-05T15:57:57+10:00"
       },
       "measurement": {
         "primaryOutcome": "eligible_discovery",
@@ -5782,10 +5746,10 @@
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": "2026-10-05T00:00:00+10:00",
-        "protectedUntil": "2026-10-05T00:00:00+10:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "reviewAt": "2026-09-02T00:00:00+10:00",
+        "protectedUntil": "2026-09-02T00:00:00+10:00",
+        "lastMaterialChangeId": "chg_pr_157_158_159_160_161_162_163_164",
+        "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
         "primaryOutcome": "eligible_discovery",
@@ -6177,10 +6141,10 @@
       "lifecycle": {
         "state": "closed",
         "decision": "consolidate",
-        "reviewAt": "2026-10-19T00:00:00+11:00",
-        "protectedUntil": "2026-10-19T00:00:00+11:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "reviewAt": "2026-09-02T00:00:00+10:00",
+        "protectedUntil": "2026-09-02T00:00:00+10:00",
+        "lastMaterialChangeId": "chg_commit_c18cbee",
+        "lastMaterialChangeAt": "2026-08-05T15:57:57+10:00"
       },
       "measurement": {
         "primaryOutcome": "eligible_discovery",
@@ -6285,8 +6249,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_1f58e540204c4107bcb2d73bb0f01ae5",
-      "redirectToPath": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "caveat loans for property settlement bridge your purchase legacy route",
         "intent": "redirect",
@@ -6807,8 +6771,8 @@
       "sourcePath": "src/content/guides/commercial-bridging-loan-rates-2025-update.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial bridging loan rates",
         "intent": "informational",
@@ -6823,11 +6787,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 5,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-27T20:30:00.000Z",
+        "expiresAt": "2027-06-25T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7202,13 +7166,13 @@
       "sourcePath": "src/content/guides/commercial-loan-refinance.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial loan refinance",
         "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
+        "designatedServicePagePath": "/services/refinancing-solutions",
+        "designatedServicePageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
         "serviceOwnershipException": null,
         "country": "AU"
       },
@@ -7218,11 +7182,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:51:45.000Z",
+        "expiresAt": "2027-06-18T01:51:45.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7334,7 +7298,7 @@
       "metadataStatus": "verified",
       "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "commercial mortgage rates Australia",
+        "primaryQuery": "commercial loan rates",
         "intent": "commercial investigation",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
@@ -7347,19 +7311,19 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 4,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:53:58.000Z",
+        "expiresAt": "2027-03-20T01:53:58.000Z"
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-10-19T00:00:00+11:00",
         "protectedUntil": "2026-10-19T00:00:00+11:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "lastMaterialChangeId": "chg_content_review_2026_12_20T01_53_58_000Z",
+        "lastMaterialChangeAt": "2026-12-20T01:53:58.000Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -7376,11 +7340,11 @@
       "sourcePath": "src/content/guides/commercial-mortgages-vs-residential-key-differences-explained.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "Commercial Mortgages vs Residential: Key Differences Explained",
-        "intent": "informational",
+        "primaryQuery": "commercial vs residential property loans Australia",
+        "intent": "commercial investigation",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
         "serviceOwnershipException": null,
@@ -7392,11 +7356,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-06T12:06:33Z",
+        "expiresAt": "2027-04-04T12:06:33Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7437,17 +7401,17 @@
         "sourceRequired": true,
         "sourceCount": 2,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-04T07:09:31Z",
+        "expiresAt": "2027-02-02T07:09:31Z"
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-10-19T00:00:00+11:00",
         "protectedUntil": "2026-10-19T00:00:00+11:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "lastMaterialChangeId": "chg_content_review_2026_11_04T07_09_31Z",
+        "lastMaterialChangeAt": "2026-11-04T07:09:31Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -7636,8 +7600,8 @@
       "sourcePath": "src/content/guides/commercial-property-finance-perth-wa-market-insights.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property finance perth",
         "intent": "informational",
@@ -7652,11 +7616,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-24T20:00:00.000Z",
+        "expiresAt": "2027-06-22T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7724,10 +7688,10 @@
       "sourcePath": "src/content/guides/commercial-property-finance-short-wale-assets-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "commercial property finance short WALE",
+        "primaryQuery": "refinance commercial property short lease",
         "intent": "informational",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
@@ -7740,11 +7704,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-06",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:54:59.678Z",
+        "expiresAt": "2027-06-18T01:54:59.678Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7812,8 +7776,8 @@
       "sourcePath": "src/content/guides/commercial-property-finance-sydney-local-expert-hub.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property finance sydney",
         "intent": "informational",
@@ -7828,11 +7792,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-25T20:00:00.000Z",
+        "expiresAt": "2027-06-23T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7945,8 +7909,8 @@
       "sourcePath": "src/content/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property loan declined by bank Australia",
         "intent": "informational",
@@ -7961,11 +7925,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-07-07",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-26T20:00:00.000Z",
+        "expiresAt": "2027-06-24T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -7990,8 +7954,8 @@
       "sourcePath": "src/content/guides/commercial-property-loan-covenant-breach-refinance-options.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property loan covenant breach refinance",
         "intent": "informational",
@@ -8006,11 +7970,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-09",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-26T20:00:00.000Z",
+        "expiresAt": "2027-06-24T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -8135,11 +8099,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 7,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-13T21:58:10Z",
+        "expiresAt": "2027-01-11T21:58:10Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -8162,10 +8126,10 @@
       "sourcePath": "src/content/guides/commercial-property-loan-eligibility-what-you-need-to-qualify.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "Commercial Property Loan Eligibility: What You Need to Qualify",
+        "primaryQuery": "commercial property loan eligibility",
         "intent": "informational",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
@@ -8178,11 +8142,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-28T20:15:00.000Z",
+        "expiresAt": "2027-06-26T20:15:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -8313,17 +8277,17 @@
         "sourceRequired": true,
         "sourceCount": 3,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-08T21:10:07.000Z",
+        "expiresAt": "2027-02-06T21:10:07.000Z"
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-10-19T00:00:00+11:00",
         "protectedUntil": "2026-10-19T00:00:00+11:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "lastMaterialChangeId": "chg_content_review_2026_11_08T21_10_07_000Z",
+        "lastMaterialChangeAt": "2026-11-08T21:10:07.000Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -8340,8 +8304,8 @@
       "sourcePath": "src/content/guides/commercial-property-loans-brisbane-queensland-market-guide.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property loan brisbane",
         "intent": "informational",
@@ -8356,11 +8320,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-10T20:30:00.000Z",
+        "expiresAt": "2027-05-09T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -8471,8 +8435,8 @@
       "sourcePath": "src/content/guides/commercial-property-lvr-explained-maximise-your-borrowing.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "commercial property LVR",
         "intent": "informational",
@@ -8487,11 +8451,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-27T20:30:00.000Z",
+        "expiresAt": "2027-06-25T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -8605,7 +8569,7 @@
       "metadataStatus": "verified",
       "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "commercial property settlement process finance timeline",
+        "primaryQuery": "commercial property settlement finance",
         "intent": "commercial investigation",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
@@ -8618,19 +8582,19 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 6,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:58:36.000Z",
+        "expiresAt": "2027-03-20T01:58:36.000Z"
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-10-19T00:00:00+11:00",
         "protectedUntil": "2026-10-19T00:00:00+11:00",
-        "lastMaterialChangeId": "chg_content_review_2026_08_05",
-        "lastMaterialChangeAt": "2026-08-05"
+        "lastMaterialChangeId": "chg_content_review_2026_12_20T01_58_36_000Z",
+        "lastMaterialChangeAt": "2026-12-20T01:58:36.000Z"
       },
       "measurement": {
         "primaryOutcome": "nonbrand_click_and_service_assist",
@@ -8863,43 +8827,43 @@
     {
       "pageId": "pg_6e081501d8da4bcf8702c33eb7cef6d7",
       "path": "/resources/guides/commercial-strata-special-levy-finance-australia",
-      "sourcePath": "src/content/guides/commercial-strata-special-levy-finance-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
+      "redirectToPath": "/services/commercial-property-finance",
       "targeting": {
-        "primaryQuery": "commercial strata special levy finance Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/commercial-property-finance",
-        "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
-        "serviceOwnershipException": null,
+        "primaryQuery": "commercial strata special levy finance australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-07",
-        "expiresAt": "2026-11-07"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -9166,43 +9130,43 @@
     {
       "pageId": "pg_81167ea1638c4aa2968488849e738b90",
       "path": "/resources/guides/container-demurrage-finance-australian-importers",
-      "sourcePath": "src/content/guides/container-demurrage-finance-australian-importers.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_7443acce88374e0eb4b0ae31e3cf1d0f",
+      "redirectToPath": "/services/trade-finance",
       "targeting": {
-        "primaryQuery": "container demurrage finance Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "container demurrage finance australian importers legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-09",
-        "expiresAt": "2026-11-09"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -9692,43 +9656,43 @@
     {
       "pageId": "pg_42201bb8370343dc91f459b380ccbc30",
       "path": "/resources/guides/equipment-sale-and-leaseback-finance-australia",
-      "sourcePath": "src/content/guides/equipment-sale-and-leaseback-finance-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
+      "redirectToPath": "/services/equipment-finance",
       "targeting": {
-        "primaryQuery": "equipment sale and leaseback finance Australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/working-capital",
-        "designatedServicePageId": "pg_cdc22adf500d4db8aa6380ff6b39c265",
-        "serviceOwnershipException": null,
+        "primaryQuery": "equipment sale and leaseback finance australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-07-23",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -9740,8 +9704,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_42201bb8370343dc91f459b380ccbc30",
-      "redirectToPath": "/resources/guides/equipment-sale-and-leaseback-finance-australia",
+      "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
+      "redirectToPath": "/services/equipment-finance",
       "targeting": {
         "primaryQuery": "equipment sale leaseback finance australia legacy route",
         "intent": "redirect",
@@ -9778,43 +9742,43 @@
     {
       "pageId": "pg_9e062b21a624492fae72a1872999ef0a",
       "path": "/resources/guides/ev-charging-equipment-finance-australia",
-      "sourcePath": "src/content/guides/ev-charging-equipment-finance-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_45577d7ee96849d2aecfc9892522e81a",
+      "redirectToPath": "/services/equipment-finance",
       "targeting": {
-        "primaryQuery": "EV charging equipment finance Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/asset-finance",
-        "designatedServicePageId": "pg_49c9349f78d04e0aa55ce40723df11db",
-        "serviceOwnershipException": null,
+        "primaryQuery": "ev charging equipment finance australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
         "contentRisk": "low",
-        "maxAutomatedChangeRisk": "R1",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
+        "maxAutomatedChangeRisk": "R0",
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
         "sourceRequired": false,
-        "sourceCount": 3,
+        "sourceCount": 0,
         "reviewEveryDays": 365,
-        "reviewedBy": null,
-        "reviewedAt": "2026-09-01",
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -9997,43 +9961,43 @@
     {
       "pageId": "pg_433a2da50a9e49c1bb2440d06afe8e5b",
       "path": "/resources/guides/finding-comparing-private-lenders-loans-2025-guide",
-      "sourcePath": "src/content/guides/finding-comparing-private-lenders-loans-2025-guide.md",
-      "pageType": "guide",
-      "indexability": "indexable",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
+      "redirectToPageId": "pg_975d608bc05a4d1ca6b718ee1ea3e1a7",
+      "redirectToPath": "/resources/guides/private-lenders-australia",
       "targeting": {
-        "primaryQuery": "compare private lenders Australia",
-        "intent": "commercial investigation",
-        "designatedServicePagePath": "/services/private-lending",
-        "designatedServicePageId": "pg_2fae09425aeb436a998243dcccca43df",
-        "serviceOwnershipException": null,
+        "primaryQuery": "finding comparing private lenders loans 2025 guide legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "high",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "financial-review",
-        "sourceRequired": true,
-        "sourceCount": 2,
-        "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
+        "sourceCount": 0,
+        "reviewEveryDays": 365,
+        "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -10088,10 +10052,10 @@
       "sourcePath": "src/content/guides/first-mortgage-loans-primary-property-finance.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "first mortgage loans",
+        "primaryQuery": "first mortgage business loan",
         "intent": "informational",
         "designatedServicePagePath": "/services/first-second-mortgages",
         "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
@@ -10104,11 +10068,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-19T22:15:00.000Z",
+        "expiresAt": "2027-06-17T22:15:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -10149,9 +10113,9 @@
         "sourceRequired": true,
         "sourceCount": 2,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-18T20:45:10Z",
+        "expiresAt": "2027-01-16T20:45:10Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -10178,8 +10142,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_f97c0e9fbefb4758a5b90bd8cce1c12c",
-      "redirectToPath": "/resources/guides/second-mortgage-business-loan-bank-consent-delay-australia",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "first mortgagee consent delay caveat loan vs second mortgage legacy route",
         "intent": "redirect",
@@ -10302,43 +10266,43 @@
     {
       "pageId": "pg_29609a4f53284f559da9d056431bf9e8",
       "path": "/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business",
-      "sourcePath": "src/content/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_d170bb54b3a64f7cb332e3ee53840984",
+      "redirectToPath": "/resources/guides/business-acquisition-finance-australia",
       "targeting": {
-        "primaryQuery": "franchise acquisition finance australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "franchise acquisition finance in australia buying an existing franchise business legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_165",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -10569,13 +10533,13 @@
       "sourcePath": "src/content/guides/hospitality-property-finance-restaurants-hotels-venues.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "Hospitality Property Finance: Restaurants, Hotels & Venues",
         "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
+        "designatedServicePagePath": "/services/commercial-property-finance",
+        "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
         "serviceOwnershipException": null,
         "country": "AU"
       },
@@ -10585,11 +10549,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-18T20:34:51.635Z",
+        "expiresAt": "2027-05-17T20:34:51.635Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -10745,10 +10709,10 @@
       "sourcePath": "src/content/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "commercial mortgage brokers",
+        "primaryQuery": "commercial mortgage broker",
         "intent": "informational",
         "designatedServicePagePath": "/services/commercial-property-finance",
         "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
@@ -10761,11 +10725,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-10T20:40:10.356Z",
+        "expiresAt": "2027-05-09T20:40:10.356Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -10788,10 +10752,10 @@
       "sourcePath": "src/content/guides/how-to-get-a-business-loan-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "how do you get a business loan",
+        "primaryQuery": "how to get a business loan australia",
         "intent": "informational",
         "designatedServicePagePath": "/services/business-finance",
         "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
@@ -10804,11 +10768,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-14",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-24T20:00:00.000Z",
+        "expiresAt": "2027-06-22T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -10917,13 +10881,13 @@
       "sourcePath": "src/content/guides/industrial-property-finance-warehouses-manufacturing.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "industrial property finance",
         "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
+        "designatedServicePagePath": "/services/commercial-property-finance",
+        "designatedServicePageId": "pg_4c7846880ede4f9286f6ec21daa477d1",
         "serviceOwnershipException": null,
         "country": "AU"
       },
@@ -10933,11 +10897,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-15T21:59:51.613Z",
+        "expiresAt": "2027-05-14T21:59:51.613Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -11265,8 +11229,8 @@
       "sourcePath": "src/content/guides/land-tax-debt-finance-in-australia-options-before-caveats-or-enforcement.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "land tax debt finance",
         "intent": "informational",
@@ -11281,11 +11245,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 5,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:55:47.425Z",
+        "expiresAt": "2027-06-18T01:55:47.425Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -11397,7 +11361,7 @@
       "path": "/resources/guides/loss-carry-back-business-finance-australia-2026",
       "sourcePath": "src/content/guides/loss-carry-back-business-finance-australia-2026.md",
       "pageType": "guide",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "needs_review",
       "metadataConfidence": "low",
       "targeting": {
@@ -11421,9 +11385,9 @@
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -11441,8 +11405,8 @@
       "sourcePath": "src/content/guides/low-doc-business-finance.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "Low Doc Business Finance in Australia",
         "intent": "informational",
@@ -11457,11 +11421,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-12T20:40:52.424Z",
+        "expiresAt": "2027-05-11T20:40:52.424Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -11617,8 +11581,8 @@
       "sourcePath": "src/content/guides/merchant-cash-advance-refinance-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "merchant cash advance refinance australia",
         "intent": "informational",
@@ -11633,11 +11597,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 6,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-27",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-29T20:30:00.000Z",
+        "expiresAt": "2027-06-27T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -11935,13 +11899,13 @@
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "low",
-        "maxAutomatedChangeRisk": "R1",
+        "contentRisk": "high",
+        "maxAutomatedChangeRisk": "R0",
         "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": false,
+        "reviewOwner": "financial-review",
+        "sourceRequired": true,
         "sourceCount": 5,
-        "reviewEveryDays": 365,
+        "reviewEveryDays": 90,
         "reviewedBy": "OpenClaw independent reviewer",
         "reviewedAt": "2026-11-24T08:10:58.000Z",
         "expiresAt": "2027-02-22T08:10:58.000Z"
@@ -11949,7 +11913,7 @@
       "lifecycle": {
         "state": "observing",
         "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "reviewAt": "2026-11-04T00:00:00.000Z",
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -12053,8 +12017,8 @@
       "sourcePath": "src/content/guides/open-vs-closed-bridging-loan-complete-comparison.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "open vs closed bridging loan",
         "intent": "informational",
@@ -12069,11 +12033,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-04T22:36:36Z",
+        "expiresAt": "2027-05-03T22:36:36Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -12270,13 +12234,13 @@
       "sourcePath": "src/content/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "pharmacy acquisition finance australia",
         "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
+        "designatedServicePagePath": "/services/business-acquisition",
+        "designatedServicePageId": "pg_796e54e4ad01447a9f2032938f91b04b",
         "serviceOwnershipException": null,
         "country": "AU"
       },
@@ -12286,11 +12250,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-18T20:31:05.223Z",
+        "expiresAt": "2027-05-17T20:31:05.223Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -12383,7 +12347,7 @@
       "lifecycle": {
         "state": "closed",
         "decision": "noindex",
-        "reviewAt": "2026-09-02T00:00:00+10:00",
+        "reviewAt": null,
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_157_158_159_160_161_162_163_164",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
@@ -12421,9 +12385,9 @@
         "sourceRequired": true,
         "sourceCount": 2,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-15T20:41:43Z",
+        "expiresAt": "2027-01-13T20:41:43Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -12445,43 +12409,43 @@
     {
       "pageId": "pg_94c3e3864afa4c1495c205295ddfb0ce",
       "path": "/resources/guides/private-commercial-loans-after-bank-decline",
-      "sourcePath": "src/content/guides/private-commercial-loans-after-bank-decline.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_66e23d2a0edc41b587bf0c9122d693a2",
+      "redirectToPath": "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia",
       "targeting": {
-        "primaryQuery": "private commercial loans after bank decline",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "private commercial loans after bank decline legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-22",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -12622,8 +12586,8 @@
       "sourcePath": "src/content/guides/private-credit-for-sme-borrowers-in-australia-when-it-replaces-bank-finance.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "private credit for sme borrowers australia",
         "intent": "informational",
@@ -12638,11 +12602,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-20T01:55:27.000Z",
+        "expiresAt": "2027-06-18T01:55:27.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -12708,8 +12672,8 @@
       "sourcePath": "src/content/guides/private-debt-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "private debt Australia",
         "intent": "informational",
@@ -12724,11 +12688,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-21T20:54:13.744Z",
+        "expiresAt": "2027-04-19T20:54:13.744Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -13013,8 +12977,8 @@
       "sourcePath": "src/content/guides/private-lenders-for-land-loans-alternative-financing.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "private lenders for land loans",
         "intent": "informational",
@@ -13029,11 +12993,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-16T20:47:10.289Z",
+        "expiresAt": "2027-05-15T20:47:10.289Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -13141,43 +13105,43 @@
     {
       "pageId": "pg_732ea6d8a2a64492a5d5792b35496854",
       "path": "/resources/guides/private-lending-bank-decline-case-study",
-      "sourcePath": "src/content/guides/private-lending-bank-decline-case-study.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_66e23d2a0edc41b587bf0c9122d693a2",
+      "redirectToPath": "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia",
       "targeting": {
-        "primaryQuery": "private lending bank decline case study",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/private-lending",
-        "designatedServicePageId": "pg_2fae09425aeb436a998243dcccca43df",
-        "serviceOwnershipException": null,
+        "primaryQuery": "private lending bank decline case study legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-01",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -13187,8 +13151,8 @@
       "sourcePath": "src/content/guides/private-lending-mortgage.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "private lending mortgage",
         "intent": "informational",
@@ -13203,11 +13167,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-25",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-05T22:38:20Z",
+        "expiresAt": "2027-05-04T22:38:20Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -13493,43 +13457,43 @@
     {
       "pageId": "pg_09ed40ef4ea34c2a9b14b1e8dbab8b56",
       "path": "/resources/guides/private-mortgage-loans-for-commercial-borrowers",
-      "sourcePath": "src/content/guides/private-mortgage-loans-for-commercial-borrowers.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_eb8b58ed9ca842139fccea02f455ba47",
+      "redirectToPath": "/resources/guides/private-mortgage-lending-commercial-borrowers",
       "targeting": {
-        "primaryQuery": "private mortgage loan",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/private-lending",
-        "designatedServicePageId": "pg_2fae09425aeb436a998243dcccca43df",
-        "serviceOwnershipException": null,
+        "primaryQuery": "private mortgage loans for commercial borrowers legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-28",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -13539,10 +13503,10 @@
       "sourcePath": "src/content/guides/private-real-estate-investment-lenders-guide.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
-        "primaryQuery": "Private Real Estate Investment Lenders: Investor Guide 2025",
+        "primaryQuery": "commercial real estate private lenders",
         "intent": "informational",
         "designatedServicePagePath": "/services/business-finance",
         "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
@@ -13555,11 +13519,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 4,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-25T20:00:00.000Z",
+        "expiresAt": "2027-06-23T20:00:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -13753,43 +13717,43 @@
     {
       "pageId": "pg_2193b694c74b4d1ab281a4386f9342a3",
       "path": "/resources/guides/purchase-order-finance-vs-trade-finance-in-australia",
-      "sourcePath": "src/content/guides/purchase-order-finance-vs-trade-finance-in-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_881b7c2611e1448d911ba09df1160dc5",
+      "redirectToPath": "/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports",
       "targeting": {
-        "primaryQuery": "purchase order finance vs trade finance",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/trade-finance",
-        "designatedServicePageId": "pg_7443acce88374e0eb4b0ae31e3cf1d0f",
-        "serviceOwnershipException": null,
+        "primaryQuery": "purchase order finance vs trade finance in australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-20",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_165",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -14090,7 +14054,7 @@
       "lifecycle": {
         "state": "closed",
         "decision": "noindex",
-        "reviewAt": "2026-09-02T00:00:00+10:00",
+        "reviewAt": null,
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_157_158_159_160_161_162_163_164",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
@@ -14462,8 +14426,8 @@
       "sourcePath": "src/content/guides/second-mortgage-for-construction-finance-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "second mortgage for construction",
         "intent": "informational",
@@ -14478,11 +14442,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-19",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-16T21:00:05.302Z",
+        "expiresAt": "2027-05-15T21:00:05.302Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -14633,43 +14597,43 @@
     {
       "pageId": "pg_b2a6803f58b14d2d97ec6d166b43249c",
       "path": "/resources/guides/second-mortgage-lender-document-checklist-from-broker-files",
-      "sourcePath": "src/content/guides/second-mortgage-lender-document-checklist-from-broker-files.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_879fbd3b61bf48018db00512a95124a5",
+      "redirectToPath": "/resources/guides/second-mortgage-application-checklist-australia",
       "targeting": {
-        "primaryQuery": "second mortgage lender document checklist from broker files",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/first-second-mortgages",
-        "designatedServicePageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
-        "serviceOwnershipException": null,
+        "primaryQuery": "second mortgage lender document checklist from broker files legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-31",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -14740,11 +14704,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 5,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-13T22:06:06Z",
+        "expiresAt": "2027-01-11T22:06:06Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15166,8 +15130,8 @@
       "sourcePath": "src/content/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "settlement shortfall finance",
         "intent": "informational",
@@ -15182,11 +15146,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-20T21:20:04Z",
+        "expiresAt": "2027-04-18T21:20:04Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15209,8 +15173,8 @@
       "sourcePath": "src/content/guides/short-term-business-finance-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "short term business finance",
         "intent": "informational",
@@ -15225,11 +15189,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-06-14",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-24T21:21:43.555Z",
+        "expiresAt": "2027-05-23T21:21:43.555Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15311,11 +15275,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 3,
+        "sourceCount": 4,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-14T20:30:16.428Z",
+        "expiresAt": "2027-01-12T20:30:16.428Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15485,11 +15449,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 3,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO content audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-21T21:14:31Z",
+        "expiresAt": "2027-01-19T21:14:31Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15573,11 +15537,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "financial-review",
         "sourceRequired": true,
-        "sourceCount": 2,
+        "sourceCount": 4,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-09T21:11:13.000Z",
+        "expiresAt": "2027-02-07T21:11:13.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -15597,43 +15561,43 @@
     {
       "pageId": "pg_d23273eee57043a494c052d6a20fc4ab",
       "path": "/resources/guides/statutory-demand-business-finance-options-australia",
-      "sourcePath": "src/content/guides/statutory-demand-business-finance-options-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_cc5df2d2386b456e959bd2841f0247f5",
+      "redirectToPath": "/services/refinancing-solutions",
       "targeting": {
-        "primaryQuery": "statutory demand business finance",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "statutory demand business finance options australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-07-22",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2027-02-02T00:00:00.000Z",
+        "state": "closed",
+        "decision": "consolidate",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": []
     },
@@ -15773,43 +15737,43 @@
     {
       "pageId": "pg_4bc0035251974f2fa5688457e8dbc222",
       "path": "/resources/guides/supplier-deposit-finance-for-large-orders-australia",
-      "sourcePath": "src/content/guides/supplier-deposit-finance-for-large-orders-australia.md",
-      "pageType": "guide",
-      "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "sourcePath": "src/config/site-route-manifest.ts",
+      "pageType": "redirect",
+      "indexability": "redirected",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
+      "redirectToPageId": "pg_cdc22adf500d4db8aa6380ff6b39c265",
+      "redirectToPath": "/services/working-capital",
       "targeting": {
-        "primaryQuery": "supplier deposit finance australia",
-        "intent": "informational",
-        "designatedServicePagePath": "/services/business-finance",
-        "designatedServicePageId": "pg_79b115ba18e845d985c0dee9905eb148",
-        "serviceOwnershipException": null,
+        "primaryQuery": "supplier deposit finance for large orders australia legacy route",
+        "intent": "redirect",
+        "designatedServicePagePath": null,
+        "designatedServicePageId": null,
+        "serviceOwnershipException": "redirect source has no independent search mission",
         "country": "AU"
       },
       "governance": {
-        "contentRisk": "medium",
+        "contentRisk": "low",
         "maxAutomatedChangeRisk": "R0",
-        "contentOwner": "seo-content",
-        "reviewOwner": "seo-content-review",
-        "sourceRequired": true,
+        "contentOwner": "engineering",
+        "reviewOwner": "seo-engineering",
+        "sourceRequired": false,
         "sourceCount": 0,
-        "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-30",
+        "reviewEveryDays": 365,
         "expiresAt": null
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
+        "state": "closed",
+        "decision": "consolidate",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
         "lastMaterialChangeId": "chg_pr_165",
         "lastMaterialChangeAt": "2026-08-05T00:09:08Z"
       },
       "measurement": {
-        "primaryOutcome": "nonbrand_click_and_service_assist",
-        "successRuleId": "sr_supporting_demand_v1",
-        "exitRuleId": "er_low_value_overlap_v1"
+        "primaryOutcome": "eligible_discovery",
+        "successRuleId": "sr_eligible_discovery_v1",
+        "exitRuleId": "er_no_search_mission_v1"
       },
       "programIds": [
         "seo-ai-growth-outstanding-2026-08-05"
@@ -15823,8 +15787,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_4bc0035251974f2fa5688457e8dbc222",
-      "redirectToPath": "/resources/guides/supplier-deposit-finance-for-large-orders-australia",
+      "redirectToPageId": "pg_cdc22adf500d4db8aa6380ff6b39c265",
+      "redirectToPath": "/services/working-capital",
       "targeting": {
         "primaryQuery": "supplier deposit finance high value import orders australia legacy route",
         "intent": "redirect",
@@ -15907,8 +15871,8 @@
       "sourcePath": "src/content/guides/trade-finance-for-businesses-with-bad-credit-in-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "trade finance bad credit australia",
         "intent": "informational",
@@ -15923,11 +15887,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-12-28T20:30:00.000Z",
+        "expiresAt": "2027-06-26T20:30:00.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16079,8 +16043,8 @@
       "sourcePath": "src/content/guides/understanding-secondary-mortgage-markets-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "secondary mortgage market Australia",
         "intent": "informational",
@@ -16095,11 +16059,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 3,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-18T20:45:38.448Z",
+        "expiresAt": "2027-05-17T20:45:38.448Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16253,8 +16217,8 @@
       "indexability": "redirected",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
-      "redirectToPageId": "pg_1f58e540204c4107bcb2d73bb0f01ae5",
-      "redirectToPath": "/resources/guides/settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
+      "redirectToPageId": "pg_1debf5a91b284fc1ace322e25c1ccd17",
+      "redirectToPath": "/services/first-second-mortgages",
       "targeting": {
         "primaryQuery": "urgent caveat loan settlement shortfall case study legacy route",
         "intent": "redirect",
@@ -16429,8 +16393,8 @@
       "sourcePath": "src/content/guides/vendor-finance-vs-business-acquisition-loan-in-australia.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "vendor finance vs business acquisition loan",
         "intent": "informational",
@@ -16445,11 +16409,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-15",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-16T20:40:29.848Z",
+        "expiresAt": "2027-05-15T20:40:29.848Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16515,8 +16479,8 @@
       "sourcePath": "src/content/guides/what-is-a-second-mortgage.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "what is a second mortgage",
         "intent": "informational",
@@ -16531,11 +16495,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 2,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-17",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-15T22:05:20.000Z",
+        "expiresAt": "2027-05-14T22:05:20.000Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16601,8 +16565,8 @@
       "sourcePath": "src/content/guides/what-is-bridging-finance.md",
       "pageType": "guide",
       "indexability": "indexable",
-      "metadataStatus": "needs_review",
-      "metadataConfidence": "low",
+      "metadataStatus": "verified",
+      "metadataConfidence": "high",
       "targeting": {
         "primaryQuery": "what is bridging finance",
         "intent": "informational",
@@ -16617,11 +16581,11 @@
         "contentOwner": "seo-content",
         "reviewOwner": "seo-content-review",
         "sourceRequired": true,
-        "sourceCount": 0,
+        "sourceCount": 1,
         "reviewEveryDays": 180,
-        "reviewedBy": null,
-        "reviewedAt": "2026-05-17",
-        "expiresAt": null
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-10-20T20:58:56Z",
+        "expiresAt": "2027-04-18T20:58:56Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16707,9 +16671,9 @@
         "sourceRequired": true,
         "sourceCount": 2,
         "reviewEveryDays": 90,
-        "reviewedBy": "OpenClaw SEO source audit",
-        "reviewedAt": "2026-08-05",
-        "expiresAt": "2026-11-05"
+        "reviewedBy": "OpenClaw independent reviewer",
+        "reviewedAt": "2026-11-02T07:44:09Z",
+        "expiresAt": "2027-01-31T07:44:09Z"
       },
       "lifecycle": {
         "state": "observing",
@@ -16778,7 +16742,7 @@
       "path": "/resources/guides/working-capital-finance-government-contracts-australia",
       "sourcePath": "src/content/guides/working-capital-finance-government-contracts-australia.md",
       "pageType": "guide",
-      "indexability": "indexable",
+      "indexability": "noindex",
       "metadataStatus": "verified",
       "metadataConfidence": "high",
       "targeting": {
@@ -16802,9 +16766,9 @@
         "expiresAt": "2026-11-18"
       },
       "lifecycle": {
-        "state": "observing",
-        "decision": "none",
-        "reviewAt": "2026-11-04T00:00:00.000Z",
+        "state": "closed",
+        "decision": "noindex",
+        "reviewAt": null,
         "protectedUntil": null,
         "lastMaterialChangeId": "chg_registry_bootstrap_20260806",
         "lastMaterialChangeAt": "2026-08-06T00:00:00.000Z"
@@ -18559,17 +18523,15 @@
         "sourceRequired": true,
         "sourceCount": 0,
         "reviewEveryDays": 90,
-        "reviewedBy": "Ben Blair",
-        "reviewedAt": "2026-11-06T12:48:00+11:00",
-        "expiresAt": "2027-02-04T12:48:00+11:00"
+        "expiresAt": null
       },
       "lifecycle": {
         "state": "observing",
         "decision": "none",
         "reviewAt": "2026-09-02T00:00:00+10:00",
         "protectedUntil": "2026-09-02T00:00:00+10:00",
-        "lastMaterialChangeId": "chg_pr_253",
-        "lastMaterialChangeAt": "2026-11-06T12:48:00+11:00"
+        "lastMaterialChangeId": "chg_commit_c18cbee",
+        "lastMaterialChangeAt": "2026-08-05T15:57:57+10:00"
       },
       "measurement": {
         "primaryOutcome": "qualified_organic_lead",
@@ -21452,9 +21414,7 @@
         "sourceRequired": true,
         "sourceCount": 0,
         "reviewEveryDays": 90,
-        "reviewedBy": "Ben Blair",
-        "reviewedAt": "2026-11-06T12:48:00+11:00",
-        "expiresAt": "2027-02-04T12:48:00+11:00"
+        "expiresAt": null
       },
       "lifecycle": {
         "state": "observing",
@@ -23425,5 +23385,5 @@
       "programIds": []
     }
   ],
-  "checksum": "8f48ec8c84af3173e72b8901315cc45ba5a645f0567561a777b4606c3fc3ff25"
+  "checksum": "9c3abd80ad15c4080fdf8bc0f3f89c0b1c54da4522078e8abaa65df8c70508d9"
 }

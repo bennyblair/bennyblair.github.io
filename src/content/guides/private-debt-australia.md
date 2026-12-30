@@ -91,7 +91,7 @@ Common examples include:
 - An SME needing business-purpose funding supported by property equity.
 - A borrower needing to consolidate short-term business debts into a more controlled facility.
 
-Where the issue follows a bank decline, compare [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) with refinance, second mortgage, and caveat loan options.
+Where the issue follows a bank decline, compare [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) with refinance, second mortgage, and caveat loan options.
 
 ## Types of Private Debt Structures
 

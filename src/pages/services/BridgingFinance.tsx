@@ -235,7 +235,7 @@ const BridgingFinance = () => {
                   open versus closed comparison
                 </Link>{" "}
                 explains how to classify the exit on today&apos;s evidence. The{" "}
-                <Link to="/resources/guides/bridging-loan-exit-strategy-broker-take" className="text-accent underline">
+                <Link to="/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path" className="text-accent underline">
                   broker-take exit checklist
                 </Link>{" "}
                 covers how a delayed-exit plan is written. We apply those tests to the file before any

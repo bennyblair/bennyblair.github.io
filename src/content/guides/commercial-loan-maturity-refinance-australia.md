@@ -54,7 +54,7 @@ This guide explains how commercial loan maturity refinance works, what lenders c
 
 This guide is for commercial borrowers whose loan term is ending, especially where the existing lender has asked for updated information or repayment. It applies to business-purpose facilities secured by commercial property, mixed security, business assets, or a combination of property and trading cash flow.
 
-It is also relevant if your bank has changed appetite, reduced exposure to your industry, challenged the property valuation, or asked for a debt reduction before renewal. For a broader view of lender appetite after a bank issue, read [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) and [private finance for business after bank delay](/resources/guides/private-finance-for-business-after-bank-delay).
+It is also relevant if your bank has changed appetite, reduced exposure to your industry, challenged the property valuation, or asked for a debt reduction before renewal. For a broader view of lender appetite after a bank issue, read [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) and [private finance for business after bank delay](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia).
 
 ## When To Use a Maturity Refinance Strategy
 
@@ -152,7 +152,7 @@ A maturity refinance is a type of commercial refinance triggered by a facility e
 ## Related Guides
 
 - **[Commercial Loan Refinance](/resources/guides/commercial-loan-refinance)**, a broader guide to refinancing commercial debt.
-- **[Commercial Property Loan Covenants](/resources/guides/commercial-property-loan-covenants-what-happens-when-a-business-breaches-them)**, useful where maturity pressure is linked to covenant issues.
+- **[Commercial Property Loan Covenants](/services/refinancing-solutions)**, useful where maturity pressure is linked to covenant issues.
 - **[Vacant Commercial Property Refinance](/resources/guides/vacant-commercial-property-refinance-in-australia-what-lenders-look-for)**, relevant if vacancy is driving lender concern.
 - **[Re-Tenant Then Refinance](/resources/guides/re-tenant-then-refinance-commercial-property-finance)**, a practical pathway where lease weakness affects refinance.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**, compare refinance structures before committing.

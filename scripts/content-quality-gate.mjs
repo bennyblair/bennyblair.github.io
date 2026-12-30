@@ -13,6 +13,7 @@ import {
   isExactNoindexFrontmatterChange,
   isInternalLinkOnlyChange,
   isRetiredProductCopyChange,
+  isWave1OwnerCopyChange,
 } from "./lib/content-change-policy.mjs";
 import { isExactEditorialMigration } from "./lib/content-repair-policy.mjs";
 import { validateArticlePublicationContract } from "./lib/article-publication-contract.mjs";
@@ -91,6 +92,7 @@ function changedContentFiles() {
         if (
           isInternalLinkOnlyChange(previous, current)
           || isRetiredProductCopyChange(previous, current)
+          || isWave1OwnerCopyChange(previous, current)
           || isContextualInternalInlinkChange(previous, current, relative)
         ) {
           linkOnlyChanges += 1;

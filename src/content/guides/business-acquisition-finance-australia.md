@@ -304,7 +304,7 @@ The biggest risk is overpaying for earnings that do not continue after settlemen
 
 ## Related decision guides
 
-- [Franchise acquisition finance](/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business)
+- [Franchise acquisition finance](/services/business-acquisition)
 - [Pharmacy acquisition finance](/resources/guides/pharmacy-acquisition-finance-in-australia-buying-or-expanding-a-pharmacy)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser, accountant, or commercial finance specialist as appropriate before making any financial decisions.

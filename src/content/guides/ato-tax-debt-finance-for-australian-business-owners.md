@@ -135,7 +135,7 @@ If the proposed repayment depends on a sale, refinance or other event, document 
 
 ## Related Guides
 
-- [ATO Payment Plan vs Business Finance](/resources/guides/ato-payment-plan-vs-business-finance-australia)
+- [ATO Payment Plan vs Business Finance](/services/refinancing-solutions)
 - [ATO Garnishee Notice Finance](/resources/guides/ato-garnishee-notice-finance-for-australian-businesses)
 - [Business Debt Consolidation](/resources/guides/business-debt-consolidation-australia)
 - [Commercial Refinancing Solutions](/services/refinancing-solutions)

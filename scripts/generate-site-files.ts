@@ -171,8 +171,8 @@ function renderLlmsTxt() {
       "Private lending Australia explainer",
     ],
     [
-      "/resources/guides/business-lenders-australia-comparison-broker-commentary",
-      "Business lenders Australia comparison",
+      "/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide",
+      "How to find a commercial mortgage broker",
     ],
     [
       "/resources/guides/bridging-finance-australia-complete-property-guide",

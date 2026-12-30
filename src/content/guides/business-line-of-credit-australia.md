@@ -174,7 +174,7 @@ Before applying, make the facility purpose clear. Lenders are more comfortable w
 6. Identify security or unsecured pathway.
 7. Compare line of credit, invoice finance, term loan, and consolidation options.
 
-If the business has already been declined, read [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline) before applying again with the same file.
+If the business has already been declined, read [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia) before applying again with the same file.
 
 ## Related Guides
 

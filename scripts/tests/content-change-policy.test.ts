@@ -11,6 +11,7 @@ import {
   isExactNoindexFrontmatterChange,
   isInternalLinkOnlyChange,
   isRetiredProductCopyChange,
+  isWave1OwnerCopyChange,
   loadInlinkExemptionEntries,
   normalizeInternalLinkDestinations,
   sha256Utf8,
@@ -31,6 +32,33 @@ test("classifies a destination-only migration as link-only", () => {
   const after = "Compare [refinancing](/services/refinancing-solutions).\r\nNext step.";
 
   assert.equal(isInternalLinkOnlyChange(before, after), true);
+});
+
+test("classifies a tools destination-only migration as link-only", () => {
+  const before = "Use the [bridging loan repayment calculator](/resources/guides/bridging-loan-repayment-calculator).";
+  const after = "Use the [bridging loan repayment calculator](/resources/tools/bridging-loan-calculator).";
+
+  assert.equal(isInternalLinkOnlyChange(before, after), true);
+});
+
+test("classifies Wave 1 owner-copy remaps plus remaining dest-only edits", () => {
+  const before = [
+    "If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: a broker-side view of the documents lenders commonly ask for.",
+    "- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: document detail from broker files.",
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide) covers lender fit, security, timing and exit.",
+    "See [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline).",
+  ].join("\n");
+  const after = [
+    "This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).",
+    "- **[First and Second Mortgages](/services/first-second-mortgages)**: the first and second mortgages service page.",
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. Emet Capital's [private lending service page](/services/private-lending) covers how a brokered file is assessed for lender fit, security, timing and exit.",
+    "See [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia).",
+  ].join("\n");
+
+  assert.equal(isInternalLinkOnlyChange(before, after), false);
+  assert.equal(isWave1OwnerCopyChange(before, after), true);
+  assert.equal(isWave1OwnerCopyChange(before, `${after}\nA new financial claim.`), false);
 });
 
 test("does not exempt anchor text, prose, frontmatter or external-source edits", () => {

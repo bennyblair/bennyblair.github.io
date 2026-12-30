@@ -30,7 +30,7 @@ This guide explains how import GST and customs duty finance works in Australia, 
 
 - **[Trade Finance in Australia](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: How businesses fund supplier payments, import orders, and cross-border trade cycles.
 - **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: Funding stock purchases without draining operating cash.
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: How pre-sale and supplier-payment funding options differ.
+- **[Purchase Order Finance vs Trade Finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports)**: How pre-sale and supplier-payment funding options differ.
 - **[Invoice Finance in Australia](/resources/guides/invoice-finance-australia-complete-guide)**: How receivables can support cash flow after goods are delivered.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: Broader working-capital funding options for Australian businesses.
 - **[What Is Private Lending in Australia?](/resources/guides/what-is-private-lending-australia)**: How private credit can support time-sensitive commercial funding needs.
@@ -129,7 +129,7 @@ Import GST and customs duty finance often overlaps with trade finance, but it is
 
 Invoice finance sits later in the cycle. It may help once customers have been invoiced, but it generally will not solve a pre-release border-cost problem unless invoices already exist and are acceptable to the lender.
 
-Many importers use more than one tool over time. A business may use [purchase order finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia) to support confirmed orders, trade finance to pay suppliers, inventory finance while stock is held, and invoice finance after customer delivery. The aim is not to borrow more than necessary. The aim is to match the facility to the cash-flow stage.
+Many importers use more than one tool over time. A business may use [purchase order finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports) to support confirmed orders, trade finance to pay suppliers, inventory finance while stock is held, and invoice finance after customer delivery. The aim is not to borrow more than necessary. The aim is to match the facility to the cash-flow stage.
 
 ## Documents To Prepare Before Speaking With a Lender
 
@@ -156,7 +156,7 @@ The biggest risk is assuming that stock value equals repayment certainty. Stock 
 
 Other risks include exchange-rate movement, freight delays, customs classification issues, customer cancellations, damaged goods, and margin erosion. Businesses should model the full landed cost before borrowing, not just the supplier invoice.
 
-For businesses already under ATO pressure, import funding should be considered alongside broader obligations. Guides such as [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) and [ATO GIC refinancing](/resources/guides/ato-gic-is-no-longer-deductible-should-businesses-refinance-tax-debt) may be relevant where tax debt and import timing are both affecting cash flow.
+For businesses already under ATO pressure, import funding should be considered alongside broader obligations. Guides such as [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) and [ATO GIC refinancing](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) may be relevant where tax debt and import timing are both affecting cash flow.
 
 ## How Emet Capital Looks at These Requests
 
@@ -208,6 +208,6 @@ Assessment timing depends on document quality, security, urgency, lender appetit
 
 ## Related decision guides
 
-- [Supplier deposit finance for large orders](/resources/guides/supplier-deposit-finance-for-large-orders-australia)
+- [Supplier deposit finance for large orders](/services/working-capital)
 
 This article is for informational purposes only and does not constitute financial advice. Emet Capital is a commercial finance broker, not a lender, and helps eligible business borrowers compare options from lenders. Please consult a licensed financial adviser before making any financial decisions.

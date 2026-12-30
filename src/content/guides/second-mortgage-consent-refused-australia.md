@@ -37,9 +37,9 @@ A second mortgage can support business-purpose funding where there is usable pro
 ### Related In-Depth Guides
 
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: how second mortgages work for commercial borrowers.
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**: options when the first loan is staying in place.
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgages-for-business-guide)**: options when the first loan is staying in place.
 - **[Getting a Second Mortgage](/services/first-second-mortgages)**: borrower preparation and approval considerations.
-- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: documents that make a file easier to assess.
+- **[Second Mortgage Document Checklist](/resources/guides/second-mortgage-application-checklist-australia)**: documents that make a file easier to assess.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: when refinance is cleaner than adding a second mortgage.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite differs across the market.
 
@@ -74,7 +74,7 @@ Sometimes consent is refused because the request was weak, not because the deal 
 
 A better pack usually includes the proposed loan amount, second lender identity, purpose of funds, estimated property value, current first mortgage balance, repayment plan, and the expected exit. Borrowers can also support the file with accountant notes, contracts, settlement statements, and business cash-flow evidence.
 
-The [second mortgage lender document checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files) is useful because the second lender’s questions often overlap with what the first mortgagee wants to understand before deciding whether consent is acceptable.
+The [second mortgage lender document checklist](/resources/guides/second-mortgage-application-checklist-australia) is useful because the second lender’s questions often overlap with what the first mortgagee wants to understand before deciding whether consent is acceptable.
 
 ## When a Refusal Is a Structural Problem
 
@@ -151,7 +151,7 @@ No. Consent can be refused because of lender policy or security structure, even 
 ## Related Guides
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**
-- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia)**
+- **[Second Mortgage Without Refinancing](/resources/guides/second-mortgages-for-business-guide)**
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**
 - **[Private Lending in Australia](/resources/guides/what-is-private-lending-australia)**
 - **[Caveat Loans Australia](/services/first-second-mortgages)**

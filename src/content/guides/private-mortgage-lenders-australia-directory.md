@@ -195,7 +195,7 @@ Second, sort lenders into categories before you compare individual names. That s
 
 Third, compare practical fit instead of just early-stage commercial language. Ask who can realistically settle, who has handled similar debt structures before, and who is likely to stay commercially workable if the timeline drifts.
 
-Fourth, keep wider research in mind. If you are reading this as part of a funding review, compare [what private lending is](/resources/guides/what-is-private-lending-australia), [how to compare private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide), and [first and second mortgages for business](/resources/guides/second-mortgages-for-business-guide).
+Fourth, keep wider research in mind. If you are reading this as part of a funding review, compare [what private lending is](/resources/guides/what-is-private-lending-australia), [how to compare private lenders](/resources/guides/private-lenders-australia), and [first and second mortgages for business](/resources/guides/second-mortgages-for-business-guide).
 
 ## Why a market map is safer than a static name list
 

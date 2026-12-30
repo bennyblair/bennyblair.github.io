@@ -18,11 +18,11 @@ author_name: "Ben"
 
 # Trade Finance in Australia: The Complete Guide for Business Imports and Exports
 
-If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.
+This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).
 
 ### Related In-Depth Guides
 
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare confirmed-order funding with broader trade-cycle finance.
+- **[Trade Finance](/services/trade-finance)**: Emet Capital's trade finance service page for import and export facilities.
 - **[Inventory Finance in Australia](/resources/guides/inventory-finance-in-australia-funding-stock-without-killing-cash-flow)**: useful when cash is tied up after goods arrive.
 - **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: compare funding after invoices have been issued.
 - **[Import GST and Customs Duty Finance](/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses)**: relevant where customs charges create the timing gap.
@@ -315,7 +315,7 @@ International trade success often depends on access to appropriate financing and
 
 ### Related Guides
 
-- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare supplier, import, and confirmed-order funding structures.
+- **[Trade Finance](/services/trade-finance)**: the trade finance service page for import and export facilities.
 - [Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)
 - [Asset-Backed Lending Solutions](/services/asset-backed-lending)
 - [Invoice Finance in Australia: How Businesses Use It](/resources/guides/invoice-finance-australia-complete-guide)
