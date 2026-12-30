@@ -30,11 +30,15 @@ export function isInternalLinkOnlyChange(before, after) {
 export const WAVE1_OWNER_COPY_REPLACEMENTS = Object.freeze([
   [
     "If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
-    "If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).",
   ],
   [
     "If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/services/trade-finance). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).",
+  ],
+  [
     "If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).",
   ],
   [
     "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare confirmed-order funding with broader trade-cycle finance.",

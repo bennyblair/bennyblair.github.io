@@ -50,7 +50,7 @@ test("classifies Wave 1 owner-copy remaps plus remaining dest-only edits", () =>
     "See [private commercial loans after bank decline](/resources/guides/private-commercial-loans-after-bank-decline).",
   ].join("\n");
   const after = [
-    "If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).",
     "- **[First and Second Mortgages](/services/first-second-mortgages)**: the first and second mortgages service page.",
     "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. Emet Capital's [private lending service page](/services/private-lending) covers how a brokered file is assessed for lender fit, security, timing and exit.",
     "See [private commercial loans after bank decline](/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia).",

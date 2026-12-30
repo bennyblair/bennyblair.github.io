@@ -18,7 +18,7 @@ author_name: "Ben"
 
 # Trade Finance in Australia: The Complete Guide for Business Imports and Exports
 
-If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.
+This guide covers import and trade finance facilities for Australian businesses managing supplier payments, shipping, and customer receipts. If you want to discuss facility options, see [Emet Capital's trade finance service page](/services/trade-finance).
 
 ### Related In-Depth Guides
 
