@@ -25,7 +25,7 @@ This guide explains how unsecured business loans work for eligible commercial bo
 
 ### Related In-Depth Guides
 
-- **[Unsecured Business Loan Lenders](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender types and broker-side selection factors.
+- **[Unsecured Business Loan Lenders](/services/business-finance)**: compare lender types and broker-side selection factors.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: understand broader cash-flow funding options.
 - **[Secured vs Unsecured Business Loans](/resources/guides/secured-vs-unsecured-business-loans-australia)**: compare security, structure, and repayment trade-offs.
 - **[Asset-Backed Lending vs Unsecured Business Loans](/resources/guides/asset-backed-lending-vs-unsecured-business-loans)**: see when business assets may support a stronger facility.
@@ -164,7 +164,7 @@ If the issue is urgent and property security is available, borrowers sometimes c
 
 ## Related Guides
 
-- **[Unsecured Business Loan Lenders in Australia](/resources/guides/unsecured-business-loan-lenders-australia)**: compare lender channels before applying.
+- **[Unsecured Business Loan Lenders in Australia](/services/business-finance)**: compare lender channels before applying.
 - **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: broader cash-flow finance options for SMEs.
 - **[Secured Business Loans in Australia](/resources/guides/secured-vs-unsecured-business-loans-australia)**: understand asset and property-backed alternatives.
 - **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: compare mainstream and non-bank funding paths.

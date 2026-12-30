@@ -41,7 +41,7 @@ test("indexable static routes are canonical and not redirect sources", () => {
   }
 });
 
-test("redirect contract contains no self redirects or conflicting duplicate sources", () => {
+test("redirect contract contains no self redirects, chains, or conflicting duplicate sources", () => {
   const seen = new Map<string, string>();
   for (const rule of redirectRules) {
     assert.notEqual(rule.from, rule.to, `self redirect: ${rule.from}`);
@@ -49,6 +49,14 @@ test("redirect contract contains no self redirects or conflicting duplicate sour
     const previous = seen.get(rule.from);
     if (previous) assert.equal(previous, signature, `conflicting redirect source: ${rule.from}`);
     seen.set(rule.from, signature);
+    if (
+      rule.status === 301 &&
+      rule.to.startsWith("/") &&
+      !rule.to.includes("*") &&
+      !rule.to.includes(":")
+    ) {
+      assert.equal(isRedirectSource(rule.to), false, `${rule.from} must not redirect through ${rule.to}`);
+    }
   }
   assert.equal(redirectRules.at(-1)?.status, 404);
   assert.equal(redirectRules.at(-1)?.from, "/*");
@@ -68,6 +76,9 @@ test("remaining retired caveat guides permanently redirect in one hop to first a
     "/resources/guides/caveat-loans-australia",
     "/resources/guides/caveat-loans-australia-guide",
     "/resources/guides/caveat-loans-australia-complete-property-guide",
+    "/resources/guides/caveat-loans-for-property-settlement-bridge-your-purchase",
+    "/resources/guides/urgent-caveat-loan-settlement-shortfall-case-study",
+    "/resources/guides/first-mortgagee-consent-delay-caveat-loan-vs-second-mortgage",
   ];
   for (const from of sources) {
     assert.deepEqual(redirects.get(from), {
@@ -79,6 +90,42 @@ test("remaining retired caveat guides permanently redirect in one hop to first a
     assert.equal(isRedirectSource(from), true);
   }
   assert.equal(isRedirectSource("/resources/guides/what-is-a-caveatable-interest"), false);
+});
+
+test("wave 1 2026-12-30 guide consolidations permanently redirect in one hop", () => {
+  const expected = new Map<string, string>([
+    ["ato-debt-eofy-cash-flow-finance-gic-deductibility-change-australia", "/resources/guides/ato-tax-debt-finance-for-australian-business-owners"],
+    ["ato-payment-plan-refused-business-finance-options-australia", "/resources/guides/ato-tax-debt-finance-for-australian-business-owners"],
+    ["ato-tax-debt-disclosure-credit-reporting-finance-australia", "/resources/guides/ato-tax-debt-finance-for-australian-business-owners"],
+    ["bank-exit-finance-commercial-borrowers-australia", "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia"],
+    ["bridging-loan-exit-strategy-broker-take", "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path"],
+    ["finding-comparing-private-lenders-loans-2025-guide", "/resources/guides/private-lenders-australia"],
+    ["private-commercial-loans-after-bank-decline", "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia"],
+    ["private-lending-bank-decline-case-study", "/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia"],
+    ["private-mortgage-loans-for-commercial-borrowers", "/resources/guides/private-mortgage-lending-commercial-borrowers"],
+    ["second-mortgage-lender-document-checklist-from-broker-files", "/resources/guides/second-mortgage-application-checklist-australia"],
+    ["business-lenders-australia-comparison-broker-commentary", "/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide"],
+    ["commercial-strata-special-levy-finance-australia", "/services/commercial-property-finance"],
+    ["container-demurrage-finance-australian-importers", "/services/trade-finance"],
+    ["equipment-sale-and-leaseback-finance-australia", "/services/equipment-finance"],
+    ["ev-charging-equipment-finance-australia", "/services/equipment-finance"],
+    ["franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business", "/resources/guides/business-acquisition-finance-australia"],
+    ["purchase-order-finance-vs-trade-finance-in-australia", "/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports"],
+    ["statutory-demand-business-finance-options-australia", "/services/refinancing-solutions"],
+    ["supplier-deposit-finance-for-large-orders-australia", "/services/working-capital"],
+  ]);
+  const redirects = new Map(redirectRules.map((rule) => [rule.from, rule]));
+  const canonicalRoutes = new Set([
+    ...siteRoutes.map((route) => route.path),
+    ...Object.values(buildContentIndex(repoRoot)).flat().map((article) => article.route),
+  ]);
+  assert.equal(expected.size, 19);
+  for (const [slug, target] of expected) {
+    const source = `/resources/guides/${slug}`;
+    assert.deepEqual(redirects.get(source), { from: source, to: target, status: 301 });
+    assert.equal(isRedirectSource(target), false, `${source} must not redirect through ${target}`);
+    assert.equal(canonicalRoutes.has(target), true, `${target} must exist before redirecting ${source}`);
+  }
 });
 
 test("retired caveat loan product pages permanently redirect in one hop", () => {
@@ -152,7 +199,7 @@ test("legacy GSC 404 URLs permanently redirect to current guide equivalents", ()
   });
   assert.deepEqual(redirects.get("/resources/guides/bridging-finance-borrower-mistakes-broker-take"), {
     from: "/resources/guides/bridging-finance-borrower-mistakes-broker-take",
-    to: "/resources/guides/bridging-loan-exit-strategy-broker-take",
+    to: "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path",
     status: 301,
   });
   assert.deepEqual(redirects.get("/resources/guides/instant-asset-write-off-finance-before-eofy-2026"), {
@@ -339,6 +386,8 @@ test("illustrative scenarios pending transaction evidence are explicitly noindex
     ["/resources/guides/private-finance-for-business-after-bank-delay", "pruned-low-value-20261124"],
     ["/resources/guides/commercial-property-loans-for-startups-first-time-buyers", "pruned-low-value-20261124"],
     ["/resources/guides/fitout-finance-landlord-contribution-delay-australia", "pruned-low-value-20261124"],
+    ["/resources/guides/loss-carry-back-business-finance-australia-2026", "pruned-low-value-20261230"],
+    ["/resources/guides/working-capital-finance-government-contracts-australia", "pruned-low-value-20261230"],
   ]);
   const index = buildContentIndex(repoRoot);
   const actualNoindex = Object.values(index)

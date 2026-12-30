@@ -36,7 +36,7 @@ sources:
 
 > **Direct answer:** Mezzanine finance is a junior layer of capital behind senior debt and ahead of ordinary equity. It may combine cash interest, capitalised amounts, fees, covenants and equity-linked returns. It fits only when the whole capital stack, senior-lender consent, cash flow and exit can support the junior layer under a downside case.
 
-This page owns the mezzanine decision. For project senior debt and drawdowns, use the [property development loans guide](/resources/guides/property-development-loans-complete-funding-guide). For the complete sources-and-uses view, see the [commercial property capital-stack example](/resources/guides/capital-stack-commercial-property-finance-case-example).
+This page owns the mezzanine decision. For project senior debt and drawdowns, use the [property development loans guide](/resources/guides/property-development-loans-complete-funding-guide). For the complete sources-and-uses view, see the [commercial property capital-stack example](/resources/guides/property-development-loans-complete-funding-guide).
 
 ## Where mezzanine sits
 

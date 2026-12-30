@@ -135,7 +135,7 @@ Lenders look at asset value, asset control, resale market, business cash flow, d
 
 For stock and receivables, lenders also assess movement. A static balance sheet number is less useful than evidence showing how stock converts to sales or invoices convert to cash.
 
-For trade finance, the lender may focus on purchase orders, supplier invoices, shipping documents, customer contracts, and gross margins. The guide to [purchase order finance vs trade finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia) gives more context on this type of assessment.
+For trade finance, the lender may focus on purchase orders, supplier invoices, shipping documents, customer contracts, and gross margins. The guide to [purchase order finance vs trade finance](/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports) gives more context on this type of assessment.
 
 ## Practical Example
 

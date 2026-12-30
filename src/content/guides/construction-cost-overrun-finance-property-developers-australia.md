@@ -36,7 +36,7 @@ This guide explains how construction cost overrun finance works, when developers
 - **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: broader development finance, feasibility, and lender assessment.
 - **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)**: subordinated funding for layered property finance structures.
 - **[Second Mortgages for Business Guide](/resources/guides/second-mortgages-for-business-guide)**: using second-ranking security for business-purpose finance.
-- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)**: when private credit fills a bank funding shortfall.
+- **[Construction Funding Gap Private Credit](/resources/guides/construction-finance-australia-complete-guide)**: when private credit fills a bank funding shortfall.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: commercial property finance fundamentals and lender assessment.
 
 ### At a Glance
@@ -112,7 +112,7 @@ Mezzanine finance can sit behind the senior lender and provide additional capita
 
 Mezzanine funding is not simply “extra money”. It is usually higher risk and may be more expensive than senior debt because it sits behind another lender. The project must support the additional cost and still have a realistic exit.
 
-Developers comparing layered funding should read the [mezzanine finance guide](/resources/guides/mezzanine-finance-australia-complete-guide) alongside the [construction funding gap private credit guide](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia).
+Developers comparing layered funding should read the [mezzanine finance guide](/resources/guides/mezzanine-finance-australia-complete-guide) alongside the [construction funding gap private credit guide](/resources/guides/construction-finance-australia-complete-guide).
 
 ## Option 4: Second Mortgage or Private Credit
 
@@ -152,7 +152,7 @@ The key question is whether the project still works after the extra funding cost
 - **[Construction Finance Australia Complete Guide](/resources/guides/construction-finance-australia-complete-guide)**: understand the base funding structure.
 - **[Property Development Loans Complete Funding Guide](/resources/guides/property-development-loans-complete-funding-guide)**: plan development feasibility and lender expectations.
 - **[Mezzanine Finance Australia Complete Guide](/resources/guides/mezzanine-finance-australia-complete-guide)**: compare layered development funding.
-- **[Construction Funding Gap Private Credit](/resources/guides/construction-funding-gap-private-credit-bank-shortfall-australia)**: see when private credit fills a shortfall.
+- **[Construction Funding Gap Private Credit](/resources/guides/construction-finance-australia-complete-guide)**: see when private credit fills a shortfall.
 - **[Progress Claim Finance for Unapproved Variations](/resources/guides/progress-claim-finance-unapproved-variations-australia)**: related pressure when payment claims lag project costs.
 
 ## FAQ

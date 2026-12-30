@@ -13,16 +13,16 @@ export const discoveryGuidesByService = {
   ],
   "bridging-finance": [
     {
-      title: "Bridging loan exit strategy: broker take",
-      href: "/resources/guides/bridging-loan-exit-strategy-broker-take",
-      description: "A broker-led checklist for avoiding weak exits, timing assumptions and incomplete files.",
+      title: "Bridging loan exit strategies",
+      href: "/resources/guides/bridging-loan-exit-strategies-plan-your-repayment-path",
+      description: "Plan refinance, sale and repayment evidence before a short-term property facility is circulated.",
     },
   ],
   "business-acquisition": [
     {
-      title: "Franchise acquisition finance",
-      href: "/resources/guides/franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business",
-      description: "Compare transaction, security and cash-flow evidence when buying an existing franchise.",
+      title: "Business acquisition finance",
+      href: "/resources/guides/business-acquisition-finance-australia",
+      description: "Compare transaction, security and cash-flow evidence when buying an established business.",
     },
     {
       title: "Pharmacy acquisition finance",
@@ -63,14 +63,14 @@ export const discoveryGuidesByService = {
   ],
   "trade-finance": [
     {
-      title: "Purchase order finance versus trade finance",
-      href: "/resources/guides/purchase-order-finance-vs-trade-finance-in-australia",
+      title: "Trade finance in Australia",
+      href: "/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports",
       description: "Compare what each facility funds and where it sits in the order-to-cash cycle.",
     },
     {
-      title: "Supplier deposit finance for large orders",
-      href: "/resources/guides/supplier-deposit-finance-for-large-orders-australia",
-      description: "Plan the deposit, shipping and repayment pathway for a large supplier order.",
+      title: "Import GST and customs duty finance",
+      href: "/resources/guides/import-gst-and-customs-duty-finance-for-australian-businesses",
+      description: "Plan landed-cost cash flow for GST, duty and supplier timing on import orders.",
     },
   ],
   "working-capital": [
@@ -80,9 +80,9 @@ export const discoveryGuidesByService = {
       description: "Assess receivables, continuity and fallback evidence when cash flow depends on a major debtor.",
     },
     {
-      title: "ATO tax-debt disclosure and credit reporting",
-      href: "/resources/guides/ato-tax-debt-disclosure-credit-reporting-finance-australia",
-      description: "Understand the disclosure framework and the evidence lenders may review.",
+      title: "ATO tax debt finance",
+      href: "/resources/guides/ato-tax-debt-finance-for-australian-business-owners",
+      description: "Understand tax-debt funding options and the evidence lenders may review.",
     },
   ],
   "commercial-property-development": [

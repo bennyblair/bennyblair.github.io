@@ -49,9 +49,9 @@ const guides = [
     href: "/resources/guides/working-capital-loans-for-smes",
   },
   {
-    title: "Purchase Order Finance vs Trade Finance",
+    title: "Trade Finance in Australia",
     description: "Compare confirmed-order funding with broader supplier, import, and trade-cycle facilities.",
-    href: "/resources/guides/purchase-order-finance-vs-trade-finance-in-australia",
+    href: "/resources/guides/trade-finance-in-australia-how-it-helps-businesses-manage-imports",
   },
   {
     title: "Equipment Finance and Leasing Australia",

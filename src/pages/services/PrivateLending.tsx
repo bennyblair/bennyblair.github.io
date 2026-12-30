@@ -360,7 +360,7 @@ const PrivateLending = () => {
                       the gap is dated and the asset can be explained, a private or non-bank
                       shortlist may be the next step, not a second bank submission of the same pack.
                       For decline diagnosis, see{" "}
-                      <Link to="/resources/guides/private-commercial-loans-after-bank-decline" className="text-accent underline">
+                      <Link to="/resources/guides/commercial-property-loan-after-bank-decline-non-bank-options-australia" className="text-accent underline">
                         private commercial loans after a bank decline
                       </Link>
                       . Illustration only.

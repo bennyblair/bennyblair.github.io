@@ -91,7 +91,7 @@ Possible scenarios include:
 - funding a deposit or early works while a larger construction facility is being finalised;
 - bridging a refinance or sale process after practical completion.
 
-A stalled project needs particular care. Borrowers should compare a second mortgage with [construction completion finance](/resources/guides/construction-completion-finance-in-australia-funding-a-project-that-has-stalled) and [commercial land loans for property development](/resources/guides/commercial-property-development-finance) before choosing the structure.
+A stalled project needs particular care. Borrowers should compare a second mortgage with [construction completion finance](/resources/guides/construction-finance-australia-complete-guide) and [commercial land loans for property development](/resources/guides/commercial-property-development-finance) before choosing the structure.
 
 ## When It Is Usually Not The Right Fit
 

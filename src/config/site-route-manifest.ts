@@ -354,8 +354,9 @@ const simpleAliases: Record<string, string> = {
 const guideAliases: Record<string, string> = {
   // Verified GSC legacy 404s: each destination is a live equivalent guide.
   "asset-backed-business-loans-vs-unsecured-business-loans": "asset-backed-lending-vs-unsecured-business-loans",
-  "bank-exit-finance-commercial-awareness-australia": "bank-exit-finance-commercial-borrowers-australia",
-  "equipment-sale-leaseback-finance-australia": "equipment-sale-and-leaseback-finance-australia",
+  "bank-exit-finance-commercial-awareness-australia":
+    "commercial-property-loan-after-bank-decline-non-bank-options-australia",
+  "equipment-sale-leaseback-finance-australia": "../../services/equipment-finance",
   "settlement-shortfall-finance-in-australia": "settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
   "2nd-mortgages-with-bad-credit": "second-mortgage-bad-credit-qualify",
   "second-mortgage-for-poor-credit": "second-mortgage-bad-credit-qualify",
@@ -391,7 +392,7 @@ const guideAliases: Record<string, string> = {
   "commercial-bridging-loans-property-auctions-expert-guide":
     "commercial-bridging-loans-for-property-auctions-expert-guide",
   "bridging-finance-borrower-mistakes-broker-take":
-    "bridging-loan-exit-strategy-broker-take",
+    "bridging-loan-exit-strategies-plan-your-repayment-path",
   "instant-asset-write-off-finance-before-eofy-2026":
     "eofy-working-capital-loans-before-30-june",
   "private-debt-australia-explainer-with-broker-commentary":
@@ -449,9 +450,7 @@ const guideAliases: Record<string, string> = {
     "../../services/first-second-mortgages",
   "caveat-loan-exit-plan-after-bank-delay-case-study":
     "../../services/first-second-mortgages",
-  // W1 remaining retired caveat guides. Owner-approved: all 8 301 in one hop
-  // to /services/first-second-mortgages, including the two an earlier draft
-  // mapped to a second-mortgage guide and to what-is-a-caveatable-interest.
+  // Retired caveat guides. Standing rule: one hop to /services/first-second-mortgages.
   "caveat-loans-australia-complete-guide": "../../services/first-second-mortgages",
   "urgent-caveat-loans": "../../services/first-second-mortgages",
   "caveat-lenders-australia-directory-comparison": "../../services/first-second-mortgages",
@@ -464,14 +463,14 @@ const guideAliases: Record<string, string> = {
   "how-to-remove-a-caveat-from-property-title-step-by-step":
     "../../services/first-second-mortgages",
   "caveat-loans-for-property-settlement-bridge-your-purchase":
-    "settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
+    "../../services/first-second-mortgages",
   "urgent-caveat-loan-settlement-shortfall-case-study":
-    "settlement-shortfall-finance-in-australia-what-to-do-when-funds-are-short-before-settlement",
+    "../../services/first-second-mortgages",
   "first-mortgagee-consent-delay-caveat-loan-vs-second-mortgage":
-    "second-mortgage-business-loan-bank-consent-delay-australia",
+    "../../services/first-second-mortgages",
   "business-loan-line-of-credit-australia": "business-line-of-credit-australia",
   "supplier-deposit-finance-high-value-import-orders-australia":
-    "supplier-deposit-finance-for-large-orders-australia",
+    "../../services/working-capital",
   "balloon-payment-refinance-for-equipment-and-asset-finance":
     "equipment-finance-balloon-payment-refinance-australia",
   "obtaining-a-business-loan-australia": "how-to-get-a-business-loan-australia",
@@ -481,6 +480,41 @@ const guideAliases: Record<string, string> = {
     "commercial-mortgage-rates-australia-complete-guide",
   "commercial-loan-interest-rates-australia-2025-comparison":
     "commercial-mortgage-rates-australia-complete-guide",
+  // Wave 1 2026-12-30 surgical duplicate merges -> canonical owners.
+  "ato-debt-eofy-cash-flow-finance-gic-deductibility-change-australia":
+    "ato-tax-debt-finance-for-australian-business-owners",
+  "ato-payment-plan-refused-business-finance-options-australia":
+    "ato-tax-debt-finance-for-australian-business-owners",
+  "ato-tax-debt-disclosure-credit-reporting-finance-australia":
+    "ato-tax-debt-finance-for-australian-business-owners",
+  "bank-exit-finance-commercial-borrowers-australia":
+    "commercial-property-loan-after-bank-decline-non-bank-options-australia",
+  "bridging-loan-exit-strategy-broker-take":
+    "bridging-loan-exit-strategies-plan-your-repayment-path",
+  "finding-comparing-private-lenders-loans-2025-guide": "private-lenders-australia",
+  "private-commercial-loans-after-bank-decline":
+    "commercial-property-loan-after-bank-decline-non-bank-options-australia",
+  "private-lending-bank-decline-case-study":
+    "commercial-property-loan-after-bank-decline-non-bank-options-australia",
+  "private-mortgage-loans-for-commercial-borrowers":
+    "private-mortgage-lending-commercial-borrowers",
+  "second-mortgage-lender-document-checklist-from-broker-files":
+    "second-mortgage-application-checklist-australia",
+  // Wave 1 2026-12-30 zero-impression off-intent cuts -> indexed parent targets.
+  "business-lenders-australia-comparison-broker-commentary":
+    "how-to-find-the-best-commercial-mortgage-broker-complete-guide",
+  "commercial-strata-special-levy-finance-australia":
+    "../../services/commercial-property-finance",
+  "container-demurrage-finance-australian-importers": "../../services/trade-finance",
+  "equipment-sale-and-leaseback-finance-australia": "../../services/equipment-finance",
+  "ev-charging-equipment-finance-australia": "../../services/equipment-finance",
+  "franchise-acquisition-finance-in-australia-buying-an-existing-franchise-business":
+    "business-acquisition-finance-australia",
+  "purchase-order-finance-vs-trade-finance-in-australia":
+    "trade-finance-in-australia-how-it-helps-businesses-manage-imports",
+  "statutory-demand-business-finance-options-australia":
+    "../../services/refinancing-solutions",
+  "supplier-deposit-finance-for-large-orders-australia": "../../services/working-capital",
 };
 
 function guideTarget(target: string) {

@@ -71,7 +71,7 @@ A bridge may suit a commercial borrower when there is a specific deadline and a 
 
 Typical patterns include a commercial purchase settling before an existing property sale, a refinance that is in credit but not ready to settle, remaining works needed before a sale can complete, or a borrower who needs a short holding facility while a longer-term lender works through documents. The [commercial property settlement process](/resources/guides/commercial-property-settlement-process-finance-timeline) is often where those dates become real.
 
-A bridge may also be compared where the borrower wants to leave an existing first mortgage in place for a short need. In that case, a broker may weigh a bridge against a [second mortgage without refinancing](/resources/guides/second-mortgage-without-refinancing-your-first-mortgage-in-australia), depending on security, priority, and how the debt will be repaid.
+A bridge may also be compared where the borrower wants to leave an existing first mortgage in place for a short need. In that case, a broker may weigh a bridge against a [second mortgage without refinancing](/resources/guides/second-mortgages-for-business-guide), depending on security, priority, and how the debt will be repaid.
 
 ## When It Does Not Fit
 
