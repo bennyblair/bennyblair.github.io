@@ -82,7 +82,7 @@ test("llms.txt curates every priority program route", () => {
     "/resources/guides/commercial-property-loans-australia-complete-guide",
     "/resources/guides/what-is-a-second-mortgage",
     "/resources/guides/what-is-private-lending-australia",
-    "/resources/guides/business-lenders-australia-comparison-broker-commentary",
+    "/resources/guides/how-to-find-the-best-commercial-mortgage-broker-complete-guide",
   ];
   for (const route of llmAuditRequiredRoutes) {
     assert.ok(generator.includes(`"${route}"`), `${route} must remain curated in llms.txt`);

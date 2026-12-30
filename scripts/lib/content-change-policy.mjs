@@ -3,7 +3,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 
-const internalRoute = String.raw`(?:https?:\/\/(?:www\.)?emetcapital\.com\.au)?\/(?:resources\/(?:guides|case-studies|insights)|services)\/[a-z0-9][a-z0-9\-/]*(?:[?#][^\s<>'"\)\]]*)?`;
+const internalRoute = String.raw`(?:https?:\/\/(?:www\.)?emetcapital\.com\.au)?\/(?:resources\/(?:guides|case-studies|insights|tools)|services)\/[a-z0-9][a-z0-9\-/]*(?:[?#][^\s<>'"\)\]]*)?`;
 
 const markdownDestination = new RegExp(String.raw`(\]\(\s*)${internalRoute}(\s*(?:["'][^"']*["'])?\))`, "gi");
 const htmlDestination = new RegExp(String.raw`(\bhref\s*=\s*["'])${internalRoute}(["'])`, "gi");
@@ -23,6 +23,73 @@ export function normalizeInternalLinkDestinations(value) {
 export function isInternalLinkOnlyChange(before, after) {
   if (before === after) return false;
   return normalizeInternalLinkDestinations(before) === normalizeInternalLinkDestinations(after);
+}
+
+// Finite Wave 1 owner-copy remaps. These stop surviving canonical guides from
+// describing a 301 target (or a service page) as a separate comparison article.
+export const WAVE1_OWNER_COPY_REPLACEMENTS = Object.freeze([
+  [
+    "If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+  ],
+  [
+    "If your funding need starts with a confirmed customer order rather than a full import cycle, compare this guide with [purchase order finance vs trade finance in Australia](/services/trade-finance). That comparison explains when a single-order facility may be more relevant than a broader trade finance line, and it should be read before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+    "If your funding need starts with a confirmed customer order rather than a full import cycle, this guide covers when a single-order facility may be more relevant than a broader trade finance line. Use that comparison before choosing between purchase order finance, import finance, inventory finance, and invoice finance.",
+  ],
+  [
+    "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare confirmed-order funding with broader trade-cycle finance.",
+    "- **[Trade Finance](/services/trade-finance)**: Emet Capital's trade finance service page for import and export facilities.",
+  ],
+  [
+    "- **[Purchase Order Finance vs Trade Finance](/services/trade-finance)**: compare confirmed-order funding with broader trade-cycle finance.",
+    "- **[Trade Finance](/services/trade-finance)**: Emet Capital's trade finance service page for import and export facilities.",
+  ],
+  [
+    "- **[Purchase Order Finance vs Trade Finance](/resources/guides/purchase-order-finance-vs-trade-finance-in-australia)**: compare supplier, import, and confirmed-order funding structures.",
+    "- **[Trade Finance](/services/trade-finance)**: the trade finance service page for import and export facilities.",
+  ],
+  [
+    "- **[Purchase Order Finance vs Trade Finance](/services/trade-finance)**: compare supplier, import, and confirmed-order funding structures.",
+    "- **[Trade Finance](/services/trade-finance)**: the trade finance service page for import and export facilities.",
+  ],
+  [
+    "- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: a broker-side view of the documents lenders commonly ask for.\n",
+    "",
+  ],
+  [
+    "- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: a broker-side view of the documents lenders commonly ask for.\n",
+    "",
+  ],
+  [
+    "- **[Second Mortgage Lender Document Checklist](/resources/guides/second-mortgage-lender-document-checklist-from-broker-files)**: document detail from broker files.",
+    "- **[First and Second Mortgages](/services/first-second-mortgages)**: the first and second mortgages service page.",
+  ],
+  [
+    "- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: document detail from broker files.",
+    "- **[First and Second Mortgages](/services/first-second-mortgages)**: the first and second mortgages service page.",
+  ],
+  [
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide) covers lender fit, security, timing and exit.",
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. Emet Capital's [private lending service page](/services/private-lending) covers how a brokered file is assessed for lender fit, security, timing and exit.",
+  ],
+  [
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/services/private-lending) covers lender fit, security, timing and exit.",
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. Emet Capital's [private lending service page](/services/private-lending) covers how a brokered file is assessed for lender fit, security, timing and exit.",
+  ],
+]);
+
+export function applyWave1OwnerCopy(source) {
+  let updated = source;
+  for (const [from, to] of WAVE1_OWNER_COPY_REPLACEMENTS) {
+    updated = updated.replaceAll(from, to);
+  }
+  return updated;
+}
+
+export function isWave1OwnerCopyChange(before, after) {
+  if (before === after) return false;
+  const remapped = applyWave1OwnerCopy(before);
+  return remapped === after || isInternalLinkOnlyChange(remapped, after);
 }
 
 const NOINDEX_TRUE_LINE = /^noindex:\s*true\s*$/;

@@ -31,7 +31,6 @@ This guide explains what to prepare before applying for a [second mortgage for b
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: the main guide to business-purpose second mortgages in Australia.
 - **[Getting a Second Mortgage](/services/first-second-mortgages)**: how the process usually works from enquiry to settlement.
-- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: a broker-side view of the documents lenders commonly ask for.
 - **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: how priority, risk, and lender assessment differ.
 - **[Caveat Loan vs Second Mortgage](/services/first-second-mortgages)**: educational comparison of caveat security and registered second mortgages.
 - **[Commercial Property Loans Australia](/resources/guides/commercial-property-loans-australia-complete-guide)**: broader commercial property lending context.
@@ -141,7 +140,7 @@ Use this practical list before sending a second mortgage enquiry:
 ## Related Guides
 
 - **[Second Mortgages for Business](/resources/guides/second-mortgages-for-business-guide)**: start here for the full structure overview.
-- **[Second Mortgage Lender Document Checklist](/services/first-second-mortgages)**: document detail from broker files.
+- **[First and Second Mortgages](/services/first-second-mortgages)**: the first and second mortgages service page.
 - **Getting a Second Mortgage**: process steps and timing considerations.
 - **[First Mortgage vs Second Mortgage](/resources/guides/first-mortgage-vs-second-mortgage-key-differences)**: understand lender priority before applying.
 - **[Commercial Property Refinancing Solutions](/services/refinancing-solutions)**: compare whether replacing debt is cleaner than adding debt.

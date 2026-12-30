@@ -141,7 +141,7 @@ A prospective bridge would need to reconcile:
 
 The resulting figure is not automatically the appropriate facility amount. The lender must also calculate peak debt, which is the highest projected balance after applicable interest, fees, and approved advances have been included.
 
-Borrowers can use the [bridging loan repayment calculator](/resources/guides/bridging-finance-australia-complete-property-guide) as an educational modelling tool, but actual costs and calculations must come from the proposed facility documents.
+Borrowers can use the [bridging loan repayment calculator](/resources/tools/bridging-loan-calculator) as an educational modelling tool, but actual costs and calculations must come from the proposed facility documents.
 
 ## The Exit Was the Main Credit Decision
 

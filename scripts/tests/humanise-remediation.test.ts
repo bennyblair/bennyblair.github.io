@@ -1163,6 +1163,28 @@ test("exact noindex successor of afterSha256 is link-only, not unmanifested drif
   );
 });
 
+test("Wave 1 owner-copy successor of afterSha256 is link-only, not unmanifested drift", () => {
+  const { after, otherAfter } = appliedFixture();
+  const file = hashedFile(GUIDE, sourceWith(APPLIED_FROM), after);
+  const originLine =
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. A [file-level comparison of private lenders](/resources/guides/finding-comparing-private-lenders-loans-2025-guide) covers lender fit, security, timing and exit.";
+  const ownerLine =
+    "[business.gov.au](https://business.gov.au/finance/funding/apply-for-a-business-loan) says it is a good idea to compare loan products from multiple lenders before applying, and to read each loan's terms and conditions carefully. For a private lender, that comparison is wider than a headline interest figure. Emet Capital's [private lending service page](/services/private-lending) covers how a brokered file is assessed for lender fit, security, timing and exit.";
+  const applied = `${after}${originLine}\n`;
+  const ownerCopy = `${after}${ownerLine}\n`;
+  const hashed = { ...file, afterSha256: sha256Utf8(applied) };
+
+  assert.equal(
+    classifyHumaniseFileBytes(ownerCopy, hashed, { contentRepairs: [], appliedContents: applied }),
+    "link-only",
+  );
+  assert.equal(classifyHumaniseFileBytes(ownerCopy, hashed, { contentRepairs: [] }), "drift");
+  assert.equal(
+    classifyHumaniseFileBytes(ownerCopy, hashed, { contentRepairs: [], appliedContents: otherAfter }),
+    "drift",
+  );
+});
+
 test("destination-only successor of afterSha256 is link-only, not unmanifested drift", () => {
   const { data, after, otherAfter, pairsByPath } = appliedFixture();
   const applied = `${after}See the [caveat loans Australia guide](/resources/guides/caveat-loans-australia-complete-guide).\n`;
