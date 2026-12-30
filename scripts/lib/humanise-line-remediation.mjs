@@ -213,6 +213,21 @@ function hex64(value) {
   return typeof value === "string" && /^[a-f0-9]{64}$/.test(value);
 }
 
+export function humaniseSuccessorHashes(file = {}) {
+  const raw = file?.successorSha256;
+  if (Array.isArray(raw)) {
+    const hashes = [];
+    const seen = new Set();
+    for (const value of raw) {
+      if (!hex64(value) || seen.has(value)) continue;
+      seen.add(value);
+      hashes.push(value);
+    }
+    return hashes;
+  }
+  return hex64(raw) ? [raw] : [];
+}
+
 function hex40(value) {
   return typeof value === "string" && /^[a-fA-F0-9]{40}$/.test(value);
 }
@@ -283,6 +298,10 @@ export function isHumaniseFileSupersededByContentRepair(currentHash, file = {}, 
     if (normalizeRepoPath(page.sourcePath) !== sourcePath) continue;
     if (!hex64(page.beforeSha256) || !hex64(page.afterSha256)) continue;
     edges.push({ beforeSha256: page.beforeSha256, afterSha256: page.afterSha256 });
+  }
+  for (const successor of humaniseSuccessorHashes(file)) {
+    if (successor === startHash) continue;
+    edges.push({ beforeSha256: startHash, afterSha256: successor });
   }
   return isCurrentHashOnContentRepairChain(currentHash, startHash, edges);
 }
@@ -609,6 +628,17 @@ export function validateHumaniseRemediation(data, options = {}) {
     for (const key of ["beforeSha256", "afterSha256"]) {
       if (file[key] == null || file[key] === "") continue;
       if (!hex64(file[key])) errors.push(`${prefix} ${key} must be 64-character lowercase hex when set`);
+    }
+    if (file.successorSha256 != null && file.successorSha256 !== "") {
+      const raw = file.successorSha256;
+      const values = Array.isArray(raw) ? raw : [raw];
+      if (values.some((value) => !hex64(value))) {
+        errors.push(`${prefix} successorSha256 must be 64-character lowercase hex or an array of those hashes`);
+      } else if (new Set(values).size !== values.length) {
+        errors.push(`${prefix} successorSha256 has a duplicate hash`);
+      } else if (values.some((value) => value === file.beforeSha256 || value === file.afterSha256)) {
+        errors.push(`${prefix} successorSha256 must differ from beforeSha256 and afterSha256`);
+      }
     }
   }
 
