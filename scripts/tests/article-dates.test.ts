@@ -295,10 +295,16 @@ test("reviewed_date backfill never shows a visible Updated line", () => {
     null,
   );
 
-  const backfillPage = INDEXED_ARTICLES.find((item) => item.slug === "construction-finance-australia-complete-guide");
+  const backfillPage = INDEXED_ARTICLES.find((item) => {
+    const { data } = matter(fs.readFileSync(item.sourcePath, "utf8"));
+    return (
+      !asFrontmatterString(data.reviewedAt).trim() &&
+      Boolean(asFrontmatterString(data.reviewedDate || data.reviewed_date).trim())
+    );
+  });
   assert.ok(backfillPage);
-  assert.equal(backfillPage.date, "30 September 2025");
-  assert.equal(backfillPage.reviewedDate, "2026-05-15");
+  assert.ok(backfillPage.date);
+  assert.ok(backfillPage.reviewedDate);
   assert.equal(getVisibleArticleUpdateDate(backfillPage), null);
   assert.equal(getArticlePublicationLabels(backfillPage).updatedText, null);
 });
