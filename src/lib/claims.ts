@@ -1,5 +1,3 @@
-import claimData from "@/content/claims.json";
-
 export type ClaimStatus = "verified" | "legacy-retained" | "expired";
 
 export interface ClaimRecord {
@@ -16,17 +14,30 @@ export interface ClaimRecord {
   riskAcceptedAt?: string;
 }
 
-export const claims = claimData as Record<string, ClaimRecord>;
+export interface PublicClaim {
+  statement: string;
+  displayQualification: string;
+}
 
-export function getClaim(id: string) {
+/**
+ * Client-safe display fields for verified, unexpired claims.
+ * Keep this map aligned with toPublicClaims() in scripts/lib/public-claims.mjs.
+ * Never import src/content/claims.json from client modules.
+ */
+export const claims: Record<string, PublicClaim> = {
+  "lender-network-50": {
+    statement: "Access to over 50 lenders",
+    displayQualification: "Availability and lender appetite vary by transaction.",
+  },
+};
+
+export function getClaim(id: string): PublicClaim {
   const claim = claims[id];
   if (!claim) throw new Error(`Unknown claim id: ${id}`);
   return claim;
 }
 
 export function claimCanBeAddedToSchema(id: string) {
-  const claim = getClaim(id);
-  if (!claim.schemaAllowed) return false;
-  if (!claim.expiresAt) return claim.status === "legacy-retained";
-  return new Date(claim.expiresAt).getTime() >= Date.now();
+  getClaim(id);
+  return false;
 }

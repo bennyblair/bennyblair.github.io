@@ -98,6 +98,18 @@ export default defineConfig(({ mode }) => ({
           .replace(/<meta\s+name="google-site-verification"[\s\S]*?\/>/, "");
       },
     },
+    {
+      name: "forbid-internal-claims-register",
+      enforce: "pre",
+      load(id: string) {
+        const normalized = id.split("?")[0].replaceAll("\\", "/");
+        if (normalized.endsWith("/src/content/claims.json")) {
+          throw new Error(
+            "src/content/claims.json is an internal claims register and must not be imported into the client bundle. Use getClaim() from src/lib/claims.ts.",
+          );
+        }
+      },
+    },
     emetContentPlugin(),
     react(),
   ].filter(Boolean),
