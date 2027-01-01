@@ -3,6 +3,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { DOMAIN, isRedirectSource } from "../src/config/site-route-manifest";
 import { buildContentIndex } from "./lib/content-index.mjs";
+import { readClaimsRegister, scanPublicClientAssets } from "./lib/public-claims.mjs";
 import { resolveDesignatedService, seoTopicPolicy } from "./lib/seo-policy.mjs";
 
 const repoRoot = process.cwd();
@@ -243,10 +244,19 @@ for (const route of inventory) {
 const redirects = fs.readFileSync(path.join(distDir, "_redirects"), "utf8");
 if (!redirects.trim().endsWith("/* /404.html 404")) errors.push("_redirects: real 404 fallback must be last");
 
+const clientAssetsDir = path.join(distDir, "assets");
+const clientJsBundles = fs.existsSync(clientAssetsDir)
+  ? fs.readdirSync(clientAssetsDir).filter((name) => name.endsWith(".js"))
+  : [];
+if (!clientJsBundles.length) errors.push("dist/assets: expected hashed client JS bundles");
+errors.push(...scanPublicClientAssets(distDir, readClaimsRegister(repoRoot)));
+
 if (errors.length) {
   errors.slice(0, 200).forEach((error) => console.error(`ERROR ${error}`));
   if (errors.length > 200) console.error(`...and ${errors.length - 200} additional errors`);
   throw new Error(`Built-site verification failed with ${errors.length} error(s).`);
 }
 
-console.log(`Built-site verification passed for ${inventory.length} canonical routes.`);
+console.log(
+  `Built-site verification passed for ${inventory.length} canonical routes; claims-register scan passed for ${clientJsBundles.length} client JS bundles.`,
+);

@@ -7,6 +7,23 @@ import tseslint from "typescript-eslint";
 export default tseslint.config(
   { ignores: ["dist"] },
   {
+    files: ["src/**/*.{ts,tsx}"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        {
+          patterns: [
+            {
+              group: ["**/content/claims.json", "@/content/claims.json"],
+              message:
+                "The internal claims register must not be imported into client code. Use getClaim() from @/lib/claims.",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     extends: [js.configs.recommended, ...tseslint.configs.recommended],
     files: ["**/*.{ts,tsx}"],
     languageOptions: {

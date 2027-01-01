@@ -223,6 +223,7 @@ try {
   for (const service of ["commercial-property-finance", "refinancing-solutions", "bridging-finance", "first-second-mortgages"]) {
     await page.goto("https://enquiry-check.invalid/services/" + service);
     await page.getByRole("heading", { level: 1 }).waitFor();
+    await page.locator('form[data-callback-enquiry="true"]').waitFor();
     assert.equal(await page.getByRole("heading", { level: 1 }).count(), 1, service);
     assert.ok((await page.locator("main").innerText()).includes("residential or commercial"), service);
     assert.equal(await page.locator('form[data-callback-enquiry="true"]').count(), 1, service);
