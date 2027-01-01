@@ -1,6 +1,6 @@
 ---
 title: "Construction Retention Finance for Builders in Australia"
-description: "Construction retention finance in Australia explained for builders, including cash-flow pressure, lender assessment, documents, risks, and refinance options."
+description: "What retention money is, when it is released for Australian builders and subcontractors, and how business-purpose finance can fund the wait. General information only."
 date: "2026-06-07"
 category: "Business Finance"
 slug: "construction-retention-finance-for-builders-australia"
@@ -11,165 +11,184 @@ keywords:
   - "construction cash flow finance"
 readTime: "9 min read"
 author: "Ben"
-reviewed_date: "2026-06-07"
 author_links: [{"label":"Ben bio","url":"/about/ben"}]
 author_url: "/about/ben"
 author_bio: "Ben is a commercial finance broker at Emet Capital with 10 years' experience in private lending. He specialises in operational finance guides, scenario walkthroughs, and case studies across second mortgages, bridging finance, commercial property finance, private lending, and business finance for SMEs and property investors."
 author_title: "Commercial Finance Broker, Emet Capital"
 author_name: "Ben"
+metaTitle: "Construction Retention Finance for Builders Australia"
+metaDescription: "What retention money is, when Australian builders and subcontractors get it released, and how business-purpose finance can fund the wait. General information only."
+primaryQuery: "construction retention finance Australia"
+searchIntent: "informational"
+designatedServicePage: "/services/working-capital"
+contentRisk: "medium"
+reviewedBy: "OpenClaw independent reviewer"
+reviewedAt: "2027-01-01T20:00:00.000Z"
+expiresAt: "2027-06-30T20:00:00.000Z"
+featuredImage: "/images/construction-completion-finance-in-australia-funding-a-project-that-has-stalled.jpg"
+featuredImageAlt: "Modern glass-fronted commercial building in Dandenong, Victoria; representative property photograph."
+sources:
+  - label: "NSW Government: Retention money held by head contractors"
+    url: "https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/security-of-payment/retention-money"
+  - label: "Queensland Building and Construction Commission: Retentions and securities"
+    url: "https://www.qbcc.qld.gov.au/running-your-business/contracts/retentions-securities"
+  - label: "WA Small Business Development Corporation: Subcontractors and retention"
+    url: "https://www.smallbusiness.wa.gov.au/blog/subcontractors-how-get-your-retention-paid"
+  - label: "business.gov.au: Apply for a business loan"
+    url: "https://business.gov.au/finance/funding/apply-for-a-business-loan"
 ---
 
-Construction retention finance in Australia is commercial funding used to manage cash-flow pressure when a builder's retention money is held back under a building contract. Retention is usually intended to protect the principal against defects or incomplete work, but for the builder it can leave real cash trapped after labour, materials, subcontractors, and overheads have already been paid.
+If a building contract holds back retention money, the cash you have already spent on labour, materials and subcontractors can sit with the principal or head contractor until a later release date. This page answers what that withheld amount is, when it is usually released, and how business-purpose finance can cover wages, suppliers and the next job while you wait. Emet Capital is a commercial finance broker, never a lender. It arranges business-purpose finance only.
 
-For a construction business, the finance question is practical: can the builder cover supplier accounts, subcontractor payments, tax obligations, wages, and the next project stage while waiting for retention release? Emet Capital helps eligible commercial borrowers compare whether working capital finance, invoice finance, private lending, asset-backed lending, or a refinance pathway may fit the timing and security position.
+## What is construction retention finance?
 
-### Related In-Depth Guides
+Retention money, also called retention monies, is cash withheld under a construction contract. [NSW Government](https://www.nsw.gov.au/housing-and-construction/compliance-and-regulation/security-of-payment/retention-money) describes cash retention in these terms. A form of security provided by subcontractors to a head contractor. This money is held by the head contractor from progress payments to the subcontractor. The money is held as a security for defective work or late completion.
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: the main business finance pillar for operating cash flow.
-- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: broader construction and development funding context.
-- **[Property Development Loans](/resources/guides/property-development-loans-complete-funding-guide)**: funding structures for property developers and staged projects.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: receivables-backed cash-flow funding.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: when short-term pressure needs a cleaner debt structure.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: how lender appetite changes when timing or documents are imperfect.
+[WA Small Business Development Corporation](https://www.smallbusiness.wa.gov.au/blog/subcontractors-how-get-your-retention-paid) puts the same idea in contract terms. Often used in the construction industry, retention is a fixed percentage of the total payment due for a contract, withheld for a period after the work is completed. It's there to make sure that the contractor or subcontractor properly completes their contract, including fixing any defects by the end of the defect liability period (DLP). Withholding retention payments in construction can affect subcontractors' cash flow and profitability.
+
+Construction retention finance is different from the retention itself. It is commercial funding used to cover the wait: wages, suppliers, tax lodgements and the cost of starting the next job while the withheld amount is still held. The facility is repaid from retention release, other project receipts, refinance or ordinary trading. It does not rewrite the contract and it is not a way to skip defects, certificates or a disputed claim.
+
+[Queensland Building and Construction Commission](https://www.qbcc.qld.gov.au/running-your-business/contracts/retentions-securities) records the same commercial purpose. A common feature of many commercial contracts is the inclusion of a retention or security provision to address possible defects in the building work.
+
+NSW Government records usual holding practice. Usually up to 5% of the total contract value is held by the head contractor until the subcontractor has completed the job and fixed any defective work. Treat that NSW Government description as usual practice on that page, not a national scale. You must refer to your conditions of contract to understand the specific percentages and clauses relating to retention money.
+
+## When is retention money released to builders and subcontractors?
+
+Release dates sit in the contract. Typical commercial practice is a first slice at practical completion and a later slice at the end of the defects liability period, but the wording, certificates and set-off rights differ by job and by Australian state.
+
+WA Small Business Development Corporation describes one common private-contract pattern. They are typically held by the principal against the head contractor and by the head contractor against subcontractors, usually for 5 per cent of the contract value. The retention funds are usually deducted at the rate of 10 per cent of each progress claim until 5 per cent of the contract value has been reached. At practical completion, half of the retention (usually 2.5 per cent of the contract value) is released. The balance should be paid out at the end of the DLP, providing any defects have been fixed. This can typically take between six months and a year.
+
+Queensland is different if the contract is silent. QBCC states that a building contract may allow for a retention amount or security to be withheld to address possible defects during construction and after practical completion. If a building contract does not specify a defects liability period then any retention amounts or security held must be released 12 months after practical completion. It is now an offence to not release retention amounts without reasonable excuse. The legislation limits the amount that can be withheld.
+
+New South Wales adds a trust overlay for large projects. Retention money held by head contractors for projects valued over $20 million must be held in a trust account with an authorised deposit taking institution (ADI). The laws seek to protect subcontractors' retention money in trust for major construction projects, including if a construction company becomes insolvent.
+
+Those NSW trust rules do not rewrite a WA or Queensland contract. Confirm the live position on the NSW Government, QBCC or WA Small Business Development Corporation page that applies to the job, and with a solicitor who reads building contracts. This page is general information, not a ruling on your contract.
+
+## How to manage the cash-flow gap before you borrow
+
+Finance is not the first step. Track what is held, forecast when cash might actually arrive, and check the payment rights in the contract before you add debt.
+
+Keep a retention ledger per job: amount withheld, certificates, practical completion date, defects liability end date, and correspondence. NSW Government requires a ledger on the trust jobs it describes. A head contractor must keep records in the form of a ledger to keep track of things such as the amounts deposited into or withdrawn from the account. The ledger is to be provided to the subcontractor at least once every 3 months, or as often as may be agreed in writing by the head contractor and the subcontractor (but at least once every 6 months).
+
+WA Small Business Development Corporation gives the same record-keeping advice for subcontractors more generally. It is important to keep accurate records of your retentions. Ensure your accounting or project management software is correctly set up to manage and record retentions. Follow the procedures described in the contract when making a progress claim. Find out the date for practical completion of the head contract. This is a critical date in all contracts. If your retention is not released, it's important to follow up promptly to find out why.
+
+Forecast conservatively. Do not treat the defects liability end date as cleared cash if defects, set-off or a limitation period could delay payment. The [business.gov.au guide to applying for a business loan](https://business.gov.au/finance/funding/apply-for-a-business-loan) starts in the same place. It's important to have a basic understanding of your business finances before you apply for a loan. A cash flow statement provides a good snapshot of the money coming in and going out of your business. Talk to an accountant or business adviser if you need help understanding your finances and how much you can borrow.
+
+If the need is still a timing gap after that work, [working capital arranged through a broker](/services/working-capital) is the designated commercial starting point for operating cash. If the issue is a full construction facility rather than the wait for retention, use the [construction finance](/resources/guides/construction-finance-australia-complete-guide) guide.
 
 ## At a Glance
 
 | Question | Practical answer |
 |---|---|
-| **What is construction retention finance?** | Commercial funding used to bridge cash-flow pressure while contract retention money is withheld. |
-| **Who uses it?** | Builders, subcontractors, and construction businesses with completed work, delayed retention release, or project timing gaps. |
-| **Best fit** | Clear contracts, documented retention amounts, strong receivables evidence, and a realistic repayment source. |
-| **Poor fit** | Disputed work, unresolved defect claims, weak records, no repayment pathway, or reliance on finance to cover ongoing losses. |
-| **Common structures** | Working capital loans, invoice finance, asset-backed lending, private lending, or property-backed refinance. |
-| **Main risk** | A short-term facility can compound pressure if retention is disputed or released later than expected. |
+| What is the cash problem? | Retention is withheld after work is done, so wages, suppliers and the next job can still need cash. |
+| What is retention finance? | Business-purpose funding used to cover that wait, not a substitute for the contract claim. |
+| Who uses it? | Builders, subcontractors and construction businesses with documented retention and a realistic repayment source. |
+| What should you do first? | Track the ledger, forecast receipts conservatively, and check payment rights in the contract. |
+| When property may help | First mortgage, second mortgage or private lending against commercial or investment property for a business purpose. |
+| Poor fit | Disputed work, unresolved defects, no repayment pathway, or using new debt to cover ongoing losses. |
 
-## Who This Is For
+This page does not quote interest rates, fees, commissions, loan-to-value limits, or settlement times.
 
-This guide is for Australian builders, civil contractors, subcontractors, and construction business owners dealing with retained contract amounts. It is also useful for accountants and advisers helping a construction client separate temporary timing pressure from deeper profitability or contract-risk problems.
+## Who this is for
 
-It is not legal advice about retention clauses or building contracts. Builders should review disputed retention, defects, set-off rights, and contract obligations with their solicitor or construction adviser before relying on any funding strategy.
+This guide is for Australian builders, civil contractors, subcontractors and construction business owners waiting on retained contract amounts. It is not for consumer lending, personal loans or owner-occupier home-loan scenarios. Emet Capital arranges business-purpose finance only. If you are unsure of contractual rights or obligations, contact a solicitor with experience in building contracts, or the relevant state building authority.
 
-## When Construction Retention Finance Can Make Sense
+## When construction retention finance can make sense
 
-Construction retention finance can make sense when the underlying work is complete, the retention amount is documented, and the borrower has a realistic plan for repayment. The funding is not really about replacing profit. It is about managing the timing gap between work performed and cash released.
+It can make sense when the underlying work is complete, the withheld amount is documented, and the borrower has a realistic plan for repayment if release is delayed. The funding is about the timing gap between work performed and cash released.
 
-A builder may need funding because retention is withheld until practical completion, defects liability expiry, certificate issue, or another contract milestone. In the meantime, the builder may still need to pay subcontractors, order materials, meet wages, or tender for the next job.
+It is usually a poor fit when the retention is disputed, defects are unresolved, or there is no repayment plan if release moves. Finance can help a timing problem. It cannot fix a pricing problem or a bad contract.
 
-If the issue is broader project funding, compare [construction finance](/resources/guides/construction-finance-australia-complete-guide) and [property development loans](/resources/guides/property-development-loans-complete-funding-guide). If the issue is receivables timing, [invoice finance](/resources/guides/invoice-finance-australia-complete-guide) may be closer to the problem.
+## How to fund the wait with property you already own
 
-## When It Is Usually A Poor Fit
+Some builders own commercial or investment property and need business-purpose funding while retention is held. A secured loan is backed up by collateral or security: something of value you have, such as property or your business inventory. If you don't repay the loan, the lender can take the security to cover their losses.
 
-Retention finance is usually a poor fit when the retention is genuinely disputed, the builder has unresolved defects, or the borrower cannot show how the facility will be repaid if the release is delayed. A lender may be cautious if the file depends on optimistic timing rather than documents.
+Where usable equity exists for a documented business purpose, compare:
 
-It is also harder where the business is using new debt to cover recurring losses. Finance can help a timing problem. It cannot fix a pricing problem, a bad contract, poor margin control, or a project that was underquoted from the start.
+- a first mortgage against suitable property;
+- a [second mortgage used for construction](/resources/guides/second-mortgage-for-construction-finance-australia) where a first mortgage is already in place; and
+- [private lending arranged through a broker](/services/private-lending) where the fit is non-bank credit against property.
 
-Where tax debt, supplier pressure, and loan arrears are all present, review [business debt consolidation](/resources/guides/business-debt-consolidation-australia) before layering another short-term facility on top. If ATO pressure is part of the issue, the [ATO tax debt finance](/resources/guides/ato-tax-debt-finance-for-australian-business-owners) guide gives broader context.
+Start with [first and second mortgages arranged through a broker](/services/first-second-mortgages). If the file is an operating cash-flow gap rather than a property-backed facility, use [working capital](/services/working-capital). Use [bridging finance](/services/bridging-finance) only when the issue is a short timing gap with a dated exit, such as retention that is about to be released under a certificate already in hand.
 
-## How Lenders Assess Retention-Money Cash Flow
+Emet Capital does not arrange caveat loans. Property-secured finance on this pathway is for a documented business purpose only, not personal spending or a consumer home loan.
 
-Lenders usually assess the contract evidence, receivables quality, borrower conduct, available security, and exit strategy together. The retention amount alone is not enough. The lender needs to understand whether the withheld amount is likely to be released and what happens if it is not.
+## How lenders assess retention-money cash flow
+
+Lenders usually assess the contract evidence, receivables quality, borrower conduct, available security and exit strategy together. The withheld amount alone is not enough. The lender needs to understand whether it is likely to be released and what happens if it is not.
 
 | Assessment area | What the lender wants to understand |
 |---|---|
 | Contract terms | How retention is calculated, when it is released, and whether set-off rights exist. |
-| Progress claims | Whether claims have been certified, paid, delayed, or disputed. |
-| Defects status | Whether any defects, back charges, liquidated damages, or disputes could reduce recovery. |
+| Progress claims | Whether claims have been certified, paid, delayed or disputed. |
+| Defects status | Whether defects, back charges or disputes could reduce recovery. |
 | Debtor quality | Who owes the money and how reliable the payment pathway appears. |
 | Cash-flow gap | What payments are due before retention release. |
-| Security | Whether receivables, equipment, property, or other assets support the facility. |
-| Exit strategy | Retention release, project receipts, refinance, asset sale, or operating cash flow. |
+| Security | Whether receivables, equipment, property or other assets support the facility. |
+| Exit strategy | Retention release, project receipts, refinance, asset sale or operating cash flow. |
 
-A clean file explains the retention story before the lender asks. If the file involves a stalled project, read [construction completion finance](/resources/guides/construction-finance-australia-complete-guide) for the additional evidence lenders may require.
+Applying for a business loan involves a lot more than just filling out a form.
 
-## Finance Options Builders May Compare
+## Documents that strengthen the file
 
-The right option depends on what asset or cash flow supports the loan. Some builders have certified receivables. Others have equipment, property equity, or a clear refinance pathway.
+A retention-finance application should make the repayment source visible. Documentation requirements vary between loans, but you may need to provide proof of identification, your business plan, financial reports, including cash flow statements (if available), financial forecasts, lease agreements, and your personal financial information.
 
-Common structures include:
+Useful construction evidence may also include:
 
-- working capital finance for a temporary operating cash-flow gap;
-- invoice finance where eligible receivables support the facility;
-- asset-backed lending where plant, machinery, or other business assets are relevant;
-- property-backed private lending for commercial-purpose funding;
-- equipment finance where the pressure is linked to replacing or acquiring gear; and
-- debt consolidation where multiple short-term obligations need to be simplified.
-
-For asset-backed options, compare [equipment finance and leasing](/resources/guides/equipment-finance-and-leasing-australia) and [asset-backed lending](/resources/guides/asset-backed-lending-and-asset-finance). For property-backed options, read [what private lending is](/resources/guides/what-is-private-lending-australia).
-
-## Documents That Strengthen The File
-
-A retention-finance application should make the repayment source visible. Do not just provide a bank statement and say money is coming. Show the contract pathway.
-
-Useful documents may include:
-
-- signed building contract or subcontract;
-- retention clause and retention ledger;
-- progress claims and payment schedules;
+- signed building contract or subcontract, with the retention clause;
+- retention ledger and progress claims;
 - practical completion certificate or milestone evidence;
-- debtor correspondence about retention release;
+- debtor correspondence about release;
 - defect list or confirmation that defects are resolved;
 - aged debtors and creditors reports;
 - supplier and subcontractor payment schedule;
-- current BAS, PAYG, or ATO position where relevant;
+- current BAS, PAYG or ATO position where relevant;
 - business bank statements and management accounts;
 - equipment or property security details, if offered; and
-- written repayment and fallback plan.
+- a written repayment and fallback plan.
 
-If documents are incomplete, [low-doc commercial loans](/resources/guides/no-doc-abn-loans) may explain alternative evidence. Low-doc does not mean no story. Lenders still need enough detail to price and structure risk.
+It's a good idea to compare loan products from multiple lenders before applying. Check for loans from non-bank lenders as well as traditional banks. You can use a business loan broker to help you find the right loan. A good broker will understand your business needs, recommend some loan options and handle most of the paperwork for you. Some brokers charge for their services, while others are free and get a commission from the lender. Once you've chosen a lender to apply to, make sure they're legitimate. Well-known banks can be trusted, but it's a good idea to research any finance companies you haven't heard of. The lender still makes every credit decision.
 
-## Practical Example
+## Illustrative example
 
-A civil contractor has completed work on a commercial project and has a retention amount withheld until defects liability milestones are satisfied. The contractor has paid subcontractors and materials but needs cash for wages, equipment repairs, and the mobilisation cost of the next job.
+The following scenario is a labelled illustration. It is not a client result, a case study, or proof of a past transaction, and it contains no dollar figures.
 
-A lender may ask for the contract, progress claims, retention ledger, debtor correspondence, bank statements, creditor list, and evidence that any defect items are minor or resolved. If the repayment source is credible, the file may be assessed as a timing-gap problem. If the principal is disputing the work, the lender may reduce appetite or ask for stronger security.
+A civil contractor has completed work on a commercial project and has a retention amount withheld until defects liability milestones are satisfied. The contractor has paid subcontractors and materials but needs cash for wages, equipment repairs and the mobilisation cost of the next job.
 
-This is why the finance package should separate confirmed retention, disputed amounts, and ordinary working capital. Blending them together makes the file harder to assess.
+A lender may ask for the contract, progress claims, retention ledger, debtor correspondence, bank statements and evidence that defect items are minor or resolved. If the principal is disputing the work, the lender may reduce appetite or ask for stronger security.
 
-## What Is Construction Retention Finance?
-
-Construction retention finance is commercial funding used by builders or contractors to manage cash-flow pressure while contract retention money is withheld. Lenders may assess the contract, retention ledger, progress claims, debtor quality, defect status, borrower cash flow, security, and exit strategy. It can help with a timing gap, but it is not a substitute for legal advice, contract advice, or a profitable project model. This is general information only and not financial advice.
-
-## Broker Checklist Before Applying
-
-Before seeking terms, prepare the file around the retention release pathway.
-
-1. Confirm the retention amount and release trigger.
-2. Separate undisputed retention from disputed or defective work.
-3. Gather progress claims, payment schedules, and debtor correspondence.
-4. Prepare aged debtors, aged creditors, and bank statements.
-5. Identify urgent payments and the exact funding gap.
-6. Confirm available security, including receivables, equipment, or property.
-7. Map the repayment source and fallback if release is delayed.
-
-If the pressure relates to a broader cash-flow stack, compare [line of credit, working capital, and invoice finance](/resources/guides/cashflow-facility-stack-in-australia-line-of-credit-vs-working-capital-loan-vs-invoice-finance).
+Separate confirmed retention, disputed amounts and ordinary working capital in the pack.
 
 ## Related Guides
 
-- **[Working Capital Loans for SMEs](/resources/guides/working-capital-loans-for-smes)**: operating cash-flow funding for commercial borrowers.
-- **[Invoice Finance Australia](/resources/guides/invoice-finance-australia-complete-guide)**: funding linked to receivables.
-- **[Construction Completion Finance](/resources/guides/construction-finance-australia-complete-guide)**: funding context for stalled or incomplete projects.
-- **[Business Debt Consolidation Australia](/resources/guides/business-debt-consolidation-australia)**: restructuring pressure from multiple obligations.
-- **[Private Lending vs Bank Lending](/resources/guides/private-lending-vs-bank-lending-which-is-better)**: comparing lender pathways where timing and documents matter.
+- **[Construction Finance Australia](/resources/guides/construction-finance-australia-complete-guide)**: broader construction and development funding, which this page does not cover.
+- **[Second Mortgage for Construction Finance](/resources/guides/second-mortgage-for-construction-finance-australia)**: property-backed second ranking where equity may fund a construction-related business need.
 
 ## Frequently Asked Questions
 
-### What is construction retention finance in Australia?
-Construction retention finance is commercial funding used to bridge the cash-flow gap created when retention money is held back under a construction contract. It is usually assessed against the contract, retention amount, cash flow, security, and exit strategy.
+### What is retention financing?
 
-### Can retention money be used as security for finance?
-Retention money may support a lender's assessment where the entitlement is documented and likely to be released, but lenders will consider disputes, defects, debtor quality, and legal rights. The structure depends on the borrower and the documents.
+Retention financing is business-purpose funding used to cover wages, suppliers and the next job while contract retention money is withheld. It is not the retention itself, and it does not replace your contract claim. Lenders look at the contract, the release trigger, cash flow and any security. The lender makes the credit decision.
 
-### What documents help a builder apply for retention finance?
-Helpful documents include the building contract, retention clause, retention ledger, progress claims, payment schedules, debtor correspondence, defect status, aged debtors, aged creditors, bank statements, and a written repayment plan.
+### How do retention arrangements differ between Australian states?
+
+Rules are not the same in every Australian state. NSW Government requires trust accounts for retention on large projects valued over $20 million. QBCC sets a 12-month release default if a Queensland contract does not specify a defects liability period. WA Small Business Development Corporation describes typical private-contract practice, including a first release at practical completion. Always read the contract and the current state page. Percentages on this page are attributed examples, not a national scale.
 
 ### Is retention finance the same as invoice finance?
-No. Invoice finance is usually linked to eligible invoices or receivables. Retention finance is specifically about cash withheld under contract retention terms, although receivables evidence may still be relevant.
+
+No. Invoice finance lets you borrow money against invoices you've sent that haven't been paid yet. It can help you manage your cash flow until those invoices are paid. Retention finance is specifically about cash withheld under contract retention terms, which may not behave like an ordinary invoice even when receivables evidence still matters.
 
 ### When should a builder avoid retention finance?
-A builder should be cautious where the retention is disputed, defects are unresolved, the repayment source is unclear, or the business is using debt to cover recurring losses rather than a temporary timing gap.
 
-### How does Emet Capital help with construction retention finance?
-Emet Capital helps eligible commercial borrowers package the retention story, compare lender appetite, and assess whether working capital finance, invoice finance, asset-backed lending, private lending, or refinance options may fit. This is general information only, not financial advice.
+A builder should be cautious where the retention is disputed, defects are unresolved, the repayment source is unclear, or the business is using debt to cover recurring losses rather than a temporary timing gap. New debt does not fix an underquoted project.
+
+### What documents help a builder apply for retention finance?
+
+Helpful documents include the building contract, retention clause, retention ledger, progress claims, payment schedules, debtor correspondence, defect status, aged debtors, aged creditors, bank statements and a written repayment plan.
+
+### What does Emet Capital do for construction retention finance?
+
+Emet Capital is a commercial finance broker, never a lender. It compares business-purpose finance across a panel of private and non-bank lenders and helps prepare the application. It arranges business-purpose finance only. It does not lend, fund, set rates or approve credit. It does not arrange consumer loans or caveat loans. The lender makes every credit decision.
 
 ## Disclaimer
 
